@@ -65,6 +65,17 @@
     "TestingDownloadUrl": "https://aetherment.sevii.dev/plugin/install",
     "TestingAssemblyVersionFromZip": null
   },
+  "Aetherphone": {
+    "InternalName": "Aetherphone",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "1.5.0.1",
+    "TestingDalamudApiLevel": 15,
+    "TestingDownloadUrl": "https://media.aetherphone.net/guides/plugin-mirror/aetherphone/1.5.0.1/latest.zip",
+    "TestingAssemblyVersionFromZip": "1.5.0.1"
+  },
   "AetherRemoteClient": {
     "InternalName": "AetherRemoteClient",
     "AssemblyVersion": null,
@@ -401,10 +412,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.2.4.0",
+    "TestingAssemblyVersion": "0.2.5.0",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://edgl.dev/share/zhyra/autopincher/0.2.4.0.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://edgl.dev/share/zhyra/autopincher/0.2.5.0.zip",
+    "TestingAssemblyVersionFromZip": "0.2.5.0"
   },
   "AutoQuest": {
     "InternalName": "AutoQuest",
@@ -943,7 +954,7 @@
     "TestingAssemblyVersion": "3.0.1.1",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/zysilm/FFXIV-CombatSimulator/releases/download/v3.0.1.1/CombatSimulator.zip",
-    "TestingAssemblyVersionFromZip": "3.0.1.1"
+    "TestingAssemblyVersionFromZip": null
   },
   "CombatStatistics": {
     "InternalName": "CombatStatistics",
@@ -1207,7 +1218,7 @@
     "TestingAssemblyVersion": "1.3.0.0",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/Valiice/DiscordChatWebhook/releases/download/v1.3.0/DiscordChatWebhook.zip",
-    "TestingAssemblyVersionFromZip": "1.3.0.0"
+    "TestingAssemblyVersionFromZip": null
   },
   "DisPlacePlugin": {
     "InternalName": "DisPlacePlugin",
@@ -1296,6 +1307,17 @@
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/curatorjin/DalamudPluginsRepository/raw/master/plugins/DutyRecorder/latest.zip",
     "TestingAssemblyVersionFromZip": null
+  },
+  "EasyEyesNET10": {
+    "InternalName": "EasyEyesNET10",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "1.4.0.1",
+    "TestingDalamudApiLevel": 15,
+    "TestingDownloadUrl": "https://raw.githubusercontent.com/happytunesai/EasyEyes/main/latest.zip",
+    "TestingAssemblyVersionFromZip": "1.4.0.1"
   },
   "EasyFullscreen": {
     "InternalName": "EasyFullscreen",
@@ -2183,10 +2205,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.7.1.0",
+    "TestingAssemblyVersion": "0.7.1.1",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/v0.7.1.0/latest.zip",
-    "TestingAssemblyVersionFromZip": "0.7.1.0"
+    "TestingDownloadUrl": "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/v0.7.1.1/latest.zip",
+    "TestingAssemblyVersionFromZip": "0.7.1.1"
   },
   "HypnotoadPlugin": {
     "InternalName": "HypnotoadPlugin",
@@ -2199,15 +2221,26 @@
     "TestingDownloadUrl": "https://github.com//GiR-Zippo/Hypnotoad-Plugin/releases/download/0.0.3.2/latest.zip",
     "TestingAssemblyVersionFromZip": null
   },
+  "HypnotoadUi": {
+    "InternalName": "HypnotoadUi",
+    "AssemblyVersion": "0.0.2.12",
+    "DalamudApiLevel": 11,
+    "DownloadUrl": "https://github.com/GiR-Zippo/HypnotoadUi/releases/download/0.0.2.12/latest.zip",
+    "AssemblyVersionFromZip": "0.0.2.12",
+    "TestingAssemblyVersion": "0.0.2.12",
+    "TestingDalamudApiLevel": 11,
+    "TestingDownloadUrl": "https://github.com/GiR-Zippo/HypnotoadUi/releases/download/0.0.2.12/latest.zip",
+    "TestingAssemblyVersionFromZip": "0.0.2.12"
+  },
   "IINACT": {
     "InternalName": "IINACT",
     "AssemblyVersion": null,
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "2.10.3.12",
+    "TestingAssemblyVersion": "2.10.4.0",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/marzent/IINACT/releases/download/v2.10.3.12/IINACT.zip",
+    "TestingDownloadUrl": "https://github.com/marzent/IINACT/releases/download/v2.10.4.0/IINACT.zip",
     "TestingAssemblyVersionFromZip": null
   },
   "IINACTNativeOverlay": {
@@ -2348,10 +2381,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.6.0.1",
+    "TestingAssemblyVersion": "1.0.0.1",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/Karlin-Z/DalamudPlugins/raw/main/plugins/KodakkuAssist/latest.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.0.1/KodakkuAssist-1.0.0.1.zip",
+    "TestingAssemblyVersionFromZip": "1.0.0.1"
   },
   "Komos": {
     "InternalName": "Komos",
@@ -2363,6 +2396,17 @@
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/RoseOfficial/Komos/releases/download/v0.2.0/Komos.zip",
     "TestingAssemblyVersionFromZip": null
+  },
+  "KtisisPyon": {
+    "InternalName": "KtisisPyon",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "0.4.0.10",
+    "TestingDalamudApiLevel": 15,
+    "TestingDownloadUrl": "https://github.com/priprii/FFXIVPlugins/raw/main/bin/KtisisPyon.zip",
+    "TestingAssemblyVersionFromZip": "0.4.0.10"
   },
   "Kupopop": {
     "InternalName": "Kupopop",
@@ -2572,6 +2616,17 @@
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/Aida-Enna/XIVPlugins/blob/main/Plogon/MacroChainRedux.zip?raw=true",
     "TestingAssemblyVersionFromZip": null
+  },
+  "Macrology": {
+    "InternalName": "Macrology",
+    "AssemblyVersion": "1.0.5.0",
+    "DalamudApiLevel": 15,
+    "DownloadUrl": "https://github.com/GiR-Zippo/Macrology/releases/download/1.0.5.0/latest.zip",
+    "AssemblyVersionFromZip": "1.0.5.0",
+    "TestingAssemblyVersion": "1.0.5.0",
+    "TestingDalamudApiLevel": 15,
+    "TestingDownloadUrl": "https://github.com/GiR-Zippo/Macrology/releases/download/1.0.5.0/latest.zip",
+    "TestingAssemblyVersionFromZip": "1.0.5.0"
   },
   "MacroMateAlpha": {
     "InternalName": "MacroMateAlpha",
@@ -3189,6 +3244,28 @@
     "TestingDownloadUrl": "https://github.com/chirpxiv/PalettePlus/releases/download/v0.3.14/latest.zip",
     "TestingAssemblyVersionFromZip": null
   },
+  "PartyPyon": {
+    "InternalName": "PartyPyon",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "1.0.5.0",
+    "TestingDalamudApiLevel": 15,
+    "TestingDownloadUrl": "https://github.com/priprii/FFXIVPlugins/raw/main/bin/PartyPyon.zip",
+    "TestingAssemblyVersionFromZip": "1.0.5.0"
+  },
+  "PartyRangePyon": {
+    "InternalName": "PartyRangePyon",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "1.0.0.2",
+    "TestingDalamudApiLevel": 10,
+    "TestingDownloadUrl": "https://github.com/priprii/FFXIVPlugins/raw/main/bin/PartyRangePyon.zip",
+    "TestingAssemblyVersionFromZip": "1.0.0.2"
+  },
   "PartySorter": {
     "InternalName": "PartySorter",
     "AssemblyVersion": null,
@@ -3264,6 +3341,17 @@
     "TestingAssemblyVersion": "0.0.1.0",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/Milesnocte/PFLogs/releases/download/0.0.1.0/latest.zip",
+    "TestingAssemblyVersionFromZip": null
+  },
+  "PFRadar": {
+    "InternalName": "PFRadar",
+    "AssemblyVersion": "1.6.0.0",
+    "DalamudApiLevel": 15,
+    "DownloadUrl": "https://github.com/decorwdyun/PFRadar/releases/download/1.6.0.0/latest.zip",
+    "AssemblyVersionFromZip": "1.6.0.0",
+    "TestingAssemblyVersion": null,
+    "TestingDalamudApiLevel": null,
+    "TestingDownloadUrl": null,
     "TestingAssemblyVersionFromZip": null
   },
   "PFReport": {
@@ -3519,6 +3607,39 @@
     "TestingDownloadUrl": "https://github.com/Karlin-Z/DalamudPlugins/raw/main/plugins/PvPSelector/latest.zip",
     "TestingAssemblyVersionFromZip": null
   },
+  "PvPyon": {
+    "InternalName": "PvPyon",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "1.0.0.2",
+    "TestingDalamudApiLevel": 9,
+    "TestingDownloadUrl": "https://github.com/priprii/FFXIVPlugins/raw/main/bin/PvPyon.zip",
+    "TestingAssemblyVersionFromZip": "1.0.0.2"
+  },
+  "PyonCam": {
+    "InternalName": "PyonCam",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "2.1.5.5",
+    "TestingDalamudApiLevel": 15,
+    "TestingDownloadUrl": "https://github.com/priprii/FFXIVPlugins/raw/main/bin/PyonCam.zip",
+    "TestingAssemblyVersionFromZip": "2.1.5.5"
+  },
+  "PyonPix": {
+    "InternalName": "PyonPix",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "1.4.0.2",
+    "TestingDalamudApiLevel": 15,
+    "TestingDownloadUrl": "https://github.com/priprii/FFXIVPlugins/raw/main/bin/PyonPix.zip",
+    "TestingAssemblyVersionFromZip": "1.4.0.2"
+  },
   "Quack": {
     "InternalName": "Quack",
     "AssemblyVersion": null,
@@ -3605,7 +3726,7 @@
     "TestingAssemblyVersion": "3.0.1.0",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/zysilm/RagdollSystem/releases/download/v3.0.1.0/RagdollSystem.zip",
-    "TestingAssemblyVersionFromZip": "3.0.1.0"
+    "TestingAssemblyVersionFromZip": null
   },
   "RaidNotes": {
     "InternalName": "RaidNotes",
@@ -4102,6 +4223,17 @@
     "TestingDownloadUrl": "https://raw.githubusercontent.com/FFXIV-Sonar/SonarRepo/main/plugins/SonarPlugin-preview-kr/latest.zip",
     "TestingAssemblyVersionFromZip": null
   },
+  "SoundPyon": {
+    "InternalName": "SoundPyon",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "1.0.3.0",
+    "TestingDalamudApiLevel": 15,
+    "TestingDownloadUrl": "https://github.com/priprii/FFXIVPlugins/raw/main/bin/SoundPyon.zip",
+    "TestingAssemblyVersionFromZip": "1.0.3.0"
+  },
   "SpamrollGiveaway": {
     "InternalName": "SpamrollGiveaway",
     "AssemblyVersion": null,
@@ -4244,6 +4376,17 @@
     "TestingDalamudApiLevel": 13,
     "TestingDownloadUrl": "https://github.com/paissaheavyindustries/Tallafell/releases/download/v1.0.0.6/Tallafell_1_0_0_6.zip",
     "TestingAssemblyVersionFromZip": null
+  },
+  "TargetPyon": {
+    "InternalName": "TargetPyon",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "1.0.8.0",
+    "TestingDalamudApiLevel": 15,
+    "TestingDownloadUrl": "https://github.com/priprii/FFXIVPlugins/raw/main/bin/TargetPyon.zip",
+    "TestingAssemblyVersionFromZip": "1.0.8.0"
   },
   "Teleport": {
     "InternalName": "Teleport",
@@ -4409,6 +4552,17 @@
     "TestingDalamudApiLevel": 11,
     "TestingDownloadUrl": "https://github.com/moewcorp/DalamudPlugins/raw/main/plugins/TreasureBox/latest.zip",
     "TestingAssemblyVersionFromZip": null
+  },
+  "TriggerPyon": {
+    "InternalName": "TriggerPyon",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "1.2.1.0",
+    "TestingDalamudApiLevel": 15,
+    "TestingDownloadUrl": "https://github.com/priprii/FFXIVPlugins/raw/main/bin/TriggerPyon.zip",
+    "TestingAssemblyVersionFromZip": "1.2.1.0"
   },
   "TruePing": {
     "InternalName": "TruePing",
@@ -4585,6 +4739,17 @@
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://raw.githubusercontent.com/Just-Chaldea/DalamudPluginRepo/main/plugins/VisitorsPass/0.1.3.0.zip",
     "TestingAssemblyVersionFromZip": null
+  },
+  "VMCPlugin": {
+    "InternalName": "VMCPlugin",
+    "AssemblyVersion": "0.0.5.0",
+    "DalamudApiLevel": 15,
+    "DownloadUrl": "https://github.com//GiR-Zippo/VMC-Plugin/releases/download/0.0.5.0/latest.zip",
+    "AssemblyVersionFromZip": "0.0.5.0",
+    "TestingAssemblyVersion": "0.0.5.0",
+    "TestingDalamudApiLevel": 15,
+    "TestingDownloadUrl": "https://github.com//GiR-Zippo/VMC-Plugin/releases/download/0.0.5.0/latest.zip",
+    "TestingAssemblyVersionFromZip": "0.0.5.0"
   },
   "Waitingway.DalamudUnofficial": {
     "InternalName": "Waitingway.DalamudUnofficial",
