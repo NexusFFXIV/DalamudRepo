@@ -21,6 +21,17 @@
     "TestingDownloadUrl": "https://github.com/SHOEGAZEssb/AchManager/releases/download/v1.7.0.0/latest.zip",
     "TestingAssemblyVersionFromZip": null
   },
+  "ActionEffectRange": {
+    "InternalName": "ActionEffectRange",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "2.0.1.6",
+    "TestingDalamudApiLevel": 15,
+    "TestingDownloadUrl": "https://github.com/RenNagasaki/FFXIVActionEffectRange/releases/download/2.0.1.6/ActionEffectRange.zip",
+    "TestingAssemblyVersionFromZip": "2.0.1.6"
+  },
   "ActionTimelineReplacement": {
     "InternalName": "ActionTimelineReplacement",
     "AssemblyVersion": null,
@@ -250,7 +261,7 @@
     "TestingAssemblyVersion": "3.0.4.0",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/andrewbabbittdev/archipendium/releases/download/3.0.4/Archipendium.3.0.4.zip",
-    "TestingAssemblyVersionFromZip": "3.0.4.0"
+    "TestingAssemblyVersionFromZip": null
   },
   "ArmouryCleaner": {
     "InternalName": "ArmouryCleaner",
@@ -2205,10 +2216,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.7.1.4",
+    "TestingAssemblyVersion": "0.7.1.5",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/v0.7.1.4/latest.zip",
-    "TestingAssemblyVersionFromZip": "0.7.1.4"
+    "TestingDownloadUrl": "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/v0.7.1.5/latest.zip",
+    "TestingAssemblyVersionFromZip": "0.7.1.5"
   },
   "HypnotoadPlugin": {
     "InternalName": "HypnotoadPlugin",
@@ -2381,10 +2392,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "1.0.0.8",
+    "TestingAssemblyVersion": "1.0.1.1",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.0.8/KodakkuAssist-1.0.0.8.zip",
-    "TestingAssemblyVersionFromZip": "1.0.0.8"
+    "TestingDownloadUrl": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.1/KodakkuAssist-1.0.1.1.zip",
+    "TestingAssemblyVersionFromZip": "1.0.1.1"
   },
   "Komos": {
     "InternalName": "Komos",
@@ -3605,7 +3616,7 @@
     "TestingAssemblyVersion": "2.1.9.21",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/PvPSelector-v2.1.9.21/PvPSelector-2.1.9.21.zip",
-    "TestingAssemblyVersionFromZip": "2.1.9.21"
+    "TestingAssemblyVersionFromZip": null
   },
   "PvPyon": {
     "InternalName": "PvPyon",
@@ -4306,10 +4317,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "1.18.2.0",
+    "TestingAssemblyVersion": "1.19.0.0",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/Valiice/SpotifyHonorific/releases/download/v1.18.2/SpotifyHonorific.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://github.com/Valiice/SpotifyHonorific/releases/download/v1.19.0/SpotifyHonorific.zip",
+    "TestingAssemblyVersionFromZip": "1.19.0.0"
   },
   "StartupCommands": {
     "InternalName": "StartupCommands",
@@ -4397,7 +4408,7 @@
     "TestingAssemblyVersion": "7.0.0.17",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/uiharuayako/PantsPlugins/releases/download/XTeleport-7.0.0.17_XSkillSpeak-v0.1.0/Teleport.zip",
-    "TestingAssemblyVersionFromZip": "7.0.0.17"
+    "TestingAssemblyVersionFromZip": null
   },
   "teleportaethernet": {
     "InternalName": "teleportaethernet",
@@ -4419,17 +4430,6 @@
     "TestingAssemblyVersion": "1.0.1.0",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/paissaheavyindustries/Telesto/releases/download/v1.0.1.0/Telesto_1_0_1_0.zip",
-    "TestingAssemblyVersionFromZip": null
-  },
-  "TextureOverlayer": {
-    "InternalName": "TextureOverlayer",
-    "AssemblyVersion": null,
-    "DalamudApiLevel": null,
-    "DownloadUrl": null,
-    "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.5.4.0",
-    "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/Glorou/TextureOverlayer/releases/download/v0.5.4/latest.zip",
     "TestingAssemblyVersionFromZip": null
   },
   "TheCollector": {
@@ -4991,7 +4991,7 @@
     "TestingAssemblyVersion": "0.1.0.0",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/uiharuayako/PantsPlugins/releases/download/XTeleport-7.0.0.17_XSkillSpeak-v0.1.0/XSkillSpeak.zip",
-    "TestingAssemblyVersionFromZip": "0.1.0.0"
+    "TestingAssemblyVersionFromZip": null
   },
   "ZanarkandDoorbell": {
     "InternalName": "ZanarkandDoorbell",
