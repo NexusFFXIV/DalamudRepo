@@ -1,4 +1,10 @@
 {
+  "external-repos-gen|https://karou.ca/xiv/repo.json": {
+    "failures": 1,
+    "disabled": false,
+    "firstFailure": "2026-12-06T06:59:04.0260334Z",
+    "lastFailure": "2026-12-06T06:59:04.0260334Z"
+  },
   "external-repos-gen|https://raw.githubusercontent.com/notYuta/ShiroUtils/main/repo.json": {
     "failures": 9,
     "firstFailure": "2026-10-02T05:10:54Z",
@@ -12,69 +18,69 @@
     "disabled": false
   },
   "external-repos-gen|https://raw.githubusercontent.com/Groot0075/Ktisis/main/repo.json": {
-    "failures": 15,
+    "failures": 16,
     "disabled": false,
     "firstFailure": "2026-11-19T06:57:32.014835Z",
-    "lastFailure": "2026-12-05T07:08:49.4064708Z"
+    "lastFailure": "2026-12-06T06:57:11.1050207Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/Groot0075/XAT/main/repo.json": {
-    "failures": 15,
+    "failures": 16,
     "disabled": false,
     "firstFailure": "2026-11-19T06:57:32.0221602Z",
-    "lastFailure": "2026-12-05T07:08:49.4895198Z"
+    "lastFailure": "2026-12-06T06:57:11.1966925Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/msew11/DalamudPlugins/master/pluginmaster.json": {
-    "failures": 20,
+    "failures": 21,
     "disabled": false,
     "firstFailure": "2026-11-15T05:56:20.9706992Z",
-    "lastFailure": "2026-12-05T07:08:50.0937479Z"
+    "lastFailure": "2026-12-06T06:57:11.7397492Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/msew11/IINACT_CN/main/repo.json": {
-    "failures": 20,
+    "failures": 21,
     "disabled": false,
     "firstFailure": "2026-11-15T05:56:20.9768806Z",
-    "lastFailure": "2026-12-05T07:08:50.1823195Z"
+    "lastFailure": "2026-12-06T06:57:11.8332733Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/keifufu/XivVoices/main/repo.json": {
-    "failures": 39,
+    "failures": 40,
     "disabled": false,
     "firstFailure": "2026-10-30T05:22:18.5468863Z",
-    "lastFailure": "2026-12-05T07:08:50.0142450Z"
+    "lastFailure": "2026-12-06T06:57:11.7263023Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/hocng015/PFRemote-Repo/main/pluginmaster.json": {
-    "failures": 46,
+    "failures": 47,
     "disabled": false,
     "firstFailure": "2026-10-24T04:11:05.4148104Z",
-    "lastFailure": "2026-12-05T07:08:49.7167136Z"
+    "lastFailure": "2026-12-06T06:57:11.4305194Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/hocng015/Tsunippy/main/pluginmaster.json": {
-    "failures": 46,
+    "failures": 47,
     "disabled": false,
     "firstFailure": "2026-10-24T04:11:05.4209269Z",
-    "lastFailure": "2026-12-05T07:08:49.8097173Z"
+    "lastFailure": "2026-12-06T06:57:11.5167193Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/huntsffxiv/repo/main/repo.json": {
-    "failures": 51,
+    "failures": 52,
     "disabled": false,
     "firstFailure": "2026-10-19T04:14:02.7009789Z",
-    "lastFailure": "2026-12-05T07:08:49.8852874Z"
+    "lastFailure": "2026-12-06T06:57:11.6122535Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/ArcaneAj/WachuMakeyMaking/master/repo.json": {
-    "failures": 71,
+    "failures": 72,
     "firstFailure": "2026-10-07T05:29:37Z",
-    "lastFailure": "2026-12-05T07:08:49.2761424Z",
+    "lastFailure": "2026-12-06T06:57:10.9730801Z",
     "disabled": false
   },
   "external-repos-gen|https://raw.githubusercontent.com/Yarukon/MakePlacePlugin/master/MakePlacePlugin.json": {
-    "failures": 71,
+    "failures": 72,
     "firstFailure": "2026-10-07T05:29:37Z",
-    "lastFailure": "2026-12-05T07:08:50.2648673Z",
+    "lastFailure": "2026-12-06T06:57:11.9273379Z",
     "disabled": false
   },
   "external-repos-gen|https://raw.githubusercontent.com/h1arc/plugin/main/repo.json": {
-    "failures": 78,
+    "failures": 79,
     "firstFailure": "2026-10-06T00:50:45Z",
-    "lastFailure": "2026-12-05T07:08:49.6149898Z",
+    "lastFailure": "2026-12-06T06:57:11.3516765Z",
     "disabled": false
   },
   "external-repos-gen|https://raw.githubusercontent.com/BrakusTapus/PluginHUB/main/pluginmaster.json": {
