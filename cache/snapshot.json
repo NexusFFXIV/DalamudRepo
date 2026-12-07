@@ -30,7 +30,7 @@
     "TestingAssemblyVersion": "2.0.1.6",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/RenNagasaki/FFXIVActionEffectRange/releases/download/2.0.1.6/ActionEffectRange.zip",
-    "TestingAssemblyVersionFromZip": "2.0.1.6"
+    "TestingAssemblyVersionFromZip": null
   },
   "ActionTimelineReplacement": {
     "InternalName": "ActionTimelineReplacement",
@@ -415,17 +415,6 @@
     "TestingAssemblyVersion": "1.0.0.5",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/Aida-Enna/XIVPlugins/blob/main/Plogon/AutoPillion.zip?raw=true",
-    "TestingAssemblyVersionFromZip": null
-  },
-  "AutoPincher": {
-    "InternalName": "AutoPincher",
-    "AssemblyVersion": null,
-    "DalamudApiLevel": null,
-    "DownloadUrl": null,
-    "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.2.5.0",
-    "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://edgl.dev/share/zhyra/autopincher/0.2.5.0.zip",
     "TestingAssemblyVersionFromZip": null
   },
   "AutoQuest": {
@@ -962,10 +951,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "3.0.1.2",
+    "TestingAssemblyVersion": "3.0.2.0",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/zysilm/FFXIV-CombatSimulator/releases/download/v3.0.1.2/CombatSimulator.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://github.com/zysilm/FFXIV-CombatSimulator/releases/download/v3.0.2.0/CombatSimulator.zip",
+    "TestingAssemblyVersionFromZip": "3.0.2.0"
   },
   "CombatStatistics": {
     "InternalName": "CombatStatistics",
@@ -2219,7 +2208,7 @@
     "TestingAssemblyVersion": "0.7.1.5",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/v0.7.1.5/latest.zip",
-    "TestingAssemblyVersionFromZip": "0.7.1.5"
+    "TestingAssemblyVersionFromZip": null
   },
   "HypnotoadPlugin": {
     "InternalName": "HypnotoadPlugin",
@@ -2395,7 +2384,7 @@
     "TestingAssemblyVersion": "1.0.1.1",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.1/KodakkuAssist-1.0.1.1.zip",
-    "TestingAssemblyVersionFromZip": "1.0.1.1"
+    "TestingAssemblyVersionFromZip": null
   },
   "Komos": {
     "InternalName": "Komos",
@@ -4141,10 +4130,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "1.3.1.0",
+    "TestingAssemblyVersion": "1.4.2.0",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/Valiice/SmartExpertDelivery/releases/download/v1.3.1/SmartExpertDelivery.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://github.com/Valiice/SmartExpertDelivery/releases/download/v1.4.2/SmartExpertDelivery.zip",
+    "TestingAssemblyVersionFromZip": "1.4.2.0"
   },
   "SmartPings": {
     "InternalName": "SmartPings",
@@ -4320,7 +4309,7 @@
     "TestingAssemblyVersion": "1.19.0.0",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/Valiice/SpotifyHonorific/releases/download/v1.19.0/SpotifyHonorific.zip",
-    "TestingAssemblyVersionFromZip": "1.19.0.0"
+    "TestingAssemblyVersionFromZip": null
   },
   "StartupCommands": {
     "InternalName": "StartupCommands",
