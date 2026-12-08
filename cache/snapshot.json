@@ -82,10 +82,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "1.5.0.1",
+    "TestingAssemblyVersion": "1.5.1.0",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://media.aetherphone.net/guides/plugin-mirror/aetherphone/1.5.0.1/latest.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://media.aetherphone.net/guides/plugin-mirror/aetherphone/1.5.1.0/latest.zip",
+    "TestingAssemblyVersionFromZip": "1.5.1.0"
   },
   "AetherRemoteClient": {
     "InternalName": "AetherRemoteClient",
@@ -954,7 +954,7 @@
     "TestingAssemblyVersion": "3.0.2.0",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/zysilm/FFXIV-CombatSimulator/releases/download/v3.0.2.0/CombatSimulator.zip",
-    "TestingAssemblyVersionFromZip": "3.0.2.0"
+    "TestingAssemblyVersionFromZip": null
   },
   "CombatStatistics": {
     "InternalName": "CombatStatistics",
@@ -4130,10 +4130,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "1.4.2.0",
+    "TestingAssemblyVersion": "1.4.3.0",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/Valiice/SmartExpertDelivery/releases/download/v1.4.2/SmartExpertDelivery.zip",
-    "TestingAssemblyVersionFromZip": "1.4.2.0"
+    "TestingDownloadUrl": "https://github.com/Valiice/SmartExpertDelivery/releases/download/v1.4.3/SmartExpertDelivery.zip",
+    "TestingAssemblyVersionFromZip": "1.4.3.0"
   },
   "SmartPings": {
     "InternalName": "SmartPings",
