@@ -65,6 +65,17 @@
     "TestingDownloadUrl": "https://github.com/yomishino/MyDalamudPlugins/raw/main/plugins/AetherCompass/latest.zip",
     "TestingAssemblyVersionFromZip": null
   },
+  "AetherDuty": {
+    "InternalName": "AetherDuty",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "0.9.20.0",
+    "TestingDalamudApiLevel": 15,
+    "TestingDownloadUrl": "https://github.com/Seruthei/AetherDuty/releases/download/v0.9.20.0/AetherDuty.zip",
+    "TestingAssemblyVersionFromZip": "0.9.20.0"
+  },
   "Aetherment": {
     "InternalName": "Aetherment",
     "AssemblyVersion": null,
@@ -85,7 +96,7 @@
     "TestingAssemblyVersion": "1.5.1.1",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://media.aetherphone.net/guides/plugin-mirror/aetherphone/1.5.1.1/latest.zip",
-    "TestingAssemblyVersionFromZip": "1.5.1.1"
+    "TestingAssemblyVersionFromZip": null
   },
   "AetherRemoteClient": {
     "InternalName": "AetherRemoteClient",
@@ -108,6 +119,17 @@
     "TestingDalamudApiLevel": 9,
     "TestingDownloadUrl": "https://github.com/Xpahtalo/plugins/raw/master/plugins/AethersenseReduxReborn/latest.zip",
     "TestingAssemblyVersionFromZip": null
+  },
+  "AetherTweaks": {
+    "InternalName": "AetherTweaks",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "0.22.3.0",
+    "TestingDalamudApiLevel": 15,
+    "TestingDownloadUrl": "https://github.com/Seruthei/AetherTweaks/releases/download/v0.22.3.0/AetherTweaks.zip",
+    "TestingAssemblyVersionFromZip": "0.22.3.0"
   },
   "AetherVoice": {
     "InternalName": "AetherVoice",
@@ -2208,7 +2230,7 @@
     "TestingAssemblyVersion": "0.7.1.6",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/v0.7.1.6/latest.zip",
-    "TestingAssemblyVersionFromZip": "0.7.1.6"
+    "TestingAssemblyVersionFromZip": null
   },
   "HypnotoadPlugin": {
     "InternalName": "HypnotoadPlugin",
@@ -2384,7 +2406,7 @@
     "TestingAssemblyVersion": "1.0.1.6",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.6/KodakkuAssist-1.0.1.6.zip",
-    "TestingAssemblyVersionFromZip": "1.0.1.6"
+    "TestingAssemblyVersionFromZip": null
   },
   "Komos": {
     "InternalName": "Komos",
@@ -5010,10 +5032,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "1.0.0.1",
+    "TestingAssemblyVersion": "1.0.0.2",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/Zeffuro/ZeffLens/releases/download/1.0.0.1/latest.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://github.com/Zeffuro/ZeffLens/releases/download/1.0.0.2/latest.zip",
+    "TestingAssemblyVersionFromZip": "1.0.0.2"
   },
   "ZeroTweaks": {
     "InternalName": "ZeroTweaks",

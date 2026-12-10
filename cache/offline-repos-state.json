@@ -1,9 +1,9 @@
 {
   "external-repos-gen|https://karou.ca/xiv/repo.json": {
-    "failures": 4,
+    "failures": 5,
     "disabled": false,
     "firstFailure": "2026-12-06T06:59:04.0260334Z",
-    "lastFailure": "2026-12-09T10:50:17.3780698Z"
+    "lastFailure": "2026-12-10T14:04:12.4319625Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/notYuta/ShiroUtils/main/repo.json": {
     "failures": 9,
@@ -18,69 +18,69 @@
     "disabled": false
   },
   "external-repos-gen|https://raw.githubusercontent.com/Groot0075/Ktisis/main/repo.json": {
-    "failures": 19,
+    "failures": 20,
     "disabled": false,
     "firstFailure": "2026-11-19T06:57:32.014835Z",
-    "lastFailure": "2026-12-09T10:48:48.8613261Z"
+    "lastFailure": "2026-12-10T14:01:35.8980962Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/Groot0075/XAT/main/repo.json": {
-    "failures": 19,
+    "failures": 20,
     "disabled": false,
     "firstFailure": "2026-11-19T06:57:32.0221602Z",
-    "lastFailure": "2026-12-09T10:48:48.8973688Z"
+    "lastFailure": "2026-12-10T14:01:35.9823729Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/msew11/DalamudPlugins/master/pluginmaster.json": {
-    "failures": 24,
+    "failures": 25,
     "disabled": false,
     "firstFailure": "2026-11-15T05:56:20.9706992Z",
-    "lastFailure": "2026-12-09T10:48:49.2386729Z"
+    "lastFailure": "2026-12-10T14:01:36.5941760Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/msew11/IINACT_CN/main/repo.json": {
-    "failures": 24,
+    "failures": 25,
     "disabled": false,
     "firstFailure": "2026-11-15T05:56:20.9768806Z",
-    "lastFailure": "2026-12-09T10:48:49.2786283Z"
+    "lastFailure": "2026-12-10T14:01:36.6913301Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/keifufu/XivVoices/main/repo.json": {
-    "failures": 43,
+    "failures": 44,
     "disabled": false,
     "firstFailure": "2026-10-30T05:22:18.5468863Z",
-    "lastFailure": "2026-12-09T10:48:49.1969886Z"
+    "lastFailure": "2026-12-10T14:01:36.5576945Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/hocng015/PFRemote-Repo/main/pluginmaster.json": {
-    "failures": 50,
+    "failures": 51,
     "disabled": false,
     "firstFailure": "2026-10-24T04:11:05.4148104Z",
-    "lastFailure": "2026-12-09T10:48:49.0374609Z"
+    "lastFailure": "2026-12-10T14:01:36.2579027Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/hocng015/Tsunippy/main/pluginmaster.json": {
-    "failures": 50,
+    "failures": 51,
     "disabled": false,
     "firstFailure": "2026-10-24T04:11:05.4209269Z",
-    "lastFailure": "2026-12-09T10:48:49.0902097Z"
+    "lastFailure": "2026-12-10T14:01:36.3486467Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/huntsffxiv/repo/main/repo.json": {
-    "failures": 55,
+    "failures": 56,
     "disabled": false,
     "firstFailure": "2026-10-19T04:14:02.7009789Z",
-    "lastFailure": "2026-12-09T10:48:49.1238562Z"
+    "lastFailure": "2026-12-10T14:01:36.4393038Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/ArcaneAj/WachuMakeyMaking/master/repo.json": {
-    "failures": 75,
+    "failures": 76,
     "firstFailure": "2026-10-07T05:29:37Z",
-    "lastFailure": "2026-12-09T10:48:48.7759197Z",
+    "lastFailure": "2026-12-10T14:01:35.7407920Z",
     "disabled": false
   },
   "external-repos-gen|https://raw.githubusercontent.com/Yarukon/MakePlacePlugin/master/MakePlacePlugin.json": {
-    "failures": 75,
+    "failures": 76,
     "firstFailure": "2026-10-07T05:29:37Z",
-    "lastFailure": "2026-12-09T10:48:49.3147551Z",
+    "lastFailure": "2026-12-10T14:01:36.7913738Z",
     "disabled": false
   },
   "external-repos-gen|https://raw.githubusercontent.com/h1arc/plugin/main/repo.json": {
-    "failures": 82,
+    "failures": 83,
     "firstFailure": "2026-10-06T00:50:45Z",
-    "lastFailure": "2026-12-09T10:48:48.9915119Z",
+    "lastFailure": "2026-12-10T14:01:36.1645824Z",
     "disabled": false
   },
   "external-repos-gen|https://raw.githubusercontent.com/BrakusTapus/PluginHUB/main/pluginmaster.json": {
