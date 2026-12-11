@@ -1,0 +1,70 @@
+name: Validate external repository PRs
+
+on:
+  pull_request_target:
+    types: [opened, reopened, synchronize, ready_for_review]
+    paths:
+      - sources/external-repos.yml
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  validate:
+    if: github.event.pull_request.draft == false
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout the base revision
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          persist-credentials: false
+
+      - name: Run unit tests
+        shell: pwsh
+        run: pwsh -NoLogo -NoProfile -File scripts/tests/ValidateExternalRepoPr.Tests.ps1
+
+      - name: Validate the pull request and preview the generated feeds
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_REPOSITORY: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: >-
+          pwsh -NoLogo -NoProfile -File scripts/ValidateExternalRepoPr.ps1
+          -Repository $env:PR_REPOSITORY
+          -PullRequestNumber $env:PR_NUMBER
+          -BaseSha $env:PR_BASE_SHA
+          -HeadSha $env:PR_HEAD_SHA
+          -Token $env:GH_TOKEN
+
+      - name: Explain validation failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_REPOSITORY: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        shell: bash
+        run: |
+          gh pr comment "$PR_NUMBER" --repo "$PR_REPOSITORY" --body \
+            "Automatic external-repository validation failed. This PR was not merged; see the failed workflow step for details."
+
+  automerge:
+    needs: validate
+    if: needs.validate.result == 'success'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Squash-merge the validated pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_REPOSITORY: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        shell: bash
+        run: gh pr merge "$PR_NUMBER" --repo "$PR_REPOSITORY" --squash --delete-branch --match-head-commit "$PR_HEAD_SHA"
