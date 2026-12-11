@@ -71,10 +71,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.9.20.0",
+    "TestingAssemblyVersion": "0.9.25.0",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/Seruthei/AetherDuty/releases/download/v0.9.20.0/AetherDuty.zip",
-    "TestingAssemblyVersionFromZip": "0.9.20.0"
+    "TestingDownloadUrl": "https://github.com/Seruthei/AetherDuty/releases/download/v0.9.25.0/AetherDuty.zip",
+    "TestingAssemblyVersionFromZip": "0.9.25.0"
   },
   "Aetherment": {
     "InternalName": "Aetherment",
@@ -126,10 +126,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.22.3.0",
+    "TestingAssemblyVersion": "0.25.2.0",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/Seruthei/AetherTweaks/releases/download/v0.22.3.0/AetherTweaks.zip",
-    "TestingAssemblyVersionFromZip": "0.22.3.0"
+    "TestingDownloadUrl": "https://github.com/Seruthei/AetherTweaks/releases/download/v0.25.2.0/AetherTweaks.zip",
+    "TestingAssemblyVersionFromZip": "0.25.2.0"
   },
   "AetherVoice": {
     "InternalName": "AetherVoice",
@@ -786,10 +786,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.9.12.5",
+    "TestingAssemblyVersion": "0.9.12.6",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/helpful-fox-senko-san/CatScan/releases/download/CatScan-v0.9.12.5/CatScan-v0.9.12.5.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://github.com/helpful-fox-senko-san/CatScan/releases/download/CatScan-v0.9.12.6/CatScan-v0.9.12.6.zip",
+    "TestingAssemblyVersionFromZip": "0.9.12.6"
   },
   "Chameleon": {
     "InternalName": "Chameleon",
@@ -1512,10 +1512,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.0.0.2",
+    "TestingAssemblyVersion": "0.0.0.3",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/helpful-fox-senko-san/Falooping/releases/download/Falooping-v0.0.0.2/Falooping-v0.0.0.2.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://github.com/helpful-fox-senko-san/Falooping/releases/download/Falooping-v0.0.0.3/Falooping-v0.0.0.3.zip",
+    "TestingAssemblyVersionFromZip": "0.0.0.3"
   },
   "FantasiaPlus": {
     "InternalName": "FantasiaPlus",
@@ -4135,6 +4135,17 @@
     "TestingDownloadUrl": "https://raw.githubusercontent.com/SpecialAgentSkye/SkyeMeter-2.0/main/plugins/SkyeMeter/latest.zip",
     "TestingAssemblyVersionFromZip": null
   },
+  "SlappyGrabby": {
+    "InternalName": "SlappyGrabby",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "0.1.983.0",
+    "TestingDalamudApiLevel": 15,
+    "TestingDownloadUrl": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.983/SlappyGrabby-v0.1.983.zip",
+    "TestingAssemblyVersionFromZip": "0.1.983.0"
+  },
   "Slidecaster": {
     "InternalName": "Slidecaster",
     "AssemblyVersion": null,
@@ -5035,7 +5046,7 @@
     "TestingAssemblyVersion": "1.0.0.2",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/Zeffuro/ZeffLens/releases/download/1.0.0.2/latest.zip",
-    "TestingAssemblyVersionFromZip": "1.0.0.2"
+    "TestingAssemblyVersionFromZip": null
   },
   "ZeroTweaks": {
     "InternalName": "ZeroTweaks",
