@@ -58,6 +58,29 @@ Import-Module powershell-yaml
 # needed for this runtime-only source.
 $puniRuntimeSource = & "$PSScriptRoot\importPuniRepos.ps1"
 
+# Aetheryte's catalogue is a discovery source, not an authority over the
+# curated lists. Feed it the URLs already known here so the runtime import can
+# skip our own NexusFFXIV feeds, Puni URLs and canonical duplicates before any
+# repository is fetched.
+$knownSourceUrls = @()
+foreach ($sourceFile in @(Get-ChildItem -Path $SourcesDir -Filter '*.yml' -File -ErrorAction SilentlyContinue)) {
+    $knownSourceUrls += [regex]::Matches((Get-Content -LiteralPath $sourceFile.FullName -Raw), 'https?://[^\s,)]+') |
+        ForEach-Object { $_.Value.TrimEnd("'", '"', '`') }
+}
+try {
+    $aetheryteRuntimeSource = & "$PSScriptRoot\importAetheryteSources.ps1" -KnownUrls $knownSourceUrls
+} catch {
+    Write-Warning "Aetheryte source discovery unavailable; continuing without it. $($_.Exception.Message)"
+    $aetheryteRuntimeSource = [pscustomobject]@{
+        Name = 'aetheryte-repos-runtime'
+        Type = 'external-repos'
+        Out = $null
+        IncludeInUnion = $true
+        Priority = 70
+        ExternalRepos = @()
+    }
+}
+
 # Dalamud rejects third-party repositories that replace an official plugin.
 # Load the official PluginMaster once and use its InternalName set as a
 # deny-list for every generated output. If unavailable, fail safe.
@@ -149,6 +172,12 @@ $sourceFiles += [pscustomobject]@{
     Name = 'puni-repos-runtime.yml'
     FullName = $null
     RuntimeYaml = $puniRuntimeSource
+    IsRuntime = $true
+}
+$sourceFiles += [pscustomobject]@{
+    Name = 'aetheryte-repos-runtime.yml'
+    FullName = $null
+    RuntimeYaml = $aetheryteRuntimeSource
     IsRuntime = $true
 }
 
