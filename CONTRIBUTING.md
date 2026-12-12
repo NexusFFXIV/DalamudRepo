@@ -121,6 +121,18 @@ externalRepos:
   - https://raw.githubusercontent.com/SomeAuthor/SomeRepo/main/pluginmaster.json
 ```
 
+PRs that add repositories to `sources/external-repos.yml` are handled by the
+automatic external-repository workflow. It accepts additions to that file
+only, requires every new URL to be unique and reachable, validates that each
+feed contains valid plugin entries, and previews the generated outputs before
+the PR can be merged. After a successful validation the PR is squash-merged
+automatically.
+
+The plugins from the added repository are then published in
+`common-repo.json`, included in the curated `all-repo.json`, and included in
+the complete `full-repo.json`. They do not go into `external-repo.json`;
+that file is reserved for the disabled legacy `external-plugins.yml` source.
+
 ### A third-party plugin by name
 
 Add its repository URL to `external-repos.yml` instead. Direct imports by
