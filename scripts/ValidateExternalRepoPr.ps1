@@ -11,7 +11,10 @@ param(
     [Parameter(Mandatory)][int]$PullRequestNumber,
     [Parameter(Mandatory)][string]$BaseSha,
     [Parameter(Mandatory)][string]$HeadSha,
-    [Parameter(Mandatory)][string]$Token
+    [Parameter(Mandatory)][string]$Token,
+    [string]$ReportJsonPath = 'external-repo-pr-report.json',
+    [string]$ReportHtmlPath = 'external-repo-pr-report.html',
+    [string]$ReportTextPath = 'external-repo-pr-report.txt'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -45,8 +48,9 @@ function Get-PullRequestFiles {
 }
 
 function Get-RepositoryFileText([string]$Path, [string]$Ref) {
-    $encoded = [Uri]::EscapeDataString($Path)
-    $content = Invoke-GitHubJson "/repos/$Repository/contents/$encoded?ref=$Ref"
+    # Keep path separators intact; the contents API treats an encoded slash as
+    # part of a filename and returns 404 for paths such as sources/file.yml.
+    $content = Invoke-GitHubJson "/repos/$Repository/contents/$Path?ref=$Ref"
     if (-not $content.content) { throw "GitHub did not return content for $Path at $Ref." }
     $bytes = [Convert]::FromBase64String(([string]$content.content -replace '\s', ''))
     return [Text.Encoding]::UTF8.GetString($bytes).TrimStart([char]0xFEFF)
@@ -99,6 +103,46 @@ foreach ($url in $addedUrls) {
     Write-Host ("  valid plugin entries: {0}" -f $entries.Count)
 }
 
+function Write-ExternalRepositoryReport {
+    param([Parameter(Mandatory)][object[]]$Repositories)
+
+    $report = [ordered]@{
+        GeneratedAt = [DateTimeOffset]::UtcNow.ToString('o')
+        Repository = $Repository
+        PullRequest = $PullRequestNumber
+        PullRequestUrl = "https://github.com/$Repository/pull/$PullRequestNumber"
+        BaseSha = $BaseSha
+        HeadSha = $HeadSha
+        Repositories = @($Repositories)
+    }
+    $report | ConvertTo-Json -Depth 10 | Set-Content -LiteralPath $ReportJsonPath -Encoding UTF8
+
+    $text = @(
+        'External repository PR validation passed'
+        "Repository: $Repository"
+        "Pull request: $($report.PullRequestUrl)"
+        ''
+        'New repositories and plugin entries:'
+    )
+    foreach ($item in $Repositories) {
+        $text += "- $($item.Url) ($($item.PluginCount) plugins)"
+        foreach ($plugin in @($item.Plugins)) { $text += "  - $plugin" }
+    }
+    $text -join "`n" | Set-Content -LiteralPath $ReportTextPath -Encoding UTF8
+
+    $encode = { param([object]$Value) [System.Net.WebUtility]::HtmlEncode([string]$Value) }
+    $html = @('<!doctype html><html><body>', '<h2>External repository PR validation passed</h2>')
+    $html += '<p>Repository: ' + (&$encode $Repository) + '<br>Pull request: <a href="' + (&$encode $report.PullRequestUrl) + '">' + (&$encode $report.PullRequestUrl) + '</a></p>'
+    $html += '<h3>New repositories and plugin entries</h3><ul>'
+    foreach ($item in $Repositories) {
+        $html += '<li><a href="' + (&$encode $item.Url) + '">' + (&$encode $item.Url) + '</a> (' + (&$encode $item.PluginCount) + ' plugins)<ul>'
+        foreach ($plugin in @($item.Plugins)) { $html += '<li>' + (&$encode $plugin) + '</li>' }
+        $html += '</ul></li>'
+    }
+    $html += '</ul></body></html>'
+    $html -join "`n" | Set-Content -LiteralPath $ReportHtmlPath -Encoding UTF8
+}
+
 $previewRoot = Join-Path ([IO.Path]::GetTempPath()) ("nexusffxiv-external-repo-pr-{0}" -f [Guid]::NewGuid().ToString('N'))
 try {
     New-Item -ItemType Directory -Path $previewRoot -Force | Out-Null
@@ -130,5 +174,15 @@ try {
 } finally {
     if (Test-Path $previewRoot) { Remove-Item -LiteralPath $previewRoot -Recurse -Force -ErrorAction SilentlyContinue }
 }
+
+$reportRepositories = foreach ($url in $addedUrls) {
+    $entries = @($feedEntries[(Get-CanonicalRepositoryUrl $url)])
+    [pscustomobject]@{
+        Url = $url
+        PluginCount = $entries.Count
+        Plugins = @($entries | ForEach-Object { [string]$_.InternalName } | Sort-Object)
+    }
+}
+Write-ExternalRepositoryReport -Repositories @($reportRepositories)
 
 Write-Host 'External repository PR validation passed.'
