@@ -12,6 +12,7 @@ param(
     [Parameter(Mandatory)][string]$BaseSha,
     [Parameter(Mandatory)][string]$HeadSha,
     [Parameter(Mandatory)][string]$Token,
+    [string]$HeadRepository = '',
     [string]$ReportJsonPath = 'external-repo-pr-report.json',
     [string]$ReportHtmlPath = 'external-repo-pr-report.html',
     [string]$ReportTextPath = 'external-repo-pr-report.txt'
@@ -68,8 +69,7 @@ $changed = $files[0]
 $addedUrls = @(Get-AddedRepositoryUrls -Patch ([string]$changed.patch))
 Write-Host ("Added repository URLs: {0}" -f $addedUrls.Count)
 
-$pullRequest = Invoke-GitHubJson "/repos/$Repository/pulls/$PullRequestNumber"
-$headRepository = if ($pullRequest.head.repo.full_name) { [string]$pullRequest.head.repo.full_name } else { $Repository }
+$headRepository = if ($HeadRepository) { $HeadRepository } else { $Repository }
 $baseText = Get-RepositoryFileText 'sources/external-repos.yml' $BaseSha
 $headText = Get-RepositoryFileText 'sources/external-repos.yml' $HeadSha $headRepository
 $baseYaml = $baseText | ConvertFrom-Yaml

@@ -33,12 +33,14 @@ jobs:
           PR_NUMBER: ${{ github.event.pull_request.number }}
           PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
           PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_HEAD_REPOSITORY: ${{ github.event.pull_request.head.repo.full_name }}
         run: >-
           pwsh -NoLogo -NoProfile -File scripts/ValidateExternalRepoPr.ps1
           -Repository $env:PR_REPOSITORY
           -PullRequestNumber $env:PR_NUMBER
           -BaseSha $env:PR_BASE_SHA
           -HeadSha $env:PR_HEAD_SHA
+          -HeadRepository $env:PR_HEAD_REPOSITORY
           -Token $env:GH_TOKEN
 
       - name: Store the external repository report
