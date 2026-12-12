@@ -3,6 +3,7 @@
 offlineRepos:
   external-repos: []
   external-repos-gen:
+    - https://karou.ca/xiv/repo.json
     - https://raw.githubusercontent.com/AjisaiMirai/plugins/main/repo.json
     - https://raw.githubusercontent.com/aka-tamagotchi/EgirlPlugins/main/repo.json
     - https://raw.githubusercontent.com/Ank164/DalamudRepo/main/pluginmaster.json

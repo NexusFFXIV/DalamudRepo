@@ -510,7 +510,6 @@ externalRepos:
   # ─── Other hosts (custom domains) ──────────────────────────────────────────
   - https://aemiliusxiv.github.io/DalamudPlugins/pluginmaster.json
   - https://echoxiv.com/pluginmaster.json
-  - https://karou.ca/xiv/repo.json
   - https://kirisamevanilla.github.io/ffxiv/dalamudrepo.json
   - https://plugin.lop-sync.com/repo.json
   - https://plugins.xivhub.net/pluginmaster.json
