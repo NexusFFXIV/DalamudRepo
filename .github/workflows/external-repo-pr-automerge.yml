@@ -41,6 +41,13 @@ jobs:
           -HeadSha $env:PR_HEAD_SHA
           -Token $env:GH_TOKEN
 
+      - name: Store the external repository report
+        uses: actions/upload-artifact@v4
+        with:
+          name: external-repo-pr-report
+          path: external-repo-pr-report.*
+          if-no-files-found: error
+
       - name: Explain validation failure
         if: failure()
         env:
@@ -51,6 +58,34 @@ jobs:
         run: |
           gh pr comment "$PR_NUMBER" --repo "$PR_REPOSITORY" --body \
             "Automatic external-repository validation failed. This PR was not merged; see the failed workflow step for details."
+
+  notify:
+    needs: validate
+    if: needs.validate.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download the external repository report
+        uses: actions/download-artifact@v4
+        with:
+          name: external-repo-pr-report
+
+      - name: Email new repository and plugin list
+        if: env.SMTP_HOST != ''
+        uses: dawidd6/action-send-mail@v24
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+        with:
+          server_address: ${{ secrets.SMTP_HOST }}
+          server_port: ${{ secrets.SMTP_PORT }}
+          secure: false
+          username: ${{ secrets.SMTP_USERNAME }}
+          password: ${{ secrets.SMTP_PASSWORD }}
+          to: ${{ secrets.MAIL_TO }}
+          from: NexusFFXIV DalamudRepo Bot <${{ secrets.SMTP_USERNAME }}>
+          subject: "NexusFFXIV [DalamudRepo] new external repository PR #${{ github.event.pull_request.number }}"
+          body: file://external-repo-pr-report.txt
+          html_body: file://external-repo-pr-report.html
+          attachments: external-repo-pr-report.json
 
   automerge:
     needs: validate
