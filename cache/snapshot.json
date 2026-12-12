@@ -2417,7 +2417,7 @@
     "TestingAssemblyVersion": "1.0.2.1",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.1/KodakkuAssist-1.0.2.1.zip",
-    "TestingAssemblyVersionFromZip": "1.0.2.1"
+    "TestingAssemblyVersionFromZip": null
   },
   "Komos": {
     "InternalName": "Komos",
@@ -3378,10 +3378,10 @@
   },
   "PFRadar": {
     "InternalName": "PFRadar",
-    "AssemblyVersion": "1.6.0.0",
+    "AssemblyVersion": "1.6.0.1",
     "DalamudApiLevel": 15,
-    "DownloadUrl": "https://github.com/decorwdyun/PFRadar/releases/download/1.6.0.0/latest.zip",
-    "AssemblyVersionFromZip": null,
+    "DownloadUrl": "https://github.com/decorwdyun/PFRadar/releases/download/1.6.0.1/latest.zip",
+    "AssemblyVersionFromZip": "1.6.0.1",
     "TestingAssemblyVersion": null,
     "TestingDalamudApiLevel": null,
     "TestingDownloadUrl": null,
@@ -3583,7 +3583,7 @@
     "TestingAssemblyVersion": "0.2.3.0",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/H3ATS1NK/PrimeChat/releases/download/v0.2.3.0/latest.zip",
-    "TestingAssemblyVersionFromZip": "0.2.3.0"
+    "TestingAssemblyVersionFromZip": null
   },
   "ProjectGagSpeak": {
     "InternalName": "ProjectGagSpeak",
