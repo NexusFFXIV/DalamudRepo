@@ -54,7 +54,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write          # for pushing the bot branch
-      pull-requests: write     # for opening + auto-merging the refresh PR
+      pull-requests: write     # for opening the review PR
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -84,6 +84,8 @@ jobs:
           try {
             ./scripts/build-pluginmaster.ps1 @buildArgs
             ./scripts/CreateReport.ps1 -ReportPath build-report.json -Format Cli
+            ./scripts/CreateMarkdownReport.ps1 -ReportPath build-report.json
+            ./scripts/BuildSite.ps1 -OutputDirectory site
             Copy-Item -LiteralPath build-report.html -Destination latest-report.html -Force
             ./scripts/CreateReportStatus.ps1 -ReportPath build-report.json -OutputPath latest-report-status.json
             # `git diff --quiet` returns exit code 1 when changes exist.  In
@@ -101,9 +103,8 @@ jobs:
 
       - name: Open PR if changed
         # main is branch-protected (PR required). The bot pushes its diff to a
-        # short-lived branch and opens a PR, which auto-merges once GitHub
-        # confirms it satisfies the protection rules (no CI checks are required
-        # for this repo, only the PR-must-exist gate).
+        # short-lived branch and opens a PR for a maintainer to review. This
+        # workflow deliberately never approves or merges generated changes.
         # Diff covers all generated pluginmaster outputs, the latest HTML report,
         # source lifecycle files and
         # snapshot state — a change in any of them triggers one refresh PR.
@@ -121,8 +122,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          PM_FILES="pluginmaster.json external-repo.json common-repo.json gen-repo.json all-repo.json full-repo.json latest-report.html latest-report-status.json"
-          TRACKED_FILES="$PM_FILES README.md cache/snapshot.json cache/offline-repos-state.json sources/external-repos.yml sources/external-repos-gen.yml sources/offline-repos.yml sources/duplicate-sources.yml"
+          PM_FILES="pluginmaster.json external-repo.json common-repo.json gen-repo.json all-repo.json full-repo.json latest-report.html latest-report-status.json STATUS.md REPORT.md"
+          TRACKED_FILES="$PM_FILES README.md category-repos site cache/snapshot.json cache/offline-repos-state.json sources/external-repos.yml sources/external-repos-gen.yml sources/offline-repos.yml sources/duplicate-sources.yml"
           # Stage first so newly-created files (not in HEAD) also show up in
           # the diff — plain `git diff` would miss untracked outputs.
           git add -- $TRACKED_FILES
@@ -155,14 +156,7 @@ jobs:
 
           Triggered by: \`${{ github.event_name }}\`
           Workflow run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
-          # Direct merge — DalamudRepo has no required CI checks, so --auto
-          # would just queue a merge that resolves immediately anyway. We tried
-          # that pattern (--auto || direct) and it left bot branches orphaned:
-          # the --auto path occasionally accepted the call silently (queueing
-          # the merge) but never honored the delete-branch preference, so the
-          # fallback never ran and the branch stayed behind. Direct merge with
-          # --delete-branch deletes reliably.
-          gh pr merge "$BRANCH" --squash --delete-branch
+          echo "PR created for maintainer review; no approval or merge is performed."
 
       - name: Email notification on change
         # Skipped silently if either the file didn't change OR the SMTP_HOST
@@ -187,4 +181,4 @@ jobs:
           subject: "NexusFFXIV [DalamudRepo] pluginmaster.json refreshed (${{ github.event_name }})"
           body: file://build.log
           html_body: file://build-report.html
-          attachments: build-report.json,pluginmaster.json,external-repo.json,common-repo.json,gen-repo.json,all-repo.json,full-repo.json
+          attachments: build-report.json,REPORT.md,pluginmaster.json,external-repo.json,common-repo.json,gen-repo.json,all-repo.json,full-repo.json

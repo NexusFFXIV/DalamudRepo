@@ -61,6 +61,30 @@ the report first when you want to verify what the repository currently contains.
 </tbody>
 </table>
 
+### Category feeds
+
+These additive feeds are generated from the complete deduplicated pool,
+including auto-discovered and Aetheryte sources. They do not remove or alter
+entries in the root feeds, and categories may overlap.
+
+| Category | Feed | Entries |
+|---|---|---:|
+| Combat | [`category-repos/combat.json`](category-repos/combat.json) | [![combat](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/combat.json&query=$.length&label=plugins&color=red)](category-repos/combat.json) |
+| Glamour | [`category-repos/glamour.json`](category-repos/glamour.json) | [![glamour](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/glamour.json&query=$.length&label=plugins&color=purple)](category-repos/glamour.json) |
+| Automation | [`category-repos/automation.json`](category-repos/automation.json) | [![automation](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/automation.json&query=$.length&label=plugins&color=orange)](category-repos/automation.json) |
+| Crafting | [`category-repos/crafting.json`](category-repos/crafting.json) | [![crafting](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/crafting.json&query=$.length&label=plugins&color=green)](category-repos/crafting.json) |
+| QoL | [`category-repos/qol.json`](category-repos/qol.json) | [![qol](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/qol.json&query=$.length&label=plugins&color=blue)](category-repos/qol.json) |
+| Social | [`category-repos/social.json`](category-repos/social.json) | [![social](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/social.json&query=$.length&label=plugins&color=teal)](category-repos/social.json) |
+| Housing | [`category-repos/housing.json`](category-repos/housing.json) | [![housing](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/housing.json&query=$.length&label=plugins&color=brown)](category-repos/housing.json) |
+| Audio | [`category-repos/audio.json`](category-repos/audio.json) | [![audio](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/audio.json&query=$.length&label=plugins&color=yellow)](category-repos/audio.json) |
+| Developer | [`category-repos/dev.json`](category-repos/dev.json) | [![dev](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/dev.json&query=$.length&label=plugins&color=grey)](category-repos/dev.json) |
+| NSFW | [`category-repos/nsfw.json`](category-repos/nsfw.json) | [![nsfw](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/nsfw.json&query=$.length&label=plugins&color=black)](category-repos/nsfw.json) |
+| Misc | [`category-repos/misc.json`](category-repos/misc.json) | [![misc](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/misc.json&query=$.length&label=plugins&color=lightgrey)](category-repos/misc.json) |
+
+The generated [status summary](STATUS.md), [detailed report](REPORT.md), and
+[interactive plugin explorer](https://nexusffxiv.github.io/DalamudRepo/) are
+updated with the daily build.
+
 ## Install (as a player)
 
 1. Open Dalamud's **Settings → Experimental** tab (the ⚠️ icon in the Settings window).
@@ -90,7 +114,9 @@ most recent run succeeded.
 The same update can also run immediately when a configured plugin publishes a
 release, when source configuration changes, or when a maintainer starts it
 manually. The generated report is intended to make the result understandable
-without reading the workflow logs.
+without reading the workflow logs. Automated refreshes open a PR for review;
+the workflow does not approve or merge that PR. The scheduled safety-net run
+remains once per day.
 
 ## Technical validation details
 

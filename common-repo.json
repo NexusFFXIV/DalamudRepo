@@ -22,11 +22,55 @@
     "Punchline": "Show your actions in real-time.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/releases/download/7.5.8.2/ActionTimelineReborn.zip",
-    "AssemblyVersion": "7.5.8.2",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/releases/download/7.5.8.2/ActionTimelineReborn.zip",
-    "Changelog": "## What's Changed\r\n* Updates to RBM standard by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/pull/27\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/compare/7.5.8.1...7.5.8.2",
-    "DownloadCount": 46924
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/releases/download/7.5.8.3/ActionTimelineReborn.zip",
+    "AssemblyVersion": "7.5.8.3",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/releases/download/7.5.8.3/ActionTimelineReborn.zip",
+    "Changelog": "## What's Changed\r\n* Cleanup and standardization for UI elements by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/pull/28\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/compare/7.5.8.2...7.5.8.3",
+    "DownloadCount": 46962
+  },
+  {
+    "Author": "Seruthei",
+    "Name": "AetherDuty",
+    "InternalName": "AetherDuty",
+    "AssemblyVersion": "0.9.34.0",
+    "Punchline": "Runs duties on a loop, with loot goals and item protection.",
+    "Description": "Runs a duty over and over, shows its loot table, keeps the items you pick out of desynthesis and Grand Company turn-ins, and stops once you have as many as you want. Open with /aetherduty or /aed. Needs vnavmesh and BossMod.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "duty",
+      "dungeon",
+      "loot"
+    ],
+    "RepoUrl": "https://github.com/Seruthei/AetherDuty",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/Seruthei/AetherDuty/releases/download/v0.9.34.0/AetherDuty.zip",
+    "DownloadLinkUpdate": "https://github.com/Seruthei/AetherDuty/releases/download/v0.9.34.0/AetherDuty.zip",
+    "DownloadLinkTesting": "https://github.com/Seruthei/AetherDuty/releases/download/v0.9.34.0/AetherDuty.zip"
+  },
+  {
+    "Author": "Seruthei",
+    "Name": "AetherMarket",
+    "InternalName": "AetherMarket",
+    "AssemblyVersion": "0.1.23.0",
+    "Punchline": "Sells your bags and keeps your retainers' listings cheapest, with pricing guards. Plus ways to make gil.",
+    "Description": "Lists items from your bags by your own sell rules, undercuts at the summoning bell and flags anything that trips a pricing guard instead of dumping it. Make gil finds what's worth crafting, gathering and venturing for on your world, and the GC seals page buys cheap turn-in gear. Open with /aethermarket or /am.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "market",
+      "retainer",
+      "undercut",
+      "sell",
+      "gil"
+    ],
+    "RepoUrl": "https://github.com/Seruthei/AetherMarket",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/Seruthei/AetherMarket/releases/download/v0.1.23.0/AetherMarket.zip",
+    "DownloadLinkUpdate": "https://github.com/Seruthei/AetherMarket/releases/download/v0.1.23.0/AetherMarket.zip",
+    "DownloadLinkTesting": "https://github.com/Seruthei/AetherMarket/releases/download/v0.1.23.0/AetherMarket.zip"
   },
   {
     "AcceptsFeedback": false,
@@ -50,6 +94,30 @@
       "Ui",
       "Modding"
     ]
+  },
+  {
+    "Author": "AetherTweaks contributors",
+    "Name": "AetherTweaks",
+    "InternalName": "AetherTweaks",
+    "AssemblyVersion": "0.26.0.0",
+    "Punchline": "Gear upgrade marks, BiS and materia help, quick selling, retainer timers and checklists.",
+    "Description": "A collection of small, individually toggleable tweaks, plus a checklist planner and a duty/quest completion tracker. Open with /aethertweaks or /atweaks.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "ui",
+      "tweaks",
+      "qol"
+    ],
+    "RepoUrl": "https://github.com/Seruthei/AetherTweaks",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/Seruthei/AetherTweaks/releases/download/v0.26.0.0/AetherTweaks.zip",
+    "DownloadLinkUpdate": "https://github.com/Seruthei/AetherTweaks/releases/download/v0.26.0.0/AetherTweaks.zip",
+    "DownloadLinkTesting": "https://github.com/Seruthei/AetherTweaks/releases/download/v0.26.0.0/AetherTweaks.zip",
+    "Changelog": "My BiS: choose the gear you're after\n- BiS Checker has its own page in the sidebar, My BiS, laid out like the character window. Pick a job, click a slot and choose the piece you want, whether you own it yet or not. Or choose everything in a gearset at once.\n- Set a whole set or only a couple of pieces, like two rings. Right and left ring are separate. Slots you leave empty are checked as usual.\n- Once you're wearing a chosen piece, nothing else counts as an upgrade for that slot. If you own it and aren't wearing it, it always shows as the upgrade, even at a lower item level. Retainers are never offered it.\n- Chosen pieces get a gold frame with a star in your bags and retainer bags, and the tooltip says which jobs they're for.\n- You can also choose a piece from the right-click menu: the star beside a job, or R and L for a ring.\n- BiS Checker's settings have moved to the bottom of that page.\n\nFixed\n- \"Aim for an amount of Piety\" no longer applies to weapons. With it on, a healer's weapon could be swapped for one up to 10 item levels lower because that one had less Piety. If you turned it on in 0.25.8 and used \"Equip upgrades\", check your healers' weapons.",
+    "LastUpdate": 1797071790,
+    "IconUrl": "https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/images/icon.png"
   },
   {
     "Author": "YuuNoce",
@@ -742,7 +810,7 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/BossmodReborn/releases/download/7.5.7.4/latest.zip",
     "TestingAssemblyVersion": "7.5.7.4",
     "Changelog": "## What's Changed\r\n* Core fix ups and post-ARR module fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/BossmodReborn/pull/1416\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/BossmodReborn/compare/7.5.8.14...7.5.8.15",
-    "DownloadCount": 4095436
+    "DownloadCount": 4095935
   },
   {
     "Author": "Minmoose, Asgard and Contributors",
@@ -1061,7 +1129,7 @@
     "AssemblyVersion": "7.5.0.3",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/EasyZoomReborn/releases/download/7.5.0.3/EasyZoomReborn.zip",
     "Changelog": "## What's Changed\r\n* Added pr buildtest by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/EasyZoomReborn/pull/17\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/EasyZoomReborn/compare/7.5.0.2...7.5.0.3",
-    "DownloadCount": 64388
+    "DownloadCount": 64406
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1100,7 +1168,7 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.2/GatherbuddyReborn.zip",
     "TestingAssemblyVersion": "7.5.8.2",
     "Changelog": "## What's Changed\r\n* MInor UI fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/698\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.19...7.5.8.20",
-    "DownloadCount": 1261286
+    "DownloadCount": 1266819
   },
   {
     "Author": "Ottermandias",
@@ -1190,11 +1258,11 @@
     "Punchline": "A buddy for hunts.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/releases/download/7.5.8.1/latest.zip",
-    "AssemblyVersion": "7.5.8.1",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/releases/download/7.5.8.1/latest.zip",
-    "Changelog": "## What's Changed\r\n* Reborn'd by @LTS-FFXIV in https://github.com/LTS-FFXIV/HuntBuddyReborn/pull/1\r\n\r\n## New Contributors\r\n* @LTS-FFXIV made their first contribution in https://github.com/LTS-FFXIV/HuntBuddyReborn/pull/1\r\n\r\n**Full Changelog**: https://github.com/LTS-FFXIV/HuntBuddyReborn/commits/7.5.8.1",
-    "DownloadCount": 867
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/releases/download/7.5.8.2/latest.zip",
+    "AssemblyVersion": "7.5.8.2",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/releases/download/7.5.8.2/latest.zip",
+    "Changelog": "## What's Changed\r\n* UI cleanup and standardization by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/pull/2\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/compare/7.5.8.1...7.5.8.2",
+    "DownloadCount": 893
   },
   {
     "Author": "NightmareXIV",
@@ -1635,11 +1703,11 @@
     "Punchline": "For those who click their own buttons, but sometimes click the wrong ones.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/NoSillyReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/releases/download/7.5.8.2/latest.zip",
-    "AssemblyVersion": "7.5.8.2",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/releases/download/7.5.8.2/latest.zip",
-    "Changelog": "## What's Changed\r\n* Various UI fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/NoSillyReborn/pull/7\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/NoSillyReborn/compare/7.5.8.1...7.5.8.2",
-    "DownloadCount": 9571
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/releases/download/7.5.8.3/latest.zip",
+    "AssemblyVersion": "7.5.8.3",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/releases/download/7.5.8.3/latest.zip",
+    "Changelog": "## What's Changed\r\n* UI cleanup and standardization stuff, fixes for RSR IPC by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/NoSillyReborn/pull/8\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/NoSillyReborn/compare/7.5.8.2...7.5.8.3",
+    "DownloadCount": 9626
   },
   {
     "Author": "Waitsnake",
@@ -1780,7 +1848,7 @@
     "AssemblyVersion": "7.5.8.5",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.5/latest.zip",
     "Changelog": "## What's Changed\r\n* Update for tighter rbmt standards, fixes for transparency and clickthrough by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/pull/41\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/compare/7.5.8.4...7.5.8.5",
-    "DownloadCount": 83244
+    "DownloadCount": 84512
   },
   {
     "Author": "Anya Hichu",
@@ -2055,7 +2123,7 @@
     "AssemblyVersion": "7.5.0.0",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/RebornToolbox/releases/download/7.5.0.0/RebornToolbox.zip",
     "Changelog": "## What's Changed\r\n* api15 by @Shiori-Zephyr in https://github.com/FFXIV-CombatReborn/RebornToolbox/pull/16\r\n* API 15 compatibility by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RebornToolbox/pull/17\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/RebornToolbox/compare/7.4.5.0...7.5.0.0",
-    "DownloadCount": 32475
+    "DownloadCount": 32487
   },
   {
     "Author": "Anya Hichu",
@@ -2173,13 +2241,13 @@
     "Punchline": "Analyses combat information every frame and finds the best action.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.19/latest.zip",
-    "AssemblyVersion": "7.5.8.19",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.19/latest.zip",
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.22/latest.zip",
+    "AssemblyVersion": "7.5.8.22",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.22/latest.zip",
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.4.1.2/latest.zip",
     "TestingAssemblyVersion": "7.4.1.2",
-    "Changelog": "## What's Changed\r\n* Improvements to Ninja Mudra executions, fixes for ui stuff by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1441\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/RotationSolverReborn/compare/7.5.8.18...7.5.8.19",
-    "DownloadCount": 3688054
+    "Changelog": "**Full Changelog**: https://github.com/FFXIV-CombatReborn/RotationSolverReborn/compare/7.5.8.21...7.5.8.22",
+    "DownloadCount": 3693596
   },
   {
     "Author": "Taurenkey, Kage, NightmareXIV",
@@ -2450,7 +2518,7 @@
     "AssemblyVersion": "1.0.0.8",
     "DownloadLinkUpdate": "https://github.com/aventurescence/Understudy/releases/download/v1.0.0.8/latest.zip",
     "Changelog": "### chore: update Dalamud API level to 15 in pluginmanifest\r\n\n\n---\n*Assembly version: 1.0.0.8*\n\n\n**Full Changelog**: https://github.com/aventurescence/Understudy/compare/v1.0.0.7...v1.0.0.8",
-    "DownloadCount": 3807
+    "DownloadCount": 3808
   },
   {
     "Author": "NightmareXIV",
@@ -2707,6 +2775,6 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/ZodiacBuddyReborn/releases/download/7.2.5.3/ZodiacBuddyReborn.zip",
     "TestingAssemblyVersion": "7.2.5.3",
     "Changelog": "## What's Changed\r\n* Update AutoDuty IPCs by @Deathbeyond87 in https://github.com/FFXIV-CombatReborn/ZodiacBuddyReborn/pull/12\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/ZodiacBuddyReborn/compare/7.5.6.0...7.5.6.1",
-    "DownloadCount": 27812
+    "DownloadCount": 27829
   }
 ]

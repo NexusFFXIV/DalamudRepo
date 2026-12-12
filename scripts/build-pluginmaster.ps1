@@ -51,12 +51,36 @@ Import-Module powershell-yaml
 
 . "$PSScriptRoot\lib\collect-plugins.ps1"
 . "$PSScriptRoot\lib\build-outputs.ps1"
+. "$PSScriptRoot\lib\categories.ps1"
 . "$PSScriptRoot\lib\offline-repos.ps1"
 
 # Puni.sh author feeds are discovered at build time and passed directly into
 # the normal source collector. No generated YAML/JSON or temporary directory is
 # needed for this runtime-only source.
 $puniRuntimeSource = & "$PSScriptRoot\importPuniRepos.ps1"
+
+# Aetheryte's catalogue is a discovery source, not an authority over the
+# curated lists. Feed it the URLs already known here so the runtime import can
+# skip our own NexusFFXIV feeds, Puni URLs and canonical duplicates before any
+# repository is fetched.
+$knownSourceUrls = @()
+foreach ($sourceFile in @(Get-ChildItem -Path $SourcesDir -Filter '*.yml' -File -ErrorAction SilentlyContinue)) {
+    $knownSourceUrls += [regex]::Matches((Get-Content -LiteralPath $sourceFile.FullName -Raw), 'https?://[^\s,)]+') |
+        ForEach-Object { $_.Value.TrimEnd("'", '"', '`') }
+}
+try {
+    $aetheryteRuntimeSource = & "$PSScriptRoot\importAetheryteSources.ps1" -KnownUrls $knownSourceUrls
+} catch {
+    Write-Warning "Aetheryte source discovery unavailable; continuing without it. $($_.Exception.Message)"
+    $aetheryteRuntimeSource = [pscustomobject]@{
+        Name = 'aetheryte-repos-runtime'
+        Type = 'external-repos'
+        Out = $null
+        IncludeInUnion = $true
+        Priority = 70
+        ExternalRepos = @()
+    }
+}
 
 # Dalamud rejects third-party repositories that replace an official plugin.
 # Load the official PluginMaster once and use its InternalName set as a
@@ -149,6 +173,12 @@ $sourceFiles += [pscustomobject]@{
     Name = 'puni-repos-runtime.yml'
     FullName = $null
     RuntimeYaml = $puniRuntimeSource
+    IsRuntime = $true
+}
+$sourceFiles += [pscustomobject]@{
+    Name = 'aetheryte-repos-runtime.yml'
+    FullName = $null
+    RuntimeYaml = $aetheryteRuntimeSource
     IsRuntime = $true
 }
 
@@ -329,6 +359,20 @@ foreach ($p in $processed) {
 $fullUnion = Build-FullUnion -NexusEntries @() -ExternalPluginEntries @() -CommonRepoEntries $fullPool
 if ($fullEnabled) { Write-Pluginmaster $fullUnion.entries $fullOut }
 
+# Category feeds are derived from the complete deduplicated pool. They are
+# additive outputs: no existing root feed is filtered or changed.
+$categoryOverrides = Get-CategoryOverrides -Path (Join-Path (Get-Location) 'config/category-overrides.yml')
+$categoryFeeds = Get-CategoryFeedEntries -Entries $fullUnion.entries -Overrides $categoryOverrides
+$categoryDir = Join-Path (Get-Location) 'category-repos'
+New-Item -ItemType Directory -Path $categoryDir -Force | Out-Null
+$categoryRows = @()
+foreach ($category in $categoryFeeds.Keys) {
+    $categoryPath = Join-Path $categoryDir ("{0}.json" -f $category)
+    Write-Pluginmaster $categoryFeeds[$category] $categoryPath
+    $categoryCount = @($categoryFeeds[$category]).Count
+    $categoryRows += [pscustomobject]@{ Name = $category; Count = $categoryCount; File = ("category-repos/{0}.json" -f $category) }
+}
+
 # ── Summary ──────────────────────────────────────────────────────────────────
 Write-Host ""
 Write-Host "=== Stage 4: Summary ==="
@@ -344,6 +388,9 @@ $dupesRemoved = $union.before - $union.after
 $outputs += @{ name = $allOut; count = $union.after; enabled = $allEnabled; extra = "($dupesRemoved duplicates removed)" }
 $fullDupesRemoved = $fullUnion.before - $fullUnion.after
 $outputs += @{ name = $fullOut; count = $fullUnion.after; enabled = $fullEnabled; extra = "($fullDupesRemoved duplicates removed)" }
+foreach ($category in @($categoryRows)) {
+    $outputs += @{ name = $category.File; count = $category.Count; enabled = $true }
+}
 Write-BuildSummary -Outputs $outputs
 
 $totalFiltered = ($processed | ForEach-Object { $_.filtered } | Measure-Object -Sum).Sum
@@ -443,6 +490,7 @@ $structuredReport = [ordered]@{
     OfficialMaster = @($officialMasterEntries)
     OfflineState = $offlineStateRows
     Outputs = @($outputs | ForEach-Object { [pscustomobject]@{ Name = $_.name; Count = $_.count; Status = if ($_.enabled) { 'OK' } else { 'SKIPPED' } } })
+    Categories = @($categoryRows)
     Summary = [ordered]@{
         Filtered = [int]$totalFiltered
         ZipFallbackRescued = $script:ZipFallbackRescued
@@ -456,6 +504,7 @@ $structuredReport = [ordered]@{
         MinDalamudApiLevel = $MinDalamudApiLevel
         MinTestingDalamudApiLevel = $MinTestingDalamudApiLevel
         Outputs = @($outputs).Count
+        Categories = @($categoryRows).Count
     }
 }
 ($structuredReport | ConvertTo-Json -Depth 20) + "`n" | Set-Content -LiteralPath $reportPath -Encoding UTF8 -NoNewline
