@@ -47,10 +47,10 @@ function Get-PullRequestFiles {
     return $all
 }
 
-function Get-RepositoryFileText([string]$Path, [string]$Ref) {
+function Get-RepositoryFileText([string]$Path, [string]$Ref, [string]$OwnerRepository = $Repository) {
     # Keep path separators intact; the contents API treats an encoded slash as
     # part of a filename and returns 404 for paths such as sources/file.yml.
-    $content = Invoke-GitHubJson "/repos/$Repository/contents/$Path?ref=$Ref"
+    $content = Invoke-RestMethod -Uri ("https://api.github.com/repos/{0}/contents/{1}?ref={2}" -f $OwnerRepository, $Path, $Ref) -Headers $headers -Method Get
     if (-not $content.content) { throw "GitHub did not return content for $Path at $Ref." }
     $bytes = [Convert]::FromBase64String(([string]$content.content -replace '\s', ''))
     return [Text.Encoding]::UTF8.GetString($bytes).TrimStart([char]0xFEFF)
@@ -68,8 +68,10 @@ $changed = $files[0]
 $addedUrls = @(Get-AddedRepositoryUrls -Patch ([string]$changed.patch))
 Write-Host ("Added repository URLs: {0}" -f $addedUrls.Count)
 
+$pullRequest = Invoke-GitHubJson "/repos/$Repository/pulls/$PullRequestNumber"
+$headRepository = if ($pullRequest.head.repo.full_name) { [string]$pullRequest.head.repo.full_name } else { $Repository }
 $baseText = Get-RepositoryFileText 'sources/external-repos.yml' $BaseSha
-$headText = Get-RepositoryFileText 'sources/external-repos.yml' $HeadSha
+$headText = Get-RepositoryFileText 'sources/external-repos.yml' $HeadSha $headRepository
 $baseYaml = $baseText | ConvertFrom-Yaml
 $headYaml = $headText | ConvertFrom-Yaml
 Assert-ExternalRepositoryDocument -Document $headYaml
