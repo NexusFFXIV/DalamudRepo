@@ -16,7 +16,30 @@ $DalamudMasterUrl = "https://kamori.goats.dev/Plugin/PluginMaster"
 # (separate from sources/ which is for plugin source definitions) so it's
 # obviously a build artifact.
 $SnapshotPath = "cache/snapshot.json"
+$SourceFeedCachePath = "cache/source-feeds"
 $script:RepoDedupHeaderWritten = $false
+
+function Get-SourceFeedCacheFile {
+    param([string]$Url)
+    $sha = [System.Security.Cryptography.SHA256]::Create()
+    try { $bytes = $sha.ComputeHash([Text.Encoding]::UTF8.GetBytes((Get-CanonicalSourceUrl $Url))) }
+    finally { $sha.Dispose() }
+    $name = -join ($bytes | ForEach-Object { $_.ToString('x2') })
+    return (Join-Path $SourceFeedCachePath "$name.json")
+}
+
+function Save-SourceFeedCache {
+    param([string]$Url, $Items)
+    New-Item -ItemType Directory -Force -Path $SourceFeedCachePath | Out-Null
+    (@($Items) | ConvertTo-Json -Depth 30) + "`n" | Set-Content -LiteralPath (Get-SourceFeedCacheFile $Url) -Encoding UTF8 -NoNewline
+}
+
+function Load-SourceFeedCache {
+    param([string]$Url)
+    $path = Get-SourceFeedCacheFile $Url
+    if (-not (Test-Path -LiteralPath $path)) { return $null }
+    try { return @(Get-Content -LiteralPath $path -Raw -Encoding UTF8 | ConvertFrom-Json -ErrorAction Stop) } catch { return $null }
+}
 
 function Get-CanonicalSourceUrl {
     param([string]$Url)
@@ -763,7 +786,7 @@ function Select-RepoWinners {
     foreach ($report in $duplicateReports) {
         $script:ReportDeduplication += [pscustomobject]@{
             Plugin = $report.Name
-            Winner = [pscustomobject]@{ Version = [string]$report.Winner.eff; Url = [string]$report.Winner.cand.sourceUrl; Reason = $report.WinnerReason }
+            Winner = [pscustomobject]@{ Version = [string]$report.Winner.eff; Url = [string]$report.Winner.cand.sourceUrl; Reason = $report.WinnerReason; SourcePriority = $report.Winner.priority; PuniAuthor = $report.Winner.puniAuthor; PuniSource = $report.Winner.puni; Upstream = $report.Winner.origin; AuthorMatch = $report.Winner.author }
             Candidates = @($report.Candidates | ForEach-Object {
                 $candidateReason = if ($_ -eq $report.Winner) { $report.WinnerReason }
                     elseif ([string]$_.eff -lt [string]$report.Winner.eff) { 'LOWER_VERSION' }
@@ -772,7 +795,7 @@ function Select-RepoWinners {
                     elseif ($report.Winner.origin -and -not $_.origin) { 'UPSTREAM_LOST' }
                     elseif ($report.Winner.author -and -not $_.author) { 'AUTHOR_LOST' }
                     else { 'FIRST_INPUT_LOST' }
-                [pscustomobject]@{ Version = [string]$_.eff; Url = [string]$_.cand.sourceUrl; Status = if ($_ -eq $report.Winner) { 'WINNER' } else { 'DROP' }; Reason = $candidateReason }
+                [pscustomobject]@{ Version = [string]$_.eff; Url = [string]$_.cand.sourceUrl; Status = if ($_ -eq $report.Winner) { 'WINNER' } else { 'DROP' }; Reason = $candidateReason; SourcePriority = $_.priority; PuniAuthor = $_.puniAuthor; PuniSource = $_.puni; Upstream = $_.origin; AuthorMatch = $_.author }
             })
         }
         Write-Host ""
@@ -865,7 +888,8 @@ function Collect-RepoUrlsPool {
             $reachable += $url
             continue
         }
-        $items = if ($resp -is [System.Array]) { $resp } else { @($resp) }
+        $items = if ($resp -is [System.Array]) { $resp } elseif ($resp.Plugins) { @($resp.Plugins) } elseif ($resp.plugins) { @($resp.plugins) } elseif ($resp.Manifests) { @($resp.Manifests) } else { @($resp) }
+        if ($items.Count -gt 0) { Save-SourceFeedCache $url $items }
         $hereCount = 0
         foreach ($e in $items) {
             if (-not ($e -and $e.InternalName)) { continue }

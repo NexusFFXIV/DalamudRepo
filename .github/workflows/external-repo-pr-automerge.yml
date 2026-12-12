@@ -89,19 +89,6 @@ jobs:
           html_body: file://external-repo-pr-report.html
           attachments: external-repo-pr-report.json
 
-  automerge:
-    needs: validate
-    if: needs.validate.result == 'success'
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-      pull-requests: write
-    steps:
-      - name: Squash-merge the validated pull request
-        env:
-          GH_TOKEN: ${{ github.token }}
-          PR_REPOSITORY: ${{ github.repository }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
-          PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
-        shell: bash
-        run: gh pr merge "$PR_NUMBER" --repo "$PR_REPOSITORY" --squash --delete-branch --match-head-commit "$PR_HEAD_SHA"
+  # Validation and notification are automatic. Approval and merge remain a
+  # deliberate maintainer action so contributors can inspect the generated
+  # preview before anything lands on main.

@@ -51,6 +51,7 @@ Import-Module powershell-yaml
 
 . "$PSScriptRoot\lib\collect-plugins.ps1"
 . "$PSScriptRoot\lib\build-outputs.ps1"
+. "$PSScriptRoot\lib\categories.ps1"
 . "$PSScriptRoot\lib\offline-repos.ps1"
 
 # Puni.sh author feeds are discovered at build time and passed directly into
@@ -358,6 +359,20 @@ foreach ($p in $processed) {
 $fullUnion = Build-FullUnion -NexusEntries @() -ExternalPluginEntries @() -CommonRepoEntries $fullPool
 if ($fullEnabled) { Write-Pluginmaster $fullUnion.entries $fullOut }
 
+# Category feeds are derived from the complete deduplicated pool. They are
+# additive outputs: no existing root feed is filtered or changed.
+$categoryOverrides = Get-CategoryOverrides -Path (Join-Path (Get-Location) 'config/category-overrides.yml')
+$categoryFeeds = Get-CategoryFeedEntries -Entries $fullUnion.entries -Overrides $categoryOverrides
+$categoryDir = Join-Path (Get-Location) 'category-repos'
+New-Item -ItemType Directory -Path $categoryDir -Force | Out-Null
+$categoryRows = @()
+foreach ($category in $categoryFeeds.Keys) {
+    $categoryPath = Join-Path $categoryDir ("{0}.json" -f $category)
+    Write-Pluginmaster $categoryFeeds[$category] $categoryPath
+    $categoryCount = @($categoryFeeds[$category]).Count
+    $categoryRows += [pscustomobject]@{ Name = $category; Count = $categoryCount; File = ("category-repos/{0}.json" -f $category) }
+}
+
 # ── Summary ──────────────────────────────────────────────────────────────────
 Write-Host ""
 Write-Host "=== Stage 4: Summary ==="
@@ -373,6 +388,9 @@ $dupesRemoved = $union.before - $union.after
 $outputs += @{ name = $allOut; count = $union.after; enabled = $allEnabled; extra = "($dupesRemoved duplicates removed)" }
 $fullDupesRemoved = $fullUnion.before - $fullUnion.after
 $outputs += @{ name = $fullOut; count = $fullUnion.after; enabled = $fullEnabled; extra = "($fullDupesRemoved duplicates removed)" }
+foreach ($category in @($categoryRows)) {
+    $outputs += @{ name = $category.File; count = $category.Count; enabled = $true }
+}
 Write-BuildSummary -Outputs $outputs
 
 $totalFiltered = ($processed | ForEach-Object { $_.filtered } | Measure-Object -Sum).Sum
@@ -472,6 +490,7 @@ $structuredReport = [ordered]@{
     OfficialMaster = @($officialMasterEntries)
     OfflineState = $offlineStateRows
     Outputs = @($outputs | ForEach-Object { [pscustomobject]@{ Name = $_.name; Count = $_.count; Status = if ($_.enabled) { 'OK' } else { 'SKIPPED' } } })
+    Categories = @($categoryRows)
     Summary = [ordered]@{
         Filtered = [int]$totalFiltered
         ZipFallbackRescued = $script:ZipFallbackRescued
@@ -485,6 +504,7 @@ $structuredReport = [ordered]@{
         MinDalamudApiLevel = $MinDalamudApiLevel
         MinTestingDalamudApiLevel = $MinTestingDalamudApiLevel
         Outputs = @($outputs).Count
+        Categories = @($categoryRows).Count
     }
 }
 ($structuredReport | ConvertTo-Json -Depth 20) + "`n" | Set-Content -LiteralPath $reportPath -Encoding UTF8 -NoNewline
