@@ -71,10 +71,21 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.9.34.0",
+    "TestingAssemblyVersion": "0.9.40.0",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/Seruthei/AetherDuty/releases/download/v0.9.34.0/AetherDuty.zip",
+    "TestingDownloadUrl": "https://github.com/Seruthei/AetherDuty/releases/download/v0.9.40.0/AetherDuty.zip",
     "TestingAssemblyVersionFromZip": null
+  },
+  "AetherMarket": {
+    "InternalName": "AetherMarket",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "0.2.1.0",
+    "TestingDalamudApiLevel": 15,
+    "TestingDownloadUrl": "https://github.com/Seruthei/AetherMarket/releases/download/v0.2.1.0/AetherMarket.zip",
+    "TestingAssemblyVersionFromZip": "0.2.1.0"
   },
   "Aetherment": {
     "InternalName": "Aetherment",
@@ -126,9 +137,9 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.26.0.0",
+    "TestingAssemblyVersion": "0.28.0.0",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/Seruthei/AetherTweaks/releases/download/v0.26.0.0/AetherTweaks.zip",
+    "TestingDownloadUrl": "https://github.com/Seruthei/AetherTweaks/releases/download/v0.28.0.0/AetherTweaks.zip",
     "TestingAssemblyVersionFromZip": null
   },
   "AetherVoice": {
@@ -1061,10 +1072,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "1.0.0.0",
+    "TestingAssemblyVersion": "1.1.0.0",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/Valiice/Culprit/releases/download/v1.0.0/Culprit.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://github.com/Valiice/Culprit/releases/download/v1.1.0/Culprit.zip",
+    "TestingAssemblyVersionFromZip": "1.1.0.0"
   },
   "CurrencyProfitScanner": {
     "InternalName": "CurrencyProfitScanner",
@@ -1864,10 +1875,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.14.15.0",
+    "TestingAssemblyVersion": "0.15.0.0",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://edgl.dev/share/zhyra/gardener/0.14.15.0.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://edgl.dev/share/zhyra/gardener/0.15.0.0.zip",
+    "TestingAssemblyVersionFromZip": "0.15.0.0"
   },
   "GateNotifier": {
     "InternalName": "GateNotifier",
@@ -2007,10 +2018,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.2.6.0",
+    "TestingAssemblyVersion": "0.3.0.0",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://edgl.dev/share/zhyra/glamourlink/0.2.6.0.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://edgl.dev/share/zhyra/glamourlink/0.3.0.0.zip",
+    "TestingAssemblyVersionFromZip": "0.3.0.0"
   },
   "GlamourThis": {
     "InternalName": "GlamourThis",
@@ -2304,10 +2315,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.8.1.0",
+    "TestingAssemblyVersion": "0.9.0.0",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://edgl.dev/share/zhyra/inventorycleaner/0.8.1.0.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://edgl.dev/share/zhyra/inventorycleaner/0.9.0.0.zip",
+    "TestingAssemblyVersionFromZip": "0.9.0.0"
   },
   "Inviter": {
     "InternalName": "Inviter",
@@ -2414,10 +2425,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "1.0.2.1",
+    "TestingAssemblyVersion": "1.0.2.4",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.1/KodakkuAssist-1.0.2.1.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.4/KodakkuAssist-1.0.2.4.zip",
+    "TestingAssemblyVersionFromZip": "1.0.2.4"
   },
   "Komos": {
     "InternalName": "Komos",
@@ -3376,17 +3387,6 @@
     "TestingDownloadUrl": "https://github.com/Milesnocte/PFLogs/releases/download/0.0.1.0/latest.zip",
     "TestingAssemblyVersionFromZip": null
   },
-  "PFRadar": {
-    "InternalName": "PFRadar",
-    "AssemblyVersion": "1.6.0.1",
-    "DalamudApiLevel": 15,
-    "DownloadUrl": "https://github.com/decorwdyun/PFRadar/releases/download/1.6.0.1/latest.zip",
-    "AssemblyVersionFromZip": "1.6.0.1",
-    "TestingAssemblyVersion": null,
-    "TestingDalamudApiLevel": null,
-    "TestingDownloadUrl": null,
-    "TestingAssemblyVersionFromZip": null
-  },
   "PFReport": {
     "InternalName": "PFReport",
     "AssemblyVersion": null,
@@ -3580,10 +3580,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.2.3.0",
+    "TestingAssemblyVersion": "0.3.0.1",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/H3ATS1NK/PrimeChat/releases/download/v0.2.3.0/latest.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://github.com/H3ATS1NK/PrimeChat/releases/download/v0.3.0.1/latest.zip",
+    "TestingAssemblyVersionFromZip": "0.3.0.1"
   },
   "ProjectGagSpeak": {
     "InternalName": "ProjectGagSpeak",
@@ -4372,10 +4372,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "1.19.0.0",
+    "TestingAssemblyVersion": "1.20.1.0",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/Valiice/SpotifyHonorific/releases/download/v1.19.0/SpotifyHonorific.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://github.com/Valiice/SpotifyHonorific/releases/download/v1.20.1/SpotifyHonorific.zip",
+    "TestingAssemblyVersionFromZip": "1.20.1.0"
   },
   "SproutPlus": {
     "InternalName": "SproutPlus",
