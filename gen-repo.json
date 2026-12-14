@@ -47,7 +47,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/SHOEGAZEssb/AchManager/releases/download/v1.7.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/SHOEGAZEssb/AchManager/releases/download/v1.7.0.0/latest.zip",
-    "DownloadCount": 1642,
+    "DownloadCount": 1643,
     "LastUpdate": "1777995656"
   },
   {
@@ -89,11 +89,11 @@
     "Punchline": "Show your actions in real-time.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/releases/download/7.5.8.3/ActionTimelineReborn.zip",
-    "AssemblyVersion": "7.5.8.3",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/releases/download/7.5.8.3/ActionTimelineReborn.zip",
-    "Changelog": "## What's Changed\r\n* Cleanup and standardization for UI elements by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/pull/28\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/compare/7.5.8.2...7.5.8.3",
-    "DownloadCount": 47369
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/releases/download/7.5.8.4/ActionTimelineReborn.zip",
+    "AssemblyVersion": "7.5.8.4",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/releases/download/7.5.8.4/ActionTimelineReborn.zip",
+    "Changelog": "## What's Changed\r\n* Update RebornMaterial nuget for fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/pull/29\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/compare/7.5.8.3...7.5.8.4",
+    "DownloadCount": 47851
   },
   {
     "Name": "ActionTimelineReplacement(aka. ATR)",
@@ -224,7 +224,7 @@
     "Author": "Seruthei",
     "Name": "AetherDuty",
     "InternalName": "AetherDuty",
-    "AssemblyVersion": "0.9.40.0",
+    "AssemblyVersion": "0.9.43.0",
     "Punchline": "Runs duties on a loop, with loot goals and item protection.",
     "Description": "Runs a duty over and over, shows its loot table, keeps the items you pick out of desynthesis and Grand Company turn-ins, and stops once you have as many as you want. Open with /aetherduty or /aed. Needs vnavmesh and BossMod.",
     "ApplicableVersion": "any",
@@ -237,35 +237,39 @@
     "RepoUrl": "https://github.com/Seruthei/AetherDuty",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/Seruthei/AetherDuty/releases/download/v0.9.40.0/AetherDuty.zip",
-    "DownloadLinkUpdate": "https://github.com/Seruthei/AetherDuty/releases/download/v0.9.40.0/AetherDuty.zip",
-    "DownloadLinkTesting": "https://github.com/Seruthei/AetherDuty/releases/download/v0.9.40.0/AetherDuty.zip",
-    "SourceRepo": "https://raw.githubusercontent.com/Seruthei/AetherDuty/main/repo.json"
+    "DownloadLinkInstall": "https://github.com/Seruthei/AetherDuty/releases/download/v0.9.43.0/AetherDuty.zip",
+    "DownloadLinkUpdate": "https://github.com/Seruthei/AetherDuty/releases/download/v0.9.43.0/AetherDuty.zip",
+    "DownloadLinkTesting": "https://github.com/Seruthei/AetherDuty/releases/download/v0.9.43.0/AetherDuty.zip",
+    "SourceRepo": "https://raw.githubusercontent.com/Seruthei/AetherDuty/main/repo.json",
+    "AlternateSources": [
+      "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json"
+    ]
   },
   {
     "Author": "Valenth Siveria",
     "Name": "AetherGotchi",
+    "Punchline": "BLEEP - I AM HUNGRY!",
+    "Description": "The AetherGotchi - Now it annoys you everywhere.",
+    "Tags": [
+      "pet",
+      "simulation"
+    ],
+    "InternalName": "AetherGotchi",
+    "RepoUrl": "github.com/NeoGriever/AetherGotchi",
+    "DownloadCount": 22,
+    "LastUpdate": 1797149144,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/191/AetherGotchi/versions/0.1.0.8/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/191/AetherGotchi/versions/0.1.0.8/update/latest.zip",
+    "AssemblyVersion": "0.1.0.8",
     "ApplicableVersion": "any",
-    "AssemblyVersion": "0.1.0.5",
-    "Changelog": "v0.1.0.5\n\n- Removed pin to top feature entirely because of issues",
     "DalamudApiLevel": "15",
-    "Description": "The AetherGotchi - Now it annoys you everywhere.\nhttps://puni.sh/api/repository/vali",
-    "DownloadCount": 9,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/191/AetherGotchi/versions/0.1.0.5/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/191/AetherGotchi/versions/0.1.0.5/update/latest.zip",
+    "Changelog": "v0.1.0.8\n\nNew Features\n\n- Raise multiple independent Gotchis simultaneously.\n- New setup wizard with design selection, scaling and live preview.\n- Rename individual Gotchis and customize their settings.\n- Configurable quiet hours and sleep schedules.\n- Added sound effects with individual sound controls and FFXIV volume integration.\n- Added automatic startup visibility settings.\n- New commands: /gotchi new, /gotchi start and /gotchi revive.\n\nGameplay & Balancing\n\n- Introduced an extended lifecycle with 20-hour eggs, 3–6-day baby stages and lifespans of several weeks or months.\n- Added Real Tamagotchi Behave to retain the original gameplay timing.\n- Rebalanced hunger, happiness, illness, aging and care requirements.\n- Improved offline progression and sleep transitions.\n- Added a new cleaning animation.\n\nImprovements & Fixes\n\n- Redesigned settings with global and individual configuration tabs.\n- Improved window positioning and overlapping device handling.\n- Added automatic migration of existing saves.\n- Optimized simulation performance and reduced unnecessary memory allocations.\n- Centralized gameplay rules for easier future balancing.\n- Added English and German update announcements.",
     "IconUrl": "https://puni.sh/api/plugins/icon/191",
     "ImageUrls": [
       "https://s3.puni.sh/media/plugin/191/image-iozjuf3ui4g.png",
       "https://s3.puni.sh/media/plugin/191/image-upd4bzifj5d.png"
     ],
-    "InternalName": "AetherGotchi",
-    "LastUpdate": 1796866814,
-    "Punchline": "BLEEP - I AM HUNGRY!",
-    "RepoUrl": "github.com/NeoGriever/AetherGotchi",
-    "Tags": [
-      "pet",
-      "simulation"
-    ]
+    "SourceRepo": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json"
   },
   {
     "Author": "Astraea, nihal_shadescale",
@@ -289,6 +293,30 @@
       "matchmaking",
       "chat"
     ]
+  },
+  {
+    "Author": "Seruthei",
+    "Name": "AetherMarket",
+    "InternalName": "AetherMarket",
+    "AssemblyVersion": "0.2.1.0",
+    "Punchline": "Sells your bags and keeps your retainers' listings cheapest, with pricing guards. Plus ways to make gil.",
+    "Description": "Lists items from your bags by your own sell rules, undercuts at the summoning bell and flags anything that trips a pricing guard instead of dumping it. Make gil finds what's worth crafting, gathering and venturing for on your world, and the GC seals page buys cheap turn-in gear. Open with /aethermarket or /am.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "market",
+      "retainer",
+      "undercut",
+      "sell",
+      "gil"
+    ],
+    "RepoUrl": "https://github.com/Seruthei/AetherMarket",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/Seruthei/AetherMarket/releases/download/v0.2.1.0/AetherMarket.zip",
+    "DownloadLinkUpdate": "https://github.com/Seruthei/AetherMarket/releases/download/v0.2.1.0/AetherMarket.zip",
+    "DownloadLinkTesting": "https://github.com/Seruthei/AetherMarket/releases/download/v0.2.1.0/AetherMarket.zip",
+    "SourceRepo": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json"
   },
   {
     "Author": "Sevii",
@@ -344,7 +372,7 @@
     "DownloadLinkTesting": "https://media.aetherphone.net/guides/plugin-mirror/aetherphone/1.5.1.2/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 682095,
+    "DownloadCount": 693645,
     "LastUpdate": "1797020763",
     "originRepository": "https://aetherphone.net/repo.json"
   },
@@ -397,7 +425,7 @@
     "Author": "AetherTweaks contributors",
     "Name": "AetherTweaks",
     "InternalName": "AetherTweaks",
-    "AssemblyVersion": "0.28.0.0",
+    "AssemblyVersion": "0.29.0.0",
     "Punchline": "Gear upgrade marks, BiS and materia help, quick selling, retainer timers and checklists.",
     "Description": "A collection of small, individually toggleable tweaks, plus a checklist planner and a duty/quest completion tracker. Open with /aethertweaks or /atweaks.",
     "ApplicableVersion": "any",
@@ -410,13 +438,16 @@
     "RepoUrl": "https://github.com/Seruthei/AetherTweaks",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/Seruthei/AetherTweaks/releases/download/v0.28.0.0/AetherTweaks.zip",
-    "DownloadLinkUpdate": "https://github.com/Seruthei/AetherTweaks/releases/download/v0.28.0.0/AetherTweaks.zip",
-    "DownloadLinkTesting": "https://github.com/Seruthei/AetherTweaks/releases/download/v0.28.0.0/AetherTweaks.zip",
-    "Changelog": "New tweak: Hide Blue Crosses\n- Hides the blue cross the game puts on gear your current job can't equip, so your bags are easier to read.\n- Choose where with four switches: inventory, armoury chest, retainer bags and saddlebag.\n- Only the blue cross goes. The game's red one stays, and so do the marks from BiS Checker and the other tweaks.\n- It's under Inventory, and off until you turn it on.",
-    "LastUpdate": 1797122621,
+    "DownloadLinkInstall": "https://github.com/Seruthei/AetherTweaks/releases/download/v0.29.0.0/AetherTweaks.zip",
+    "DownloadLinkUpdate": "https://github.com/Seruthei/AetherTweaks/releases/download/v0.29.0.0/AetherTweaks.zip",
+    "DownloadLinkTesting": "https://github.com/Seruthei/AetherTweaks/releases/download/v0.29.0.0/AetherTweaks.zip",
+    "Changelog": "BiS Checker: see what it's doing\n- \"Equip upgrades\" now shows its progress beside your inventory for the whole run: the current step, a progress bar, roughly how long is left, and every item as it's done.\n- Anything it skips or can't equip says why, like \"Out on a venture, back in 42 min\".\n- If the game is slow to respond, it says so and counts down to when it gives up on that step, so you can tell waiting from stuck.\n- When a piece that comes off is an upgrade for someone else, it joins the list during the same run.\n- The results stay up until you close them. If everything worked, they close by themselves.\n\nBiS Checker: see who's wearing it\n- In tooltips, a job or retainer that already has the item on is now blue.\n- \"1/2\" after a name means they're wearing one, and a second ring would be an upgrade too.\n- In your bags, the tick is blue when one of your gearsets uses the item. You can change the color in the settings.\n\nFixed\n- A ring you only have one of no longer shows as an upgrade for the job that's already wearing it.",
+    "LastUpdate": 1797199281,
     "IconUrl": "https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/images/icon.png",
-    "SourceRepo": "https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/repo.json"
+    "SourceRepo": "https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/repo.json",
+    "AlternateSources": [
+      "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json"
+    ]
   },
   {
     "Author": "Dregan234",
@@ -838,7 +869,7 @@
     "DownloadLinkInstall": "https://meowrs.com/https://github.com/MeowZWR/AntiAfkKick/releases/download/2.1.0.12-cn/antiafkkick-dalamud.zip",
     "DownloadLinkTesting": "https://meowrs.com/https://github.com/MeowZWR/AntiAfkKick/releases/download/2.1.0.12-cn/antiafkkick-dalamud.zip",
     "DownloadLinkUpdate": "https://meowrs.com/https://github.com/MeowZWR/AntiAfkKick/releases/download/2.1.0.12-cn/antiafkkick-dalamud.zip",
-    "DownloadCount": 22996
+    "DownloadCount": 23019
   },
   {
     "Author": "aniachan",
@@ -1091,7 +1122,7 @@
     ],
     "InternalName": "Artisan",
     "RepoUrl": "https://github.com/PunishXIV/Artisan",
-    "DownloadCount": 6478025,
+    "DownloadCount": 6487104,
     "LastUpdate": 1797081853,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.4.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.4.0/update/latest.zip",
@@ -1426,7 +1457,7 @@
     ],
     "InternalName": "AutoHook",
     "RepoUrl": "https://github.com/PunishXIV/AutoHook",
-    "DownloadCount": 3170647,
+    "DownloadCount": 3174301,
     "LastUpdate": 1797009567,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/47/AutoHook/versions/6.1.1.6/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/47/AutoHook/versions/6.1.1.6/update/latest.zip",
@@ -1869,7 +1900,7 @@
     "Tags": [],
     "InternalName": "AutoRetainer",
     "RepoUrl": "https://github.com/PunishXIV/AutoRetainer",
-    "DownloadCount": 2888983,
+    "DownloadCount": 2897840,
     "LastUpdate": 1796944317,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.32/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.32/update/latest.zip",
@@ -1877,8 +1908,8 @@
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
     "Changelog": "- More logging at plugin enabling",
-    "TestingAssemblyVersion": "4.6.2.36",
-    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.36/install/testing.zip",
+    "TestingAssemblyVersion": "4.6.2.37",
+    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.37/install/testing.zip",
     "TestingDalamudApiLevel": "15",
     "IconUrl": "https://puni.sh/api/plugins/icon/24"
   },
@@ -2427,7 +2458,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "LastUpdated": 1791948307,
-    "DownloadCount": 64728,
+    "DownloadCount": 64997,
     "DownloadLinkInstall": "https://github.com/LeonBlade/BDTHPlugin/releases/download/1.7.4.2/BDTHPlugin.zip",
     "DownloadLinkTesting": "https://github.com/LeonBlade/BDTHPlugin/releases/download/1.7.4.2/BDTHPlugin.zip",
     "DownloadLinkUpdate": "https://github.com/LeonBlade/BDTHPlugin/releases/download/1.7.4.2/BDTHPlugin.zip"
@@ -2445,7 +2476,7 @@
     ],
     "InternalName": "BetterDeaths",
     "RepoUrl": "https://github.com/Nainaiowo/better-deaths",
-    "DownloadCount": 23951,
+    "DownloadCount": 24410,
     "LastUpdate": 1797084137,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/160/BetterDeaths/versions/1.0.0.86/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/160/BetterDeaths/versions/1.0.0.86/update/latest.zip",
@@ -2470,19 +2501,8 @@
   {
     "Author": "Raya",
     "Name": "Better Discord Rich Presence",
-    "ApplicableVersion": "any",
-    "AssemblyVersion": "1.1.0.0",
-    "Changelog": "- Fixed a bug where empty fields could cause validation errors\n- Added better labels for certain fields",
-    "DalamudApiLevel": "15",
-    "Description": "Discord Rich Presence that allows you to utilize everything discord has to offer, including custom images, custom buttons, widgets, and more!\nhttps://puni.sh/api/repository/raya",
-    "DownloadCount": 456,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/164/BetterDiscordRichPresence/versions/1.1.0.0/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/164/BetterDiscordRichPresence/versions/1.1.0.0/update/latest.zip",
-    "IconUrl": "https://puni.sh/api/plugins/icon/164",
-    "InternalName": "BetterDiscordRichPresence",
-    "LastUpdate": 1796576228,
     "Punchline": "Discord Rich Presence that allows you to utilize everything discord has to offer, including custom images, custom buttons, widgets, and more!",
-    "RepoUrl": "https://github.com/RayaSerahill/BetterDiscordRichpresence",
+    "Description": "Discord Rich Presence that allows you to utilize everything discord has to offer, including custom images, custom buttons, widgets, and more!",
     "Tags": [
       "better",
       "raya",
@@ -2490,7 +2510,19 @@
       "serahill",
       "widget",
       "Rich Presence"
-    ]
+    ],
+    "InternalName": "BetterDiscordRichPresence",
+    "RepoUrl": "https://github.com/RayaSerahill/BetterDiscordRichpresence",
+    "DownloadCount": 483,
+    "LastUpdate": 1797122527,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/164/BetterDiscordRichPresence/versions/1.2.0.0/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/164/BetterDiscordRichPresence/versions/1.2.0.0/update/latest.zip",
+    "AssemblyVersion": "1.2.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "",
+    "IconUrl": "https://puni.sh/api/plugins/icon/164",
+    "SourceRepo": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json"
   },
   {
     "Author": "Nuko",
@@ -2757,11 +2789,11 @@
     "Tags": [],
     "InternalName": "BossMod",
     "RepoUrl": "https://github.com/awgil/ffxiv_bossmod",
-    "DownloadCount": 3019879,
-    "LastUpdate": 1797095599,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.24/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.24/update/latest.zip",
-    "AssemblyVersion": "7.5.8.24",
+    "DownloadCount": 3028082,
+    "LastUpdate": 1797188971,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.25/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.25/update/latest.zip",
+    "AssemblyVersion": "7.5.8.25",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
     "Changelog": "",
@@ -2904,7 +2936,7 @@
       "tools",
       "Sea Of Stars"
     ],
-    "DownloadCount": 191156
+    "DownloadCount": 191342
   },
   {
     "Author": "wah",
@@ -3207,7 +3239,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 55,
+    "DownloadCount": 62,
     "LastUpdate": 0,
     "LoadPriority": 0,
     "DownloadLinkInstall": "https://github.com/BoxuChan/CatTweaks/releases/download/1.5.2.0/CatTweaks.zip",
@@ -3381,7 +3413,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anya-hichu/ChatDeathRoll/releases/download/0.0.6.0/ChatDeathRoll.zip",
     "DownloadLinkUpdate": "https://github.com/anya-hichu/ChatDeathRoll/releases/download/0.0.6.0/ChatDeathRoll.zip",
-    "DownloadCount": 1435,
+    "DownloadCount": 1437,
     "LastUpdate": 1777755014
   },
   {
@@ -4008,7 +4040,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": 1780898814,
-    "DownloadCount": 2594116,
+    "DownloadCount": 2594253,
     "DownloadLinkInstall": "https://github.com/WorkingRobot/Craftimizer/releases/download/2.11.0.2/latestUnofficial.zip",
     "DownloadLinkUpdate": "https://github.com/WorkingRobot/Craftimizer/releases/download/2.11.0.2/latestUnofficial.zip",
     "DownloadLinkTesting": "https://github.com/WorkingRobot/Craftimizer/releases/download/2.11.0.2/latestUnofficial.zip"
@@ -4170,7 +4202,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/Culprit/releases/download/v1.1.0/Culprit.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/Culprit/releases/download/v1.1.0/Culprit.zip",
-    "DownloadCount": 231,
+    "DownloadCount": 258,
     "LastUpdate": 1797130543
   },
   {
@@ -4337,7 +4369,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/SHOEGAZEssb/Dagobert/releases/download/v1.15.1.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/SHOEGAZEssb/Dagobert/releases/download/v1.15.1.0/latest.zip",
-    "DownloadCount": 28578,
+    "DownloadCount": 28613,
     "LastUpdate": "1794591364"
   },
   {
@@ -4606,7 +4638,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anya-hichu/DeterministicPose/releases/download/0.0.5.0/DeterministicPose.zip",
     "DownloadLinkUpdate": "https://github.com/anya-hichu/DeterministicPose/releases/download/0.0.5.0/DeterministicPose.zip",
-    "DownloadCount": 6076,
+    "DownloadCount": 6079,
     "LastUpdate": 1777755172
   },
   {
@@ -4716,7 +4748,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anya-hichu/DiscordActivityHonorific/releases/download/0.0.5.0/DiscordActivityHonorific.zip",
     "DownloadLinkUpdate": "https://github.com/anya-hichu/DiscordActivityHonorific/releases/download/0.0.5.0/DiscordActivityHonorific.zip",
-    "DownloadCount": 9821,
+    "DownloadCount": 9826,
     "LastUpdate": 1777755102
   },
   {
@@ -4886,7 +4918,7 @@
     "DalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 189,
+    "DownloadCount": 193,
     "LastUpdate": 0,
     "DownloadLinkInstall": "https://meowrs.com/https://github.com/MeowZWR/DragAndDropTexturing/releases/download/0.1.1.0-cn/DragAndDropTexturing.zip",
     "DownloadLinkTesting": "https://meowrs.com/https://github.com/MeowZWR/DragAndDropTexturing/releases/download/0.1.1.0-cn/DragAndDropTexturing.zip",
@@ -5251,15 +5283,15 @@
     "Punchline": "A TTS Plugin that breaks the silence! For self hosted AllTalk instance.",
     "Description": "A TTS Plugin that breaks the silence! For self hosted AllTalk instance. /ek",
     "InternalName": "Echokraut",
-    "AssemblyVersion": "0.19.3.2",
+    "AssemblyVersion": "0.20.0.0",
     "TestingAssemblyVersion": "0.20.0.0",
     "RepoUrl": "https://github.com/RenNagasaki/Echokraut",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkInstall": "https://github.com/RenNagasaki/Echokraut/releases/download/0.19.3.2/latest.zip",
+    "DownloadLinkInstall": "https://github.com/RenNagasaki/Echokraut/releases/download/0.20.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/RenNagasaki/Echokraut/releases/download/0.20.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/RenNagasaki/Echokraut/releases/download/0.19.3.2/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/RenNagasaki/Echokraut/releases/download/0.20.0.0/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/RenNagasaki/Echokraut/master/Echokraut.png"
   },
   {
@@ -6341,10 +6373,10 @@
       "mount"
     ],
     "RepoUrl": "https://github.com/McVaxius/FrenRider",
-    "AssemblyVersion": "4.1.0.41",
+    "AssemblyVersion": "4.1.0.43",
     "DalamudApiLevel": 15,
-    "DownloadLinkInstall": "https://github.com/McVaxius/FrenRider/releases/download/v4.1.0.41/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/McVaxius/FrenRider/releases/download/v4.1.0.41/latest.zip",
+    "DownloadLinkInstall": "https://github.com/McVaxius/FrenRider/releases/download/v4.1.0.43/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/McVaxius/FrenRider/releases/download/v4.1.0.43/latest.zip",
     "DownloadLinkTesting": "https://github.com/McVaxius/FrenRider/releases/latest/download/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
@@ -6626,13 +6658,13 @@
     "Punchline": "Simplify Gathering and Fishing to the extreme.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.20/latest.zip",
-    "AssemblyVersion": "7.5.8.20",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.20/latest.zip",
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.21/latest.zip",
+    "AssemblyVersion": "7.5.8.21",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.21/latest.zip",
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.2/GatherbuddyReborn.zip",
     "TestingAssemblyVersion": "7.5.8.2",
-    "Changelog": "## What's Changed\r\n* MInor UI fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/698\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.19...7.5.8.20",
-    "DownloadCount": 1269887
+    "Changelog": "## What's Changed\r\n* Fixes for items that can be gathered and fished, updated RBMT by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/700\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.20...7.5.8.21",
+    "DownloadCount": 1276065
   },
   {
     "Author": "Ice",
@@ -6854,7 +6886,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 160422,
+    "DownloadCount": 160585,
     "LastUpdate": 1618608322,
     "DownloadLinkInstall": "https://meowrs.com/https://github.com/MeowZWR/Glamourer-CN/releases/download/1.7.1.6-cn/Glamourer.zip",
     "DownloadLinkUpdate": "https://meowrs.com/https://github.com/MeowZWR/Glamourer-CN/releases/download/1.7.1.6-cn/Glamourer.zip",
@@ -7249,7 +7281,7 @@
     "Punchline": "Various tools to debug things.",
     "AcceptsFeedback": true,
     "Changelog": "- Fixed: The Address Inspector was not resolving types correctly.",
-    "DownloadCount": 204,
+    "DownloadCount": 223,
     "LastUpdate": 1796916848,
     "DownloadLinkInstall": "https://github.com/Haselnussbomber/HaselDebug/releases/download/v1.76.3/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Haselnussbomber/HaselDebug/releases/download/v1.76.3/latest.zip"
@@ -7363,7 +7395,7 @@
     "Punchline": "A collection of quality of life tweaks.",
     "AcceptsFeedback": true,
     "Changelog": "Update for Patch 7.58 HotFix 1.",
-    "DownloadCount": 9926,
+    "DownloadCount": 10116,
     "LastUpdate": 1796126805,
     "DownloadLinkInstall": "https://github.com/Haselnussbomber/HaselTweaks/releases/download/v50.0.6/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Haselnussbomber/HaselTweaks/releases/download/v50.0.6/latest.zip"
@@ -7435,7 +7467,7 @@
     "Tags": [],
     "InternalName": "Henchman",
     "RepoUrl": "https://github.com/Knightmore/Henchman",
-    "DownloadCount": 284843,
+    "DownloadCount": 285180,
     "LastUpdate": 1796936958,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.11/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.11/update/latest.zip",
@@ -7751,14 +7783,14 @@
     ],
     "InternalName": "HuntAlerts",
     "RepoUrl": "https://projects.gamba.pro/Asuna/HuntAlerts",
-    "DownloadCount": 18772,
-    "LastUpdate": 1797012910,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/143/HuntAlerts/versions/1.4.1.14/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/143/HuntAlerts/versions/1.4.1.14/update/latest.zip",
-    "AssemblyVersion": "1.4.1.14",
+    "DownloadCount": 19396,
+    "LastUpdate": 1797140859,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/143/HuntAlerts/versions/1.4.1.16/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/143/HuntAlerts/versions/1.4.1.16/update/latest.zip",
+    "AssemblyVersion": "1.4.1.16",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "IPC updates",
+    "Changelog": "Added bozja IPC",
     "IconUrl": "https://puni.sh/api/plugins/icon/143",
     "SourceRepo": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json"
   },
@@ -7786,11 +7818,11 @@
     "Punchline": "A buddy for hunts.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/releases/download/7.5.8.2/latest.zip",
-    "AssemblyVersion": "7.5.8.2",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/releases/download/7.5.8.2/latest.zip",
-    "Changelog": "## What's Changed\r\n* UI cleanup and standardization by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/pull/2\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/compare/7.5.8.1...7.5.8.2",
-    "DownloadCount": 1195
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/releases/download/7.5.8.4/latest.zip",
+    "AssemblyVersion": "7.5.8.4",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/releases/download/7.5.8.4/latest.zip",
+    "Changelog": "## What's Changed\r\n* Added smaller window option, updated local hunt overlay by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/pull/4\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/compare/7.5.8.3...7.5.8.4",
+    "DownloadCount": 1583
   },
   {
     "Author": "Ankhito",
@@ -7856,7 +7888,7 @@
     "Author": "konvarec",
     "Name": "HuntVoidWatcher",
     "InternalName": "HuntVoidWatcher",
-    "AssemblyVersion": "0.7.1.6",
+    "AssemblyVersion": "0.7.1.9",
     "Description": "Synchronizes active character world/area status to a shared spreadsheet for S-rank hunt observation.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/konvarec/HuntVoidWatcherCustomRepo",
@@ -7877,10 +7909,10 @@
     "ImageUrls": [
       "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/main/HuntVoidWatcher/images/icon_64.png"
     ],
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/v0.7.1.6/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/v0.7.1.6/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/v0.7.1.6/latest.zip",
-    "LastUpdate": 1796726878
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/v0.7.1.9/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/v0.7.1.9/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/v0.7.1.9/latest.zip",
+    "LastUpdate": 1797251109
   },
   {
     "Author": "Enthusiastus",
@@ -8016,7 +8048,7 @@
     "DownloadLinkInstall": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
     "DownloadLinkTesting": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
     "DownloadLinkUpdate": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
-    "DownloadCount": 11642
+    "DownloadCount": 11666
   },
   {
     "Author": "J3",
@@ -8071,7 +8103,7 @@
     "Author": "WigglyMuffin",
     "DalamudApiLevel": 15,
     "Description": "Uploads your game statistics (such as quest progress, gil, retainer stats) to an InfluxDB or QuestDB instance, making it possible to automatically track your progress through external tools such as Grafana.\n\nOriginally created by Liza Carvelli.",
-    "DownloadCount": 4768,
+    "DownloadCount": 4770,
     "DownloadLinkInstall": "https://github.com/WigglyMuffin/Influx/releases/download/v7.5.4/latest.zip",
     "DownloadLinkUpdate": "https://github.com/WigglyMuffin/Influx/releases/download/v7.5.4/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/WigglyMuffin/DalamudPlugins/main/icons/Influx.png",
@@ -8276,7 +8308,7 @@
     "Tags": [],
     "InternalName": "Knightshopper",
     "RepoUrl": "https://github.com/Knightmore/Knightshopper",
-    "DownloadCount": 24511,
+    "DownloadCount": 24710,
     "LastUpdate": 1796995073,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/173/Knightshopper/versions/1.1.0.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/173/Knightshopper/versions/1.1.0.7/update/latest.zip",
@@ -8293,7 +8325,7 @@
     "Author": "Karlin",
     "Name": "KodakkuAssist",
     "InternalName": "KodakkuAssist",
-    "AssemblyVersion": "1.0.2.4",
+    "AssemblyVersion": "1.0.2.6",
     "Description": "A toy.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -8304,12 +8336,12 @@
     "Punchline": "A toy",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/plugins/KodakkuAssist/icon.png",
-    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.4/KodakkuAssist-1.0.2.4.zip",
-    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.4/KodakkuAssist-1.0.2.4.zip",
-    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.4/KodakkuAssist-1.0.2.4.zip",
-    "TestingAssemblyVersion": "1.0.2.4",
-    "LastUpdate": 1797158096,
-    "Changelog": "- 修复回放快进或高倍速播放时，战斗对话队列溢出导致游戏崩溃的问题"
+    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.6/KodakkuAssist-1.0.2.6.zip",
+    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.6/KodakkuAssist-1.0.2.6.zip",
+    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.6/KodakkuAssist-1.0.2.6.zip",
+    "TestingAssemblyVersion": "1.0.2.6",
+    "LastUpdate": 1797224131,
+    "Changelog": "- 新增液态玻璃渲染效果（磨砂/透明两档），支持液滴控件动效、折射强度与鼠标辉光设置\n- 支持在「窗口布局」设置页为各悬浮窗单独配置渲染效果与折射强度（时间轴默认 20%），并优化为卡片式布局\n- 修复回放快速加载时跳过重置后实体生成包的问题"
   },
   {
     "Author": "RoseOfficial",
@@ -9145,7 +9177,7 @@
     "Punchline": "A little helper for Levequests.",
     "AcceptsFeedback": true,
     "Changelog": "- Added: You can now click on the group header in the Type filter to filter for either all Fieldcraft, Tradecraft or Grand Company Leves.\n- Added: When GatherBuddy is installed, the Queue and Recipe Tree now display GatherBuddys tooltip on fish and spearfish, including info about the Bait, Time and Weather restrictions and the next uptimes.  \n  - Please note that GatherBuddy uses the client language, not Dalamuds UI language like LeveHelper. It's out of my control.\n- Fixed: Some gatherables did not show up in the Queue.\n\nRegarding the Levemete filter\n\nThe game's database doesn't list which Levemete issues which Levequests and multiple old NPCs also rotate their Levequests when you complete one.\n\nI used to scrape a wiki to gather this data, but two weeks ago, we added Levequest issuer tracking to the Tracky plugin and already have more entries than the wiki provided!\n\nSome entries that I could confirm through another wiki are still missing, so manually added those back in for now.\n\nIf you'd like to help us, please install the Tracky plugin and enable uploads in its settings.\n\nThank you! :)",
-    "DownloadCount": 2153,
+    "DownloadCount": 2164,
     "LastUpdate": 1789065548,
     "DownloadLinkInstall": "https://github.com/Haselnussbomber/LeveHelper/releases/download/v2.6.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Haselnussbomber/LeveHelper/releases/download/v2.6.0/latest.zip"
@@ -9707,7 +9739,7 @@
     ],
     "InternalName": "MappingTheRealm",
     "RepoUrl": "https://github.com/Knightmore/MappingTheRealm",
-    "DownloadCount": 59994,
+    "DownloadCount": 63879,
     "LastUpdate": 1797083287,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/189/MappingTheRealm/versions/1.0.0.24/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/189/MappingTheRealm/versions/1.0.0.24/update/latest.zip",
@@ -9850,22 +9882,23 @@
   {
     "Author": "Zune",
     "Name": "Master Of Puppets",
-    "ApplicableVersion": "any",
-    "AssemblyVersion": "1.15.0.278",
-    "Changelog": "Popups and context menus share the same bordered look everywhere.",
-    "DalamudApiLevel": 15,
-    "Description": "FFXIV plugin that lets you create and send custom actions (similar to in-game macros), either locally or via chat-based broadcast. It supports broadcasting actions to multiple clients locally, or through in-game chat channels such as Party, Linkshell, and Cross-World Linkshell. Use it to trigger custom actions like emotes, minions, mounts, fashion changes, and more.\nhttps://raw.githubusercontent.com/zunetrix/DalamudPlugins/main/pluginmaster.json",
-    "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/zunetrix/MasterOfPuppets/releases/download/v1.15.0.278/MasterOfPuppets-1.15.0.278.zip",
-    "DownloadLinkUpdate": "https://github.com/zunetrix/MasterOfPuppets/releases/download/v1.15.0.278/MasterOfPuppets-1.15.0.278.zip",
-    "IconUrl": "https://i.imgur.com/uFq8py7.png",
     "InternalName": "MasterOfPuppets",
-    "LastUpdate": "1796863633",
+    "AssemblyVersion": "1.15.0.285",
+    "DalamudApiLevel": 15,
     "Punchline": "Gremlins Control Center",
+    "Description": "FFXIV plugin that lets you create and send custom actions (similar to in-game macros), either locally or via chat-based broadcast. It supports broadcasting actions to multiple clients locally, or through in-game chat channels such as Party, Linkshell, and Cross-World Linkshell. Use it to trigger custom actions like emotes, minions, mounts, fashion changes, and more.\n\nPlugin from https://raw.githubusercontent.com/zunetrix/DalamudPlugins/main/pluginmaster.json",
+    "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/zunetrix/MasterOfPuppets",
     "Tags": [
       "utility"
-    ]
+    ],
+    "IconUrl": "https://i.imgur.com/uFq8py7.png",
+    "Changelog": "Bars: the + (new bar) and paste buttons in the bar list now work when there are no bars yet. Seasonal animations behind the main window and detached pages, with settings in Interface.",
+    "DownloadCount": 0,
+    "LastUpdate": "1797210828",
+    "DownloadLinkInstall": "https://github.com/zunetrix/MasterOfPuppets/releases/download/v1.15.0.285/MasterOfPuppets-1.15.0.285.zip",
+    "DownloadLinkUpdate": "https://github.com/zunetrix/MasterOfPuppets/releases/download/v1.15.0.285/MasterOfPuppets-1.15.0.285.zip",
+    "originRepository": "https://raw.githubusercontent.com/zunetrix/DalamudPlugins/main/pluginmaster.json"
   },
   {
     "Author": "Small_Miao",
@@ -10011,7 +10044,7 @@
     ],
     "InternalName": "MiniGamesEmporium",
     "RepoUrl": "https://github.com/OOFGamesss/MiniGamesEmporium",
-    "DownloadCount": 598,
+    "DownloadCount": 659,
     "LastUpdate": 1797093013,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/163/MiniGamesEmporium/versions/0.0.16.5/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/163/MiniGamesEmporium/versions/0.0.16.5/update/latest.zip",
@@ -10208,7 +10241,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anya-hichu/ModSettingCommands/releases/download/0.0.6.0/ModSettingCommands.zip",
     "DownloadLinkUpdate": "https://github.com/anya-hichu/ModSettingCommands/releases/download/0.0.6.0/ModSettingCommands.zip",
-    "DownloadCount": 785,
+    "DownloadCount": 787,
     "LastUpdate": 1777757337
   },
   {
@@ -10235,7 +10268,7 @@
     "DownloadLinkUpdate": "https://meowrs.com/https://github.com/MeowZWR/MogDub/releases/download/0.1.0.3-cn/MogDub.zip",
     "IconUrl": "https://static.meowrs.com/Plugins/MogDub/icon.png",
     "Changelog": "",
-    "DownloadCount": 372
+    "DownloadCount": 880
   },
   {
     "Author": "Nexai",
@@ -10313,7 +10346,7 @@
     ],
     "InternalName": "MogVault",
     "RepoUrl": "https://github.com/Knightmore/MogVault",
-    "DownloadCount": 3557,
+    "DownloadCount": 3656,
     "LastUpdate": 1796940240,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/186/MogVault/versions/1.0.0.5/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/186/MogVault/versions/1.0.0.5/update/latest.zip",
@@ -10388,7 +10421,7 @@
     "Tags": [
       "Sea Of Stars"
     ],
-    "DownloadCount": 42640
+    "DownloadCount": 42656
   },
   {
     "Author": "Aless",
@@ -11000,11 +11033,11 @@
     "Punchline": "For those who click their own buttons, but sometimes click the wrong ones.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/NoSillyReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/releases/download/7.5.8.3/latest.zip",
-    "AssemblyVersion": "7.5.8.3",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/releases/download/7.5.8.3/latest.zip",
-    "Changelog": "## What's Changed\r\n* UI cleanup and standardization stuff, fixes for RSR IPC by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/NoSillyReborn/pull/8\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/NoSillyReborn/compare/7.5.8.2...7.5.8.3",
-    "DownloadCount": 9927
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/releases/download/7.5.8.4/latest.zip",
+    "AssemblyVersion": "7.5.8.4",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/releases/download/7.5.8.4/latest.zip",
+    "Changelog": "## What's Changed\r\n* Update RebornMaterial for fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/NoSillyReborn/pull/9\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/NoSillyReborn/compare/7.5.8.3...7.5.8.4",
+    "DownloadCount": 10239
   },
   {
     "Author": "Waitsnake",
@@ -11570,28 +11603,29 @@
   {
     "Author": "Taurenkey, NightmareXIV, croizat",
     "Name": "Pandora's Box",
-    "ApplicableVersion": "any",
-    "AssemblyVersion": "1.7.0.6",
-    "Changelog": "- Disable Pandora Gathering (RIP) and update UI theme.",
-    "DalamudApiLevel": "15",
-    "Description": "Pandora's Box is a collection of major QoL tweaks and adjustments.\n\nOpen the box with /pandora\nhttps://love.puni.sh/ment.json",
-    "DownloadCount": 1572851,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.7.0.6/install/latest.zip",
-    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.6.4.2/install/testing.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.7.0.6/update/latest.zip",
-    "IconUrl": "https://puni.sh/api/plugins/icon/8",
-    "InternalName": "PandorasBox",
-    "LastUpdate": 1796753391,
     "Punchline": "Do you dare to open Pandora's Box?",
-    "RepoUrl": "https://github.com/PunishXIV/PandorasBox",
+    "Description": "Pandora's Box is a collection of major QoL tweaks and adjustments.\n\nOpen the box with /pandora\n\nPlugin from https://puni.sh/api/plugins",
     "Tags": [
       "qol",
       "tweaks",
       "automation",
       "convenience"
     ],
+    "InternalName": "PandorasBox",
+    "RepoUrl": "https://github.com/PunishXIV/PandorasBox",
+    "DownloadCount": 1581374,
+    "LastUpdate": 1797244629,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.7.0.7/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.7.0.7/update/latest.zip",
+    "AssemblyVersion": "1.7.0.7",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "- Add Queue Gearset Change feature and Larger Retainer Inventory feature.",
     "TestingAssemblyVersion": "1.6.4.2",
-    "TestingDalamudApiLevel": "15"
+    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.6.4.2/install/testing.zip",
+    "TestingDalamudApiLevel": "15",
+    "IconUrl": "https://puni.sh/api/plugins/icon/8",
+    "originRepository": "https://puni.sh/api/plugins"
   },
   {
     "Author": "Averthian",
@@ -11711,11 +11745,11 @@
     "Punchline": "Shows a member-info overlay alongside party finder listings.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.5/latest.zip",
-    "AssemblyVersion": "7.5.8.5",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.5/latest.zip",
-    "Changelog": "## What's Changed\r\n* Update for tighter rbmt standards, fixes for transparency and clickthrough by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/pull/41\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/compare/7.5.8.4...7.5.8.5",
-    "DownloadCount": 85168
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.6/latest.zip",
+    "AssemblyVersion": "7.5.8.6",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.6/latest.zip",
+    "Changelog": "## What's Changed\r\n* Update RebornMaterial nuget for various fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/pull/42\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/compare/7.5.8.5...7.5.8.6",
+    "DownloadCount": 86543
   },
   {
     "Author": "Anya Hichu",
@@ -11743,7 +11777,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anya-hichu/PatMeHonorific/releases/download/0.0.7.0/PatMeHonorific.zip",
     "DownloadLinkUpdate": "https://github.com/anya-hichu/PatMeHonorific/releases/download/0.0.7.0/PatMeHonorific.zip",
-    "DownloadCount": 16579,
+    "DownloadCount": 16596,
     "LastUpdate": 1777789047
   },
   {
@@ -11774,20 +11808,20 @@
     "Punchline": "The cat sees all!",
     "Description": "A different version of Peeping Tim who's just a different version of Peeping Tom.",
     "InternalName": "PeepingCat",
-    "AssemblyVersion": "2.8.3.0",
-    "TestingAssemblyVersion": "2.8.3.0",
+    "AssemblyVersion": "2.8.4.0",
+    "TestingAssemblyVersion": "2.8.4.0",
     "RepoUrl": "https://github.com/BoxuChan/PeepingCat",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 182,
+    "DownloadCount": 206,
     "LastUpdate": 0,
     "LoadPriority": 0,
-    "DownloadLinkInstall": "https://github.com/BoxuChan/PeepingCat/releases/download/2.8.3.0/PeepingCat.zip",
-    "DownloadLinkTesting": "https://github.com/BoxuChan/PeepingCat/releases/download/2.8.3.0/PeepingCat.zip",
-    "DownloadLinkUpdate": "https://github.com/BoxuChan/PeepingCat/releases/download/2.8.3.0/PeepingCat.zip",
+    "DownloadLinkInstall": "https://github.com/BoxuChan/PeepingCat/releases/download/2.8.4.0/PeepingCat.zip",
+    "DownloadLinkTesting": "https://github.com/BoxuChan/PeepingCat/releases/download/2.8.4.0/PeepingCat.zip",
+    "DownloadLinkUpdate": "https://github.com/BoxuChan/PeepingCat/releases/download/2.8.4.0/PeepingCat.zip",
     "IconUrl": "https://raw.githubusercontent.com/BoxuChan/PeepingCat/master/PeepingCat/assets/logo.png",
     "Tags": [
       "Peeping Cat",
@@ -11853,7 +11887,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 233796,
+    "DownloadCount": 234042,
     "LastUpdate": 0,
     "LoadPriority": 69420,
     "LoadRequiredState": 2,
@@ -12252,24 +12286,25 @@
   {
     "Author": "wah",
     "Name": "Plugin Preset Manager",
-    "ApplicableVersion": "any",
-    "AssemblyVersion": "1.0.7.0",
-    "Changelog": "",
-    "DalamudApiLevel": "15",
-    "Description": "Create and manage plugin presets with support for always-on plugins. Commands: /ppreset\nhttps://puni.sh/api/repository/wah",
-    "DownloadCount": 1074,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/105/PluginPresetManager/versions/1.0.7.0/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/105/PluginPresetManager/versions/1.0.7.0/update/latest.zip",
-    "InternalName": "PluginPresetManager",
-    "LastUpdate": 1785017411,
     "Punchline": "Manage plugin presets with always-on support.",
-    "RepoUrl": "https://git.wahapp.com/wah/PluginPresetManager",
+    "Description": "Create and manage plugin presets with support for always-on plugins. Commands: /ppreset\n\nPlugin from https://puni.sh/api/repository/wah",
     "Tags": [
       "plugin",
       "preset",
       "manager",
       "utility"
-    ]
+    ],
+    "InternalName": "PluginPresetManager",
+    "RepoUrl": "https://git.wahapp.com/wah/PluginPresetManager",
+    "DownloadCount": 1130,
+    "LastUpdate": 1797209840,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/105/PluginPresetManager/versions/20.0.0.3/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/105/PluginPresetManager/versions/20.0.0.3/update/latest.zip",
+    "AssemblyVersion": "20.0.0.3",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "  - Use for all: one button makes your Always On list the login default for every character\n  - Set a login default for all characters in Settings\n  - Move all to Shared: share a character's whole always on list at once\n  - Plugins stay as they are after Data Center travel (can be turned off in Settings)\n  - New look\n  - Bug fixes",
+    "originRepository": "https://puni.sh/api/repository/wah"
   },
   {
     "Author": "Ankhito",
@@ -12420,7 +12455,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 13030,
+    "DownloadCount": 13203,
     "LastUpdate": 1796892766,
     "DownloadLinkInstall": "https://github.com/extrant/Posegraph/releases/latest/download/Posegraph.zip",
     "DownloadLinkUpdate": "https://github.com/extrant/Posegraph/releases/latest/download/Posegraph.zip"
@@ -12528,7 +12563,7 @@
     "Author": "H3ATS1NK",
     "Name": "Prime Chat",
     "InternalName": "PrimeChat",
-    "AssemblyVersion": "0.2.3.0",
+    "AssemblyVersion": "0.3.0.1",
     "Description": "Prime Chat replaces the game's chat log with a window that is easier to read: bigger text, clear channel colours, tabs that never run out of room, a tab for each person you send tells to, search across your saved history, and clickable item, map and player links. It also has an optional desktop window you can move anywhere, even with one monitor. Works with keyboard and mouse, and with a controller. Type /pchat to open or close it.\n\nParty, Alliance and Raid tabs keep group chat apart or together, and the typing channel follows you into duties and alliance raids. Right-click a name to invite that player, add them to your Friend List or blacklist them.\n\nYour chat history is saved on your PC, in the plugin's config folder, and you can delete it from the settings. Nothing is uploaded: no telemetry and no web calls, except a link you click and confirm.\n\nUnofficial; not affiliated with Square Enix.\n\nPlaytest build 1: feedback at github.com/H3ATS1NK/DalamudPlugins/issues",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/H3ATS1NK/PrimeChat",
@@ -12557,13 +12592,13 @@
     "LoadPriority": 0,
     "Punchline": "A bigger, clearer chat window with easy tabs, tell tabs, search and saved history.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/H3ATS1NK/PrimeChat/releases/download/v0.2.3.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/H3ATS1NK/PrimeChat/releases/download/v0.2.3.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/H3ATS1NK/PrimeChat/releases/download/v0.2.3.0/latest.zip",
-    "TestingAssemblyVersion": "0.2.3.0",
+    "DownloadLinkInstall": "https://github.com/H3ATS1NK/PrimeChat/releases/download/v0.3.0.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/H3ATS1NK/PrimeChat/releases/download/v0.3.0.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/H3ATS1NK/PrimeChat/releases/download/v0.3.0.1/latest.zip",
+    "TestingAssemblyVersion": "0.3.0.1",
     "IsTestingExclusive": false,
     "IconUrl": "https://raw.githubusercontent.com/H3ATS1NK/PrimeChat/main/images/icon.png",
-    "LastUpdate": 1797088117,
+    "LastUpdate": 1797128720,
     "SourceRepo": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json"
   },
   {
@@ -12695,7 +12730,7 @@
     "AcceptsFeedback": false,
     "LastUpdate": 1795647588,
     "ImageUrls": [],
-    "DownloadCount": 128
+    "DownloadCount": 130
   },
   {
     "Author": "Ricimon",
@@ -12969,7 +13004,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anya-hichu/Quack/releases/download/0.1.5.0/Quack.zip",
     "DownloadLinkUpdate": "https://github.com/anya-hichu/Quack/releases/download/0.1.5.0/Quack.zip",
-    "DownloadCount": 4787,
+    "DownloadCount": 4793,
     "LastUpdate": 1777757770
   },
   {
@@ -12978,7 +13013,7 @@
     "Author": "WigglyMuffin, CryoTechnic",
     "DalamudApiLevel": 15,
     "Description": "Questionable now ships as \"WigglyQuest\". Its internal name changed so it no longer shares Dalamud's install and config folders with the PunishXIV fork of Questionable; the plugin you see in the installer is still called Questionable.\n\nThis final build under the old name does no questing. It opens a short guide, installs WigglyQuest from the same repository with one click, and then points you at the plugin installer to remove itself. WigglyQuest copies your settings and local quest files on its first start.",
-    "DownloadCount": 725,
+    "DownloadCount": 727,
     "DownloadLinkInstall": "https://github.com/WigglyMuffin/QuestionableConverter/releases/download/v99.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/WigglyMuffin/QuestionableConverter/releases/download/v99.0.0/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/WigglyMuffin/DalamudPlugins/main/icons/Questionable.png",
@@ -13076,7 +13111,7 @@
     "Name": "Quiet Tips",
     "Punchline": "Hide tooltips when you don't want them, keep them when you do.",
     "Description": "Stops action, item, pop-up help and crossbar hint tooltips from cluttering the screen. Toggle each type independently for in-combat and out-of-combat, set a duty override (follow combat rules, always show, or always hide while in an instance), and keep an exception so tooltips come back automatically whenever an inventory, armoury or character window is open. Original game settings are restored when the plugin is disabled. Commands: /quiettips (open settings), /quiettips toggle|on|off.",
-    "Changelog": "Fixed a bug where logging out with the plugin active could permanently overwrite your tooltip settings with the plugin's hidden values.",
+    "Changelog": "Turning the plugin off now hands your tooltip settings straight back, so you can change them in the game's settings again without relogging. Tooltips the plugin isn't hiding keep your own setting instead of being switched on. If the game crashes while tooltips are hidden, your settings are put back the next time you log in. Tooltips also hide again properly after closing the inventory.",
     "Tags": [
       "tooltip",
       "ui",
@@ -13088,7 +13123,7 @@
       "Utility"
     ],
     "InternalName": "QuietTips",
-    "AssemblyVersion": "1.0.2.0",
+    "AssemblyVersion": "1.0.3.0",
     "RepoUrl": "https://github.com/AemiliusXIV/QuietTips",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -13401,7 +13436,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anya-hichu/RecruitmentRefresher/releases/download/0.0.5.0/RecruitmentRefresher.zip",
     "DownloadLinkUpdate": "https://github.com/anya-hichu/RecruitmentRefresher/releases/download/0.0.5.0/RecruitmentRefresher.zip",
-    "DownloadCount": 4206,
+    "DownloadCount": 4208,
     "LastUpdate": 1777966535
   },
   {
@@ -13493,7 +13528,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anya-hichu/Reggiex/releases/download/0.0.3.0/Reggiex.zip",
     "DownloadLinkUpdate": "https://github.com/anya-hichu/Reggiex/releases/download/0.0.3.0/Reggiex.zip",
-    "DownloadCount": 5642,
+    "DownloadCount": 5646,
     "LastUpdate": 1777755839
   },
   {
@@ -13849,7 +13884,7 @@
     "DownloadLinkInstall": "https://edgl.dev/share/zhyra/retainerreach/0.11.4.0.zip",
     "DownloadLinkUpdate": "https://edgl.dev/share/zhyra/retainerreach/0.11.4.0.zip",
     "DownloadLinkTesting": "https://edgl.dev/share/zhyra/retainerreach/0.11.4.0.zip",
-    "DownloadCount": 104,
+    "DownloadCount": 105,
     "LastUpdate": 1794829055,
     "IsHide": false,
     "IsTestingExclusive": false,
@@ -13917,7 +13952,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/RollCall/releases/download/v1.0.0/RollCall.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/RollCall/releases/download/v1.0.0/RollCall.zip",
-    "DownloadCount": 7,
+    "DownloadCount": 10,
     "LastUpdate": 1797084873
   },
   {
@@ -13967,13 +14002,13 @@
     "Punchline": "Analyses combat information every frame and finds the best action.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.22/latest.zip",
-    "AssemblyVersion": "7.5.8.22",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.22/latest.zip",
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.23/latest.zip",
+    "AssemblyVersion": "7.5.8.23",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.23/latest.zip",
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.4.1.2/latest.zip",
     "TestingAssemblyVersion": "7.4.1.2",
-    "Changelog": "**Full Changelog**: https://github.com/FFXIV-CombatReborn/RotationSolverReborn/compare/7.5.8.21...7.5.8.22",
-    "DownloadCount": 3699260
+    "Changelog": "## What's Changed\r\n* Update RebornMaterial and fixed issues with the control windows by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1443\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/RotationSolverReborn/compare/7.5.8.22...7.5.8.23",
+    "DownloadCount": 3707295
   },
   {
     "Author": "StarHeartHunt",
@@ -14061,14 +14096,14 @@
     ],
     "InternalName": "Saucy",
     "RepoUrl": "https://github.com/PunishXIV/Saucy",
-    "DownloadCount": 1315887,
-    "LastUpdate": 1797112281,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/7/Saucy/versions/2.2.1.3/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/7/Saucy/versions/2.2.1.3/update/latest.zip",
-    "AssemblyVersion": "2.2.1.3",
+    "DownloadCount": 1324897,
+    "LastUpdate": 1797204435,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/7/Saucy/versions/2.2.2.0/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/7/Saucy/versions/2.2.2.0/update/latest.zip",
+    "AssemblyVersion": "2.2.2.0",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "fix jumbo cactpot",
+    "Changelog": "- Chocobo Racing: no longer checks your keybinds, so it also races when yours use modifier keys\n- Chocobo Racing: much better steering, and it now accepts the pop-up for every track\n- Chocobo Racing: runs races with rewards by default\n- New: Doman Mahjong is now available to everyone\n- GATE runner: can race chocobos or play Doman Mahjong between GATEs (new, please report problems)\n- Mini Cactpot: no longer gets in the way of YesAlready\n- General fixes and small improvements",
     "IconUrl": "https://puni.sh/api/plugins/icon/7"
   },
   {
@@ -14378,7 +14413,7 @@
     "Tags": [
       "Sea Of Stars"
     ],
-    "DownloadCount": 80120
+    "DownloadCount": 80222
   },
   {
     "Author": "Asuna",
@@ -14473,20 +14508,20 @@
     "Punchline": "Allows you to skip a lot of categories of cutscenes, including MSQ Roulette Dungeons & Trials, Inn Login Sequence, Ocean Fishing and more!",
     "Description": "Skip all of the Cutscenes that bother you (MSQ Roulette for example) so you can actually play the game!",
     "InternalName": "Skippy",
-    "AssemblyVersion": "2.3.1.0",
-    "TestingAssemblyVersion": "2.3.1.0",
+    "AssemblyVersion": "2.3.2.0",
+    "TestingAssemblyVersion": "2.3.2.0",
     "RepoUrl": "https://github.com/BoxuChan/Skippy",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 1909,
+    "DownloadCount": 2087,
     "LastUpdate": 0,
     "LoadPriority": 0,
-    "DownloadLinkInstall": "https://github.com/BoxuChan/Skippy/releases/download/2.3.1.0/Skippy.zip",
-    "DownloadLinkTesting": "https://github.com/BoxuChan/Skippy/releases/download/2.3.1.0/Skippy.zip",
-    "DownloadLinkUpdate": "https://github.com/BoxuChan/Skippy/releases/download/2.3.1.0/Skippy.zip",
+    "DownloadLinkInstall": "https://github.com/BoxuChan/Skippy/releases/download/2.3.2.0/Skippy.zip",
+    "DownloadLinkTesting": "https://github.com/BoxuChan/Skippy/releases/download/2.3.2.0/Skippy.zip",
+    "DownloadLinkUpdate": "https://github.com/BoxuChan/Skippy/releases/download/2.3.2.0/Skippy.zip",
     "IconUrl": "https://raw.githubusercontent.com/BoxuChan/Skippy/main/Skippy/assets/icon.png",
     "Tags": [
       "Boxu",
@@ -14740,8 +14775,8 @@
     "Author": "Eauldane",
     "Name": "Snowcloak Sync",
     "InternalName": "Snowcloak",
-    "AssemblyVersion": "6.0.3.0",
-    "TestingAssemblyVersion": "6.0.3.0",
+    "AssemblyVersion": "6.0.4.1",
+    "TestingAssemblyVersion": "6.0.4.1",
     "Description": "This plugin will synchronize your Penumbra mods and current Glamourer state with other paired clients automatically.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Eauldane/SnowcloakClient",
@@ -14759,9 +14794,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "CanUnloadAsync": true,
-    "DownloadLinkInstall": "https://github.com/Eauldane/SnowcloakClient/releases/download/6.0.3.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Eauldane/SnowcloakClient/releases/download/6.0.3.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Eauldane/SnowcloakClient/releases/download/6.0.3.0/latest.zip"
+    "DownloadLinkInstall": "https://github.com/Eauldane/SnowcloakClient/releases/download/6.0.4.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Eauldane/SnowcloakClient/releases/download/6.0.4.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Eauldane/SnowcloakClient/releases/download/6.0.4.1/latest.zip"
   },
   {
     "Author": "daemitus, croizat",
@@ -15019,7 +15054,7 @@
     "Author": "Vali",
     "Name": "SpotifyHonorific",
     "InternalName": "SpotifyHonorific",
-    "AssemblyVersion": "1.20.1.0",
+    "AssemblyVersion": "1.20.2.0",
     "Description": "Update honorific title based on your currently playing Spotify track",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Valiice/SpotifyHonorific",
@@ -15034,7 +15069,7 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "Punchline": "Your Spotify song as an honorific",
-    "Changelog": "- Optional Hide title in duties setting in the Account tab: your title is removed during duties and Spotify is not checked until you leave\n- /spotifyhonorific on its own now opens the settings window\n- Your title no longer disappears after a teleport or zone change, including teleports within the same zone\n- The settings window shows a red Honorific missing label when Honorific is not available, and an amber Spotify problem label that explains what went wrong when you hover it\n- Clearer messages when the Spotify login fails, Spotify is slow to answer, or Spotify rate limits a request\n- Nearby Listening remembers a player's last song after they walk away, and pairs song and artist more reliably for titles that cycle between them\n- Removed the unused filter template box",
+    "Changelog": "- Fixed: with Hide title in duties on, your old song title could stay visible for the whole duty.",
     "IconUrl": "https://raw.githubusercontent.com/Valiice/SpotifyHonorific/master/images/icon.png",
     "ImageUrls": [
       "https://raw.githubusercontent.com/Valiice/SpotifyHonorific/master/images/image1.png",
@@ -15042,13 +15077,13 @@
       "https://raw.githubusercontent.com/Valiice/SpotifyHonorific/master/images/image3.png"
     ],
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/Valiice/SpotifyHonorific/releases/download/v1.20.1/SpotifyHonorific.zip",
+    "DownloadLinkInstall": "https://github.com/Valiice/SpotifyHonorific/releases/download/v1.20.2/SpotifyHonorific.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkTesting": "https://github.com/Valiice/SpotifyHonorific/releases/download/v1.20.1/SpotifyHonorific.zip",
-    "DownloadLinkUpdate": "https://github.com/Valiice/SpotifyHonorific/releases/download/v1.20.1/SpotifyHonorific.zip",
-    "DownloadCount": 21243,
-    "LastUpdate": 1797136133
+    "DownloadLinkTesting": "https://github.com/Valiice/SpotifyHonorific/releases/download/v1.20.2/SpotifyHonorific.zip",
+    "DownloadLinkUpdate": "https://github.com/Valiice/SpotifyHonorific/releases/download/v1.20.2/SpotifyHonorific.zip",
+    "DownloadCount": 21585,
+    "LastUpdate": 1797207665
   },
   {
     "Author": "H3ATS1NK",
@@ -15086,7 +15121,7 @@
     "TestingAssemblyVersion": "0.9.0.0",
     "IsTestingExclusive": false,
     "IconUrl": "https://raw.githubusercontent.com/H3ATS1NK/DalamudPlugins/main/images/sproutplus/icon.png",
-    "LastUpdate": 1796996619,
+    "LastUpdate": 1797128720,
     "SourceRepo": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json"
   },
   {
@@ -15292,7 +15327,7 @@
     "AssemblyVersion": "1.0.6.7",
     "DownloadLinkUpdate": "https://github.com/Recursive-Entity-Matrix/SupermarketSweep/releases/download/1.0.6.7/SupermarketSweep.zip",
     "Changelog": "## What's Changed\r\n* Upgrade to Dalamud API Level 15 and update project references by @NostraThomas99 in https://github.com/NostraThomas99/SupermarketSweep/pull/5\r\n\r\n\r\n**Full Changelog**: https://github.com/NostraThomas99/SupermarketSweep/compare/1.0.2.0...1.0.6.7",
-    "DownloadCount": 2791
+    "DownloadCount": 2793
   },
   {
     "Author": "Paparogue",
@@ -16546,14 +16581,14 @@
     ],
     "InternalName": "WahTools",
     "RepoUrl": "https://git.wahapp.com/wah/WahTools",
-    "DownloadCount": 23884,
-    "LastUpdate": 1796928017,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/180/WahTools/versions/20.0.0.92/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/180/WahTools/versions/20.0.0.92/update/latest.zip",
-    "AssemblyVersion": "20.0.0.92",
+    "DownloadCount": 24951,
+    "LastUpdate": 1797210514,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/180/WahTools/versions/20.0.0.94/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/180/WahTools/versions/20.0.0.94/update/latest.zip",
+    "AssemblyVersion": "20.0.0.94",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "**Fish page**\n- Shrunk the UI down to be more compact\n\n**Ocean**\n- Whole voyage in one easier list, with achievement progress\n- Removed two stands at the back of the boat\n\n**Fishing**\n- New casting spots at The Pappus Tree\n- Fixed the bait Make button\n\n**Gardening**\n- New Glazenut loop template (not tested yet)\n- Garden trips teleport to your estate\n\n**Other**\n- Catch sharing now also shares monsters and gathering points",
+    "Changelog": "**Fishing**\n- Fixed issues with the dry cast counter\n\n**Buying and scrips**\n- Hi Cordials are now bought last\n- Added French, German and Japanese menu names for the scrip vendor\n- Running out of scrips partway now shows how many you got\n- Fixed the scrip cap warning during turn ins\n\n**Gardening**\n- Added an optional alert for when a garden needs tending (off by default, on the Alerts page)\n- Click an item name to copy it\n\n\n\n",
     "IconUrl": "https://puni.sh/api/plugins/icon/180",
     "originRepository": "https://puni.sh/api/repository/wah"
   },
@@ -16612,7 +16647,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": 1777852470,
-    "DownloadCount": 71437,
+    "DownloadCount": 71454,
     "DownloadLinkInstall": "https://github.com/WorkingRobot/Waitingway/releases/download/2.4.2/latestUnofficial.zip",
     "DownloadLinkUpdate": "https://github.com/WorkingRobot/Waitingway/releases/download/2.4.2/latestUnofficial.zip",
     "DownloadLinkTesting": "https://github.com/WorkingRobot/Waitingway/releases/download/2.4.2/latestUnofficial.zip"
@@ -16785,7 +16820,7 @@
     "Author": "WigglyMuffin, CryoTechnic",
     "DalamudApiLevel": 15,
     "Description": "Formerly Questionable.\n\nAutomates quests from accept to turn-in - main scenario, class and job, allied society and side quests.\n\nSmart navigation plans the route across zones using aetherytes, aethernet and transports, then walks you to each objective. Dialogue, interactions and turn-ins are handled for you.",
-    "DownloadCount": 17581,
+    "DownloadCount": 17606,
     "DownloadLinkInstall": "https://github.com/WigglyCorp/WigglyQuest/releases/download/v7.5.34/latest.zip",
     "DownloadLinkTesting": "https://github.com/WigglyCorp/WigglyQuest/releases/download/v7.5.34.2/latest.zip",
     "DownloadLinkUpdate": "https://github.com/WigglyCorp/WigglyQuest/releases/download/v7.5.34/latest.zip",
@@ -17204,7 +17239,7 @@
     "DalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 1779,
+    "DownloadCount": 1785,
     "LastUpdate": 0,
     "DownloadLinkInstall": "https://meowrs.com/https://github.com/MeowZWR/XivMediaPlayer/releases/download/0.1.7.6-cn/XivMediaPlayer.zip",
     "DownloadLinkTesting": "https://meowrs.com/https://github.com/MeowZWR/XivMediaPlayer/releases/download/0.1.7.6-cn/XivMediaPlayer.zip",
@@ -17335,7 +17370,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 1962,
+    "DownloadCount": 1968,
     "LastUpdate": 1746230400,
     "DownloadLinkInstall": "https://meowrs.com/https://github.com/MeowZWR/XIVWindowResizer/releases/download/2.0.0.2-x/XIVWindowResizerX.zip",
     "DownloadLinkUpdate": "https://meowrs.com/https://github.com/MeowZWR/XIVWindowResizer/releases/download/2.0.0.2-x/XIVWindowResizerX.zip",
@@ -17599,7 +17634,7 @@
     "Author": "akira0245, Ori, Kalle, Zune",
     "Name": "MidiBard 2 (BETA)",
     "InternalName": "ZuneBard",
-    "AssemblyVersion": "1.15.0.188",
+    "AssemblyVersion": "1.15.0.193",
     "DalamudApiLevel": 15,
     "Punchline": "Bard performance using midi files or keyboard.\nSupported by FFXIV Bards & Bands Community: discord.gg/ff14bard",
     "Description": "Bard performance using midi files or keyboard.\n- Solo and ensemble mode support\n- Text commands for instrument equip and switch\nSupported by FFXIV Bards & Bands Community: discord.gg/ff14bard\n\nPlugin from https://raw.githubusercontent.com/zunetrix/DalamudPlugins/main/pluginmaster.json",
@@ -17612,18 +17647,18 @@
       "bard"
     ],
     "IconUrl": "https://i.imgur.com/rjtwhnY.png",
-    "Changelog": "Track names you can edit (Settings > Performance), Music controls tab in cards, song request queue modes, faster MIDI Maps",
+    "Changelog": "Seasonal animations (Christmas, New Year, Halloween and more; Settings > Interface). Main window view menu: Tracks, Ensemble, Song requests, Music controls, each can open in its own window. Ensemble config button shows the track assign source.",
     "DownloadCount": 0,
-    "LastUpdate": "1796935933",
-    "DownloadLinkInstall": "https://github.com/zunetrix/MidiBard2/releases/download/v1.15.0.188/ZuneBard-1.15.0.188.zip",
-    "DownloadLinkUpdate": "https://github.com/zunetrix/MidiBard2/releases/download/v1.15.0.188/ZuneBard-1.15.0.188.zip",
+    "LastUpdate": "1797207756",
+    "DownloadLinkInstall": "https://github.com/zunetrix/MidiBard2/releases/download/v1.15.0.193/ZuneBard-1.15.0.193.zip",
+    "DownloadLinkUpdate": "https://github.com/zunetrix/MidiBard2/releases/download/v1.15.0.193/ZuneBard-1.15.0.193.zip",
     "originRepository": "https://raw.githubusercontent.com/zunetrix/DalamudPlugins/main/pluginmaster.json"
   },
   {
     "Author": "akira0245, Ori, Kalle, Zune",
     "Name": "MidiBard 2 (ALPHA)",
     "InternalName": "ZuneBardAlpha",
-    "AssemblyVersion": "1.15.0.188",
+    "AssemblyVersion": "1.15.0.193",
     "DalamudApiLevel": 15,
     "Punchline": "Bard performance using midi files or keyboard.\nSupported by FFXIV Bards & Bands Community: discord.gg/ff14bard",
     "Description": "Bard performance using midi files or keyboard.\n- Solo and ensemble mode support\n- Text commands for instrument equip and switch\nSupported by FFXIV Bards & Bands Community: discord.gg/ff14bard\n\nPlugin from https://raw.githubusercontent.com/zunetrix/DalamudPlugins/main/pluginmaster.json",
@@ -17636,11 +17671,11 @@
       "bard"
     ],
     "IconUrl": "https://i.imgur.com/Am5a7yS.png",
-    "Changelog": "Track names you can edit (Settings > Performance), Music controls tab in cards, song request queue modes, faster MIDI Maps",
+    "Changelog": "Seasonal animations (Christmas, New Year, Halloween and more; Settings > Interface). Main window view menu: Tracks, Ensemble, Song requests, Music controls, each can open in its own window. Ensemble config button shows the track assign source.",
     "DownloadCount": 0,
-    "LastUpdate": "1796935947",
-    "DownloadLinkInstall": "https://github.com/zunetrix/MidiBard2/releases/download/v1.15.0.188-alpha/ZuneBardAlpha-1.15.0.188.zip",
-    "DownloadLinkUpdate": "https://github.com/zunetrix/MidiBard2/releases/download/v1.15.0.188-alpha/ZuneBardAlpha-1.15.0.188.zip",
+    "LastUpdate": "1797207748",
+    "DownloadLinkInstall": "https://github.com/zunetrix/MidiBard2/releases/download/v1.15.0.193-alpha/ZuneBardAlpha-1.15.0.193.zip",
+    "DownloadLinkUpdate": "https://github.com/zunetrix/MidiBard2/releases/download/v1.15.0.193-alpha/ZuneBardAlpha-1.15.0.193.zip",
     "originRepository": "https://raw.githubusercontent.com/zunetrix/DalamudPlugins/main/pluginmaster.json"
   }
 ]
