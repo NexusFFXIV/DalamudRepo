@@ -11,6 +11,7 @@ This repo aggregates several Dalamud plugin source lists into the JSON files tha
 all-repo.json           ← Dalamud-facing, curated union (gen excluded)
 full-repo.json          ← Dalamud-facing, full union (all sources)
 [gen-repo.json](#external-repos-genyml--auto-discovered-third-party-repos)           ← Dalamud-facing, external-repos-gen.yml (auto-discovered, standalone)
+category-repos/*.json   ← additive category feeds derived from full-repo
 
 [config.yml](#configyml--build-configuration)              ← build config: min Dalamud API + per-source toggles
 [plugins.yml](#pluginsyml--our-own-plugins)             ← our own plugin repos
@@ -18,19 +19,22 @@ full-repo.json          ← Dalamud-facing, full union (all sources)
 [external-plugins.yml](#external-pluginsyml--single-third-party-plugins)    ← third-party plugins to re-publish by name
 [external-repos-gen.yml](#external-repos-genyml--auto-discovered-third-party-repos)  ← third-party Dalamud repos (auto-discovered)
 
-scripts/build-pluginmaster.ps1   ← rebuild script — emits all six .json files
+scripts/build-pluginmaster.ps1   ← rebuild script — emits root and category .json files
 .github/workflows/update.yml     ← runs the script, opens a PR when any output changed
 ```
 
 ### When the repo refreshes
 
-All six `.json` files are **generated**, not edited by hand. The workflow runs on:
+All repository `.json` files are **generated**, not edited by hand. The workflow runs on:
 
 - `repository_dispatch` events emitted by each plugin's release workflow (immediate update on tag push)
 - `workflow_dispatch` (manual trigger, with optional force inputs — see below)
 - A daily cron (safety net if a dispatch fails)
 
-The diff check covers all six outputs plus `cache/snapshot.json` — a change in any single one triggers one combined refresh PR.
+The diff check covers the root outputs, `category-repos/`, reports, and
+`cache/snapshot.json` — a change in any single one triggers one combined refresh
+PR. Generated PRs are intentionally left for a maintainer to review; the
+workflow never approves or merges them.
 
 ### Offline repository lifecycle
 
@@ -96,6 +100,22 @@ Entries from this file land in **`gen-repo.json` only** — they are **not** fol
 
 `full-repo.json` is the complete deduplicated union of all enabled source files,
 including the auto-discovered entries from `external-repos-gen.yml`.
+
+### Aetheryte source discovery and category feeds
+
+The build also reads Seruthei's Aetheryte `data/sources.json` as a runtime
+discovery catalog. URLs already present in this repository, URLs owned by the
+`NexusFFXIV` GitHub organization, and Puni URLs are skipped to avoid recursive
+imports. Aetheryte sources have lower priority than curated and Puni sources.
+
+The complete deduplicated pool — including `external-repos-gen.yml`, Puni, and
+Aetheryte discoveries — is used to create additive feeds in `category-repos/`.
+The categories are heuristic and may overlap; `nsfw.json` is an additional
+opt-in feed and does not exclude entries from any other feed. Use
+`config/category-overrides.yml` for explicit InternalName-to-category mappings.
+
+The generated `STATUS.md` is a compact operational summary and `REPORT.md` is
+the detailed Markdown companion to `build-report.json` and the HTML report.
 
 Don't hand-edit — regenerate on demand. Entries are grouped by host, sorted A-Z, and ones that were unreachable at curation time get an inline `# unreachable` comment (the workflow keeps probing them).
 
