@@ -2794,7 +2794,7 @@
     ],
     "InternalName": "BetterDeaths",
     "RepoUrl": "https://github.com/Nainaiowo/better-deaths",
-    "DownloadCount": 24687,
+    "DownloadCount": 24689,
     "LastUpdate": 1797084137,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/160/BetterDeaths/versions/1.0.0.86/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/160/BetterDeaths/versions/1.0.0.86/update/latest.zip",
@@ -2831,7 +2831,7 @@
     ],
     "InternalName": "BetterDiscordRichPresence",
     "RepoUrl": "https://github.com/RayaSerahill/BetterDiscordRichpresence",
-    "DownloadCount": 512,
+    "DownloadCount": 513,
     "LastUpdate": 1797122527,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/164/BetterDiscordRichPresence/versions/1.2.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/164/BetterDiscordRichPresence/versions/1.2.0.0/update/latest.zip",
@@ -3693,20 +3693,20 @@
     "Punchline": "Small tweaks, cozy vibes. Let Cat handle the little things.",
     "Description": "Pull up a chair, grab a warm drink and let Cat look after the little things for you!\n\nCat offers you a cozy bundle of small QoL tweaks that smooth out the bumpy bits of your day and make your general experience more to your liking, so you can spend less time fiddling around and more time enjoying the game.\n\nEverything lives in one friendly menu: switch on what you like, leave the rest, and have fun!",
     "InternalName": "CatTweaks",
-    "AssemblyVersion": "1.5.2.0",
-    "TestingAssemblyVersion": "1.5.2.0",
+    "AssemblyVersion": "1.6.0.0",
+    "TestingAssemblyVersion": "1.6.0.0",
     "RepoUrl": "https://github.com/BoxuChan/CatTweaks",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 62,
+    "DownloadCount": 69,
     "LastUpdate": 0,
     "LoadPriority": 0,
-    "DownloadLinkInstall": "https://github.com/BoxuChan/CatTweaks/releases/download/1.5.2.0/CatTweaks.zip",
-    "DownloadLinkTesting": "https://github.com/BoxuChan/CatTweaks/releases/download/1.5.2.0/CatTweaks.zip",
-    "DownloadLinkUpdate": "https://github.com/BoxuChan/CatTweaks/releases/download/1.5.2.0/CatTweaks.zip",
+    "DownloadLinkInstall": "https://github.com/BoxuChan/CatTweaks/releases/download/1.6.0.0/CatTweaks.zip",
+    "DownloadLinkTesting": "https://github.com/BoxuChan/CatTweaks/releases/download/1.6.0.0/CatTweaks.zip",
+    "DownloadLinkUpdate": "https://github.com/BoxuChan/CatTweaks/releases/download/1.6.0.0/CatTweaks.zip",
     "IconUrl": "https://raw.githubusercontent.com/BoxuChan/CatTweaks/main/CatTweaks/assets/icon.png",
     "Tags": [
       "Boxu",
@@ -3875,7 +3875,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anya-hichu/ChatDeathRoll/releases/download/0.0.6.0/ChatDeathRoll.zip",
     "DownloadLinkUpdate": "https://github.com/anya-hichu/ChatDeathRoll/releases/download/0.0.6.0/ChatDeathRoll.zip",
-    "DownloadCount": 1437,
+    "DownloadCount": 1438,
     "LastUpdate": 1777755014
   },
   {
@@ -5455,7 +5455,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anya-hichu/DiscordActivityHonorific/releases/download/0.0.5.0/DiscordActivityHonorific.zip",
     "DownloadLinkUpdate": "https://github.com/anya-hichu/DiscordActivityHonorific/releases/download/0.0.5.0/DiscordActivityHonorific.zip",
-    "DownloadCount": 9826,
+    "DownloadCount": 9829,
     "LastUpdate": 1777755102
   },
   {
@@ -7727,12 +7727,7 @@
     "DownloadLinkInstall": "https://github.com/MeowZWR/Glamourer-CN/releases/download/1.7.1.6-cn/Glamourer.zip",
     "DownloadLinkUpdate": "https://github.com/MeowZWR/Glamourer-CN/releases/download/1.7.1.6-cn/Glamourer.zip",
     "DownloadLinkTesting": "https://github.com/MeowZWR/Glamourer-CN/releases/download/testing_1.7.0.2-cn/Glamourer.zip",
-    "IconUrl": "https://static.meowrs.com/Plugins/Glamourer/icon.png",
-    "SourceRepo": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json",
-    "AlternateSources": [
-      "https://raw.githubusercontent.com/Ottermandias/Glamourer/main/repo.json",
-      "https://raw.githubusercontent.com/Ottermandias/SeaOfStars/main/repo.json"
-    ]
+    "IconUrl": "https://static.meowrs.com/Plugins/Glamourer/icon.png"
   },
   {
     "Author": "HGD-Angelyx",
@@ -9050,7 +9045,7 @@
     ],
     "InternalName": "HuntAlerts",
     "RepoUrl": "https://projects.gamba.pro/Asuna/HuntAlerts",
-    "DownloadCount": 20358,
+    "DownloadCount": 20363,
     "LastUpdate": 1797140859,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/143/HuntAlerts/versions/1.4.1.16/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/143/HuntAlerts/versions/1.4.1.16/update/latest.zip",
@@ -11759,7 +11754,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anya-hichu/ModSettingCommands/releases/download/0.0.6.0/ModSettingCommands.zip",
     "DownloadLinkUpdate": "https://github.com/anya-hichu/ModSettingCommands/releases/download/0.0.6.0/ModSettingCommands.zip",
-    "DownloadCount": 787,
+    "DownloadCount": 788,
     "LastUpdate": 1777757337
   },
   {
@@ -13420,7 +13415,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anya-hichu/PatMeHonorific/releases/download/0.0.7.0/PatMeHonorific.zip",
     "DownloadLinkUpdate": "https://github.com/anya-hichu/PatMeHonorific/releases/download/0.0.7.0/PatMeHonorific.zip",
-    "DownloadCount": 16596,
+    "DownloadCount": 16606,
     "LastUpdate": 1777789047
   },
   {
@@ -13459,7 +13454,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 206,
+    "DownloadCount": 229,
     "LastUpdate": 0,
     "LoadPriority": 0,
     "DownloadLinkInstall": "https://github.com/BoxuChan/PeepingCat/releases/download/2.8.5.0/PeepingCat.zip",
@@ -13530,23 +13525,15 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 234214,
+    "DownloadCount": 0,
     "LastUpdate": 0,
     "LoadPriority": 69420,
     "LoadRequiredState": 2,
     "LoadSync": true,
-    "DownloadLinkInstall": "https://github.com/MeowZWR/Penumbra-CN/releases/download/1.7.2.4-cn/Penumbra.zip",
-    "DownloadLinkTesting": "https://github.com/MeowZWR/Penumbra-CN/releases/download/1.7.2.4-cn/Penumbra.zip",
-    "DownloadLinkUpdate": "https://github.com/MeowZWR/Penumbra-CN/releases/download/1.7.2.4-cn/Penumbra.zip",
-    "IconUrl": "https://static.meowrs.com/Plugins/Penumbra/icon.png",
-    "Tags": [
-      "Sea Of Stars"
-    ],
-    "SourceRepo": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json",
-    "AlternateSources": [
-      "https://raw.githubusercontent.com/Ottermandias/SeaOfStars/main/repo.json",
-      "https://raw.githubusercontent.com/xivdev/Penumbra/master/repo.json"
-    ]
+    "DownloadLinkInstall": "https://meowrs.com/https://github.com/MeowZWR/Penumbra-CN/releases/download/1.7.2.4-cn/Penumbra.zip",
+    "DownloadLinkTesting": "https://meowrs.com/https://github.com/MeowZWR/Penumbra-CN/releases/download/1.7.2.4-cn/Penumbra.zip",
+    "DownloadLinkUpdate": "https://meowrs.com/https://github.com/MeowZWR/Penumbra-CN/releases/download/1.7.2.4-cn/Penumbra.zip",
+    "IconUrl": "https://static.meowrs.com/Plugins/Penumbra/icon.png"
   },
   {
     "Author": "Penumbra Organizer Contributors",
@@ -14746,7 +14733,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anya-hichu/Quack/releases/download/0.1.5.0/Quack.zip",
     "DownloadLinkUpdate": "https://github.com/anya-hichu/Quack/releases/download/0.1.5.0/Quack.zip",
-    "DownloadCount": 4793,
+    "DownloadCount": 4795,
     "LastUpdate": 1777757770
   },
   {
@@ -15154,7 +15141,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anya-hichu/RecruitmentRefresher/releases/download/0.0.5.0/RecruitmentRefresher.zip",
     "DownloadLinkUpdate": "https://github.com/anya-hichu/RecruitmentRefresher/releases/download/0.0.5.0/RecruitmentRefresher.zip",
-    "DownloadCount": 4208,
+    "DownloadCount": 4209,
     "LastUpdate": 1777966535
   },
   {
@@ -15246,7 +15233,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anya-hichu/Reggiex/releases/download/0.0.3.0/Reggiex.zip",
     "DownloadLinkUpdate": "https://github.com/anya-hichu/Reggiex/releases/download/0.0.3.0/Reggiex.zip",
-    "DownloadCount": 5646,
+    "DownloadCount": 5649,
     "LastUpdate": 1777755839
   },
   {
@@ -16373,7 +16360,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 2087,
+    "DownloadCount": 2161,
     "LastUpdate": 0,
     "LoadPriority": 0,
     "DownloadLinkInstall": "https://github.com/BoxuChan/Skippy/releases/download/2.3.2.0/Skippy.zip",
@@ -17263,7 +17250,7 @@
     "AssemblyVersion": "1.0.6.7",
     "DownloadLinkUpdate": "https://github.com/Recursive-Entity-Matrix/SupermarketSweep/releases/download/1.0.6.7/SupermarketSweep.zip",
     "Changelog": "## What's Changed\r\n* Upgrade to Dalamud API Level 15 and update project references by @NostraThomas99 in https://github.com/NostraThomas99/SupermarketSweep/pull/5\r\n\r\n\r\n**Full Changelog**: https://github.com/NostraThomas99/SupermarketSweep/compare/1.0.2.0...1.0.6.7",
-    "DownloadCount": 2795
+    "DownloadCount": 2797
   },
   {
     "Author": "Paparogue",

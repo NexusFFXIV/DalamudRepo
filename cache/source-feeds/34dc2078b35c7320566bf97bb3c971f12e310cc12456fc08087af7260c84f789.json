@@ -13,13 +13,13 @@
     "InternalName": "ShoutRunner",
     "RepoUrl": "https://github.com/NeoGriever/Shoutrunner",
     "DownloadCount": 5,
-    "LastUpdate": 1797273696,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/195/ShoutRunner/versions/3.1.0.1/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/195/ShoutRunner/versions/3.1.0.1/update/latest.zip",
-    "AssemblyVersion": "3.1.0.1",
+    "LastUpdate": 1797355918,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/195/ShoutRunner/versions/3.1.0.2/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/195/ShoutRunner/versions/3.1.0.2/update/latest.zip",
+    "AssemblyVersion": "3.1.0.2",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "",
+    "Changelog": "- Added a global Finish routine shared across all presets.\n- Added a dedicated Finish tab with the same node editor as Route.\n- Added a default Finish routine with a five-second pause followed by Home World travel.\n- Added Lifestream destinations for inns, Grand Companies, market boards, housing, workshops and Island Sanctuary.\n- Added AutoRetainer character selection and relogging.\n- Added AutoRetainer Auto Mode and Multimode integration.\n- Added logout to the title screen, restart and configurable pause actions.\n- Added automatic /echo protection for commands without a leading slash.\n- Added a confirmation dialog when disabling /echo protection.\n- Redesigned the preset management toolbar.\n- Added support for duplicate preset names using unique internal IDs.\n- Added quick preset creation with the default name “Empty Preset”.\n- Changed startup behavior to leave no preset selected.\n- Added /sr run <preset name> support, including names with spaces.\n- Redesigned the node toolbar with a toggleable Add menu.\n- Added individual node controls for deletion, duplication and reordering.\n- Improved bulk selection controls and node indentation.",
     "IconUrl": "https://puni.sh/api/plugins/icon/195",
     "ImageUrls": [
       "https://s3.puni.sh/media/plugin/195/image-rr19efqt9j.png"
