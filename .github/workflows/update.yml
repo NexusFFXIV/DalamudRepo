@@ -144,9 +144,12 @@ jobs:
           BRANCH="bot/refresh-pluginmaster-${{ github.run_id }}"
           git checkout -b "$BRANCH"
           git add -- $TRACKED_FILES
+          # Commit only the refresh scope.  A staged workflow file must never
+          # leak into the bot branch, even if an earlier action leaves one in
+          # the index; the repository token cannot push workflow changes.
           git commit -m "chore: refresh pluginmaster.json" \
                      -m "Triggered by: $TRIGGERED_BY" \
-                     -m "Payload: $DISPATCH_PAYLOAD"
+                     -m "Payload: $DISPATCH_PAYLOAD" -- $TRACKED_FILES
           git push origin "$BRANCH"
           gh pr create \
             --base main \
