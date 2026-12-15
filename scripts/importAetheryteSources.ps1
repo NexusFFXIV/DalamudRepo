@@ -1,6 +1,6 @@
 <#!
 .SYNOPSIS
-  Import AetheryteRepo's public source catalogue as a runtime source.
+  Import the original yourShika/AetheryteRepo source catalogue as a runtime source.
 
 .DESCRIPTION
   Aetheryte's data/sources.json is a maintained catalogue of Dalamud feeds.
@@ -9,7 +9,7 @@
   or URLs already present in this repository.
 #>
 param(
-    [string]$SourceUrl = 'https://raw.githubusercontent.com/Seruthei/AetheryteRepo/main/data/sources.json',
+    [string]$SourceUrl = 'https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/data/sources.json',
     [string[]]$KnownUrls = @(),
     [string]$UserAgent = 'NexusFFXIV-DalamudRepo/1.0',
     [switch]$NoFetch

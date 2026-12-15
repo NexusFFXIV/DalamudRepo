@@ -97,6 +97,9 @@ For each entry, the script fetches the latest stable + latest pre-release from G
 Each entry is a URL to another Dalamud repo's `pluginmaster.json` (or single-plugin manifest). The script fetches each, folds every entry into the pool, and writes them to `common-repo.json` (and `all-repo.json`).
 
 Unreachable repos (down, bad JSON, rate-limited) log a warning and are skipped; the rest of the rebuild keeps going.
+Sources that remain unavailable are moved to `sources/offline-repos.yml` with
+their original URL preserved. They are probed on later runs and can be restored
+automatically if the upstream repository returns.
 
 ### external-plugins.yml — disabled official-plugin import
 
@@ -113,8 +116,8 @@ including the auto-discovered entries from `external-repos-gen.yml`.
 
 ### Aetheryte source discovery and category feeds
 
-The build also reads Seruthei's Aetheryte `data/sources.json` as a runtime
-discovery catalog. URLs already present in this repository, URLs owned by the
+The build also reads the original `yourShika/AetheryteRepo` `data/sources.json`
+as a runtime discovery catalog. URLs already present in this repository, URLs owned by the
 `NexusFFXIV` GitHub organization, and Puni URLs are skipped to avoid recursive
 imports. Aetheryte sources have lower priority than curated and Puni sources.
 
