@@ -7,7 +7,12 @@ $script:CategoryDefinitions = [ordered]@{
     social = @('social','roleplay','emote','discord','free company','venue','voice','friend')
     housing = @('housing','house','furniture','decor','decoration','makeplace','apartment')
     audio = @('audio','voice','tts','sound','music','midi','orchestrion')
-    dev = @('developer','debug','data','editor','explorer','api','log','diagnostic','toolkit')
+    # Keep developer classification focused on development and diagnostics.
+    # Generic words such as "data", "utility", "toolkit" and "log" also
+    # describe ordinary player-facing plugins and caused many false positives.
+    dev = @('developer','development','debug','debugging','reverse-engineering',
+        'developer-tools','api','diagnostic','diagnostics','profiling','packet',
+        'mcp','plugin development')
     nsfw = @('nsfw','18+','adult','erotic','lewd','nude','nudist','gagspeak','kink')
 }
 

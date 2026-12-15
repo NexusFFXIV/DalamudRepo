@@ -11,6 +11,8 @@ if ($unknownCategories.Count -ne 1 -or $unknownCategories[0] -ne 'misc') {
 }
 $override = @{ SomethingElse = @('dev') }
 if ('dev' -notin (Get-PluginCategories $unknown $override)) { throw 'override missing' }
+$ordinaryUtility = [pscustomobject]@{ InternalName='OrdinaryUtility'; Name='Ordinary Utility'; Tags=@('data','utility','toolkit','log') }
+if ('dev' -in (Get-PluginCategories $ordinaryUtility)) { throw 'generic utility terms must not imply dev' }
 $feeds = Get-CategoryFeedEntries @($combat,$housing,$unknown) $override
 if ($feeds.combat.Count -ne 1 -or $feeds.housing.Count -ne 1 -or $feeds.dev.Count -ne 1) { throw 'category feed counts wrong' }
 
