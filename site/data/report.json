@@ -1,5 +1,5 @@
 {
-  "GeneratedAt": "2026-12-15T10:35:10.1925880Z",
+  "GeneratedAt": "2026-12-15T12:56:38.8357685Z",
   "Sources": [
     {
       "Status": "OK",
@@ -2463,7 +2463,7 @@
     },
     {
       "Status": "OK",
-      "Count": 228,
+      "Count": 229,
       "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json"
     },
     {
@@ -4289,8 +4289,8 @@
     {
       "Plugin": "AutoHook",
       "Winner": {
-        "Version": "6.1.1.6",
-        "Url": "https://raw.githubusercontent.com/FXStrato/ffxiv-plugins-uni/main/repo.json",
+        "Version": "6.1.1.7",
+        "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
         "Reason": "FIRST_INPUT",
         "SourcePriority": 0,
         "PuniAuthor": false,
@@ -4300,10 +4300,32 @@
       },
       "Candidates": [
         {
-          "Version": "6.1.1.6",
-          "Url": "https://raw.githubusercontent.com/FXStrato/ffxiv-plugins-uni/main/repo.json",
+          "Version": "6.1.1.7",
+          "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
           "Status": "WINNER",
           "Reason": "FIRST_INPUT",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "6.1.1.7",
+          "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+          "Status": "DROP",
+          "Reason": "FIRST_INPUT_LOST",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "6.1.1.6",
+          "Url": "https://raw.githubusercontent.com/FXStrato/ffxiv-plugins-uni/main/repo.json",
+          "Status": "DROP",
+          "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -4314,7 +4336,7 @@
           "Version": "6.1.1.6",
           "Url": "https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/pluginmaster_gh.json",
           "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
+          "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -4325,7 +4347,7 @@
           "Version": "6.1.1.6",
           "Url": "https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/store/punish/pluginmaster.json",
           "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
+          "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -4336,29 +4358,7 @@
           "Version": "6.1.1.6",
           "Url": "https://raw.githubusercontent.com/TCrazylion/MyDalamudPlugins/main/myrepo.json",
           "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "6.1.1.6",
-          "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
-          "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "6.1.1.6",
-          "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
-          "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
+          "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -6502,6 +6502,17 @@
         },
         {
           "Version": "7.5.8.16",
+          "Url": "https://raw.githubusercontent.com/NiGuangOwO/DalamudPlugins/main/pluginmaster.json",
+          "Status": "DROP",
+          "Reason": "LOWER_VERSION",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": true
+        },
+        {
+          "Version": "7.5.8.16",
           "Url": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
           "Status": "DROP",
           "Reason": "LOWER_VERSION",
@@ -6543,17 +6554,6 @@
           "PuniSource": false,
           "Upstream": false,
           "AuthorMatch": false
-        },
-        {
-          "Version": "7.5.8.15",
-          "Url": "https://raw.githubusercontent.com/NiGuangOwO/DalamudPlugins/main/pluginmaster.json",
-          "Status": "DROP",
-          "Reason": "LOWER_VERSION",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": true
         },
         {
           "Version": "7.5.8.15",
@@ -17040,9 +17040,9 @@
     {
       "Plugin": "MogVault",
       "Winner": {
-        "Version": "1.0.0.5",
-        "Url": "https://raw.githubusercontent.com/FXStrato/ffxiv-plugins-uni/main/repo.json",
-        "Reason": "FIRST_INPUT",
+        "Version": "1.0.0.6",
+        "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
+        "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
         "PuniAuthor": false,
         "PuniSource": false,
@@ -17051,10 +17051,10 @@
       },
       "Candidates": [
         {
-          "Version": "1.0.0.5",
-          "Url": "https://raw.githubusercontent.com/FXStrato/ffxiv-plugins-uni/main/repo.json",
+          "Version": "1.0.0.6",
+          "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
           "Status": "WINNER",
-          "Reason": "FIRST_INPUT",
+          "Reason": "HIGHEST_VERSION",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -17063,9 +17063,9 @@
         },
         {
           "Version": "1.0.0.5",
-          "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
+          "Url": "https://raw.githubusercontent.com/FXStrato/ffxiv-plugins-uni/main/repo.json",
           "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
+          "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -17076,7 +17076,7 @@
           "Version": "1.0.0.5",
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
+          "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -18731,7 +18731,7 @@
       "Winner": {
         "Version": "20.0.0.2",
         "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
-        "Reason": "HIGHEST_VERSION",
+        "Reason": "FIRST_INPUT",
         "SourcePriority": 0,
         "PuniAuthor": false,
         "PuniSource": false,
@@ -18743,7 +18743,18 @@
           "Version": "20.0.0.2",
           "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
           "Status": "WINNER",
-          "Reason": "HIGHEST_VERSION",
+          "Reason": "FIRST_INPUT",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "20.0.0.2",
+          "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+          "Status": "DROP",
+          "Reason": "FIRST_INPUT_LOST",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -18753,17 +18764,6 @@
         {
           "Version": "1.0.0.7",
           "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-          "Status": "DROP",
-          "Reason": "LOWER_VERSION",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "1.0.0.7",
-          "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "DROP",
           "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
@@ -21702,7 +21702,7 @@
       "Winner": {
         "Version": "20.0.0.7",
         "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
-        "Reason": "HIGHEST_VERSION",
+        "Reason": "FIRST_INPUT",
         "SourcePriority": 0,
         "PuniAuthor": false,
         "PuniSource": false,
@@ -21714,7 +21714,18 @@
           "Version": "20.0.0.7",
           "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
           "Status": "WINNER",
-          "Reason": "HIGHEST_VERSION",
+          "Reason": "FIRST_INPUT",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "20.0.0.7",
+          "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+          "Status": "DROP",
+          "Reason": "FIRST_INPUT_LOST",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -21724,17 +21735,6 @@
         {
           "Version": "20.0.0.6",
           "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-          "Status": "DROP",
-          "Reason": "LOWER_VERSION",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "20.0.0.6",
-          "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "DROP",
           "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
@@ -22334,9 +22334,9 @@
     {
       "Plugin": "ShoutRunner",
       "Winner": {
-        "Version": "1.0.2.0",
-        "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-        "Reason": "FIRST_INPUT",
+        "Version": "3.1.0.1",
+        "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+        "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
         "PuniAuthor": false,
         "PuniSource": false,
@@ -22345,10 +22345,10 @@
       },
       "Candidates": [
         {
-          "Version": "1.0.2.0",
-          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
+          "Version": "3.1.0.1",
+          "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "WINNER",
-          "Reason": "FIRST_INPUT",
+          "Reason": "HIGHEST_VERSION",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -22359,7 +22359,18 @@
           "Version": "1.0.2.0",
           "Url": "https://raw.githubusercontent.com/KeiJoi/ShoutRunner/main/manifest.json",
           "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
+          "Reason": "LOWER_VERSION",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "1.0.2.0",
+          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
+          "Status": "DROP",
+          "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -25587,7 +25598,7 @@
       "Winner": {
         "Version": "20.0.0.5",
         "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
-        "Reason": "HIGHEST_VERSION",
+        "Reason": "FIRST_INPUT",
         "SourcePriority": 0,
         "PuniAuthor": false,
         "PuniSource": false,
@@ -25599,7 +25610,18 @@
           "Version": "20.0.0.5",
           "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
           "Status": "WINNER",
-          "Reason": "HIGHEST_VERSION",
+          "Reason": "FIRST_INPUT",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "20.0.0.5",
+          "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+          "Status": "DROP",
+          "Reason": "FIRST_INPUT_LOST",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -25609,17 +25631,6 @@
         {
           "Version": "20.0.0.4",
           "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-          "Status": "DROP",
-          "Reason": "LOWER_VERSION",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "20.0.0.4",
-          "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "DROP",
           "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
@@ -25635,7 +25646,7 @@
       "Winner": {
         "Version": "20.0.0.3",
         "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
-        "Reason": "HIGHEST_VERSION",
+        "Reason": "FIRST_INPUT",
         "SourcePriority": 0,
         "PuniAuthor": false,
         "PuniSource": false,
@@ -25647,7 +25658,18 @@
           "Version": "20.0.0.3",
           "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
           "Status": "WINNER",
-          "Reason": "HIGHEST_VERSION",
+          "Reason": "FIRST_INPUT",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "20.0.0.3",
+          "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+          "Status": "DROP",
+          "Reason": "FIRST_INPUT_LOST",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -25657,17 +25679,6 @@
         {
           "Version": "20.0.0.2",
           "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-          "Status": "DROP",
-          "Reason": "LOWER_VERSION",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "20.0.0.2",
-          "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "DROP",
           "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
@@ -25742,7 +25753,7 @@
       "Winner": {
         "Version": "20.0.0.12",
         "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
-        "Reason": "HIGHEST_VERSION",
+        "Reason": "FIRST_INPUT",
         "SourcePriority": 0,
         "PuniAuthor": false,
         "PuniSource": false,
@@ -25754,7 +25765,18 @@
           "Version": "20.0.0.12",
           "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
           "Status": "WINNER",
-          "Reason": "HIGHEST_VERSION",
+          "Reason": "FIRST_INPUT",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "20.0.0.12",
+          "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+          "Status": "DROP",
+          "Reason": "FIRST_INPUT_LOST",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -25764,17 +25786,6 @@
         {
           "Version": "20.0.0.11",
           "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-          "Status": "DROP",
-          "Reason": "LOWER_VERSION",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "20.0.0.11",
-          "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "DROP",
           "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
@@ -27591,8 +27602,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 9,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "AccurateCountDown",
@@ -27639,8 +27650,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "ActionTimelineEx",
@@ -27675,8 +27686,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "ActionWheel",
@@ -27759,8 +27770,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 9,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "AetherDuty",
@@ -28107,8 +28118,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 5,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "AntiAfkKick-Dalamud",
@@ -28179,20 +28190,20 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "Archipendium",
       "SourceUrl": "https://raw.githubusercontent.com/andrewbabbittdev/archipendium/main/assets/repo.json",
-      "StableVersion": "{version}.0",
-      "TestingVersion": null,
+      "StableVersion": "3.0.4.0",
+      "TestingVersion": "3.0.4.0",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
-      "TestingApi": null,
-      "TestingSource": "unresolved",
-      "TestingZipStatus": ""
+      "TestingApi": 15,
+      "TestingSource": "zip",
+      "TestingZipStatus": "OK"
     },
     {
       "Plugin": "ARControl",
@@ -28299,8 +28310,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "Auracite",
@@ -28448,8 +28459,8 @@
     },
     {
       "Plugin": "AutoHook",
-      "SourceUrl": "https://raw.githubusercontent.com/FXStrato/ffxiv-plugins-uni/main/repo.json",
-      "StableVersion": "6.1.1.6",
+      "SourceUrl": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
+      "StableVersion": "6.1.1.7",
       "TestingVersion": "6.0.1.2",
       "StableApi": "15",
       "StableSource": "repo",
@@ -28503,8 +28514,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "AutoKeyboundBrawler",
@@ -28791,8 +28802,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "Avarice",
@@ -28923,8 +28934,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "BetterDeaths",
@@ -28959,8 +28970,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "BetterFateList",
@@ -29343,8 +29354,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "CarbunclePartner",
@@ -29571,8 +29582,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "ChibiChaos",
@@ -29835,8 +29846,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "CountdownMessages",
@@ -29868,7 +29879,7 @@
       "StableVersion": "2.5.8",
       "TestingVersion": "2.5.8.0",
       "StableApi": 11,
-      "StableSource": "zip",
+      "StableSource": "zip (cached)",
       "StableZipStatus": "CACHE",
       "TestingApi": 11,
       "TestingSource": "zip (cached)",
@@ -29943,8 +29954,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "CurrencyProfitScanner",
@@ -30087,8 +30098,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 14,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "DalamudRepoInfo",
@@ -30327,8 +30338,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "DiscordIntegration",
@@ -30351,8 +30362,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "Divination.AetheryteLinkInChat",
@@ -30555,8 +30566,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "DPS",
@@ -30663,8 +30674,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "DutyAnnouncer",
@@ -30675,8 +30686,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "DutyLanguage",
@@ -30771,8 +30782,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 8,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "EasyZoomReborn",
@@ -31179,8 +31190,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 8,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "FATEAutoSync",
@@ -31239,8 +31250,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip (cached)",
-      "TestingZipStatus": "CACHE"
+      "TestingSource": "zip",
+      "TestingZipStatus": "OK"
     },
     {
       "Plugin": "FeteTimer",
@@ -31311,8 +31322,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "FFXIVBingo4All",
@@ -31575,8 +31586,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "FuckAnimationLock",
@@ -31611,8 +31622,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 6,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "FunFactCountdown",
@@ -32235,8 +32246,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 8,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "heliosphere-plugin",
@@ -32775,8 +32786,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 12,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "Islander",
@@ -32835,8 +32846,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 8,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "JobIcons2",
@@ -32847,8 +32858,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 9,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "Kaleidoscope",
@@ -33291,8 +33302,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "LeveDelivery",
@@ -33399,8 +33410,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "LocationInfo",
@@ -33423,8 +33434,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "Lock",
@@ -33747,8 +33758,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 7,
-      "TestingSource": "zip (cached)",
-      "TestingZipStatus": "CACHE"
+      "TestingSource": "zip",
+      "TestingZipStatus": "OK"
     },
     {
       "Plugin": "MarketHelper",
@@ -33831,8 +33842,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 9,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "MateriaQoL",
@@ -33915,8 +33926,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "MinigameCollection",
@@ -33960,11 +33971,11 @@
       "StableVersion": "1.2.0.3",
       "TestingVersion": "1.2.0.3",
       "StableApi": 15,
-      "StableSource": "zip",
-      "StableZipStatus": "OK",
+      "StableSource": "zip (cached)",
+      "StableZipStatus": "CACHE",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "MitDisplay",
@@ -34064,8 +34075,8 @@
     },
     {
       "Plugin": "MogVault",
-      "SourceUrl": "https://raw.githubusercontent.com/FXStrato/ffxiv-plugins-uni/main/repo.json",
-      "StableVersion": "1.0.0.5",
+      "SourceUrl": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
+      "StableVersion": "1.0.0.6",
       "TestingVersion": null,
       "StableApi": "15",
       "StableSource": "repo",
@@ -34311,8 +34322,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "NeonCastbarPlugin",
@@ -34443,8 +34454,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "NoClippyUnchained",
@@ -34731,8 +34742,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "OopsAllNaked",
@@ -35235,8 +35246,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "PlayerCoords",
@@ -35511,8 +35522,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "ProjectSecondPromise",
@@ -35571,8 +35582,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "Puppets",
@@ -35607,8 +35618,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "PvPSolver",
@@ -35799,8 +35810,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "RaffleManager",
@@ -35883,8 +35894,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "ReActionEx",
@@ -36231,8 +36242,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 8,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "RoleplayingVoiceDalamud",
@@ -36255,8 +36266,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "RollingBattery",
@@ -36423,8 +36434,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 9,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "SelectNextLootItem",
@@ -36500,14 +36511,14 @@
     },
     {
       "Plugin": "ShoutRunner",
-      "SourceUrl": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-      "StableVersion": "1.0.2.0",
+      "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+      "StableVersion": "3.1.0.1",
       "TestingVersion": null,
-      "StableApi": 15,
+      "StableApi": "15",
       "StableSource": "repo",
       "StableZipStatus": "",
-      "TestingApi": 15,
-      "TestingSource": "repo",
+      "TestingApi": null,
+      "TestingSource": "unresolved",
       "TestingZipStatus": ""
     },
     {
@@ -36651,8 +36662,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "SliceIsRight",
@@ -36711,8 +36722,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "SmartPings",
@@ -36915,8 +36926,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "Splatoon",
@@ -36963,8 +36974,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "SproutPlus",
@@ -37035,8 +37046,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 13,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "StatusLinker",
@@ -37143,8 +37154,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 13,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "TargetPyon",
@@ -37191,8 +37202,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "TestPlugin",
@@ -37275,8 +37286,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "TitleRenamed",
@@ -38055,8 +38066,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "WidescreenCutscenes",
@@ -38283,8 +38294,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 9,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "xivclone",
@@ -38307,8 +38318,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "XIVComboExpandedest",
@@ -38331,8 +38342,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "XivEsp",
@@ -38439,8 +38450,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "XIVRaidPlannerPlugin",
@@ -38475,8 +38486,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 9,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "XIVSlothComboX",
@@ -38695,6 +38706,18 @@
       "TestingZipStatus": ""
     },
     {
+      "Plugin": "AutoHook",
+      "SourceUrl": "https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/pluginmaster_gh.json",
+      "StableVersion": "6.1.1.6",
+      "TestingVersion": "6.0.1.2",
+      "StableApi": "15",
+      "StableSource": "repo",
+      "StableZipStatus": "",
+      "TestingApi": "15",
+      "TestingSource": "repo",
+      "TestingZipStatus": ""
+    },
+    {
       "Plugin": "BossMod",
       "SourceUrl": "https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/pluginmaster_gh.json",
       "StableVersion": "7.5.8.6",
@@ -38887,18 +38910,6 @@
       "TestingZipStatus": ""
     },
     {
-      "Plugin": "AutoHook",
-      "SourceUrl": "https://love.puni.sh/ment.json",
-      "StableVersion": "6.1.1.7",
-      "TestingVersion": "6.0.1.2",
-      "StableApi": "15",
-      "StableSource": "repo",
-      "StableZipStatus": "",
-      "TestingApi": "15",
-      "TestingSource": "repo",
-      "TestingZipStatus": ""
-    },
-    {
       "Plugin": "BlackJackButtler",
       "SourceUrl": "https://puni.sh/api/repository/vali",
       "StableVersion": "2.0.0.6",
@@ -38935,18 +38946,6 @@
       "TestingZipStatus": ""
     },
     {
-      "Plugin": "ShoutRunner",
-      "SourceUrl": "https://puni.sh/api/repository/vali",
-      "StableVersion": "3.1.0.1",
-      "TestingVersion": null,
-      "StableApi": "15",
-      "StableSource": "repo",
-      "StableZipStatus": "",
-      "TestingApi": null,
-      "TestingSource": "unresolved",
-      "TestingZipStatus": ""
-    },
-    {
       "Plugin": "TruthOrDare",
       "SourceUrl": "https://puni.sh/api/repository/oof-games",
       "StableVersion": "1.0.0.0",
@@ -38966,8 +38965,8 @@
       "Version": "1.0.0.8",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/NightmareXIV/MyDalamudPlugins/main/pluginmaster_experimental.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 9,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 5,
@@ -39011,8 +39010,8 @@
       "Version": "2.0.1.6",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/RenNagasaki/MyDalamudPlugins/master/pluginmaster.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 3,
@@ -39026,8 +39025,8 @@
       "Version": "1.0.0.4",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/papapachin/ActionTimelineReplacement/Global/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "EINZELN",
       "DedupCandidates": 1,
@@ -39071,8 +39070,8 @@
       "Version": "1.6.4.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/yomishino/MyDalamudPlugins/main/plugins.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 9,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 2,
@@ -39326,8 +39325,8 @@
       "Version": "2.1.0.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/FrankWan27/DalamudPlugins/main/pluginmaster.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 5,
       "DedupStatus": "EINZELN",
       "DedupCandidates": 1,
@@ -39401,8 +39400,8 @@
       "Version": "0.3.0.4",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/Sebane1/AQuestReborn/master/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 2,
@@ -39413,17 +39412,17 @@
     {
       "Plugin": "Archipendium",
       "Channel": "Testing",
-      "Version": "",
+      "Version": "3.0.4.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/andrewbabbittdev/archipendium/main/assets/repo.json",
-      "Status": "404NotFound",
+      "Status": "OK",
       "Resolution": "FRESH",
-      "Api": "-",
+      "Api": 15,
       "DedupStatus": "EINZELN",
       "DedupCandidates": 1,
       "WinnerVersion": "",
       "WinnerUrl": "",
-      "Url": "https://github.com/andrewbabbittdev/archipendium/releases/download/{version}/Archipendium.{version}.zip"
+      "Url": "https://github.com/andrewbabbittdev/archipendium/releases/download/3.0.4/Archipendium.3.0.4.zip"
     },
     {
       "Plugin": "ArmouryCleaner",
@@ -39476,8 +39475,8 @@
       "Version": "2.5.1.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/Athavar/Athavar.FFXIV.DalaRepo/master/pluginmaster.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 2,
@@ -39551,8 +39550,8 @@
       "Version": "3.4.3.1",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/LockonS483/AutoJailMarker/master/AutoJailMarker/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 2,
@@ -39746,8 +39745,8 @@
       "Version": "1.4.4.1",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/Ottermandias/AutoVisor/master/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 2,
@@ -39833,11 +39832,11 @@
     {
       "Plugin": "BDTHPlugin",
       "Channel": "Testing",
-      "Version": "1.7.4.2",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/LeonBlade/DalamudPlugins/main/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 11,
@@ -39851,8 +39850,8 @@
       "Version": "1.0.0.6",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 2,
@@ -40106,8 +40105,8 @@
       "Version": "2.1.1.2",
       "Missing": "VERSION + API",
       "SourceUrl": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 9,
@@ -40316,8 +40315,8 @@
       "Version": "1.0.1.7",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/paissaheavyindustries/Dalamud-Repo/main/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 4,
@@ -40496,8 +40495,8 @@
       "Version": "7.5.0.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/dodingdaga/DalamudPlugins/main/PuppetMaster.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 4,
@@ -40541,8 +40540,8 @@
       "Version": "2.5.8.0",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/Junie-774/CraftingList/main/CraftingList/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 11,
       "DedupStatus": "EINZELN",
       "DedupCandidates": 1,
@@ -40586,8 +40585,8 @@
       "Version": "1.2.0.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/Valiice/DalamudPluginRepo/master/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 2,
@@ -40706,8 +40705,8 @@
       "Version": "3.0.0.3",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/BeSlightly/DalamudRepoBrowser/master/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 14,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 11,
@@ -40871,8 +40870,8 @@
       "Version": "1.4.0.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/Valiice/DalamudPluginRepo/master/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 2,
@@ -40898,11 +40897,11 @@
     {
       "Plugin": "DisPlacePlugin",
       "Channel": "Testing",
-      "Version": "7.5.1.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/Drakansoul/DisPlace/master/DisPlacePlugin.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 3,
@@ -41093,11 +41092,11 @@
     {
       "Plugin": "DozeAnywhere",
       "Channel": "Testing",
-      "Version": "0.2.2.8",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/SoyaX/SoyaPlugins/main/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 3,
@@ -41141,8 +41140,8 @@
       "Version": "1.1.0.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/Valiice/DalamudPluginRepo/master/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 2,
@@ -41156,8 +41155,8 @@
       "Version": "1.7.5.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/Cyenia/DalamudPlugins/master/pluginmaster.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 3,
@@ -41231,8 +41230,8 @@
       "Version": "0.0.0.5",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/Frogworks-Interactive/PluginRepository/main/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 8,
       "DedupStatus": "EINZELN",
       "DedupCandidates": 1,
@@ -41531,8 +41530,8 @@
       "Version": "2.9.0.4",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/katawajojo/DalamudPlugins/main/pluginmaster.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 8,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 2,
@@ -41576,8 +41575,8 @@
       "Version": "1.10.0.0",
       "Missing": "API",
       "SourceUrl": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-      "Status": "CACHE",
-      "Resolution": "CACHE",
+      "Status": "OK",
+      "Resolution": "FRESH",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 5,
@@ -41651,8 +41650,8 @@
       "Version": "3.5.0.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 2,
@@ -41891,8 +41890,8 @@
       "Version": "4.1.0.43",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/McVaxius/FrenRider/master/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 2,
@@ -41906,8 +41905,8 @@
       "Version": "1.0.0.0",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/XIV-Tools/DalamudPlugins/main/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 6,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 2,
@@ -42356,8 +42355,8 @@
       "Version": "1.3.4",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/LeonBlade/DalamudPlugins/76e1f942b2709b883c054fc76c03fb7c7fed768f/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 8,
       "DedupStatus": "EINZELN",
       "DedupCandidates": 1,
@@ -42578,7 +42577,7 @@
     {
       "Plugin": "HuntVoidWatcher",
       "Channel": "Testing",
-      "Version": "0.7.1.9",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/main/pluginmaster.json",
       "Status": "CACHE",
@@ -42731,8 +42730,8 @@
       "Version": "1.1.3.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/Lemagex/pluginrepo/main/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 12,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 5,
@@ -42791,8 +42790,8 @@
       "Version": "7.0.0.2",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/katawajojo/DalamudPlugins/main/pluginmaster.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 8,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 2,
@@ -42806,8 +42805,8 @@
       "Version": "6.5.8.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/Cyenia/DalamudPlugins/master/pluginmaster.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 9,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 3,
@@ -42863,7 +42862,7 @@
     {
       "Plugin": "KodakkuAssist",
       "Channel": "Testing",
-      "Version": "1.0.2.6",
+      "Version": "",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/pluginmaster.json",
       "Status": "CACHE",
@@ -42971,8 +42970,8 @@
       "Version": "1.0.8.7",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/paissaheavyindustries/Dalamud-Repo/main/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 4,
@@ -43058,11 +43057,11 @@
     {
       "Plugin": "LMeter",
       "Channel": "Testing",
-      "Version": "0.4.4.0",
+      "Version": "",
       "Missing": "API",
       "SourceUrl": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 13,
@@ -43091,8 +43090,8 @@
       "Version": "0.1.3.13",
       "Missing": "VERSION + API",
       "SourceUrl": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "EINZELN",
       "DedupCandidates": 1,
@@ -43391,8 +43390,8 @@
       "Version": "0.3.0.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/laudrim6192/Marketbuddy/main/repo.json",
-      "Status": "CACHE",
-      "Resolution": "CACHE",
+      "Status": "OK",
+      "Resolution": "FRESH",
       "Api": 7,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 2,
@@ -43466,8 +43465,8 @@
       "Version": "1.4.13.0",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/LiangYuxuan/ffxiv-materialui-accent-cn/master/repo_gh.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 9,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 9,
@@ -43493,11 +43492,11 @@
     {
       "Plugin": "MidiBard2",
       "Channel": "Testing",
-      "Version": "3.2.5.6",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 2,
@@ -43526,8 +43525,23 @@
       "Version": "1.2.0.3",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/InitialDet/MyDalamudPlugins/main/pluginmaster.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
+      "Api": 15,
+      "DedupStatus": "DUPLIKAT",
+      "DedupCandidates": 3,
+      "WinnerVersion": "1.2.0.3",
+      "WinnerUrl": "https://raw.githubusercontent.com/InitialDet/MyDalamudPlugins/main/pluginmaster.json",
+      "Url": "https://github.com/InitialDet/MinionRoulette/releases/download/1.2.0.3/latest.zip"
+    },
+    {
+      "Plugin": "MinionRoulette",
+      "Channel": "Testing",
+      "Version": "1.2.0.3",
+      "Missing": "VERSION + API",
+      "SourceUrl": "https://raw.githubusercontent.com/InitialDet/MyDalamudPlugins/main/pluginmaster.json",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 3,
@@ -43811,8 +43825,8 @@
       "Version": "1.0.11",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/Meisterlala/NekoFans/master/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "EINZELN",
       "DedupCandidates": 1,
@@ -43931,8 +43945,8 @@
       "Version": "0.5.0.24",
       "Missing": "VERSION + API",
       "SourceUrl": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 10,
@@ -44141,8 +44155,8 @@
       "Version": "2.1.0.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/kelvin124124/CustomPlugins/main/pluginmaster.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "EINZELN",
       "DedupCandidates": 1,
@@ -44486,8 +44500,8 @@
       "Version": "1.4.0.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/Valiice/DalamudPluginRepo/master/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 2,
@@ -44648,7 +44662,7 @@
     {
       "Plugin": "PrimeChat",
       "Channel": "Testing",
-      "Version": "0.3.0.2",
+      "Version": "",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -44666,8 +44680,8 @@
       "Version": "2.2.5.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 3,
@@ -44726,8 +44740,8 @@
       "Version": "7.5.5.4",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/dodingdaga/DalamudPlugins/main/PuppetMaster.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 4,
@@ -44756,8 +44770,8 @@
       "Version": "2.1.9.21",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/pluginmaster.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "EINZELN",
       "DedupCandidates": 1,
@@ -44921,8 +44935,8 @@
       "Version": "2.2.1.3",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/KangasZ/DalamudPluginRepository/main/plugin_repository.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 4,
@@ -44996,8 +45010,8 @@
       "Version": "1.3.5.1",
       "Missing": "VERSION + API",
       "SourceUrl": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 10,
@@ -45281,8 +45295,8 @@
       "Version": "0.3.5",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/uiharuayako/DalamudPlugins/main/pluginmaster.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 8,
       "DedupStatus": "EINZELN",
       "DedupCandidates": 1,
@@ -45311,8 +45325,8 @@
       "Version": "1.2.0.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/Valiice/DalamudPluginRepo/master/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "EINZELN",
       "DedupCandidates": 1,
@@ -45446,8 +45460,8 @@
       "Version": "1.0.1.9",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/tssailzz8/MyPlugins/main/pluginmaster.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 9,
       "DedupStatus": "EINZELN",
       "DedupCandidates": 1,
@@ -45581,8 +45595,8 @@
       "Version": "0.1.1273.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/helpful-fox-senko-san/DalamudPlugins/plogon/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "EINZELN",
       "DedupCandidates": 1,
@@ -45626,8 +45640,8 @@
       "Version": "1.5.0.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/Valiice/DalamudPluginRepo/master/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 2,
@@ -45821,8 +45835,8 @@
       "Version": "1.7.5.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/Cyenia/DalamudPlugins/master/pluginmaster.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 3,
@@ -45866,8 +45880,8 @@
       "Version": "1.21.1.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/Valiice/DalamudPluginRepo/master/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 2,
@@ -45878,7 +45892,7 @@
     {
       "Plugin": "SproutPlus",
       "Channel": "Testing",
-      "Version": "0.9.1.0",
+      "Version": "",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -45896,8 +45910,8 @@
       "Version": "1.3.0.1",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/Maxunit/MyDalamudPlugins/master/pluginmaster.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 13,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 2,
@@ -45986,8 +46000,8 @@
       "Version": "1.0.0.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/paissaheavyindustries/Dalamud-Repo/main/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 13,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 4,
@@ -46046,8 +46060,8 @@
       "Version": "1.0.1.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/paissaheavyindustries/Dalamud-Repo/main/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 4,
@@ -46106,8 +46120,8 @@
       "Version": "8.10.4",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/VariableVixen/MyDalamudPlugins/master/pluginmaster.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 6,
@@ -46646,8 +46660,8 @@
       "Version": "1.0.0.9",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/paissaheavyindustries/Dalamud-Repo/main/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 4,
@@ -46766,8 +46780,8 @@
       "Version": "0.3.0.8",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/WesBosch/ReBuff/main/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 9,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 2,
@@ -46793,11 +46807,11 @@
     {
       "Plugin": "XIVComboExpanded",
       "Channel": "Testing",
-      "Version": "2.0.6.3",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/daemitus/MyDalamudPlugins/master/pluginmaster.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 6,
@@ -46826,8 +46840,8 @@
       "Version": "9.35.3",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/VariableVixen/MyDalamudPlugins/master/pluginmaster.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 6,
@@ -46901,8 +46915,8 @@
       "Version": "0.0.10.2",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/yschuurmans/MyDalamudPlugins/master/pluginmaster.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "EINZELN",
       "DedupCandidates": 1,
@@ -46931,8 +46945,8 @@
       "Version": "3.1.2.1",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/FunkyJumbo/MyDalamudPlugins/main/pluginmaster.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 9,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 7,
@@ -47123,7 +47137,7 @@
     {
       "Plugin": "BDTHPlugin",
       "Channel": "Testing",
-      "Version": "1.7.4.2",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/LeonBlade/DalamudPlugins/main/repo.json",
       "Status": "CACHE",
@@ -47213,7 +47227,7 @@
     {
       "Plugin": "DisPlacePlugin",
       "Channel": "Testing",
-      "Version": "7.5.1.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/Drakansoul/DisPlace/master/DisPlacePlugin.json",
       "Status": "CACHE",
@@ -47243,7 +47257,7 @@
     {
       "Plugin": "DozeAnywhere",
       "Channel": "Testing",
-      "Version": "0.2.2.8",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/SoyaX/SoyaPlugins/refs/heads/main/repo.json",
       "Status": "CACHE",
@@ -47333,7 +47347,7 @@
     {
       "Plugin": "LMeter",
       "Channel": "Testing",
-      "Version": "0.4.4.0",
+      "Version": "",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/pluginmaster_gh.json",
       "Status": "CACHE",
@@ -47378,7 +47392,7 @@
     {
       "Plugin": "MidiBard2",
       "Channel": "Testing",
-      "Version": "3.2.5.6",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/pluginmaster_gh.json",
       "Status": "CACHE",
@@ -47603,7 +47617,7 @@
     {
       "Plugin": "XIVComboExpanded",
       "Channel": "Testing",
-      "Version": "2.0.6.3",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/pluginmaster_gh.json",
       "Status": "CACHE",
@@ -52464,17 +52478,17 @@
   "OfflineState": [
     {
       "Key": "external-repos|https://raw.githubusercontent.com/Seruthei/AetherPlugins/main/repo.json",
-      "Failures": 2,
+      "Failures": 3,
       "FirstFailure": "12/14/2026 13:35:09",
-      "LastFailure": "2026-12-15T10:34:59.0743104Z",
+      "LastFailure": "2026-12-15T12:56:29.3627517Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/AtmoOmen/DalamudPlugins/main/pluginmaster.json",
-      "Failures": 3,
+      "Failures": 4,
       "FirstFailure": "12/13/2026 12:56:27",
-      "LastFailure": "2026-12-15T10:34:51.7624285Z",
+      "LastFailure": "2026-12-15T12:56:25.1600542Z",
       "Disabled": false,
       "DisabledReason": ""
     },
@@ -52496,97 +52510,97 @@
     },
     {
       "Key": "external-repos-gen|https://karou.ca/xiv/repo.json",
-      "Failures": 13,
+      "Failures": 14,
       "FirstFailure": "12/06/2026 06:59:04",
-      "LastFailure": "2026-12-15T10:31:36.2176368Z",
+      "LastFailure": "2026-12-15T12:55:33.8080616Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/Groot0075/Ktisis/main/repo.json",
-      "Failures": 28,
+      "Failures": 29,
       "FirstFailure": "11/19/2026 06:57:32",
-      "LastFailure": "2026-12-15T10:31:36.4734090Z",
+      "LastFailure": "2026-12-15T12:55:33.9553211Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/Groot0075/XAT/main/repo.json",
-      "Failures": 28,
+      "Failures": 29,
       "FirstFailure": "11/19/2026 06:57:32",
-      "LastFailure": "2026-12-15T10:31:36.5955458Z",
+      "LastFailure": "2026-12-15T12:55:33.9902215Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/msew11/DalamudPlugins/master/pluginmaster.json",
-      "Failures": 33,
+      "Failures": 34,
       "FirstFailure": "11/15/2026 05:56:20",
-      "LastFailure": "2026-12-15T10:31:37.2004656Z",
+      "LastFailure": "2026-12-15T12:55:34.1969713Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/msew11/IINACT_CN/main/repo.json",
-      "Failures": 33,
+      "Failures": 34,
       "FirstFailure": "11/15/2026 05:56:20",
-      "LastFailure": "2026-12-15T10:31:37.3005165Z",
+      "LastFailure": "2026-12-15T12:55:34.2208250Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/keifufu/XivVoices/main/repo.json",
-      "Failures": 52,
+      "Failures": 53,
       "FirstFailure": "10/30/2026 05:22:18",
-      "LastFailure": "2026-12-15T10:31:37.1279557Z",
+      "LastFailure": "2026-12-15T12:55:34.1775257Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/hocng015/PFRemote-Repo/main/pluginmaster.json",
-      "Failures": 59,
+      "Failures": 60,
       "FirstFailure": "10/24/2026 04:11:05",
-      "LastFailure": "2026-12-15T10:31:36.8181687Z",
+      "LastFailure": "2026-12-15T12:55:34.0841584Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/hocng015/Tsunippy/main/pluginmaster.json",
-      "Failures": 59,
+      "Failures": 60,
       "FirstFailure": "10/24/2026 04:11:05",
-      "LastFailure": "2026-12-15T10:31:36.9183601Z",
+      "LastFailure": "2026-12-15T12:55:34.1091624Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/huntsffxiv/repo/main/repo.json",
-      "Failures": 64,
+      "Failures": 65,
       "FirstFailure": "10/19/2026 04:14:02",
-      "LastFailure": "2026-12-15T10:31:36.9984777Z",
+      "LastFailure": "2026-12-15T12:55:34.1323925Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/ArcaneAj/WachuMakeyMaking/master/repo.json",
-      "Failures": 84,
+      "Failures": 85,
       "FirstFailure": "10/07/2026 05:29:37",
-      "LastFailure": "2026-12-15T10:31:36.3797591Z",
+      "LastFailure": "2026-12-15T12:55:33.9229396Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/Yarukon/MakePlacePlugin/master/MakePlacePlugin.json",
-      "Failures": 84,
+      "Failures": 85,
       "FirstFailure": "10/07/2026 05:29:37",
-      "LastFailure": "2026-12-15T10:31:37.3835687Z",
+      "LastFailure": "2026-12-15T12:55:34.2477676Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/h1arc/plugin/main/repo.json",
-      "Failures": 91,
+      "Failures": 92,
       "FirstFailure": "10/06/2026 00:50:45",
-      "LastFailure": "2026-12-15T10:31:36.7323475Z",
+      "LastFailure": "2026-12-15T12:55:34.0556039Z",
       "Disabled": false,
       "DisabledReason": ""
     },
@@ -52923,12 +52937,12 @@
   ],
   "Summary": {
     "Filtered": 256,
-    "ZipFallbackRescued": 74,
-    "SnapshotHits": 433,
-    "ZipDownloads": 144,
+    "ZipFallbackRescued": 13,
+    "SnapshotHits": 495,
+    "ZipDownloads": 83,
     "Sources": 521,
     "DeduplicationGroups": 413,
-    "ApiResolutionEntries": 948,
+    "ApiResolutionEntries": 947,
     "OfficialExclusions": 142,
     "OfficialCatalog": 509,
     "MinDalamudApiLevel": 15,
