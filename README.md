@@ -67,7 +67,7 @@ the report first when you want to verify what the repository currently contains.
 ### Category feeds
 
 These additive feeds are generated from the complete deduplicated pool,
-including auto-discovered and Aetheryte sources. They do not remove or alter
+including auto-discovered sources. They do not remove or alter
 entries in the root feeds, and categories may overlap.
 
 | Category | Feed | Entries |
