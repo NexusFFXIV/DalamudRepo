@@ -8,6 +8,9 @@
 [![Dalamud API](https://img.shields.io/badge/Dalamud_API-15-9D5BFF)](https://github.com/goatcorp/Dalamud)
 [![Build report](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/latest-report-status.json)](https://nexusffxiv.github.io/DalamudRepo/latest-report.html?v=49519271425)
 
+> **[Open the NexusFFXIV Plugin Browser →](https://nexusffxiv.github.io/DalamudRepo/plugins.html)**  
+> Search, filter, sort, and inspect the complete plugin catalogue online.
+
 ## Latest build result
 
 The [latest build report](https://nexusffxiv.github.io/DalamudRepo/latest-report.html?v=49519271425) is the authoritative result of the
