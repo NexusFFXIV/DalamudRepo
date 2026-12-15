@@ -14,7 +14,10 @@ $catalog = foreach ($entry in $entries) {
 }
 ($catalog | ConvertTo-Json -Depth 20) + "`n" | Set-Content -LiteralPath (Join-Path $out 'data/plugins.json') -Encoding UTF8 -NoNewline
 if (Test-Path (Join-Path $root 'build-report.json')) { Copy-Item (Join-Path $root 'build-report.json') (Join-Path $out 'data/report.json') -Force }
-if (Test-Path (Join-Path $root 'build-report.html')) { Copy-Item (Join-Path $root 'build-report.html') (Join-Path $out 'report.html') -Force }
+if (Test-Path (Join-Path $root 'build-report.html')) {
+    Copy-Item (Join-Path $root 'build-report.html') (Join-Path $out 'report.html') -Force
+    Copy-Item (Join-Path $root 'build-report.html') (Join-Path $out 'latest-report.html') -Force
+}
 if (Test-Path (Join-Path $root 'sources/sources.json')) {
     Copy-Item (Join-Path $root 'sources/sources.json') (Join-Path $out 'data/sources.json') -Force
 } elseif (Test-Path (Join-Path $root 'build-report.json')) {
