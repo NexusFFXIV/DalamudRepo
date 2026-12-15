@@ -197,17 +197,6 @@
     "TestingDownloadUrl": "https://github.com/HoshinoCorp/AntiAfkKick/releases/download/2.1.0.10/latest.zip",
     "TestingAssemblyVersionFromZip": null
   },
-  "AntiAfkKick-Dalamud": {
-    "InternalName": "AntiAfkKick-Dalamud",
-    "AssemblyVersion": null,
-    "DalamudApiLevel": null,
-    "DownloadUrl": null,
-    "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "2.1.0.12",
-    "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/MeowZWR/AntiAfkKick/releases/download/2.1.0.12-cn/antiafkkick-dalamud.zip",
-    "TestingAssemblyVersionFromZip": "2.1.0.12"
-  },
   "AntiAfkKickInHighEndDuty": {
     "InternalName": "AntiAfkKickInHighEndDuty",
     "AssemblyVersion": null,
@@ -240,6 +229,28 @@
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/NNekoPlugins/AqrNarrator/releases/download/v0.0.0.8/latest.zip",
     "TestingAssemblyVersionFromZip": null
+  },
+  "AQuestReborn": {
+    "InternalName": "AQuestReborn",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "0.3.0.4",
+    "TestingDalamudApiLevel": 15,
+    "TestingDownloadUrl": "https://github.com/Sebane1/AQuestReborn/releases/download/0.3.0.4/AQuestReborn.zip",
+    "TestingAssemblyVersionFromZip": "0.3.0.4"
+  },
+  "Archipendium": {
+    "InternalName": "Archipendium",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "3.0.4.0",
+    "TestingDalamudApiLevel": 15,
+    "TestingDownloadUrl": "https://github.com/andrewbabbittdev/archipendium/releases/download/3.0.4/Archipendium.3.0.4.zip",
+    "TestingAssemblyVersionFromZip": "3.0.4.0"
   },
   "ArmouryCleaner": {
     "InternalName": "ArmouryCleaner",
@@ -1385,17 +1396,6 @@
     "TestingDownloadUrl": "https://github.com/Bluefissure/DalamudPlugins/raw/Bluefissure/plugins/DoubleWeaver/latest.zip",
     "TestingAssemblyVersionFromZip": null
   },
-  "DragAndDropTexturing": {
-    "InternalName": "DragAndDropTexturing",
-    "AssemblyVersion": null,
-    "DalamudApiLevel": null,
-    "DownloadUrl": null,
-    "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.1.1.0",
-    "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/MeowZWR/DragAndDropTexturing/releases/download/0.1.1.0-cn/DragAndDropTexturing.zip",
-    "TestingAssemblyVersionFromZip": "0.1.1.0"
-  },
   "DropLogger": {
     "InternalName": "DropLogger",
     "AssemblyVersion": null,
@@ -1626,6 +1626,17 @@
     "TestingDalamudApiLevel": 14,
     "TestingDownloadUrl": "https://raw.githubusercontent.com/kirin-xiv/KirinPlugins/main/plugins/EorzeanScribe/latest.zip",
     "TestingAssemblyVersionFromZip": null
+  },
+  "Expedition": {
+    "InternalName": "Expedition",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "2.2.8.0",
+    "TestingDalamudApiLevel": 14,
+    "TestingDownloadUrl": "https://github.com/hocng015/Expedition-xiv/releases/download/v2.2.8.0/Expedition-v2.2.8.0.zip",
+    "TestingAssemblyVersionFromZip": "2.2.8.0"
   },
   "FakeName": {
     "InternalName": "FakeName",
@@ -2570,8 +2581,8 @@
     "AssemblyVersionFromZip": null,
     "TestingAssemblyVersion": "1.0.8.0",
     "TestingDalamudApiLevel": 6,
-    "TestingDownloadUrl": "https://github.com/Bluefissure/DalamudPlugins/raw/Bluefissure/plugins/IMEPlugin/latest.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://github.com/Bluefissure/DalamudPlugins/raw/4dd4b9ce132b19eec18145689d96ede120804c3c/plugins/IMEPlugin/latest.zip",
+    "TestingAssemblyVersionFromZip": "1.0.8.0"
   },
   "InventoryCleaner": {
     "InternalName": "InventoryCleaner",
@@ -2701,9 +2712,9 @@
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
     "TestingAssemblyVersion": "1.0.2.6",
-    "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.6/KodakkuAssist-1.0.2.6.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDalamudApiLevel": 13,
+    "TestingDownloadUrl": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.6/KodakkuAssist-TW-1.0.2.6.zip",
+    "TestingAssemblyVersionFromZip": "1.0.2.6"
   },
   "Komos": {
     "InternalName": "Komos",
@@ -3244,17 +3255,6 @@
     "TestingDownloadUrl": "https://github.com/anya-hichu/ModSettingCommands/releases/download/0.0.6.0/ModSettingCommands.zip",
     "TestingAssemblyVersionFromZip": null
   },
-  "MogDub": {
-    "InternalName": "MogDub",
-    "AssemblyVersion": null,
-    "DalamudApiLevel": null,
-    "DownloadUrl": null,
-    "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.1.0.5",
-    "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/MeowZWR/MogDub/releases/download/0.1.0.5-cn/MogDub.zip",
-    "TestingAssemblyVersionFromZip": "0.1.0.5"
-  },
   "MogHouseCompanion": {
     "InternalName": "MogHouseCompanion",
     "AssemblyVersion": null,
@@ -3287,17 +3287,6 @@
     "TestingDalamudApiLevel": 7,
     "TestingDownloadUrl": "https://github.com/buengese/DalamudPlugins/raw/master/plugins/Moneli.TestPlugin/latest.zip",
     "TestingAssemblyVersionFromZip": null
-  },
-  "Moodles": {
-    "InternalName": "Moodles",
-    "AssemblyVersion": null,
-    "DalamudApiLevel": null,
-    "DownloadUrl": null,
-    "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "2.0.0.33",
-    "TestingDalamudApiLevel": 11,
-    "TestingDownloadUrl": "https://github.com/MeowZWR/Moodles/releases/download/2.0.0.33/Moodles.zip",
-    "TestingAssemblyVersionFromZip": "2.0.0.33"
   },
   "MountSelect": {
     "InternalName": "MountSelect",
@@ -4737,8 +4726,8 @@
     "AssemblyVersionFromZip": null,
     "TestingAssemblyVersion": "1.0.3.1",
     "TestingDalamudApiLevel": 5,
-    "TestingDownloadUrl": "https://github.com/Bluefissure/DalamudPlugins/raw/Bluefissure/plugins/SmartVote/latest.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://github.com/Bluefissure/DalamudPlugins/raw/4dd4b9ce132b19eec18145689d96ede120804c3c/plugins/SmartVote/latest.zip",
+    "TestingAssemblyVersionFromZip": "1.0.3.1"
   },
   "SneakOnBy": {
     "InternalName": "SneakOnBy",
@@ -5485,8 +5474,8 @@
     "AssemblyVersionFromZip": null,
     "TestingAssemblyVersion": "1.0.1.0",
     "TestingDalamudApiLevel": 5,
-    "TestingDownloadUrl": "https://github.com/Bluefissure/DalamudPlugins/raw/Bluefissure/plugins/WindowLocker/latest.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://github.com/Bluefissure/DalamudPlugins/raw/4dd4b9ce132b19eec18145689d96ede120804c3c/plugins/WindowLocker/latest.zip",
+    "TestingAssemblyVersionFromZip": "1.0.1.0"
   },
   "WindowSizeUnlock": {
     "InternalName": "WindowSizeUnlock",
@@ -5641,17 +5630,6 @@
     "TestingDalamudApiLevel": 8,
     "TestingDownloadUrl": "https://github.com/uiharuayako/DalamudPlugins/raw/main/plugins/XIVHardWareMonitor/latest.zip",
     "TestingAssemblyVersionFromZip": null
-  },
-  "XivMediaPlayer": {
-    "InternalName": "XivMediaPlayer",
-    "AssemblyVersion": null,
-    "DalamudApiLevel": null,
-    "DownloadUrl": null,
-    "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.1.7.6",
-    "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/MeowZWR/XivMediaPlayer/releases/download/0.1.7.6-cn/XivMediaPlayer.zip",
-    "TestingAssemblyVersionFromZip": "0.1.7.6"
   },
   "XIVRaidPlannerPlugin": {
     "InternalName": "XIVRaidPlannerPlugin",

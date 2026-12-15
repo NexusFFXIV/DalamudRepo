@@ -647,6 +647,11 @@
   {
     "Status": "OK",
     "Count": 6,
+    "Url": "https://raw.githubusercontent.com/Bluefissure/DalamudPlugins/Bluefissure/pluginmaster_api10.json"
+  },
+  {
+    "Status": "OK",
+    "Count": 6,
     "Url": "https://raw.githubusercontent.com/Bluefissure/DalamudPlugins/Bluefissure/pluginmaster.json"
   },
   {
@@ -1082,6 +1087,11 @@
   {
     "Status": "OK",
     "Count": 3,
+    "Url": "https://raw.githubusercontent.com/FlawedBliss/DalamudPlugins/main/plugins.json"
+  },
+  {
+    "Status": "OK",
+    "Count": 3,
     "Url": "https://raw.githubusercontent.com/FlawedBliss/DalamudPlugins/main/repo.json"
   },
   {
@@ -1146,6 +1156,11 @@
   },
   {
     "Status": "OK",
+    "Count": 12,
+    "Url": "https://raw.githubusercontent.com/gamous/DalamudPluginsCN-Dev/main/PluginMaster.json"
+  },
+  {
+    "Status": "OK",
     "Count": 1,
     "Url": "https://raw.githubusercontent.com/gamous/PostMeteion/main/PluginMaster.json"
   },
@@ -1158,6 +1173,11 @@
     "Status": "OK",
     "Count": 1,
     "Url": "https://raw.githubusercontent.com/ghosy27/Mingi-Synchronos-repo/main/plogonmaster.json"
+  },
+  {
+    "Status": "OK",
+    "Count": 1,
+    "Url": "https://raw.githubusercontent.com/GiR-Zippo/Hypnotoad-Plugin/master/Configs/pluginmaster.json"
   },
   {
     "Status": "OK",
@@ -1288,6 +1308,11 @@
     "Status": "OK",
     "Count": 1,
     "Url": "https://raw.githubusercontent.com/hocng015/Expedition-xiv/claude/recipe-automation-plugin-f6HyG/repo.json"
+  },
+  {
+    "Status": "OK",
+    "Count": 1,
+    "Url": "https://raw.githubusercontent.com/hocng015/Expedition-xiv/main/repo.json"
   },
   {
     "Status": "OK",
@@ -1491,6 +1516,11 @@
   },
   {
     "Status": "OK",
+    "Count": 1,
+    "Url": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/pluginmaster_tw.json"
+  },
+  {
+    "Status": "OK",
     "Count": 2,
     "Url": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/pluginmaster.json"
   },
@@ -1686,6 +1716,11 @@
   },
   {
     "Status": "OK",
+    "Count": 32,
+    "Url": "https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/pluginmaster.json"
+  },
+  {
+    "Status": "OK",
     "Count": 7,
     "Url": "https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/store/carvel/pluginmaster.json"
   },
@@ -1693,6 +1728,16 @@
     "Status": "OK",
     "Count": 14,
     "Url": "https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/store/punish/pluginmaster.json"
+  },
+  {
+    "Status": "OK",
+    "Count": 1,
+    "Url": "https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/store/sevii/pluginmaster.json"
+  },
+  {
+    "Status": "OK",
+    "Count": 5,
+    "Url": "https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/store/veyn/pluginmaster.json"
   },
   {
     "Status": "OK",
@@ -1887,6 +1932,11 @@
   {
     "Status": "OK",
     "Count": 1,
+    "Url": "https://raw.githubusercontent.com/MeowZWR/Penumbra-CN/cn/repo.json"
+  },
+  {
+    "Status": "OK",
+    "Count": 1,
     "Url": "https://raw.githubusercontent.com/MeowZWR/Penumbra-CN/master/repo.json"
   },
   {
@@ -2051,6 +2101,11 @@
   },
   {
     "Status": "OK",
+    "Count": 1,
+    "Url": "https://raw.githubusercontent.com/NightmareXIV/MyDalamudPlugins/main/pluginmaster_api12.json"
+  },
+  {
+    "Status": "OK",
     "Count": 14,
     "Url": "https://raw.githubusercontent.com/NightmareXIV/MyDalamudPlugins/main/pluginmaster_experimental.json"
   },
@@ -2167,6 +2222,11 @@
   {
     "Status": "OK",
     "Count": 6,
+    "Url": "https://raw.githubusercontent.com/Ookura-Risona/DalamudPlugins/main/pluginmaster-cn.json"
+  },
+  {
+    "Status": "OK",
+    "Count": 6,
     "Url": "https://raw.githubusercontent.com/Ookura-Risona/DalamudPlugins/main/pluginmaster.json"
   },
   {
@@ -2188,6 +2248,11 @@
     "Status": "OK",
     "Count": 1,
     "Url": "https://raw.githubusercontent.com/Ottermandias/Glamourer/main/repo.json"
+  },
+  {
+    "Status": "OK",
+    "Count": 1,
+    "Url": "https://raw.githubusercontent.com/Ottermandias/Glamourer/testing/repo.json"
   },
   {
     "Status": "OK",
@@ -2293,6 +2358,11 @@
     "Status": "OK",
     "Count": 1,
     "Url": "https://raw.githubusercontent.com/Pistachio-dev/Texas-Hold-em-Helper-Plugin/main/Repo.json"
+  },
+  {
+    "Status": "OK",
+    "Count": 1,
+    "Url": "https://raw.githubusercontent.com/Plumie/Dalamud.PraetoriumRoulette/main/repository.json"
   },
   {
     "Status": "OK",
@@ -3253,6 +3323,11 @@
     "Status": "OK",
     "Count": 6,
     "Url": "https://raw.githubusercontent.com/yomishino/MyDalamudPlugins/main/plugins.json"
+  },
+  {
+    "Status": "OK",
+    "Count": 3,
+    "Url": "https://raw.githubusercontent.com/yschuurmans/MyDalamudPlugins/master/personalpluginmaster.json"
   },
   {
     "Status": "OK",

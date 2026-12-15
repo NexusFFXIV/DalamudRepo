@@ -1,0 +1,25 @@
+{
+  "Author": "Plume",
+  "Name": "Praetorium Roulette",
+  "Punchline": "No more daddy issues",
+  "Description": "No more daddy issues",
+  "Tags": [
+    "roulette",
+    "praetorium",
+    "cutscenes"
+  ],
+  "InternalName": "PraetoriumRoulette",
+  "AssemblyVersion": "1.0.0.4",
+  "RepoUrl": "https://github.com/Plumie/Dalamud.PraetoriumRoulette",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 12,
+  "LoadPriority": 0,
+  "IconUrl": "https://raw.githubusercontent.com/Plumie/Dalamud.PraetoriumRoulette/main/Data/icon.png",
+  "IsHide": "False",
+  "IsTestingExclusive": "False",
+  "LastUpdated": "1732337751",
+  "DownloadCount": 0,
+  "DownloadLinkInstall": "https://raw.githubusercontent.com/Plumie/Dalamud.PraetoriumRoulette/main/PraetoriumRoulette/bin/x64/Release/PraetoriumRoulette/latest.zip",
+  "DownloadLinkTesting": "https://raw.githubusercontent.com/Plumie/Dalamud.PraetoriumRoulette/main/PraetoriumRoulette/bin/x64/Release/PraetoriumRoulette/latest.zip",
+  "DownloadLinkUpdate": "https://raw.githubusercontent.com/Plumie/Dalamud.PraetoriumRoulette/main/PraetoriumRoulette/bin/x64/Release/PraetoriumRoulette/latest.zip"
+}
