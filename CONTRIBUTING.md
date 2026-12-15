@@ -114,15 +114,14 @@ Entries from this file land in **`gen-repo.json` only** — they are **not** fol
 `full-repo.json` is the complete deduplicated union of all enabled source files,
 including the auto-discovered entries from `external-repos-gen.yml`.
 
-### Aetheryte source discovery and category feeds
+### Additional source discovery and category feeds
 
-The build also reads the original `yourShika/AetheryteRepo` `data/sources.json`
-as a runtime discovery catalog. URLs already present in this repository, URLs owned by the
+The build also reads the configured `data/sources.json` discovery catalog. URLs already present in this repository, URLs owned by the
 `NexusFFXIV` GitHub organization, and Puni URLs are skipped to avoid recursive
-imports. Aetheryte sources have lower priority than curated and Puni sources.
+imports. Discovered sources have lower priority than curated sources.
 
 The complete deduplicated pool — including `external-repos-gen.yml`, Puni, and
-Aetheryte discoveries — is used to create additive feeds in `category-repos/`.
+other discovered feeds — is used to create additive feeds in `category-repos/`.
 The categories are heuristic and may overlap; `nsfw.json` is an additional
 opt-in feed and does not exclude entries from any other feed. Use
 `config/category-overrides.yml` for explicit InternalName-to-category mappings.
@@ -190,6 +189,6 @@ that file is reserved for the disabled legacy `external-plugins.yml` source.
 
 Do not add an `InternalName` without a public manifest URL. Direct imports by
 `InternalName` from the official PluginMaster are intentionally unsupported.
-If Aetheryte lists a direct feed in `data/sources.json`, that URL can be used;
-curating it in `external-repos.yml` is preferred when the source should remain
-available independently of discovery.
+If the discovery catalog lists a direct feed in `data/sources.json`, that URL can
+be used; curating it in `external-repos.yml` is preferred when the source should
+remain available independently of discovery.
