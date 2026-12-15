@@ -18,7 +18,8 @@ jobs:
     # auto-merged by this workflow.
     if: >-
       github.event.pull_request.draft == false &&
-      !contains(fromJSON('["OWNER","MEMBER"]'), github.event.pull_request.author_association)
+      github.event.pull_request.author_association != 'OWNER' &&
+      github.event.pull_request.author_association != 'MEMBER'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout the base revision
