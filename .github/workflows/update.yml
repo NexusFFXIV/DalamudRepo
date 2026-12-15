@@ -85,8 +85,8 @@ jobs:
             ./scripts/build-pluginmaster.ps1 @buildArgs
             ./scripts/CreateReport.ps1 -ReportPath build-report.json -Format Cli
             ./scripts/CreateMarkdownReport.ps1 -ReportPath build-report.json
-            ./scripts/BuildSite.ps1 -OutputDirectory site
             Copy-Item -LiteralPath build-report.html -Destination latest-report.html -Force
+            ./scripts/BuildSite.ps1 -OutputDirectory site
             ./scripts/CreateReportStatus.ps1 -ReportPath build-report.json -OutputPath latest-report-status.json
             # `git diff --quiet` returns exit code 1 when changes exist.  In
             # PowerShell that native non-zero status can fail the whole step,

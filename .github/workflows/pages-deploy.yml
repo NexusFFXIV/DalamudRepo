@@ -30,6 +30,10 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v6
 
+      - name: Include the full HTML build report
+        shell: bash
+        run: cp latest-report.html site/report.html
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:
