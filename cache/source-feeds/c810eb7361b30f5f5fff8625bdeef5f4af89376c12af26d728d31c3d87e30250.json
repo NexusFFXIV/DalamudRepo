@@ -1,0 +1,16 @@
+{
+  "Name": "XIV Keyboard",
+  "Author": "αCentauri",
+  "Description": "An on-screen virtual keyboard designed for controller users in FFXIV.",
+  "Punchline": "On-screen keyboard for controller input.",
+  "InternalName": "XIVKeyboard",
+  "AssemblyVersion": "0.0.2.0",
+  "RepoUrl": "https://github.com/alpha-Centauri85/XIV_keyboard",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 14,
+  "IsHide": false,
+  "IsTestingExclusive": false,
+  "DownloadLinkInstall": "https://github.com/alpha-Centauri85/XIV_keyboard/releases/download/0.0.2/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/alpha-Centauri85/XIV_keyboard/releases/download/0.0.2/latest.zip",
+  "IconUrl": "https://raw.githubusercontent.com/alpha-Centauri85/XIV_keyboard/main/Resources/icon.png"
+}

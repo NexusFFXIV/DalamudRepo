@@ -1,0 +1,129 @@
+[
+  {
+    "Author": "nainaiowo",
+    "Name": "Eidos",
+    "Punchline": "A Gposing tool.",
+    "Description": "A Gposing and scene tool.\n",
+    "Tags": [
+      "gpose",
+      "pose",
+      "scene",
+      "studio"
+    ],
+    "InternalName": "Eidos",
+    "RepoUrl": "https://github.com/Nainaiowo/Eidos",
+    "DownloadCount": 366,
+    "LastUpdate": 1785334785,
+    "TestingAssemblyVersion": "0.1.0.94",
+    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/168/Eidos/versions/0.1.0.94/install/testing.zip",
+    "TestingDalamudApiLevel": "15",
+    "IsTestingExclusive": true,
+    "AssemblyVersion": "0.1.0.94",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "In Pose > Body controls, select Left hand and use the arrows to place it. Drag the curved handle at the elbow to swing the elbow while the hand stays in place. The arm remembers its bend direction when you release and move the hand again, including after straightening and bending the arm. Each drag has its own Undo step."
+  },
+  {
+    "Author": "nainaiowo",
+    "Name": "Better Deaths",
+    "Punchline": "A clearer party death review.",
+    "Description": "Records party deaths with pull grouping, fatal events, active statuses, and recent action timelines.",
+    "Tags": [
+      "death",
+      "recap",
+      "combat",
+      "progression"
+    ],
+    "InternalName": "BetterDeaths",
+    "RepoUrl": "https://github.com/Nainaiowo/better-deaths",
+    "DownloadCount": 24678,
+    "LastUpdate": 1797084137,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/160/BetterDeaths/versions/1.0.0.86/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/160/BetterDeaths/versions/1.0.0.86/update/latest.zip",
+    "AssemblyVersion": "1.0.0.86",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "v1.0.0.86 Stable update\n\nStatus Info\n- Ever wished you could make your debuffs bigger without making everything else on your screen bigger, too?\n- Status Info is a new addition to the HUD section, giving you greater control over how your character’s active effects are displayed.\n- Customize icon sizes from 16–128 px and timer sizes independently from 8–48 px.\n- Separate Enhancements, Enfeeblements, Conditional Enhancements, and Other effects into individually customizable bars.\n- Adjust spacing, icons per row, positioning, and visibility for each group.\n- Includes stack indicators, dispellable debuff indicators, hover tooltips, and a live customization preview.\n\nGCD Timeline & History — Tincture Windows\n- Did you actually squeeze that last GCD into your potion window? Now you can find out.\n- A violet indicator appears along the right edge of abilities used during your tincture window.\n- The GCD Timeline now displays a dedicated tincture bar alongside the potion icon, making it easier to visualize your burst.\n- Tincture indicators coexist with existing raid buff, personal buff, and healing indicators.\n\nReplay Improvements\n- Enemy hitboxes are now visible in Replay, including encounters with multiple targetable enemies. Rings represent the enemy’s actual hitbox, with an additional indicator showing its facing direction.\n- Older recordings can also display hitboxes wherever sufficient encounter information is available.\n- Party HP, shields, mitigations, and debuffs now remain accessible alongside larger replay arenas, following the viewport as you scroll.\n\nFFLogs Imports\n- Forgot to have Better Deaths running during raid? We’ve got you covered.\n- Import an FFLogs report directly into Review and investigate individual deaths using the available damage, healing, HP, shield, and mitigation history.\n- Loading a report automatically opens the selected pull in Review.\n- Supported Dancing Mad Ultimate pulls can be opened directly in the WTF.DIG analyzer.\n- Setup instructions are available under Options → Allow FFLogs imports, using your own FFLogs account.\n- Due to API limitations, imported pulls do not support Replay or What-if mitigation simulations. Please use the original FFLogs replay when reviewing imported encounters.\n\nDPS Meter\n- Added Hide widget outside combat for those who prefer a cleaner HUD between pulls.",
+    "TestingAssemblyVersion": "1.0.0.74",
+    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/160/BetterDeaths/versions/1.0.0.74/install/testing.zip",
+    "TestingDalamudApiLevel": "15",
+    "IconUrl": "https://puni.sh/api/plugins/icon/160",
+    "ImageUrls": [
+      "https://s3.puni.sh/media/plugin/160/image-g3ghdghfdxg.png",
+      "https://s3.puni.sh/media/plugin/160/image-5z5onzu9x23.png",
+      "https://s3.puni.sh/media/plugin/160/image-qbnq74tlgfr.png",
+      "https://s3.puni.sh/media/plugin/160/image-0qh8mcs4der.png",
+      "https://s3.puni.sh/media/plugin/160/image-qpe9awojfs.png",
+      "https://s3.puni.sh/media/plugin/160/image-a22gg0mb0um.png"
+    ]
+  },
+  {
+    "Author": "nainaiowo",
+    "Name": "Chibi Chaos",
+    "Punchline": "Scale down Chaos",
+    "Description": "Scales down Chaos in DMU for visibility.",
+    "Tags": [
+      "chaos",
+      "scale",
+      "ultimate"
+    ],
+    "InternalName": "ChibiChaos",
+    "RepoUrl": "https://github.com/Nainaiowo/chibi-chaos",
+    "DownloadCount": 423,
+    "LastUpdate": 1782971187,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/161/ChibiChaos/versions/0.1.17.7/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/161/ChibiChaos/versions/0.1.17.7/update/latest.zip",
+    "AssemblyVersion": "0.1.17.7",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "",
+    "IconUrl": "https://puni.sh/api/plugins/icon/161"
+  },
+  {
+    "Author": "nainaiowo",
+    "Name": "DMU Helper",
+    "Punchline": "Track DMU P3 Black Hole and P4 debuffs.",
+    "Description": "Shows a compact DMU helper window for P3 Black Hole assignments and P4 debuff guidance.",
+    "Tags": [
+      "dmu",
+      "p3",
+      "p4",
+      "blackhole",
+      "debuff",
+      "ultimate"
+    ],
+    "InternalName": "DMUP4DebuffHelper",
+    "RepoUrl": "https://github.com/Nainaiowo/dmu-p4-debuff-helper",
+    "DownloadCount": 2115,
+    "LastUpdate": 1787615360,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/162/DMUP4DebuffHelper/versions/0.1.0.18/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/162/DMUP4DebuffHelper/versions/0.1.0.18/update/latest.zip",
+    "AssemblyVersion": "0.1.0.18",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "Updated /dmu, /dmuh, and /dmuhelper to open settings and removed the legacy P3 commands.",
+    "IconUrl": "https://puni.sh/api/plugins/icon/162"
+  },
+  {
+    "Author": "nainaiowo",
+    "Name": "DMU Mits",
+    "Punchline": "DMU mitigation timeline helper.",
+    "Description": "Shows upcoming dmu mitigation based on fight timeline",
+    "Tags": [
+      "dmu",
+      "mitigation",
+      "timeline",
+      "ultimate"
+    ],
+    "InternalName": "DMUMits",
+    "RepoUrl": "https://github.com/Nainaiowo/dmu-mits",
+    "DownloadCount": 1149,
+    "LastUpdate": 1796259775,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/166/DMUMits/versions/0.1.0.20/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/166/DMUMits/versions/0.1.0.20/update/latest.zip",
+    "AssemblyVersion": "0.1.0.20",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "Ikuya+ now reminds tanks on entering DMU or selecting the plan in duty to confirm their P3 strategy and MT/OT boss assignment. Tank role and Chaos/Exdeath assignment can now be saved in settings as well as with /dmit."
+  }
+]

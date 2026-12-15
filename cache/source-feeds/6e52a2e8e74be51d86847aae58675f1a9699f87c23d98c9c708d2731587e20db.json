@@ -1,0 +1,22 @@
+{
+  "Author": "juntalis",
+  "Name": "Island Optimizer",
+  "Punchline": "Plugin to optimize workshop production.",
+  "Description": "Plugin to optimize workshop production.",
+  "Changelog": "",
+  "InternalName": "Islander",
+  "AssemblyVersion": "0.5.0.0",
+  "RepoUrl": "https://github.com/juntalis/IslandOptimizerPlugin",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "utility"
+  ],
+  "DalamudApiLevel": 7,
+  "DownloadLinkInstall": "https://github.com/juntalis/DalamudPlugins/raw/main/plugins/Islander/latest.zip",
+  "IsHide": false,
+  "IsTestingExclusive": false,
+  "DownloadLinkTesting": "https://github.com/juntalis/DalamudPlugins/raw/main/plugins/Islander/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/juntalis/DalamudPlugins/raw/main/plugins/Islander/latest.zip",
+  "DownloadCount": 0,
+  "LastUpdate": "1662818169"
+}

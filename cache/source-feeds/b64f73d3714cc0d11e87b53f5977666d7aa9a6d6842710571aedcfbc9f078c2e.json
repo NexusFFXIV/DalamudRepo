@@ -1,0 +1,23 @@
+{
+  "Author": "Kat",
+  "Name": "Glamourer Roulette",
+  "InternalName": "GlamourerRoulette",
+  "Punchline": "Can't decide what outfit to pick? Let lady luck decide!",
+  "Description": "Just a randomized select for all your saved Glamourer designs",
+  "Tags": [
+    "Social"
+  ],
+  "AssemblyVersion": "1.0.2.1",
+  "TestingAssemblyVersion": "1.0.2.1",
+  "RepoUrl": "https://github.com/kathrindc/GlamourerRoulette",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 9,
+  "IsHide": "False",
+  "IsTestingExclusive": "False",
+  "DownloadCount": 1,
+  "LastUpdate": 1706044077,
+  "DownloadLinkInstall": "https://github.com/kathrindc/GlamourerRoulette/releases/download/1.0.2.1/GlamourerRoulette.zip",
+  "DownloadLinkUpdate": "https://github.com/kathrindc/GlamourerRoulette/releases/download/1.0.2.1/GlamourerRoulette.zip",
+  "DownloadLinkTesting": "https://github.com/kathrindc/GlamourerRoulette/releases/download/1.0.2.1/GlamourerRoulette.zip",
+  "IconUrl": "https://raw.githubusercontent.com/kathrindc/GlamourerRoulette/main/GlamourerRoulette/icon.png"
+}

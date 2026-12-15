@@ -1,0 +1,23 @@
+{
+  "Author": "UnbirthdayHatter",
+  "Name": "Inventory Combat Alert",
+  "InternalName": "InventoryCombatAlert",
+  "AssemblyVersion": "1.0.6.0",
+  "Description": "Warns you when your inventory is full upon entering combat.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/UnbirthdayHatter/Inventory-Combat-Alert",
+  "Tags": [
+    "inventory",
+    "combat",
+    "alert"
+  ],
+  "DalamudApiLevel": 14,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "DownloadLinkInstall": "https://github.com/UnbirthdayHatter/Inventory-Combat-Alert/raw/main/latest.zip",
+  "IsHide": false,
+  "IsTestingExclusive": false,
+  "IsDip17Plugin": true
+}

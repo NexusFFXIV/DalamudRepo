@@ -1,0 +1,24 @@
+{
+  "Author": "GitPaulo",
+  "Name": "CombatHeadgear",
+  "Description": "Toggle headgear visibility in and out of combat.",
+  "InternalName": "CombatHeadgear",
+  "AssemblyVersion": "4.0.0",
+  "RepoUrl": "https://github.com/GitPaulo/CombatHeadgear",
+  "IconUrl": "https://raw.githubusercontent.com/GitPaulo/CombatHeadgear/master/Data/icon.png",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "dalamud",
+    "headgear",
+    "visibility",
+    "combat",
+    "GitPaulo",
+    "artin"
+  ],
+  "DalamudApiLevel": 12,
+  "IsHide": "False",
+  "IsTestingExclusive": "False",
+  "DownloadLinkInstall": "https://github.com/GitPaulo/CombatHeadgear/releases/download/3.0.0/latest.zip",
+  "DownloadLinkTesting": "https://github.com/GitPaulo/CombatHeadgear/releases/download/3.0.0/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/GitPaulo/CombatHeadgear/releases/download/3.0.0/latest.zip"
+}

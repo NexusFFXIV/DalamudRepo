@@ -1,0 +1,30 @@
+{
+  "Author": "Pistachio Herald",
+  "Name": "Texas Hold'em Helper'",
+  "Punchline": "Play poker in game chat.",
+  "Description": "Use /holdem to open the window.",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "texas",
+    "hold'em",
+    "chat",
+    "game",
+    "cards",
+    "gambling",
+    "venue",
+    "party",
+    "gil",
+    "ace"
+  ],
+  "TestingDalamudApiLevel": 14,
+  "TestingAssemblyVersion": "0.18.0.1",
+  "TestingChangelog": "- Draw 5 gamemode added\n- Fixed wrong message about the blinds being written",
+  "DownloadLinkTesting": "https://github.com/Pistachio-dev/Texas-Hold-em-Helper-Plugin/releases/download/0.18.0.1_testing/HoldemHelper.zip",
+  "DalamudApiLevel": 15,
+  "AssemblyVersion": "0.19.0.1",
+  "Changelog": "- Updated for patch 7.5\n- \"Who's winning\" now works on 5-draw\n5-draw shows 5 question marks if the croupier is playing",
+  "DownloadLinkInstall": "https://github.com/Pistachio-dev/Texas-Hold-em-Helper-Plugin/releases/download/0.19.0.1_release/HoldemHelper.zip",
+  "DownloadLinkUpdate": "https://github.com/Pistachio-dev/Texas-Hold-em-Helper-Plugin/releases/download/0.19.0.1_release/HoldemHelper.zip",
+  "LastUpdate": 1790372494,
+  "InternalName": "HoldemHelper"
+}

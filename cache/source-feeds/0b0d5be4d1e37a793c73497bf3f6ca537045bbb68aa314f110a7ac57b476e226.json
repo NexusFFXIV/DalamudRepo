@@ -1,0 +1,26 @@
+{
+  "Author": "Pistachio Herald",
+  "Name": "Energy Saving Alt-Tab",
+  "Punchline": "Save power if you're not actually playing.",
+  "Description": "Slows the game FPS to a crawl when the window is inactive, saving GPU use. /esat opens the configuration window",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "energy",
+    "saving",
+    "background",
+    "multitasking",
+    "afk",
+    "party finder"
+  ],
+  "TestingDalamudApiLevel": 13,
+  "TestingAssemblyVersion": "0.0.0.2",
+  "TestingChangelog": "- Initial release",
+  "DownloadLinkTesting": "https://github.com/Pistachio-dev/EnergySavingAltTab/releases/download/0.0.0.2_testing/EnergySavingAltTab.zip",
+  "DalamudApiLevel": 14,
+  "AssemblyVersion": "0.0.0.3",
+  "Changelog": "- Patch 7.4",
+  "DownloadLinkInstall": "https://github.com/Pistachio-dev/EnergySavingAltTab/releases/download/0.0.0.3_release/EnergySavingAltTab.zip",
+  "DownloadLinkUpdate": "https://github.com/Pistachio-dev/EnergySavingAltTab/releases/download/0.0.0.3_release/EnergySavingAltTab.zip",
+  "LastUpdate": 1766255018,
+  "InternalName": "EnergySavingAltTab"
+}

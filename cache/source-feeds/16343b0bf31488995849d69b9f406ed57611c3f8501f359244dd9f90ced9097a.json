@@ -1,0 +1,22 @@
+{
+  "Name": "FFXIVmon",
+  "Author": "Mulle",
+  "Description": "A fun minigame where you can catch different monsters in the FFXIV-world and collect them for your own enjoyment or battle. Feedback appreciated",
+  "Punchline": "A monster-catching minigame! You got to catch them all!",
+  "InternalName": "FFXIVmon",
+  "AssemblyVersion": "0.0.0.1",
+  "RepoUrl": "https://github.com/MulleMjau/FFXIVmon",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 14,
+  "IsHide": false,
+  "IsTestingExclusive": true,
+  "DownloadLinkInstall": "https://github.com/MulleMjau/FFXIVmon/releases/download/v0.0.0.1.1/FFXIVmon_test_v2.zip",
+  "DownloadLinkTesting": "https://github.com/MulleMjau/FFXIVmon/releases/download/v0.0.0.1.1/FFXIVmon_test_v2.zip",
+  "DownloadLinkUpdate": "https://github.com/MulleMjau/FFXIVmon/releases/download/v0.0.0.1.1/FFXIVmon_test_v2.zip",
+  "DownloadCount": 0,
+  "LastUpdate": 1769300013,
+  "IconUrl": "https://raw.githubusercontent.com/MulleMjau/FFXIVmon/master/Data/FFXIVmon.png",
+  "DownloadLinkInstallSha256": "61858781de5716b10f441d2ad57291153904d0496db8015af551d005e3886866",
+  "DownloadLinkTestingSha256": "61858781de5716b10f441d2ad57291153904d0496db8015af551d005e3886866",
+  "DownloadLinkUpdateSha256": "61858781de5716b10f441d2ad57291153904d0496db8015af551d005e3886866"
+}

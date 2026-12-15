@@ -1,0 +1,34 @@
+{
+  "Author": "SpecialAgentSkye",
+  "Name": "SkyeMeter 2.0",
+  "InternalName": "SkyeMeter",
+  "AssemblyVersion": "3.0.2.0",
+  "Description": "SkyeMeter connects to IINACT to display real-time DPS, HPS, and encounter statistics with a customizable ImGui interface. Features include pet damage merging, dual DPS/HPS tables, history tracking, and extensive visual customization. Additionally, we calculate the actual healing done, instead of merging healing and overhealing, for a REAL display of the healing done by each Combatant.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/SpecialAgentSkye/SkyeMeter-2.0",
+  "Tags": [
+    "dps",
+    "meter",
+    "overlay",
+    "combat",
+    "parser"
+  ],
+  "CategoryTags": [
+    "ui",
+    "utility"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "A modern DPS meter overlay for FFXIV",
+  "Changelog": "Add BST. Add support for unknown ability names from IINACT. Fix a bug that caused NaN in rdps calculations",
+  "AcceptsFeedback": true,
+  "DownloadLinkInstall": "https://raw.githubusercontent.com/SpecialAgentSkye/SkyeMeter-2.0/main/plugins/SkyeMeter/latest.zip",
+  "DownloadLinkUpdate": "https://raw.githubusercontent.com/SpecialAgentSkye/SkyeMeter-2.0/main/plugins/SkyeMeter/latest.zip",
+  "DownloadLinkTesting": "https://raw.githubusercontent.com/SpecialAgentSkye/SkyeMeter-2.0/main/plugins/SkyeMeter/latest.zip",
+  "IsHide": false,
+  "IsTestingExclusive": false,
+  "LastUpdated": "1785785760"
+}

@@ -1,0 +1,29 @@
+{
+  "Author": "Eorzea Vibes",
+  "Name": "Eorzea Mapper",
+  "Punchline": "Recieve updates of your current location",
+  "Description": "Connects to the Eorzea Mapper local server to send updates of your current location for display in the webapp",
+  "Changelog": "",
+  "InternalName": "Eorzea Vibes",
+  "AssemblyVersion": "0.1.0",
+  "RepoUrl": "https://codeberg.org/eorzeavibes/eorzeamapper-plugin",
+  "ApplicableVersion": "any",
+  "CategoryTags": [
+    "map",
+    "minimap",
+    "location",
+    "real-time"
+  ],
+  "DalamudApiLevel": 9,
+  "IconUrl": "",
+  "ImageUrls": [
+    ""
+  ],
+  "DownloadLinkInstall": "https://codeberg.org/eorzeavibes/eorzeamapper-plugin/releases/download/0.1.0/latest.zip",
+  "IsHide": false,
+  "IsTestingExclusive": false,
+  "DownloadLinkTesting": "https://codeberg.org/eorzeavibes/eorzeamapper-plugin/releases/download/0.1.0/latest.zip",
+  "DownloadLinkUpdate": "https://codeberg.org/eorzeavibes/eorzeamapper-plugin/releases/download/0.1.0/latest.zip",
+  "DownloadCount": 0,
+  "LastUpdate": "1713735365"
+}

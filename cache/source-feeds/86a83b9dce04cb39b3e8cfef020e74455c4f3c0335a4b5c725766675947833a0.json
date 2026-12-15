@@ -1,0 +1,25 @@
+{
+  "Author": "DhogGPT",
+  "Name": "Fren Rider",
+  "InternalName": "FrenRider",
+  "Punchline": "Multiboxing follow and automation companion for FFXIV.",
+  "Description": "Native Dalamud plugin for managing 2+ characters in various situations. Follow party members, auto-mount, combat integration, and more. Use /frenrider or /fr to open.",
+  "ApplicableVersion": "any",
+  "IconUrl": "https://raw.githubusercontent.com/McVaxius/FrenRider/master/FrenRider/images/icon.png",
+  "Tags": [
+    "multibox",
+    "follow",
+    "automation",
+    "party",
+    "mount"
+  ],
+  "RepoUrl": "https://github.com/McVaxius/FrenRider",
+  "AssemblyVersion": "4.1.0.43",
+  "DalamudApiLevel": 15,
+  "DownloadLinkInstall": "https://github.com/McVaxius/FrenRider/releases/download/v4.1.0.43/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/McVaxius/FrenRider/releases/download/v4.1.0.43/latest.zip",
+  "DownloadLinkTesting": "https://github.com/McVaxius/FrenRider/releases/latest/download/latest.zip",
+  "IsHide": false,
+  "IsTestingExclusive": false,
+  "LoadPriority": 0
+}

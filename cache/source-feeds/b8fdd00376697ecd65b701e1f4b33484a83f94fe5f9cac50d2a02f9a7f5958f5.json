@@ -1,0 +1,53 @@
+[
+  {
+    "Author": "Nylfae",
+    "Name": "Dynamis",
+    "Punchline": "Developer/debugging/RE tool and experiment workbench.",
+    "Description": "This plugin contains various tools to help reverse engineering the game through dynamic analysis, and prototyping things.",
+    "Tags": [
+      "reverse-engineering",
+      "developer-tools"
+    ],
+    "InternalName": "Dynamis",
+    "AssemblyVersion": "0.0.0.0",
+    "TestingAssemblyVersion": "0.1.4.3",
+    "RepoUrl": "https://github.com/Exter-N/Dynamis",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "IsHide": "False",
+    "IsTestingExclusive": "True",
+    "DownloadCount": 0,
+    "LastUpdate": 0,
+    "DownloadLinkInstall": "https://github.com/Exter-N/Dynamis/releases/download/0.0.0.0/Dynamis.zip",
+    "DownloadLinkTesting": "https://github.com/Exter-N/Dynamis/releases/download/testing_0.1.4.3/Dynamis.zip",
+    "DownloadLinkUpdate": "https://github.com/Exter-N/Dynamis/releases/download/0.0.0.0/Dynamis.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Exter-N/Dynamis/main/Dynamis/Resources/Dynamis128.png"
+  },
+  {
+    "Author": "Nylfae",
+    "Name": "Dynamis (with Hosted PowerShell)",
+    "Punchline": "Developer/debugging/RE tool and experiment workbench.",
+    "Description": "This plugin contains various tools to help reverse engineering the game through dynamic analysis, and prototyping things.",
+    "Tags": [
+      "reverse-engineering",
+      "developer-tools",
+      "powershell"
+    ],
+    "InternalName": "DynamisWithSMA",
+    "AssemblyVersion": "0.0.0.0",
+    "TestingAssemblyVersion": "0.1.4.3",
+    "RepoUrl": "https://github.com/Exter-N/Dynamis",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "IsHide": "False",
+    "IsTestingExclusive": "True",
+    "DownloadCount": 0,
+    "LastUpdate": 0,
+    "DownloadLinkInstall": "https://github.com/Exter-N/Dynamis/releases/download/0.0.0.0/DynamisWithSMA.zip",
+    "DownloadLinkTesting": "https://github.com/Exter-N/Dynamis/releases/download/testing_0.1.4.3/DynamisWithSMA.zip",
+    "DownloadLinkUpdate": "https://github.com/Exter-N/Dynamis/releases/download/0.0.0.0/DynamisWithSMA.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Exter-N/Dynamis/main/Dynamis/DynamisWithSMA128.png"
+  }
+]

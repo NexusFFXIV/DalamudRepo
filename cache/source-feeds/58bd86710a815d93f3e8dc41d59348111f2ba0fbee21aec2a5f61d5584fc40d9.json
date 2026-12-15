@@ -1,0 +1,23 @@
+{
+  "Author": "Herculezz",
+  "Name": "AutoDuty",
+  "Punchline": "AutoDuty",
+  "Description": "A plugin to run dungeons for you with Trust, Duty Support, Squadrons, Variants, and Regular, Requires BossMod, vnavmesh and a Rotation Plugin (BossMod AutoRotation or RotationSolverReborn)",
+  "Tags": [],
+  "InternalName": "AutoDuty",
+  "RepoUrl": "https://github.com/ffxivcode/AutoDuty",
+  "DownloadLinkInstall": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/latest.zip",
+  "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/latest.zip",
+  "AssemblyVersion": "0.0.0.138",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": "10",
+  "Changelog": "",
+  "IconUrl": "https://s3.puni.sh/media/plugin/54/icon-5fl06291wa6.png",
+  "ImageUrls": [
+    "https://s3.puni.sh/media/plugin/54/image-hvrwdgkl8q.png",
+    "https://s3.puni.sh/media/plugin/54/image-1yeu6th0q97.png",
+    "https://s3.puni.sh/media/plugin/54/image-z6g4ics19sr.png",
+    "https://s3.puni.sh/media/plugin/54/image-r78u17g2a2.png",
+    "https://s3.puni.sh/media/plugin/54/image-ck6e8juvxq.png"
+  ]
+}

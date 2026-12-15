@@ -1,0 +1,22 @@
+{
+  "Author": "Vueren Kuraenir",
+  "Name": "Reset Camera",
+  "InternalName": "ResetCamera",
+  "Punchline": "Reset the camera direction relative to the world!",
+  "Description": "This plugin will reset the Camera to a saved direction relative to the world, and NOT relative to the direction that the character is facing.",
+  "Changelog": "",
+  "IsHide": "False",
+  "IsTestingExclusive": "False",
+  "ApplicableVersion": "any",
+  "AssemblyVersion": "1.0.2.3",
+  "TestingAssemblyVersion": "1.0.2.3",
+  "DownloadCount": 0,
+  "LastUpdate": 0,
+  "LoadPriority": 0,
+  "RepoUrl": "https://github.com/Vueren/ResetCamera",
+  "DownloadLinkInstall": "https://github.com/Vueren/ResetCamera/blob/main/latest.zip?raw=true",
+  "DownloadLinkUpdate": "https://github.com/Vueren/ResetCamera/blob/main/latest.zip?raw=true",
+  "DownloadLinkTesting": "https://github.com/Vueren/ResetCamera/blob/main/latest.zip?raw=true",
+  "DalamudApiLevel": "15",
+  "IconUrl": "https://raw.githubusercontent.com/Vueren/ResetCamera/main/Data/icon.png"
+}

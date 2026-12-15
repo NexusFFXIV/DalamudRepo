@@ -1,0 +1,20 @@
+{
+  "Author": "glyceri",
+  "Name": "Silence No More",
+  "Punchline": "Shows whispers normally blocked during duties.",
+  "Description": "Shows whispers normally blocked during duties.",
+  "Tags": [
+    "Duty",
+    "Chat"
+  ],
+  "InternalName": "SilenceNoMore",
+  "RepoUrl": "https://github.com/Glyceri/SilenceNoMore",
+  "DownloadCount": 2554,
+  "LastUpdate": 1778738818,
+  "DownloadLinkInstall": "https://puni.sh/api/plugins/download/106/SilenceNoMore/versions/1.4.0.1/install/latest.zip",
+  "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/106/SilenceNoMore/versions/1.4.0.1/update/latest.zip",
+  "AssemblyVersion": "1.4.0.1",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": "15",
+  "Changelog": "API16=5"
+}

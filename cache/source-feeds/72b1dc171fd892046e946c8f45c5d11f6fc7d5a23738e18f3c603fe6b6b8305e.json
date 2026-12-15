@@ -1,0 +1,20 @@
+{
+  "Author": "NightmareXIV",
+  "Name": "Prioritizer",
+  "Punchline": "Prioritizer sets game's priority to high while crafting. ",
+  "Description": "Prioritizer sets game's priority to high while crafting. No more failed crafts due to random lags while game is minimized.",
+  "Changelog": "- 7.1 update",
+  "IsHide": false,
+  "InternalName": "Prioritizer",
+  "AssemblyVersion": "2.0.1.0",
+  "IsTestingExclusive": false,
+  "RepoUrl": "https://github.com/NightmareXIV/Prioritizer",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 11,
+  "DownloadCount": 10404,
+  "LastUpdate": 1731981086,
+  "DownloadLinkInstall": "https://github.com/NightmareXIV/Prioritizer/releases/download/2.0.1.0/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/NightmareXIV/Prioritizer/releases/download/2.0.1.0/latest.zip",
+  "SupportsProfiles": true,
+  "IconUrl": "https://raw.githubusercontent.com/NightmareXIV/Prioritizer/master/Prioritizer/images/icon.png"
+}

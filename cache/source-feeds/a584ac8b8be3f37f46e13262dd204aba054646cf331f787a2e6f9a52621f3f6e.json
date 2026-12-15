@@ -1,0 +1,21 @@
+{
+  "Author": "Rül Hölos",
+  "Name": "Bartender",
+  "InternalName": "Bartender",
+  "Punchline": "Save and load hotbars into profiles, re-use them later, profit.",
+  "Description": "Save and load hotbar profiles with chat commands and/or macros. Allows for automation too!",
+  "AssemblyVersion": "1.1.8.4",
+  "TestingAssemblyVersion": "1.1.8.4",
+  "RepoUrl": "https://github.com/RulHolos/Bartender",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "Tags": [
+    "hotbar",
+    "ui",
+    "menu"
+  ],
+  "IconUrl": "https://raw.githubusercontent.com/RulHolos/Bartender/master/images/icon.png",
+  "DownloadLinkInstall": "https://github.com/RulHolos/Bartender/releases/download/v3.0.0/latest.zip",
+  "DownloadLinkTesting": "https://github.com/RulHolos/Bartender/releases/download/v3.0.0/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/RulHolos/Bartender/releases/download/v3.0.0/latest.zip"
+}

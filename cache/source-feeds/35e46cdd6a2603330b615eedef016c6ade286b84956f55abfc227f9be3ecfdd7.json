@@ -1,0 +1,19 @@
+{
+  "Author": "JoeXL",
+  "Name": "BLM Copium",
+  "Description": "Attempt to make BLM fun again",
+  "InternalName": "BlmCopium",
+  "AssemblyVersion": "1.0.0.3",
+  "RepoUrl": "https://github.com/JoeXL/BlmCopiumPlugin",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "dalamud",
+    "blm"
+  ],
+  "DalamudApiLevel": 15,
+  "IsHide": "False",
+  "IsTestingExclusive": "False",
+  "DownloadLinkInstall": "https://github.com/JoeXL/BlmCopiumPlugin/releases/download/v1.0.0.3/BLM.Copium.zip",
+  "DownloadLinkTesting": "https://github.com/JoeXL/BlmCopiumPlugin/releases/download/v1.0.0.3/BLM.Copium.zip",
+  "DownloadLinkUpdate": "https://github.com/JoeXL/BlmCopiumPlugin/releases/download/v1.0.0.3/BLM.Copium.zip"
+}

@@ -1,0 +1,105 @@
+[
+  {
+    "Author": "Asuna",
+    "Name": "AutoMinion",
+    "Punchline": "Automatically dismiss your minion when entering a house and summon it back when you leave",
+    "Description": "Automatically dismiss your minion when entering a house and summon it back when you leave",
+    "Tags": [
+      "minion",
+      "venues"
+    ],
+    "InternalName": "AutoMinion",
+    "RepoUrl": "https://projects.gamba.pro/Asuna/AutoMinion",
+    "DownloadCount": 557,
+    "LastUpdate": 1790717830,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/142/AutoMinion/versions/1.1.0.10/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/142/AutoMinion/versions/1.1.0.10/update/latest.zip",
+    "AssemblyVersion": "1.1.0.10",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "Fixing crash from not on main thread",
+    "IconUrl": "https://puni.sh/api/plugins/icon/142"
+  },
+  {
+    "Author": "Asuna",
+    "Name": "SimpleMiniGames",
+    "Punchline": "DICE! GAMES! UNO! Cards Against Humanity!",
+    "Description": "A fun collection of bar games, Cards Against Humanity, Liar's Dice and UNO",
+    "Tags": [
+      "uno",
+      "minigames",
+      "asu",
+      "klia",
+      "bacarrat",
+      "heaven or hell",
+      "Absolute Zero",
+      "Multiplayer",
+      "SimpleGamba",
+      "Cards Against Humanity",
+      "CAH",
+      "Liar's Dice"
+    ],
+    "InternalName": "SimpleMiniGames",
+    "RepoUrl": "https://projects.gamba.pro/Asuna/simpleminigames",
+    "DownloadCount": 6611,
+    "LastUpdate": 1796444302,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/141/SimpleMiniGames/versions/1.0.4.0/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/141/SimpleMiniGames/versions/1.0.4.0/update/latest.zip",
+    "AssemblyVersion": "1.0.4.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "Added Double Down game",
+    "IconUrl": "https://puni.sh/api/plugins/icon/141",
+    "ImageUrls": [
+      "https://s3.puni.sh/media/plugin/141/image-22fadvpfbgc.png"
+    ]
+  },
+  {
+    "Author": "Asuna",
+    "Name": "HuntAlerts",
+    "Punchline": "Notifies you when hunt trains are starting soon",
+    "Description": "Notifies you when hunt trains are starting soon\nSupports NA/EU/OCE/JP",
+    "Tags": [
+      "hunt",
+      "train",
+      "boat",
+      "rank"
+    ],
+    "InternalName": "HuntAlerts",
+    "RepoUrl": "https://projects.gamba.pro/Asuna/HuntAlerts",
+    "DownloadCount": 20339,
+    "LastUpdate": 1797140859,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/143/HuntAlerts/versions/1.4.1.16/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/143/HuntAlerts/versions/1.4.1.16/update/latest.zip",
+    "AssemblyVersion": "1.4.1.16",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "Added bozja IPC",
+    "IconUrl": "https://puni.sh/api/plugins/icon/143"
+  },
+  {
+    "Author": "Asuna",
+    "Name": "PartyFinderEx",
+    "Punchline": "Enhanced Party Finder with filtering, sorting, search, and custom alerts.",
+    "Description": "View FFXIV party listings with advanced filtering, sorting, and search capabilities. Set up custom alerts for specific duties or conditions. Use /pfex to open.\n\nThis uses the https://xivpf.com website as it's datasource and will also contribute pf listings back to the site.",
+    "Tags": [
+      "party",
+      "finder",
+      "pf",
+      "listings",
+      "alerts",
+      "filter"
+    ],
+    "InternalName": "PartyFinderEx",
+    "RepoUrl": "https://projects.gamba.pro/Asuna/partyfinderex",
+    "DownloadCount": 1225,
+    "LastUpdate": 1794154177,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/150/PartyFinderEx/versions/0.1.0.0/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/150/PartyFinderEx/versions/0.1.0.0/update/latest.zip",
+    "AssemblyVersion": "0.1.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "Added  Does Not Contain options in the alert filters",
+    "IconUrl": "https://puni.sh/api/plugins/icon/150"
+  }
+]

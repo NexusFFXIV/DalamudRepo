@@ -1,0 +1,22 @@
+{
+  "Author": "Seathasky (XIV on Mac Team)",
+  "Name": "Zone Level Guide",
+  "Description": "Shows level ranges in zones and teleport replacement.",
+  "Punchline": "Never wonder 'What level is this zone?' again!",
+  "InternalName": "ZoneLevelGuide",
+  "AssemblyVersion": "2.0.0.6",
+  "DalamudApiLevel": 15,
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/Seathasky/ZoneLevelGuide",
+  "DownloadLinkInstall": "https://github.com/Seathasky/ZoneLevelGuide/releases/download/v2.0.0.6/ZoneLevelGuide.zip",
+  "DownloadLinkTesting": "https://github.com/Seathasky/ZoneLevelGuide/releases/download/v2.0.0.6/ZoneLevelGuide.zip",
+  "DownloadLinkUpdate": "https://github.com/Seathasky/ZoneLevelGuide/releases/download/v2.0.0.6/ZoneLevelGuide.zip",
+  "Tags": [
+    "zone",
+    "leveling"
+  ],
+  "IconUrl": "https://github.com/Seathasky/ZoneLevelGuide/raw/main/ZoneLevelGuide/Images/icon.png",
+  "ImageUrls": [],
+  "IsHide": "False",
+  "IsTestingExclusive": "False"
+}

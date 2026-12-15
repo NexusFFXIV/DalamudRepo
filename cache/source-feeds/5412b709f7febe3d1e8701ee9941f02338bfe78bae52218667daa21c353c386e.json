@@ -1,0 +1,22 @@
+{
+  "Author": "Mora, Misty",
+  "Name": "Nomenclature",
+  "Punchline": "What's in a name?",
+  "Description": "This plugin allows you to view names of others, as set by themselves!",
+  "Tags": [
+    "name",
+    "ui"
+  ],
+  "InternalName": "NomenclatureClient",
+  "RepoUrl": "https://github.com/nomenclature-xiv/Nomenclature",
+  "DownloadCount": 0,
+  "LastUpdated": 1746332595,
+  "DownloadLinkInstall": "https://github.com/nomenclature-xiv/Nomenclature/releases/download/v0.5.2/Nomenclature.zip",
+  "DownloadLinkUpdate": "https://github.com/nomenclature-xiv/Nomenclature/releases/download/v0.5.2/Nomenclature.zip",
+  "AssemblyVersion": "0.5.2",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "Changelog": "",
+  "TestingAssemblyVersion": "0.5.2",
+  "IconUrl": "https://raw.githubusercontent.com/nomenclature-xiv/Nomenclature/main/Images/nomenclature.png"
+}

@@ -1,0 +1,25 @@
+{
+  "Author": "silusffxi",
+  "Name": "xiv-stats-tracker",
+  "Punchline": "Count things.",
+  "Description": "A simple plugin that can be used to count things.",
+  "Tags": [
+    "Stats",
+    "UI"
+  ],
+  "InternalName": "xiv-stats-tracker",
+  "AssemblyVersion": "1.0.3",
+  "RepoUrl": "https://gitlab.com/silusffxi/xiv-stats-tracker",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 10,
+  "LoadPriority": 0,
+  "ImageUrls": null,
+  "IconUrl": null,
+  "IsHide": false,
+  "IsTestingExclusive": false,
+  "DownloadCount": 0,
+  "LastUpdate": "1729464093",
+  "DownloadLinkInstall": "https://gitlab.com/silusffxi/dalamud-plugins/-/raw/main/xiv-stats-tracker/latest.zip",
+  "DownloadLinkTesting": "https://gitlab.com/silusffxi/dalamud-plugins/-/raw/main/xiv-stats-tracker/latest.zip",
+  "DownloadLinkUpdate": "https://gitlab.com/silusffxi/dalamud-plugins/-/raw/main/xiv-stats-tracker/latest.zip"
+}

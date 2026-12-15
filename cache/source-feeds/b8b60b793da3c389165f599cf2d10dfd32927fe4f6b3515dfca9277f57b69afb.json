@@ -1,0 +1,68 @@
+[
+  {
+    "Author": "yoyokity",
+    "Name": "TreasureBox",
+    "Punchline": "好用的百宝箱",
+    "Description": "好用的百宝箱",
+    "InternalName": "TreasureBox",
+    "AssemblyVersion": "2.0.1.0",
+    "RepoUrl": "https://github.com/yoyokity/TreasureBox",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "plugin"
+    ],
+    "DalamudApiLevel": 11,
+    "DownloadLinkInstall": "https://github.com/moewcorp/DalamudPlugins/raw/main/plugins/TreasureBox/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkTesting": "https://github.com/moewcorp/DalamudPlugins/raw/main/plugins/TreasureBox/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/moewcorp/DalamudPlugins/raw/main/plugins/TreasureBox/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": "1740199225"
+  },
+  {
+    "Author": "gamous",
+    "Name": "Chameleon",
+    "Punchline": "Real fakename in memory",
+    "Description": "Real fakename in memory",
+    "InternalName": "Chameleon",
+    "AssemblyVersion": "1.0.0.0",
+    "RepoUrl": "https://github.com/moewcorp/Chameleon",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "Fake"
+    ],
+    "DalamudApiLevel": 9,
+    "DownloadLinkInstall": "https://github.com/moewcorp/DalamudPlugins/raw/main/plugins/Chameleon/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkTesting": "https://github.com/moewcorp/DalamudPlugins/raw/main/plugins/Chameleon/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/moewcorp/DalamudPlugins/raw/main/plugins/Chameleon/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": "1740199225"
+  },
+  {
+    "Author": "developer",
+    "Name": "AutoQuest",
+    "Punchline": "Hello world",
+    "Description": "[测试][未完成][开坑][不确定能不能填完坑] 自动任务",
+    "InternalName": "AutoQuest",
+    "AssemblyVersion": "1.0.0.0",
+    "RepoUrl": "https://github.com/moewcorp/AutoQuest",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "quest",
+      "auto",
+      "plugin"
+    ],
+    "DalamudApiLevel": 9,
+    "IconUrl": "",
+    "DownloadLinkInstall": "https://github.com/moewcorp/DalamudPlugins/raw/main/plugins/AutoQuest/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkTesting": "https://github.com/moewcorp/DalamudPlugins/raw/main/plugins/AutoQuest/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/moewcorp/DalamudPlugins/raw/main/plugins/AutoQuest/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": "1740199225"
+  }
+]

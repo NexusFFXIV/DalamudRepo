@@ -1,0 +1,57 @@
+[
+  {
+    "Author": "SF-XIV",
+    "Name": "Visibility+",
+    "InternalName": "VisibilityPlus",
+    "Description": "Fork of Visibility plugin. Allows you to hide players, pets, chocobos and minions.\nIncludes VoidList, which is a better blacklist.\nAccessible via /pvis\nMore information available via /xlhelp.",
+    "Punchline": "Fork of Visibility plugin. Allows you to hide players, pets, chocobos and minions. (FP-Edition)",
+    "Tags": [
+      "Blacklist",
+      "Void",
+      "VoidList",
+      "Ban",
+      "Hide",
+      "Visibility",
+      "QoL"
+    ],
+    "AssemblyVersion": "1.1.9.3",
+    "isHide": false,
+    "isTestingExclusive": false,
+    "AcceptsFeedback": false,
+    "DownloadLinkInstall": "https://github.com/SF-XIV/VisibilityPluginPlus/releases/download/v1.1.9.3/latest.zip",
+    "DownloadLinkTesting": "https://github.com/SF-XIV/VisibilityPluginPlus/releases/download/v1.1.9.3/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/SF-XIV/VisibilityPluginPlus/releases/download/v1.1.9.3/latest.zip",
+    "RepoUrl": "https://github.com/SF-XIV/VisibilityPluginPlus",
+    "IconUrl": "https://raw.githubusercontent.com/SF-XIV/VisibilityPluginPlus/refs/heads/main/res/icon.png",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 14,
+    "LastUpdate": "1770596947"
+  },
+  {
+    "Author": "SF-XIV",
+    "Name": "Automaton Revamped",
+    "InternalName": "Automaton",
+    "AssemblyVersion": "0.0.0.0",
+    "Description": "Takes tweaks a bit further than intended",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://google.com",
+    "Tags": [
+      "automation",
+      "plugin"
+    ],
+    "DalamudApiLevel": 14,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://i.imgur.com/AVSzkMB.png",
+    "Punchline": "YoshiP would not approve",
+    "isHide": false,
+    "isTestingExclusive": false,
+    "AcceptsFeedback": false,
+    "DownloadLinkInstall": "https://github.com/SF-XIV/AutomatonRevamped/releases/download/v0.0.0.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/SF-XIV/AutomatonRevamped/releases/download/v0.0.0.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/SF-XIV/AutomatonRevamped/releases/download/v0.0.0.1/latest.zip",
+    "LastUpdate": "1770596947"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "Author": "ocealot",
+  "Name": "[BETA] VFXEditor",
+  "Punchline": "VFXEditor Beta Builds",
+  "Description": "VFX, animation, and sound editing plugin. Icon by PAPACHIN",
+  "Tags": [
+    "VFX",
+    "AVFX",
+    "Animation",
+    "Sound"
+  ],
+  "InternalName": "VFXEditor-Beta",
+  "AssemblyVersion": "2.0.0.4",
+  "TestingAssemblyVersion": "2.0.0.4",
+  "RepoUrl": "https://github.com/0ceal0t/Dalamud-VFXEditor",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "IsHide": "False",
+  "IsTestingExclusive": "False",
+  "DownloadCount": 1,
+  "LastUpdate": 1618608322,
+  "DownloadLinkInstall": "https://github.com/0ceal0t/Dalamud-VFXEditor/releases/download/2.0.0.4/VFXEditor-Beta.zip",
+  "DownloadLinkUpdate": "https://github.com/0ceal0t/Dalamud-VFXEditor/releases/download/2.0.0.4/VFXEditor-Beta.zip",
+  "DownloadLinkTesting": "https://github.com/0ceal0t/Dalamud-VFXEditor/releases/download/2.0.0.4/VFXEditor-Beta.zip",
+  "IconUrl": "https://raw.githubusercontent.com/0ceal0t/Dalamud-VFXEditor/main/assets/icon.png"
+}

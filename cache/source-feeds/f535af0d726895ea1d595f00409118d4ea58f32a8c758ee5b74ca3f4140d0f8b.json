@@ -1,0 +1,47 @@
+[
+  {
+    "Author": "Nala Praline",
+    "Name": "NalaPF",
+    "Punchline": "Auto-recreate your Party Finder after reco or datacenter switch",
+    "Description": "Captures your PF configuration and automatically recreates it after a disconnect or datacenter switch.\n\nCommands:\n/pfr",
+    "Tags": [
+      "party finder",
+      "pf"
+    ],
+    "InternalName": "NalaPF",
+    "RepoUrl": null,
+    "DownloadCount": 518,
+    "LastUpdate": 1794858458,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/140/NalaPF/versions/1.1.0.1/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/140/NalaPF/versions/1.1.0.1/update/latest.zip",
+    "AssemblyVersion": "1.1.0.1",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "The 60 minute refresh works again I guess I'm doing some tests :3",
+    "IconUrl": "https://puni.sh/api/plugins/icon/140"
+  },
+  {
+    "Author": "Nala Praline, Asuna",
+    "Name": "VenueScope",
+    "Punchline": "Browse FFXIV community events in-game.",
+    "Description": "Browse FFXIV community events directly in-game. Filter by data center, time, and tags.\n\nCommands:\n/venuescope or /vs: open VenueScope",
+    "Tags": [
+      "events",
+      "venue",
+      "community",
+      "partake",
+      "ffxivenue"
+    ],
+    "InternalName": "VenueScope",
+    "RepoUrl": null,
+    "DownloadCount": 16586,
+    "LastUpdate": 1796308609,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/122/VenueScope/versions/1.1.1.2/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/122/VenueScope/versions/1.1.1.2/update/latest.zip",
+    "AssemblyVersion": "1.1.1.2",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "North America and Europe characters now travel to each other's venues directly, without switching character. Oceania characters switch character for North America venues.",
+    "IconUrl": "https://puni.sh/api/plugins/icon/122"
+  }
+]

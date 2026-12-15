@@ -1,0 +1,25 @@
+{
+  "Author": "Det",
+  "Name": "Auto Hook",
+  "Punchline": "Makes fishing less (or more) boring",
+  "Description": "It hooks the fish for you, can you believe it?",
+  "InternalName": "AutoHook",
+  "RepoUrl": "https://github.com/InitialDet/AutoHook",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "Gathering",
+    "Fishing"
+  ],
+  "DalamudApiLevel": 9,
+  "AcceptsFeedback": false,
+  "IconUrl": "https://raw.githubusercontent.com/InitialDet/AutoHook/main/AutoHook/images/icon.png",
+  "Changelog": "Click the new Changelog button to see whats new",
+  "IsHide": "False",
+  "IsTestingExclusive": "False",
+  "AssemblyVersion": "3.0.0.7",
+  "LastUpdated": 1697671471,
+  "DownloadCount": 58292,
+  "DownloadLinkInstall": "https://github.com/InitialDet/AutoHook/releases/download/3.0.0.7/latest.zip",
+  "DownloadLinkTesting": "https://github.com/InitialDet/AutoHook/releases/download/3.0.0.7/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/InitialDet/AutoHook/releases/download/3.0.0.7/latest.zip"
+}

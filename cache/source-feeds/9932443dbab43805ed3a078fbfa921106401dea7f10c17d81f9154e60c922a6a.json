@@ -1,0 +1,20 @@
+{
+  "Author": "Adventure Machine",
+  "Name": "Adventure Machine",
+  "Punchline": "Multiplayer AI-driven roleplay session client",
+  "Description": "Connect to an Adventure Machine server to manage characters, worlds, and live roleplay sessions with AI dungeon master support. Auto-populates character data from your current FFXIV game state.",
+  "InternalName": "RP.Dalamud",
+  "AssemblyVersion": "1.0.1.6",
+  "TestingAssemblyVersion": "1.0.1.6",
+  "RepoUrl": "https://github.com/adventuremachine/dalamud-repo",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 14,
+  "TestingDalamudApiLevel": 14,
+  "IsHide": "False",
+  "IsTestingExclusive": "False",
+  "DownloadCount": 0,
+  "LastUpdate": 0,
+  "DownloadLinkInstall": "https://github.com/adventuremachine/dalamud-repo/releases/download/v1.0.1.6/AdventureMachine.zip",
+  "DownloadLinkTesting": "https://github.com/adventuremachine/dalamud-repo/releases/download/v1.0.1.6/AdventureMachine.zip",
+  "DownloadLinkUpdate": "https://github.com/adventuremachine/dalamud-repo/releases/download/v1.0.1.6/AdventureMachine.zip"
+}

@@ -1,0 +1,19 @@
+{
+  "Author": "Waitsnake",
+  "Name": "NotesPal",
+  "InternalName": "NotesPal",
+  "Punchline": "A tiny, boring, reliable notes plugin.",
+  "Description": "Make personal text notes for players you meet in game.\nRight-click on a player's name in the game and select 'New Note' to create a note or 'Open Note' to read a exsiting note.",
+  "ApplicableVersion": "any",
+  "Changelog": "Update to API15",
+  "RepoUrl": "https://github.com/Waitsnake/NotesPal",
+  "IconUrl": "https://raw.githubusercontent.com/Waitsnake/NotesPal/main/NotesPalIcon.png",
+  "ImageUrls": [],
+  "Tags": [
+    "plugin",
+    "notes",
+    "players"
+  ],
+  "AssemblyVersion": "0.2.0.0",
+  "DownloadLinkInstall": "https://github.com/Waitsnake/NotesPal/releases/download/0.2.0/Release.zip"
+}

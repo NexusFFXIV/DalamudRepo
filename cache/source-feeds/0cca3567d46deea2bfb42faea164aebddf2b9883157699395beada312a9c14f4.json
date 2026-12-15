@@ -1,0 +1,18 @@
+{
+  "Author": "haavis",
+  "Name": "Varangerfjorden",
+  "Punchline": "The ultimate Ocean Fishing plugin.",
+  "Description": "The ultimate Ocean Fishing plugin. Automatically suggests baits, logs each boat you're on, tracks progress to achievements, adds a global point leaderboard, and more!",
+  "InternalName": "Varangerfjorden",
+  "AssemblyVersion": "1.1.0.10",
+  "RepoUrl": "https://github.com/haavis/varangerfjorden",
+  "IconUrl": "https://raw.githubusercontent.com/haavis/varangerfjorden/main/Data/icon.png",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "ocean",
+    "fishing"
+  ],
+  "DalamudApiLevel": 14,
+  "DownloadLinkInstall": "https://github.com/haavis/varangerfjorden/releases/download/v1.1.0.10/Varangerfjorden.zip",
+  "DownloadLinkUpdate": "https://github.com/haavis/varangerfjorden/releases/download/v1.1.0.10/Varangerfjorden.zip"
+}

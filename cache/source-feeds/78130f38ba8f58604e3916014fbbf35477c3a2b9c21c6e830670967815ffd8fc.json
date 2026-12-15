@@ -1,0 +1,25 @@
+{
+  "Author": "Raya",
+  "Name": "Better Discord Rich Presence",
+  "Punchline": "Discord Rich Presence that allows you to utilize everything discord has to offer, including custom images, custom buttons, widgets, and more!",
+  "Description": "Discord Rich Presence that allows you to utilize everything discord has to offer, including custom images, custom buttons, widgets, and more!",
+  "Tags": [
+    "better",
+    "raya",
+    "discord",
+    "serahill",
+    "widget",
+    "Rich Presence"
+  ],
+  "InternalName": "BetterDiscordRichPresence",
+  "RepoUrl": "https://github.com/RayaSerahill/BetterDiscordRichpresence",
+  "DownloadCount": 511,
+  "LastUpdate": 1797122527,
+  "DownloadLinkInstall": "https://puni.sh/api/plugins/download/164/BetterDiscordRichPresence/versions/1.2.0.0/install/latest.zip",
+  "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/164/BetterDiscordRichPresence/versions/1.2.0.0/update/latest.zip",
+  "AssemblyVersion": "1.2.0.0",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": "15",
+  "Changelog": "",
+  "IconUrl": "https://puni.sh/api/plugins/icon/164"
+}

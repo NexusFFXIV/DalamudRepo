@@ -1,0 +1,26 @@
+{
+  "Author": "taco + echo (via ocealot)",
+  "Name": "VFXEditor - Degen Version",
+  "Punchline": "Hi.",
+  "Description": "Everything-including-the-kitchen-sink plugin with extra scales.",
+  "Tags": [
+    "VFX",
+    "AVFX",
+    "Animation",
+    "Sound"
+  ],
+  "InternalName": "VFXEditor",
+  "AssemblyVersion": "1.9.3.7",
+  "TestingAssemblyVersion": "1.9.3.7",
+  "RepoUrl": "https://github.com/taco1932/test",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "IsHide": "False",
+  "IsTestingExclusive": "False",
+  "DownloadCount": 9001,
+  "LastUpdate": 1618608322,
+  "DownloadLinkInstall": "https://github.com/taco1932/test/releases/download/v1.9.1.6/VFXEditor.zip",
+  "DownloadLinkUpdate": "https://github.com/taco1932/test/releases/download/v1.9.1.6/VFXEditor.zip",
+  "DownloadLinkTesting": "https://github.com/taco1932/test/releases/download/v1.9.1.6/VFXEditor.zip",
+  "IconUrl": "https://raw.githubusercontent.com/taco1932/test/main/assets/icon.png"
+}

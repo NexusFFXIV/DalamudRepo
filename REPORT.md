@@ -1,6 +1,6 @@
 # NexusFFXIV DalamudRepo – Build Report
 
-Generated: `12/15/2026 12:56:38`
+Generated: `12/15/2026 13:13:27`
 
 ## Outputs
 
@@ -131,7 +131,7 @@ Generated: `12/15/2026 12:56:38`
 | https://raw.githubusercontent.com/Aspher0/GlamMaster/main/GlamMaster.json | OK | 1 |
 | https://raw.githubusercontent.com/AsunaTsuki/dalamudplugins/main/repo.json | OK | 2 |
 | https://raw.githubusercontent.com/Athavar/Athavar.FFXIV.DalaRepo/master/pluginmaster.json | OK | 1 |
-| https://raw.githubusercontent.com/AtmoOmen/DalamudPlugins/main/pluginmaster.json | 404NotFound | 0 |
+| https://raw.githubusercontent.com/AtmoOmen/DalamudPlugins/main/pluginmaster.json | STALE_CACHE | 0 |
 | https://raw.githubusercontent.com/Atomoxide/DalamudPluginRepo/main/pluginmaster.json | OK | 2 |
 | https://raw.githubusercontent.com/aventurescence/churinplugins/main/pluginmaster.json | OK | 1 |
 | https://raw.githubusercontent.com/Averthian/Papers-Please-Dalamud/main/repo.json | OK | 1 |
@@ -466,7 +466,7 @@ Generated: `12/15/2026 12:56:38`
 | https://raw.githubusercontent.com/Sebane1/RoleplayingVoiceDalamud/master/repo.json | OK | 1 |
 | https://raw.githubusercontent.com/serifine/XIV-Chat-Scanner/main/repo.json | OK | 1 |
 | https://raw.githubusercontent.com/serifine/XIV-Chat-Tools/main/repo.json | OK | 1 |
-| https://raw.githubusercontent.com/Seruthei/AetherPlugins/main/repo.json | 404NotFound | 0 |
+| https://raw.githubusercontent.com/Seruthei/AetherPlugins/main/repo.json | STALE_CACHE | 0 |
 | https://raw.githubusercontent.com/Sevii77/animation_syncer/master/repo.json | OK | 1 |
 | https://raw.githubusercontent.com/Sevii77/ffxiv_materialui_accent/master/repo.json | OK | 1 |
 | https://raw.githubusercontent.com/Sevii77/Penumbra/master/repo.json | OK | 1 |
@@ -571,5 +571,58 @@ Generated: `12/15/2026 12:56:38`
 ## Deduplication
 
 Deduplication groups: **413**. The winner order remains version, Puni/author provenance, upstream provenance, source priority, then deterministic input order.
+
+| Plugin | Winner version | Winner source priority | Winner reason |
+|---|---|---:|---|
+| AbyssosToolbox | 1.0.0.8 | 0 | AUTHOR_MATCH |
+| AchManager | 1.7.0.0 | 0 | AUTHOR_MATCH |
+| ActionEffectRange | 2.0.1.6 | 0 | AUTHOR_MATCH |
+| ActionTimelineEx | 1.4.15 | 0 | HIGHEST_VERSION |
+| ActionTimelineReborn | 7.5.8.4 | 0 | FIRST_INPUT |
+| ActiveVenueFinder | 2.2.0.1 | 0 | FIRST_INPUT |
+| AdRunner | 1.2.0.0 | 0 | FIRST_INPUT |
+| AdventurerInNeed2 | 1.0.8.2 | 0 | FIRST_INPUT |
+| AetherCompassPreview | 1.6.4.0 | 0 | AUTHOR_MATCH |
+| AetherGotchi | 0.1.0.8 | 0 | HIGHEST_VERSION |
+| AetherLovePlugin | 2.8.0.0 | 0 | FIRST_INPUT |
+| Aetherment | 0.8.10.0 | 0 | FIRST_INPUT |
+| AetherRemoteClient | 2.10.3.3 | 0 | FIRST_INPUT |
+| AetherVoice | 2.7.0.0 | 0 | AUTHOR_MATCH |
+| AetheryteLinkInChat | 7.5.2.0 | 0 | AUTHOR_MATCH |
+| AnoMech | 0.5.3.0 | 0 | AUTHOR_MATCH |
+| AntiAfkKick-Dalamud | 2.1.0.12 | 0 | HIGHEST_VERSION |
+| AQuestReborn | 0.3.0.4 | 0 | HIGHEST_VERSION |
+| ARControl | 14.2 | 0 | AUTHOR_MATCH |
+| ARControlPRTest2 | 8.6.0 | 0 | FIRST_INPUT |
+| ARDiscard | 8.5 | 0 | FIRST_INPUT |
+| ArmoireAutoFill | 0.5.7.6 | 0 | FIRST_INPUT |
+| Artisan | 5.0.4.0 | 0 | FIRST_INPUT |
+| Athavar.FFXIV.Plugin | 2.5.1.0 | 0 | AUTHOR_MATCH |
+| AutoDailyTribes | 2.15.0.0 | 0 | FIRST_INPUT |
+| AutoDuty | 0.0.0.403 | 0 | FIRST_INPUT |
+| AutoFateGrind | 2.25.0.0 | 0 | FIRST_INPUT |
+| Autogardener | 0.3.9.2 | 0 | FIRST_INPUT |
+| AutoGcSupply | 1.8.1.0 | 0 | FIRST_INPUT |
+| AutoHook | 6.1.1.7 | 0 | FIRST_INPUT |
+| AutoHouseLottery | 1.5.0.0 | 0 | FIRST_INPUT |
+| AutoHuntGrinder | 1.14.0.0 | 0 | FIRST_INPUT |
+| AutoHuntTrain | 1.8.0.0 | 0 | FIRST_INPUT |
+| AutoJailMarker | 3.4.3.1 | 0 | FIRST_INPUT |
+| AutoKeyboundBrawler | 1.7.0.0 | 0 | FIRST_INPUT |
+| AutoLogin | 1.3.1.6 | 0 | AUTHOR_MATCH |
+| AutomarketPro | 1.0.0.39 | 0 | HIGHEST_VERSION |
+| Automaton | 69.240 | 0 | FIRST_INPUT |
+| AutoMinion | 1.1.0.10 | 0 | FIRST_INPUT |
+| AutoPillion | 1.0.0.6 | 0 | AUTHOR_MATCH |
+| AutoPotion | 0.2.5.10 | 0 | FIRST_INPUT |
+| AutoPvpSeriesGrind | 2.18.1.0 | 0 | FIRST_INPUT |
+| AutoRetainer | 4.6.2.37 | 0 | FIRST_INPUT |
+| AutoRetainerSellList | 1.2.6.0 | 0 | AUTHOR_MATCH |
+| AutoSeller | 1.8.1.0 | 0 | FIRST_INPUT |
+| AutoShopper | 1.10.1.0 | 0 | FIRST_INPUT |
+| AutoSightseeingLog | 1.12.1.0 | 0 | FIRST_INPUT |
+| AutoSummon | 1.2.3.1 | 0 | FIRST_INPUT |
+| AutoTravel | 0.0.8.1 | 0 | AUTHOR_MATCH |
+| AutoTreasureMaps | 1.7.1.0 | 0 | FIRST_INPUT |
 
 Full machine-readable details remain in ``build-report.json`` and the HTML report.

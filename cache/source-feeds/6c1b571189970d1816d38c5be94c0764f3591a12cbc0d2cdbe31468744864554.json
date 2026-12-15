@@ -1,0 +1,27 @@
+{
+  "Author": "rail",
+  "Name": "AetherBreakout",
+  "Punchline": "A classic arcade game.",
+  "Description": "A Breakout clone to play during queue times.",
+  "Changelog": "v1.2.2.0: Updated for api 13, patch 7.4\nv1.2.1.0: audio volume/windows fix.\nVersion 1.2.0.2: patch 7.3/api 13\n1.2.0.1:\n- Features:\n  - Added sfx, music, audio controls.\n  - Enhanced paddle collision physics.\n- Bug Fixes:\n  - Fixed power-up icons to mismatch the effects.\n  - Fixed an issue where power-up effects were not resetting correctly.\n  - Fixed the ball speed setting not being applied at the start of a new game.",
+  "IsHide": false,
+  "InternalName": "AetherBreakout",
+  "AssemblyVersion": "1.2.2.0",
+  "TestingAssemblyVersion": "1.2.2.0",
+  "IsTestingExclusive": false,
+  "RepoUrl": "https://github.com/rail2025/AetherBreakout",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "game",
+    "arcade",
+    "breakout"
+  ],
+  "DalamudApiLevel": 14,
+  "TestingDalamudApiLevel": 14,
+  "DownloadLinkInstall": "https://github.com/rail2025/AetherBreakout/releases/download/v1.2.2.0/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/rail2025/AetherBreakout/releases/download/v1.2.2.0/latest.zip",
+  "DownloadLinkTesting": "https://github.com/rail2025/AetherBreakout/releases/download/v1.2.2.0/latest.zip",
+  "LoadPriority": 0,
+  "SupportsProfiles": true,
+  "IconUrl": ""
+}

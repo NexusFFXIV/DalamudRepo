@@ -1,0 +1,22 @@
+{
+  "AssemblyVersion": "0.4.10.0",
+  "Punchline": "Plugin that automatically turns in collectables and buys specified scrip items",
+  "InternalName": "TheCollector",
+  "RepoUrl": "https://github.com/Ashylila/TheCollector",
+  "ApplicableVersion": "any",
+  "DownloadCount": 0,
+  "Tags": [
+    "collectables",
+    "automation"
+  ],
+  "DownloadLinkTesting": "https://raw.githubusercontent.com/owu4346/DaPCPluginRepo/main/plugins/TheCollector/latest.zip",
+  "AcceptsFeedback": false,
+  "Author": "DaPC",
+  "Name": "The Collector",
+  "IconUrl": "https://raw.githubusercontent.com/Ashylila/TheCollector/refs/heads/master/icon.png",
+  "DownloadLinkUpdate": "https://raw.githubusercontent.com/owu4346/DaPCPluginRepo/main/plugins/TheCollector/latest.zip",
+  "Description": "Automates collectable turn-ins and automatically purchases specified items when reaching scrip caps. Integrates with GatherBuddyReborn and Artisan, allowing you to create perfect loops of gathering, crafting, and turn-ins.",
+  "LastUpdate": 1778365413,
+  "DalamudApiLevel": 15,
+  "DownloadLinkInstall": "https://raw.githubusercontent.com/owu4346/DaPCPluginRepo/main/plugins/TheCollector/latest.zip"
+}

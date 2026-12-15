@@ -1,0 +1,20 @@
+{
+  "Author": "Fr4nsson",
+  "Name": "AntiAfk",
+  "InternalName": "AntiAfk",
+  "AssemblyVersion": "2.1.0.1",
+  "Description": "A Dalamud plugin that prevents being auto-kicked from FFXIV due to inactivity.\n\nUse //afk to open settings.\n\nOriginal code (AntiAfkKick-Dalamud) by Eternita\nhttps://github.com/Eternita-S/AntiAfkKick",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/FrankWan27/DalamudPlugins/tree/main/src/AntiAfk",
+  "DalamudApiLevel": 6,
+  "LoadPriority": 0,
+  "IconUrl": "https://raw.githubusercontent.com/FrankWan27/DalamudPlugins/main/plugins/AntiAfk/images/icon.png",
+  "Punchline": "Prevents being kicked due to inactivity.",
+  "IsHide": "False",
+  "IsTestingExclusive": "False",
+  "DownloadCount": 0,
+  "LastUpdate": "1661469825",
+  "DownloadLinkInstall": "https://github.com/FrankWan27/DalamudPlugins/raw/main/plugins/AntiAfk/latest.zip",
+  "DownloadLinkTesting": "https://github.com/FrankWan27/DalamudPlugins/raw/main/plugins/AntiAfk/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/FrankWan27/DalamudPlugins/raw/main/plugins/plugins/latest.zip"
+}

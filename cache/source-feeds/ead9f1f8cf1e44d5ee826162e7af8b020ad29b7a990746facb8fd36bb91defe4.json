@@ -1,0 +1,26 @@
+{
+  "Author": "DarkmodeLeyla",
+  "Name": "Astral Demo Plugin",
+  "InternalName": "Astral.Plugin",
+  "AssemblyVersion": "1.0.1",
+  "TestingAssemblyVersion": "1.0.1",
+  "Description": "Astral is an XML abstraction layer for Dalamud's ImGui bindings.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/NanaKhide/Astral",
+  "Tags": [
+    "demo",
+    "sample",
+    "ui"
+  ],
+  "IconUrl": "https://raw.githubusercontent.com/NanaKhide/Astral/master/Icon.png",
+  "DownloadLinkInstall": "https://github.com/NanaKhide/Astral/releases/download/v1.0.1/Astral.zip",
+  "DownloadLinkTesting": "https://github.com/NanaKhide/Astral/releases/download/v1.0.1/Astral.zip",
+  "DownloadLinkUpdate": "https://github.com/NanaKhide/Astral/releases/download/v1.0.1/Astral.zip",
+  "DalamudApiLevel": 14,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "Because ImGui is hard!",
+  "AcceptsFeedback": false
+}

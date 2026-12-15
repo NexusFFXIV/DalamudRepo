@@ -1,0 +1,23 @@
+{
+  "Author": "aauukerochan",
+  "Name": "Death Key Chord Plugin",
+  "Description": "Sends key chord on death. Defaults to holding F24, but can be configured. Recommend to use with Push to Mute in Discord for silly reasons.",
+  "InternalName": "DeathKeyChord",
+  "AssemblyVersion": "0.0.0.4",
+  "TestingAssemblyVersion": "0.0.0.4",
+  "RepoUrl": "https://github.com/aauukerochan/deathkeychord",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 14,
+  "Punchline": "Sends key chord on death.",
+  "IsHide": false,
+  "IsTestingExclusive": false,
+  "Tags": [
+    "discord",
+    "keychord",
+    "death"
+  ],
+  "DownloadLinkInstall": "https://github.com/aauukerochan/deathkeychord/releases/download/0.0.0.4/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/aauukerochan/deathkeychord/releases/download/0.0.0.4/latest.zip",
+  "DownloadLinkTesting": "https://github.com/aauukerochan/deathkeychord/releases/download/0.0.0.4/latest.zip",
+  "LastUpdate": 1770563222
+}

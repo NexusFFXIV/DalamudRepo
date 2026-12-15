@@ -1,0 +1,28 @@
+{
+  "Author": "Senya",
+  "Name": "Bloom Bell",
+  "InternalName": "BloomBell",
+  "AssemblyVersion": "0.1.3.1",
+  "Description": "Notifications for when you are waiting to fill.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/felpssantarosa/bloom-bell",
+  "Tags": [
+    "Notification",
+    "Raid",
+    "Party Finder",
+    "Discord"
+  ],
+  "CategoryTags": [
+    "utility"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "No more alt+tab anxiety on party finder!",
+  "AcceptsFeedback": true,
+  "DownloadLinkInstall": "https://github.com/felpssantarosa/bloom-bell/releases/download/v0.1.3.1/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/felpssantarosa/bloom-bell/releases/download/v0.1.3.1/latest.zip",
+  "IconUrl": "https://raw.githubusercontent.com/felpssantarosa/bloom-bell/master/BloomBell/resources/icon.png"
+}

@@ -1,0 +1,19 @@
+{
+  "Author": "Chalkos",
+  "Name": "Marketbuddy",
+  "Punchline": "Less clicks, more gil!",
+  "Description": "Helper for your day-to-day market operations.",
+  "InternalName": "Marketbuddy",
+  "AssemblyVersion": "0.3.0.0",
+  "RepoUrl": "https://github.com/laudrim6192/Marketbuddy",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 7,
+  "DownloadLinkInstall": "https://github.com/laudrim6192/Marketbuddy/raw/main/latest.zip",
+  "IsHide": false,
+  "IsTestingExclusive": false,
+  "DownloadLinkTesting": "https://github.com/laudrim6192/Marketbuddy/raw/main/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/laudrim6192/Marketbuddy/raw/main/latest.zip",
+  "DownloadCount": 1337,
+  "LastUpdated": "1632409669",
+  "Changelog": "Update Dalamud API level"
+}

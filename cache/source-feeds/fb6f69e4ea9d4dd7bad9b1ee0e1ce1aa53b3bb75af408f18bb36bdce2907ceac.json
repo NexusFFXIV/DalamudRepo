@@ -1,0 +1,22 @@
+{
+  "Author": "Taurenkey",
+  "Name": "Artisan",
+  "Punchline": "A 'simple' crafting plugin.",
+  "Description": "The all-in-one crafting plugin.",
+  "Tags": [
+    "crafting"
+  ],
+  "InternalName": "Artisan",
+  "RepoUrl": "https://github.com/PunishXIV/Artisan",
+  "DownloadCount": 344865,
+  "LastUpdate": 1701112385543,
+  "DownloadLinkInstall": "https://puni.sh/api/plugins/download/6/Artisan/versions/latest.zip",
+  "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/6/Artisan/versions/latest.zip",
+  "AssemblyVersion": "2.1.1.5",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": "9",
+  "Changelog": "- Warning messages added for master/expert recipes.\n- Adjustments to solver",
+  "TestingAssemblyVersion": "2.1.1.2",
+  "DownloadLinkTesting": "https://puni.sh/api/plugins/download/6/Artisan/versions/testing.zip",
+  "IconUrl": "https://s3.puni.sh/media/plugin/6/icon-3h8wd5b9qr.png"
+}

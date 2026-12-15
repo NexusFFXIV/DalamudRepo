@@ -1,0 +1,22 @@
+{
+  "Author": "Tiraesias",
+  "Name": "POV+",
+  "Punchline": "More immersive First Person + Motion Sickness!",
+  "Description": "Allows you to see your body in First Person along with optional Camera -> Head Bindings",
+  "Tags": [
+    "POV"
+  ],
+  "InternalName": "PovPlus",
+  "AssemblyVersion": "1.4.2.2",
+  "TestingAssemblyVersion": "1.5.2.4",
+  "RepoUrl": "https://github.com/TiraesiascenGraven/POVPlus",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "TestingDalamudApiLevel": 15,
+  "IsHide": "False",
+  "DownloadCount": 1,
+  "LastUpdate": 1766962802,
+  "DownloadLinkInstall": "https://github.com/TiraesiascenGraven/POVPlus/raw/main/POVPlusV3.zip",
+  "DownloadLinkTesting": "https://github.com/TiraesiascenGraven/POVPlus/raw/main/PovPlusBeta2.zip",
+  "DownloadLinkUpdate": "https://github.com/TiraesiascenGraven/POVPlus/raw/main/POVPlusV3.zip"
+}

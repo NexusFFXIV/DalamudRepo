@@ -1,0 +1,21 @@
+{
+  "Name": "Auto-status",
+  "InternalName": "AutoStatus",
+  "Author": "crweul",
+  "Punchline": "Toggle /afk or any status when the game loses focus.",
+  "Description": "Sets your status to /afk or any status of choice when the game isn't the foreground window, and reverts it when the game regains focus. Commands: /autostatus, /aus.",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 14,
+  "AssemblyVersion": "1.2.0",
+  "RepoUrl": "https://github.com/crweul/auto-status",
+  "AssetName": "latest.zip",
+  "DownloadCount": 15,
+  "DownloadLinkInstall": "https://github.com/crweul/auto-status/releases/latest/download/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/crweul/auto-status/releases/latest/download/latest.zip",
+  "LastUpdate": 1770848814,
+  "Tags": [
+    "utility",
+    "status",
+    "afk"
+  ]
+}

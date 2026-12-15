@@ -1,0 +1,50 @@
+[
+  {
+    "Author": "Naoki Egusa",
+    "Name": "AutoOBSRecorder",
+    "InternalName": "AutoOBSRecorder",
+    "AssemblyVersion": "0.0.1.1",
+    "Description": "",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "DownloadLinkInstall": "https://github.com/NaokiEgusa/NaokiEgusaPlugins/raw/main/plugins/AutoOBSRecorder/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkTesting": "https://github.com/NaokiEgusa/NaokiEgusaPlugins/raw/main/plugins/AutoOBSRecorder/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/NaokiEgusa/NaokiEgusaPlugins/raw/main/plugins/AutoOBSRecorder/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdated": "1796985934"
+  },
+  {
+    "Author": "Naoki Egusa",
+    "Name": "Laplace",
+    "InternalName": "Laplace",
+    "AssemblyVersion": "0.0.6.3",
+    "Description": "",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "DownloadLinkInstall": "https://github.com/NaokiEgusa/NaokiEgusaPlugins/raw/main/plugins/Laplace/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkTesting": "https://github.com/NaokiEgusa/NaokiEgusaPlugins/raw/main/plugins/Laplace/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/NaokiEgusa/NaokiEgusaPlugins/raw/main/plugins/Laplace/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdated": "1796985934"
+  },
+  {
+    "Author": "Naoki Egusa",
+    "Name": "Akashic Records",
+    "InternalName": "AkashicRecords",
+    "AssemblyVersion": "0.0.0.4",
+    "Description": "",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 14,
+    "DownloadLinkInstall": "https://github.com/NaokiEgusa/NaokiEgusaPlugins/raw/main/plugins/AkashicRecords/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkTesting": "https://github.com/NaokiEgusa/NaokiEgusaPlugins/raw/main/plugins/AkashicRecords/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/NaokiEgusa/NaokiEgusaPlugins/raw/main/plugins/AkashicRecords/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdated": "1796985934"
+  }
+]

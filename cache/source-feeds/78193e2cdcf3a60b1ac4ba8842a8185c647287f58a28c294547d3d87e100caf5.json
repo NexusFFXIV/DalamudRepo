@@ -1,0 +1,28 @@
+{
+  "Author": "rail",
+  "Name": "Aetherial Arena",
+  "Punchline": "Find and collect creatures to fight.",
+  "Description": "Pokemon cline mini battler game. Open with /aarena. Search and discover more creatures around the world.",
+  "Changelog": "v1.0.0.0:stable release\nv0.9.9.3:API 14, 7.4\nv0.9.9.2:Update to Dalamud api 13/patch 7.3, fix credits scrolling bug\nv0.9.9.1: reset ui scaling button, manual input",
+  "IsHide": false,
+  "InternalName": "AetherialArena",
+  "AssemblyVersion": "1.0.0.0",
+  "TestingAssemblyVersion": "1.0.0.0",
+  "IsTestingExclusive": false,
+  "RepoUrl": "https://github.com/rail2025/AetherialArena",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "find",
+    "collect",
+    "fight",
+    "minion battler"
+  ],
+  "DalamudApiLevel": 14,
+  "TestingDalamudApiLevel": 14,
+  "DownloadLinkInstall": "https://github.com/rail2025/AetherialArena/releases/download/v1.0.0.0/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/rail2025/AetherialArena/releases/download/v1.0.0.0/latest.zip",
+  "DownloadLinkTesting": "https://github.com/rail2025/AetherialArena/releases/download/v1.0.0.0/latest.zip",
+  "LoadPriority": 0,
+  "SupportsProfiles": true,
+  "IconUrl": "https://raw.githubusercontent.com/rail2025/AetherialArena/refs/heads/master/icon.png"
+}

@@ -1,0 +1,24 @@
+{
+  "Author": "Toshi",
+  "Name": "ToshiBox",
+  "Punchline": "Hello there",
+  "Description": "My own playground for plugin dev",
+  "Changelog": "https://github.com/Tykku/ToshiBox/releases",
+  "InternalName": "ToshiBox",
+  "AssemblyVersion": "7.5.7.1",
+  "RepoUrl": "https://github.com/Tykku/ToshiBox",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "ToshiBox"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadPriority": 0,
+  "IconUrl": "https://raw.githubusercontent.com/Tykku/ToshiBox/main/release/images/Icon.png",
+  "DownloadLinkInstall": "https://raw.githubusercontent.com/Tykku/ToshiBox/main/release/ToshiBox.zip",
+  "IsHide": false,
+  "IsTestingExclusive": false,
+  "DownloadLinkTesting": "https://raw.githubusercontent.com/Tykku/ToshiBox/main/release/ToshiBox.zip",
+  "DownloadLinkUpdate": "https://raw.githubusercontent.com/Tykku/ToshiBox/main/release/ToshiBox.zip",
+  "DownloadCount": 0,
+  "LastUpdate": "1792357363"
+}

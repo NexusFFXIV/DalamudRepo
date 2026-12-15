@@ -1,0 +1,48 @@
+[
+  {
+    "Author": "Asuna",
+    "Name": "GambaTracker",
+    "Description": "Dealer Tracker",
+    "InternalName": "GambaTracker",
+    "AssemblyVersion": "1.4.3",
+    "Changelog": "7.2 fixes",
+    "RepoUrl": "https://github.com/AsunaTsuki/GambaTracker",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "gamba",
+      "tracker"
+    ],
+    "DalamudApiLevel": 12,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "LastUpdated": 0,
+    "DownloadCount": 0,
+    "IconUrl": "https://raw.githubusercontent.com/AsunaTsuki/ignitevenue/main/gambatracker_logo_small.png",
+    "DownloadLinkInstall": "https://github.com/AsunaTsuki/GambaTracker/releases/download/v1.4.3/latest.zip",
+    "DownloadLinkTesting": "https://github.com/AsunaTsuki/GambaTracker/releases/download/v1.4.3/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/AsunaTsuki/GambaTracker/releases/download/v1.4.3/latest.zip"
+  },
+  {
+    "Author": "Asuna",
+    "Name": "AutoMinion",
+    "Description": "Automatically dismiss your minion when entering a house and summon it back when you leave",
+    "InternalName": "AutoMinion",
+    "AssemblyVersion": "1.0",
+    "Changelog": "7.2 fixes",
+    "RepoUrl": "https://github.com/AsunaTsuki/AutoMinion",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "minion",
+      "venues"
+    ],
+    "DalamudApiLevel": 12,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "LastUpdated": 0,
+    "DownloadCount": 0,
+    "IconUrl": "https://raw.githubusercontent.com/AsunaTsuki/AutoMinion/master/Data/morpho.jpg",
+    "DownloadLinkInstall": "https://github.com/AsunaTsuki/AutoMinion/releases/download/v1.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/AsunaTsuki/AutoMinion/releases/download/v1.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/AsunaTsuki/AutoMinion/releases/download/v1.0/latest.zip"
+  }
+]

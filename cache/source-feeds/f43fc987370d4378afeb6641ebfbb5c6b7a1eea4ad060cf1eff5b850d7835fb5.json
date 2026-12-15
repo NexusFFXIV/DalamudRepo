@@ -1,0 +1,24 @@
+{
+  "Author": "MilesNocte",
+  "Name": "PFLogs",
+  "InternalName": "PFLogs",
+  "AssemblyVersion": "0.0.1.0",
+  "Description": "Adds open fflogs to party list and pf list context menu",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "FFLogs",
+    "Tomestone",
+    "Party Finder"
+  ],
+  "RepoUrl": "https://github.com/Milesnocte/PFLogs",
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "Quickly check someones fflogs or tomestone",
+  "DownloadLinkInstall": "https://github.com/Milesnocte/PFLogs/releases/download/0.0.1.0/latest.zip",
+  "DownloadLinkTesting": "https://github.com/Milesnocte/PFLogs/releases/download/0.0.1.0/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/Milesnocte/PFLogs/releases/download/0.0.1.0/latest.zip",
+  "AcceptsFeedback": true
+}

@@ -1,0 +1,53 @@
+[
+  {
+    "Author": "TheHeadPatCat",
+    "Name": "Warrior of Lightning",
+    "Description": "Integration for Pishock and OpenShock devices.",
+    "Punchline": "Get Zapped for your mistakes.",
+    "InternalName": "WoLightning",
+    "AssemblyVersion": "0.7.9.7",
+    "TestingAssemblyVersion": "0.7.9.7",
+    "RepoUrl": "https://github.com/TheHeadPatCat/WoLightning",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "WoLighting",
+      "Pishock",
+      "Social"
+    ],
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "IconUrl": "https://raw.githubusercontent.com/TheHeadPatCat/WoLightning/master/etc/iconSmall.png",
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "LastUpdated": 1797105779,
+    "DownloadCount": 69,
+    "DownloadLinkInstall": "https://github.com/TheHeadPatCat/WoLightning/releases/download/0.7.9.7/latest.zip",
+    "DownloadLinkTesting": "https://github.com/TheHeadPatCat/WoLightning/releases/download/0.7.9.7/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/TheHeadPatCat/WoLightning/releases/download/0.7.9.7/latest.zip"
+  },
+  {
+    "Author": "TheHeadPatCat",
+    "Name": "ReeNamererer",
+    "Description": "Lets you rename NPCs and change their Nameplates",
+    "Punchline": "Rename NPCs and change their Nameplates.",
+    "InternalName": "ReeNamererer",
+    "AssemblyVersion": "0.1.0.0",
+    "TestingAssemblyVersion": "0.1.0.0",
+    "RepoUrl": "https://github.com/TheHeadpatCat/ReeNamererer",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "Rename",
+      "NPC",
+      "QoL"
+    ],
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "LastUpdated": 1795132700,
+    "DownloadCount": 420,
+    "DownloadLinkInstall": "https://github.com/TheHeadpatCat/ReeNamererer/releases/download/0.1.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/TheHeadpatCat/ReeNamererer/releases/download/0.1.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/TheHeadpatCat/ReeNamererer/releases/download/0.1.0.0/latest.zip"
+  }
+]

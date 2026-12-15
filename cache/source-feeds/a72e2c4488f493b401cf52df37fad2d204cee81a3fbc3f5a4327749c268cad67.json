@@ -1,0 +1,25 @@
+{
+  "Author": "ocealot,lumxiv",
+  "Name": "[LUMXIV] VFXEditor",
+  "Punchline": "VFXEditor but probably scuffed",
+  "Description": "NOT THE OFFICIAL REPO, SWITCH BACK TO IT ASAP IF YOU DONT KNOW WHY YOURE HERE",
+  "Tags": [
+    "VFX",
+    "AVFX",
+    "Animation",
+    "Sound"
+  ],
+  "InternalName": "VFXEditor-Beta",
+  "AssemblyVersion": "0.0.12.0",
+  "TestingAssemblyVersion": "0.0.12.0",
+  "RepoUrl": "https://github.com/lumxiv/Dalamud-VFXEditor",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "IsHide": "False",
+  "IsTestingExclusive": "False",
+  "LastUpdate": 1743419066,
+  "DownloadLinkInstall": "https://github.com/lumxiv/Dalamud-VFXEditor/releases/download/0.0.12.0/VFXEditor-Beta.zip",
+  "DownloadLinkUpdate": "https://github.com/lumxiv/Dalamud-VFXEditor/releases/download/0.0.12.0/VFXEditor-Beta.zip",
+  "DownloadLinkTesting": "https://github.com/lumxiv/Dalamud-VFXEditor/releases/download/0.0.12.0/VFXEditor-Beta.zip",
+  "IconUrl": "https://raw.githubusercontent.com/lumxiv/Dalamud-VFXEditor/main/assets/icon.png"
+}

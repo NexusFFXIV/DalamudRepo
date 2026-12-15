@@ -1,0 +1,23 @@
+{
+  "Author": "rauvagol",
+  "Name": "GamerCheck",
+  "Punchline": "View FFLogs links for your party.",
+  "Description": "Checks if your party members are gamers.",
+  "InternalName": "GamerCheck",
+  "AssemblyVersion": "0.0.0.4",
+  "RepoUrl": "https://github.com/rauvagol/gamercheck",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "party",
+    "fflogs",
+    "parse"
+  ],
+  "DalamudApiLevel": 14,
+  "DownloadLinkInstall": "https://github.com/rauvagol/gamercheck/releases/latest/download/gamercheck.zip",
+  "DownloadLinkUpdate": "https://github.com/rauvagol/gamercheck/releases/latest/download/gamercheck.zip",
+  "DownloadLinkTesting": "https://github.com/rauvagol/gamercheck/releases/latest/download/gamercheck.zip",
+  "IsHide": false,
+  "IsTestingExclusive": false,
+  "DownloadCount": 0,
+  "LastUpdate": "0"
+}

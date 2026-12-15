@@ -1,0 +1,18 @@
+{
+  "Author": "Meowdy-do",
+  "Name": "Crafting List",
+  "Punchline": "Craft stuffs",
+  "Description": "Craft your things",
+  "InternalName": "CraftingList",
+  "AssemblyVersion": "2.5.8",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "craft"
+  ],
+  "RepoUrl": "https://github.com/Junie-774/CraftingList",
+  "LoadPriority": 69,
+  "IsHide": false,
+  "DownloadLinkInstall": "https://raw.githubusercontent.com/Junie-774/CraftingList/main/CraftingList/latest.zip",
+  "DownloadLinkTesting": "https://raw.githubusercontent.com/Junie-774/CraftingList/main/CraftingList/latest.zip",
+  "DownloadLinkUpdate": "https://raw.githubusercontent.com/Junie-774/CraftingList/main/CraftingList/latest.zip"
+}

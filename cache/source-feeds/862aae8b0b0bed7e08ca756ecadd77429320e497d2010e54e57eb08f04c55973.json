@@ -1,0 +1,62 @@
+[
+  {
+    "Author": "Jukka",
+    "Name": "NecroLens",
+    "Punchline": "A true Necromancer always know the DeepDungeon ... everyone else just uses a high tech!",
+    "Description": "DeepDungeon Helper. Radar for Mobs, Aggro, Sight and everything else.",
+    "Changelog": "v1.0.7.3 repo change things",
+    "InternalName": "NecroLens",
+    "AssemblyVersion": "1.0.7.3",
+    "RepoUrl": "https://github.com/Jukkales/NecroLens",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "potd",
+      "hoh",
+      "eo",
+      "esp",
+      "radar",
+      "sonar",
+      "deep",
+      "dungeon"
+    ],
+    "DalamudApiLevel": 9,
+    "IconUrl": "https://github.com/Jukkales/NecroLens/raw/main/icon.png",
+    "ImageUrls": [],
+    "DownloadLinkInstall": "https://github.com/Jukkales/NecroLens/releases/latest/download/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkTesting": "https://github.com/Jukkales/NecroLens/releases/download/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Jukkales/NecroLens/releases/download/download/latest.zip",
+    "DownloadCount": 20204,
+    "LastUpdate": "1714859444"
+  },
+  {
+    "Author": "Jukka",
+    "Name": "HoardFarm",
+    "Punchline": "Become an accursed Hoarder!",
+    "Description": "Plugin to help farming DeepDungeon Hoards (...for you)",
+    "Changelog": "v1.5.2.5 repo change things",
+    "InternalName": "HoardFarm",
+    "AssemblyVersion": "1.5.2.5",
+    "RepoUrl": "https://github.com/Jukkales/HoardFarm",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "hoard",
+      "farm",
+      "help",
+      "hoarder",
+      "accursed",
+      "achievement"
+    ],
+    "DalamudApiLevel": 9,
+    "IconUrl": "https://github.com/Jukkales/HoardFarm/raw/main/icon.png",
+    "ImageUrls": [],
+    "DownloadLinkInstall": "https://github.com/Jukkales/HoardFarm/releases/latest/download/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkTesting": "https://github.com/Jukkales/HoardFarm/releases/download/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Jukkales/HoardFarm/releases/download/download/latest.zip",
+    "DownloadCount": 1253,
+    "LastUpdate": "1714859123"
+  }
+]
