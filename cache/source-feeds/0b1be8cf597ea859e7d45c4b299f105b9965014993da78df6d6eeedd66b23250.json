@@ -1,0 +1,20 @@
+{
+  "Author": "goat, maintained by Franze, edited by ShiftyKiwi",
+  "Name": "KiwiRichPresence",
+  "Punchline": "Customizable Discord Rich Presence for FFXIV",
+  "Description": "Forked and expanded Discord Rich Presence for FFXIV with templates, job/context presets, Beastmaster support, custom images, privacy controls, and live preview tools.",
+  "InternalName": "KiwiRichPresence",
+  "AssemblyVersion": "3.1.2.0",
+  "RepoUrl": "https://github.com/ShiftyKiwi/KiwiRichPresence",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "Discord",
+    "Rich Presence",
+    "Customization"
+  ],
+  "DalamudApiLevel": 15,
+  "DownloadLinkInstall": "https://github.com/ShiftyKiwi/KiwiRichPresence/releases/latest/download/KiwiRichPresence-latest.zip",
+  "DownloadLinkUpdate": "https://github.com/ShiftyKiwi/KiwiRichPresence/releases/latest/download/KiwiRichPresence-latest.zip",
+  "IconUrl": "https://raw.githubusercontent.com/ShiftyKiwi/KiwiRichPresence/main/KiwiRichPresence/icon.png",
+  "Changelog": "Added Beastmaster (BST) support for FFXIV Patch 7.56."
+}

@@ -2,7 +2,7 @@
   "Author": "konvarec",
   "Name": "HuntVoidWatcher",
   "InternalName": "HuntVoidWatcher",
-  "AssemblyVersion": "0.7.1.9",
+  "AssemblyVersion": "0.7.1.10",
   "Description": "Synchronizes active character world/area status to a shared spreadsheet for S-rank hunt observation.",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/konvarec/HuntVoidWatcherCustomRepo",
@@ -23,8 +23,8 @@
   "ImageUrls": [
     "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/main/HuntVoidWatcher/images/icon_64.png"
   ],
-  "DownloadLinkInstall": "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/v0.7.1.9/latest.zip",
-  "DownloadLinkUpdate": "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/v0.7.1.9/latest.zip",
-  "DownloadLinkTesting": "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/v0.7.1.9/latest.zip",
-  "LastUpdate": 1797251109
+  "DownloadLinkInstall": "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/v0.7.1.10/latest.zip",
+  "DownloadLinkUpdate": "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/v0.7.1.10/latest.zip",
+  "DownloadLinkTesting": "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/v0.7.1.10/latest.zip",
+  "LastUpdate": 1797341786
 }

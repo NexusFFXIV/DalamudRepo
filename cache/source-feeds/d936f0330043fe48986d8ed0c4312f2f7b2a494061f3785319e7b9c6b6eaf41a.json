@@ -1,0 +1,64 @@
+[
+  {
+    "Author": "Oreo",
+    "Name": "Silkstring",
+    "InternalName": "Silkstring",
+    "Punchline": "Define custom command aliases that execute multiple commands in sequence.",
+    "Description": "Silkstring lets you create custom command aliases that expand into one or more chat commands, executed in order. Use /silkstring to open the settings window.",
+    "RepoUrl": "https://github.com/devoreofox/Silkstring",
+    "IconUrl": "https://raw.githubusercontent.com/devoreofox/Silkstring/main/Silkstring/images/icon.png",
+    "Tags": [
+      "commands",
+      "alias",
+      "utility"
+    ],
+    "DalamudApiLevel": 15,
+    "AssemblyVersion": "2.1.0.0",
+    "Version": "2.1.0.0",
+    "ApplicableVersion": "any",
+    "DownloadLinkInstall": "https://github.com/devoreofox/Silkstring/releases/latest/download/Silkstring.zip",
+    "DownloadLinkUpdate": "https://github.com/devoreofox/Silkstring/releases/latest/download/Silkstring.zip",
+    "DownloadLinkTesting": "https://github.com/devoreofox/Silkstring/releases/latest/download/Silkstring.zip"
+  },
+  {
+    "Author": "Oreo",
+    "Name": "Little Luxuries",
+    "InternalName": "LittleLuxuries",
+    "Punchline": "Small quality-of-life tweaks to make Eorzea a little more comfortable.",
+    "Description": "A collection of small quality-of-life tweaks designed to make your time in Eorzea more comfortable, one small luxury at a time. Use /llux to open the settings window.",
+    "RepoUrl": "https://github.com/devoreofox/LittleLuxuries",
+    "IconUrl": "https://raw.githubusercontent.com/devoreofox/LittleLuxuries/main/LittleLuxuries/images/icon.png",
+    "Tags": [
+      "utility"
+    ],
+    "DalamudApiLevel": 15,
+    "AssemblyVersion": "1.3.0.1",
+    "Version": "1.3.0.1",
+    "ApplicableVersion": "any",
+    "DownloadLinkInstall": "https://github.com/devoreofox/LittleLuxuries/releases/latest/download/LittleLuxuries.zip",
+    "DownloadLinkUpdate": "https://github.com/devoreofox/LittleLuxuries/releases/latest/download/LittleLuxuries.zip",
+    "DownloadLinkTesting": "https://github.com/devoreofox/LittleLuxuries/releases/latest/download/LittleLuxuries.zip"
+  },
+  {
+    "Author": "Oreo",
+    "Name": "Persona",
+    "InternalName": "persona",
+    "Punchline": "Automatic Penumbra mod-conflict management for your Glamourer designs.",
+    "Description": "Persona reads your Glamourer designs and the Penumbra mods behind them, works out which mod belongs to which item in each outfit, and flags when two outfits fight over the same item. It keeps every design self-contained so applying one never leaves a mod bleeding through from the last. Open it with /persona.",
+    "RepoUrl": "https://github.com/devoreofox/persona",
+    "IconUrl": "https://raw.githubusercontent.com/devoreofox/persona/main/persona/images/icon.png",
+    "Tags": [
+      "glamourer",
+      "penumbra",
+      "mods",
+      "utility"
+    ],
+    "DalamudApiLevel": 15,
+    "AssemblyVersion": "0.0.0.4",
+    "Version": "0.0.0.4",
+    "ApplicableVersion": "any",
+    "DownloadLinkInstall": "https://github.com/devoreofox/persona/releases/latest/download/persona.zip",
+    "DownloadLinkUpdate": "https://github.com/devoreofox/persona/releases/latest/download/persona.zip",
+    "DownloadLinkTesting": "https://github.com/devoreofox/persona/releases/latest/download/persona.zip"
+  }
+]

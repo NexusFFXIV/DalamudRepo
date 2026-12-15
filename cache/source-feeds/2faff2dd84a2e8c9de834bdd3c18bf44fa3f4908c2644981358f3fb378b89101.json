@@ -1,0 +1,221 @@
+[
+  {
+    "Author": "mirage",
+    "Name": "Oracle",
+    "Punchline": "Right skill. Right second. Every pull.",
+    "Description": "Build or import a timeline, auto-load by zone, job, and Phase preset, then follow cues on list and major overlays with optional hotbar icon highlights.",
+    "InternalName": "Oracle",
+    "AssemblyVersion": "1.3.4.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "RepoUrl": "https://github.com/exatrines/Oracle",
+    "Tags": [
+      "mitigation",
+      "timeline",
+      "raid"
+    ],
+    "IconUrl": "https://raw.githubusercontent.com/exatrines/Oracle/main/Oracle/Data/plugin-icon.png",
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/exatrines/Oracle/main/docs/screenshots/major-hotbar-highlight-730x380.png"
+    ],
+    "DownloadLinkInstall": "https://github.com/exatrines/Oracle/releases/download/v1.3.4/Oracle.zip",
+    "DownloadLinkUpdate": "https://github.com/exatrines/Oracle/releases/download/v1.3.4/Oracle.zip",
+    "DownloadCount": 2277
+  },
+  {
+    "Author": "mirage",
+    "Name": "Enhanced Quick Panel",
+    "Punchline": "A customizable quick panel overlay.",
+    "Description": "A customizable quick panel overlay for actions, items, macros, and text commands, with multiple pages and style presets.",
+    "InternalName": "EnhancedQuickPanel",
+    "IconUrl": "https://raw.githubusercontent.com/exatrines/EnhancedQuickPanel/master/EnhancedQuickPanel/Data/plugin-icon.png",
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/exatrines/EnhancedQuickPanel/master/docs/screenshots/en/overlay.png"
+    ],
+    "AssemblyVersion": "1.5.0.0",
+    "RepoUrl": "https://github.com/exatrines/EnhancedQuickPanel",
+    "DownloadLinkInstall": "https://github.com/exatrines/EnhancedQuickPanel/releases/download/v1.5.0.0/EnhancedQuickPanel.zip",
+    "DownloadLinkUpdate": "https://github.com/exatrines/EnhancedQuickPanel/releases/download/v1.5.0.0/EnhancedQuickPanel.zip",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Tags": [
+      "quickpanel",
+      "commandpanel",
+      "ui"
+    ],
+    "DownloadCount": 1508
+  },
+  {
+    "Author": "mirage, min",
+    "Name": "Enhanced Context Menu",
+    "Punchline": "Plugin context menu entries, off the game menu.",
+    "Description": "Moves context menu entries added through Dalamud into a panel beside the game menu.",
+    "InternalName": "EnhancedContextMenu",
+    "AssemblyVersion": "1.1.2.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "RepoUrl": "https://github.com/exatrines/EnhancedContextMenu",
+    "IconUrl": "https://raw.githubusercontent.com/exatrines/EnhancedContextMenu/main/EnhancedContextMenu/Data/plugin-icon.png",
+    "DownloadLinkInstall": "https://github.com/exatrines/EnhancedContextMenu/releases/download/v1.1.2/EnhancedContextMenu.zip",
+    "DownloadLinkUpdate": "https://github.com/exatrines/EnhancedContextMenu/releases/download/v1.1.2/EnhancedContextMenu.zip",
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/exatrines/EnhancedContextMenu/main/docs/screenshots/hero-1280x720.png"
+    ],
+    "Tags": [
+      "context menu",
+      "ui"
+    ],
+    "DownloadCount": 1091
+  },
+  {
+    "Author": "mirage",
+    "Name": "DTR Overlay",
+    "Punchline": "Customizable DTR overlay.",
+    "Description": "Create customizable DTR overlay.",
+    "InternalName": "DTROverlay",
+    "AssemblyVersion": "2.1.0.0",
+    "RepoUrl": "https://github.com/exatrines/DTROverlay",
+    "DownloadLinkInstall": "https://github.com/exatrines/DTROverlay/releases/download/v2.1.0.0/DTROverlay.zip",
+    "DownloadLinkUpdate": "https://github.com/exatrines/DTROverlay/releases/download/v2.1.0.0/DTROverlay.zip",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Tags": [
+      "ui",
+      "dtr",
+      "overlay"
+    ],
+    "IconUrl": "https://raw.githubusercontent.com/exatrines/DTROverlay/main/DTROverlay/Data/plugin-icon.png",
+    "ImageUrl": "",
+    "DownloadCount": 520
+  },
+  {
+    "Author": "mirage",
+    "Name": "SlideGuide",
+    "Punchline": "A slidecast marker over your native castbar.",
+    "Description": "Draws slidecast timing as an overlay on the native castbar.",
+    "InternalName": "SlideGuide",
+    "AssemblyVersion": "1.0.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "RepoUrl": "https://github.com/exatrines/SlideGuide",
+    "Tags": [
+      "castbar",
+      "slidecast",
+      "overlay"
+    ],
+    "IconUrl": "https://raw.githubusercontent.com/exatrines/SlideGuide/main/SlideGuide/Data/plugin-icon.png",
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/exatrines/SlideGuide/main/docs/screenshots/hero-1280x720.png"
+    ],
+    "DownloadLinkInstall": "https://github.com/exatrines/SlideGuide/releases/latest/download/SlideGuide.zip",
+    "DownloadLinkUpdate": "https://github.com/exatrines/SlideGuide/releases/latest/download/SlideGuide.zip",
+    "DownloadCount": 132
+  },
+  {
+    "Author": "mirage",
+    "Name": "Goetia",
+    "Punchline": "Manual mark assist via party-aligned hotbar highlights.",
+    "Description": "Highlights mark-macro hotbar slots by party order for manual marking.",
+    "InternalName": "Goetia",
+    "AssemblyVersion": "1.1.2.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "RepoUrl": "https://github.com/exatrines/Goetia",
+    "IconUrl": "https://raw.githubusercontent.com/exatrines/Goetia/main/Goetia/Data/plugin-icon.png",
+    "Tags": [
+      "marking",
+      "hotbar",
+      "raid",
+      "ultimate"
+    ],
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/exatrines/Goetia/main/docs/screenshots/party-highlight-1280x720.png"
+    ],
+    "DownloadLinkInstall": "https://github.com/exatrines/Goetia/releases/download/v1.1.2/Goetia.zip",
+    "DownloadLinkUpdate": "https://github.com/exatrines/Goetia/releases/download/v1.1.2/Goetia.zip",
+    "DownloadCount": 146
+  },
+  {
+    "Author": "mirage",
+    "Name": "Veilay",
+    "Punchline": "Hide models locally, clear the HUD, and lock the camera for cleaner overlays.",
+    "Description": "Hides player, pet, NPC, and enemy models without despawning them, so position-based overlays like Splatoon still track. Optionally replace models with dummies, hide nameplates with Enable Veilay, hide selected HUD Layout elements, mute battle effects, target lines, fly text, and pop-up text during duty replay, and lock the camera. Models, HUD, and camera each apply independently; character-config changes stay replay-only.",
+    "InternalName": "Veilay",
+    "AssemblyVersion": "0.1.3.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "RepoUrl": "https://github.com/exatrines/Veilay",
+    "Tags": [
+      "visibility",
+      "replay",
+      "overlay",
+      "camera",
+      "splatoon"
+    ],
+    "IconUrl": "https://raw.githubusercontent.com/exatrines/Veilay/main/Veilay/Data/plugin-icon.png",
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/exatrines/Veilay/main/docs/screenshots/veilay-overlay-730x380.png"
+    ],
+    "DownloadLinkInstall": "https://github.com/exatrines/Veilay/releases/latest/download/Veilay.zip",
+    "DownloadLinkUpdate": "https://github.com/exatrines/Veilay/releases/latest/download/Veilay.zip",
+    "DownloadCount": 86
+  },
+  {
+    "Author": "mirage",
+    "Name": "Auto Frontline",
+    "Punchline": "Frontline automation plugin.",
+    "Description": "Required plugins: vnavmesh, Rotation Solver Reborn.",
+    "InternalName": "AutoFrontline",
+    "AssemblyVersion": "1.6.0.0",
+    "RepoUrl": "https://github.com/exatrines/AutoFrontline",
+    "DownloadLinkInstall": "https://github.com/exatrines/AutoFrontline/releases/download/v1.6.0.0/AutoFrontline.zip",
+    "DownloadLinkUpdate": "https://github.com/exatrines/AutoFrontline/releases/download/v1.6.0.0/AutoFrontline.zip",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Tags": [
+      "frontline",
+      "pvp",
+      "automation"
+    ],
+    "IconUrl": "https://raw.githubusercontent.com/exatrines/AutoFrontline/main/AutoFrontline/Data/plugin-icon.png",
+    "ImageUrl": "",
+    "DownloadCount": 278
+  },
+  {
+    "Author": "mirage",
+    "Name": "Replay Library",
+    "Punchline": "Everything you need for replays—all in one place!",
+    "Description": "Records duty replays and manages them per content, with the other replay tools alongside.",
+    "InternalName": "ReplayLibrary",
+    "AssemblyVersion": "0.1.7.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "RepoUrl": "https://github.com/exatrines/ReplayLibrary",
+    "IconUrl": "https://raw.githubusercontent.com/exatrines/ReplayLibrary/main/ReplayLibrary/Data/plugin-icon.png",
+    "Tags": [
+      "replay",
+      "duty"
+    ],
+    "DownloadLinkInstall": "https://github.com/exatrines/ReplayLibrary/releases/download/v0.1.7/ReplayLibrary.zip",
+    "DownloadLinkUpdate": "https://github.com/exatrines/ReplayLibrary/releases/download/v0.1.7/ReplayLibrary.zip",
+    "DownloadCount": 185
+  },
+  {
+    "Author": "mirage",
+    "Name": "Replay Converter",
+    "Punchline": "Convert and anonymize duty replays.",
+    "Description": "Signs in, then converts a replay to the current patch or anonymizes party names. Works on its own, with A Realm Recorded, or with Replay Library.",
+    "InternalName": "ReplayConverter",
+    "AssemblyVersion": "0.1.4.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "IconUrl": "https://raw.githubusercontent.com/exatrines/ReplayLibrary/main/ReplayConverter/Data/plugin-icon.png",
+    "DownloadLinkInstall": "https://github.com/exatrines/ReplayLibrary/releases/download/v0.1.7/ReplayConverter.zip",
+    "DownloadLinkUpdate": "https://github.com/exatrines/ReplayLibrary/releases/download/v0.1.7/ReplayConverter.zip",
+    "Tags": [
+      "replay",
+      "duty"
+    ],
+    "DownloadCount": 0
+  }
+]

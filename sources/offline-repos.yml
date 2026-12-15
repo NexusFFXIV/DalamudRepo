@@ -2,9 +2,6 @@
 # URLs are automatically restored to their original source when reachable again.
 offlineRepos:
   external-repos:
-    # Seruthei/AetherPlugins has returned 404 and the owning account is no
-    # longer reachable. Keep the URL archived so a future resurrection can be
-    # detected and restored by the normal offline-repository lifecycle.
     - https://raw.githubusercontent.com/Seruthei/AetherPlugins/main/repo.json
   external-repos-gen:
     - https://karou.ca/xiv/repo.json
