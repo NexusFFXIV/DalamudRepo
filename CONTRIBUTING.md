@@ -31,10 +31,20 @@ All repository `.json` files are **generated**, not edited by hand. The workflow
 - `workflow_dispatch` (manual trigger, with optional force inputs — see below)
 - A daily cron (safety net if a dispatch fails)
 
-The diff check covers the root outputs, `category-repos/`, reports, and
-`cache/snapshot.json` — a change in any single one triggers one combined refresh
-PR. Generated PRs are intentionally left for a maintainer to review; the
-workflow never approves or merges them.
+The diff check covers the root outputs, `category-repos/`, reports, and the
+durable caches (`cache/snapshot.json`, `cache/source-feeds/`) — a change in any
+single one triggers one combined refresh PR. Generated refresh PRs are
+automatically merged after their validation checks pass; source/configuration
+PRs still require normal maintainer review.
+
+### Source-feed cache fallback
+
+Every fetched repository feed is cached under `cache/source-feeds/`. If a feed
+is temporarily unreachable or returns invalid JSON, the build uses its last
+known-good payload and marks the source `STALE_CACHE` in the generated report.
+This keeps a transient outage from deleting plugins from the published feeds.
+The cache is refreshed whenever a source succeeds and is committed with the
+daily refresh so the fallback survives across runners.
 
 ### Offline repository lifecycle
 

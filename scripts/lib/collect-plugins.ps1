@@ -41,6 +41,40 @@ function Load-SourceFeedCache {
     try { return @(Get-Content -LiteralPath $path -Raw -Encoding UTF8 | ConvertFrom-Json -ErrorAction Stop) } catch { return $null }
 }
 
+function ConvertTo-RepoFeedItems {
+    param($Payload)
+    if ($null -eq $Payload) { return @() }
+    if ($Payload -is [System.Array]) { return @($Payload) }
+    if ($Payload.PSObject.Properties['Plugins']) { return @($Payload.Plugins) }
+    if ($Payload.PSObject.Properties['plugins']) { return @($Payload.plugins) }
+    if ($Payload.PSObject.Properties['Manifests']) { return @($Payload.Manifests) }
+    if ($Payload.PSObject.Properties['manifests']) { return @($Payload.manifests) }
+    return @($Payload)
+}
+
+function Invoke-RepoFeedRequest {
+    param([Parameter(Mandatory)][string]$Url)
+    try {
+        $http = Invoke-WebRequest -Uri $Url -UseBasicParsing -TimeoutSec 30 -SkipHttpErrorCheck
+    } catch {
+        return [pscustomobject]@{ Status = 'RequestError'; Items = @(); Reachable = $false }
+    }
+    $statusCode = [int]$http.StatusCode
+    if ($statusCode -lt 200 -or $statusCode -ge 300) {
+        $statusText = if ($http.StatusDescription) { [string]$http.StatusDescription } else { 'HTTP' }
+        return [pscustomobject]@{ Status = ("{0}{1}" -f $statusCode, ($statusText -replace '[^A-Za-z0-9]', '')); Items = @(); Reachable = $false }
+    }
+    try {
+        $jsonText = [string]$http.Content
+        if ($jsonText.Length -gt 0 -and $jsonText[0] -eq [char]0xFEFF) { $jsonText = $jsonText.Substring(1) }
+        $payload = $jsonText | ConvertFrom-Json -ErrorAction Stop
+        $items = @(ConvertTo-RepoFeedItems $payload)
+        return [pscustomobject]@{ Status = if ($items.Count) { 'OK' } else { 'EMPTY' }; Items = $items; Reachable = $true }
+    } catch {
+        return [pscustomobject]@{ Status = 'EMPTY'; Items = @(); Reachable = $true }
+    }
+}
+
 function Get-CanonicalSourceUrl {
     param([string]$Url)
     if (-not $Url) { return '' }
@@ -848,48 +882,31 @@ function Collect-RepoUrlsPool {
         }
         $seenSourceUrls[$canonicalUrl] = $url
         $logged++
-        # Do not use Invoke-RestMethod with -ErrorAction Stop here. Under
-        # Start-Transcript PowerShell records the terminating error before the
-        # catch block, which leaked a noisy PS>TerminatingError line into mail.
-        # SkipHttpErrorCheck lets us classify the HTTP status ourselves without
-        # emitting a transcript error record.
-        $http = $null
-        try {
-            $http = Invoke-WebRequest -Uri $url -UseBasicParsing -TimeoutSec 30 -SkipHttpErrorCheck
-        } catch {
-            $repoReports += [pscustomobject]@{ Status = "RequestError"; Count = 0; Url = $url }
-            $unreachable += $url
-            continue
-        }
-        $statusCode = [int]$http.StatusCode
-        if ($statusCode -lt 200 -or $statusCode -ge 300) {
-            $statusText = if ($http.StatusDescription) { [string]$http.StatusDescription } else { "HTTP" }
-            $repoReports += [pscustomobject]@{ Status = ("{0}{1}" -f $statusCode, ($statusText -replace '[^A-Za-z0-9]', '')); Count = 0; Url = $url }
-            $unreachable += $url
-            Write-Host ("  {0} -> {1}" -f ("{0}{1}" -f $statusCode, ($statusText -replace '[^A-Za-z0-9]', '')), $url)
-            continue
-        }
-        $resp = $null
-        try {
-            # GitHub raw responses may include an UTF-8 BOM. ConvertFrom-Json
-            # rejects that leading character even though the payload is valid.
-            $jsonText = [string]$http.Content
-            if ($jsonText.Length -gt 0 -and $jsonText[0] -eq [char]0xFEFF) {
-                $jsonText = $jsonText.Substring(1)
+        $feed = Invoke-RepoFeedRequest -Url $url
+        $items = @($feed.Items)
+        $feedStatus = [string]$feed.Status
+        if (-not $feed.Reachable) {
+            $cached = @(Load-SourceFeedCache $url)
+            if ($cached.Count -gt 0) {
+                $items = $cached
+                $feedStatus = 'STALE_CACHE'
+                $unreachable += $url
+            } else {
+                $repoReports += [pscustomobject]@{ Status = $feedStatus; Count = 0; Url = $url }
+                $unreachable += $url
+                Write-Host ("  {0} -> {1}" -f $feedStatus, $url)
+                continue
             }
-            $resp = $jsonText | ConvertFrom-Json -ErrorAction Stop
-        } catch { $resp = $null }
-        if (-not $resp) {
-            $repoReports += [pscustomobject]@{ Status = "EMPTY"; Count = 0; Url = $url }
-            # A reachable endpoint with an empty or non-plugin payload is not
-            # an offline repository. Keep it in the source list and clear any
-            # previous failure counter; only transport/HTTP failures belong in
-            # the offline archive.
+        } elseif ($items.Count -gt 0) {
+            Save-SourceFeedCache $url $items
             $reachable += $url
+        } else {
+            $reachable += $url
+        }
+        if ($feedStatus -eq 'EMPTY' -and $items.Count -eq 0) {
+            $repoReports += [pscustomobject]@{ Status = 'EMPTY'; Count = 0; Url = $url }
             continue
         }
-        $items = if ($resp -is [System.Array]) { $resp } elseif ($resp.Plugins) { @($resp.Plugins) } elseif ($resp.plugins) { @($resp.plugins) } elseif ($resp.Manifests) { @($resp.Manifests) } else { @($resp) }
-        if ($items.Count -gt 0) { Save-SourceFeedCache $url $items }
         $hereCount = 0
         foreach ($e in $items) {
             if (-not ($e -and $e.InternalName)) { continue }
@@ -909,15 +926,14 @@ function Collect-RepoUrlsPool {
             $hereCount++
         }
         if ($hereCount -eq 0) {
-            $repoReports += [pscustomobject]@{ Status = "EMPTY"; Count = 0; Url = $url }
+            $repoReports += [pscustomobject]@{ Status = $feedStatus; Count = 0; Url = $url }
             # Empty repositories are valid reachable responses (for example
             # an intentionally empty Puni feed), not evidence that the URL is
             # offline. They must remain configured and must not accumulate
             # offline grace-run failures.
             $reachable += $url
         } else {
-            $repoReports += [pscustomobject]@{ Status = "OK"; Count = $hereCount; Url = $url }
-            $reachable += $url
+            $repoReports += [pscustomobject]@{ Status = $feedStatus; Count = $hereCount; Url = $url }
         }
     }
     if ($logged -eq 0) {
