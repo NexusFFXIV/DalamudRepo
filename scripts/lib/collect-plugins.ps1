@@ -65,7 +65,11 @@ function Invoke-RepoFeedRequest {
         return [pscustomobject]@{ Status = ("{0}{1}" -f $statusCode, ($statusText -replace '[^A-Za-z0-9]', '')); Items = @(); Reachable = $false }
     }
     try {
-        $jsonText = [string]$http.Content
+        $jsonText = if ($http.Content -is [byte[]]) {
+            [Text.Encoding]::UTF8.GetString($http.Content)
+        } else {
+            [string]$http.Content
+        }
         if ($jsonText.Length -gt 0 -and $jsonText[0] -eq [char]0xFEFF) { $jsonText = $jsonText.Substring(1) }
         $payload = $jsonText | ConvertFrom-Json -ErrorAction Stop
         $items = @(ConvertTo-RepoFeedItems $payload)
