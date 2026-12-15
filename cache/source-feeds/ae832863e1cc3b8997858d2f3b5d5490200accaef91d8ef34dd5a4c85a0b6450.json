@@ -1,0 +1,22 @@
+{
+  "Author": "GiR-Zippo, Meowchestra",
+  "Name": "HypnotoadPlugin",
+  "InternalName": "HypnotoadPlugin",
+  "AssemblyVersion": "iRELEASE",
+  "Description": "LightAmp companion for enhanced functionality.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "iPLUGINURL",
+  "CategoryTags": [
+    "utility",
+    "other"
+  ],
+  "LoadPriority": 0,
+  "IconUrl": "https://raw.githubusercontent.com/GiR-Zippo/Hypnotoad-Plugin/master/Data/icon.png",
+  "Punchline": "Companion plugin for enhanced functionality.",
+  "IsHide": "False",
+  "IsTestingExclusive": "False",
+  "LastUpdate": "iTIME",
+  "DownloadLinkInstall": "iPLUGINURL/releases/download/iRELEASE/latest.zip",
+  "DownloadLinkTesting": "iPLUGINURL/releases/download/iRELEASE/latest.zip",
+  "DownloadLinkUpdate": "iPLUGINURL/releases/download/iRELEASE/latest.zip"
+}
