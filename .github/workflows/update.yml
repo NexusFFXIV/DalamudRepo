@@ -123,7 +123,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           PM_FILES="pluginmaster.json external-repo.json common-repo.json gen-repo.json all-repo.json full-repo.json latest-report.html latest-report-status.json STATUS.md REPORT.md"
-          TRACKED_FILES="$PM_FILES README.md category-repos site cache/snapshot.json cache/offline-repos-state.json sources/external-repos.yml sources/external-repos-gen.yml sources/offline-repos.yml sources/duplicate-sources.yml"
+          TRACKED_FILES="$PM_FILES README.md category-repos site cache/snapshot.json cache/source-feeds cache/offline-repos-state.json sources/external-repos.yml sources/external-repos-gen.yml sources/offline-repos.yml sources/duplicate-sources.yml"
           # Stage first so newly-created files (not in HEAD) also show up in
           # the diff — plain `git diff` would miss untracked outputs.
           git add -- $TRACKED_FILES

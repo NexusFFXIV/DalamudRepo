@@ -32,7 +32,9 @@ jobs:
 
       - name: Include the full HTML build report
         shell: bash
-        run: cp latest-report.html site/report.html
+        run: |
+          cp latest-report.html site/report.html
+          cp latest-report.html site/latest-report.html
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5

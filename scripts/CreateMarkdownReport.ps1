@@ -50,5 +50,12 @@ $lines.Add('## Deduplication')
 $lines.Add('')
 $lines.Add("Deduplication groups: **$($s.DeduplicationGroups)**. The winner order remains version, Puni/author provenance, upstream provenance, source priority, then deterministic input order.")
 $lines.Add('')
+$lines.Add('| Plugin | Winner version | Winner source priority | Winner reason |')
+$lines.Add('|---|---|---:|---|')
+foreach ($d in @($report.Deduplication | Select-Object -First 50)) {
+    $winner = $d.Winner
+    $lines.Add("| $($d.Plugin) | $($winner.Version) | $($winner.SourcePriority) | $($winner.Reason) |")
+}
+$lines.Add('')
 $lines.Add('Full machine-readable details remain in ``build-report.json`` and the HTML report.')
 $lines -join "`n" | Set-Content -LiteralPath $ReportOutputPath -Encoding UTF8
