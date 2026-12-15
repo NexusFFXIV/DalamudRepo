@@ -914,7 +914,7 @@
     "DownloadLinkInstall": "https://meowrs.com/https://github.com/MeowZWR/AntiAfkKick/releases/download/2.1.0.12-cn/antiafkkick-dalamud.zip",
     "DownloadLinkTesting": "https://meowrs.com/https://github.com/MeowZWR/AntiAfkKick/releases/download/2.1.0.12-cn/antiafkkick-dalamud.zip",
     "DownloadLinkUpdate": "https://meowrs.com/https://github.com/MeowZWR/AntiAfkKick/releases/download/2.1.0.12-cn/antiafkkick-dalamud.zip",
-    "DownloadCount": 23028
+    "DownloadCount": 23042
   },
   {
     "Author": "aniachan",
@@ -2794,7 +2794,7 @@
     ],
     "InternalName": "BetterDeaths",
     "RepoUrl": "https://github.com/Nainaiowo/better-deaths",
-    "DownloadCount": 24681,
+    "DownloadCount": 24682,
     "LastUpdate": 1797084137,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/160/BetterDeaths/versions/1.0.0.86/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/160/BetterDeaths/versions/1.0.0.86/update/latest.zip",
@@ -3346,7 +3346,7 @@
       "tools",
       "Sea Of Stars"
     ],
-    "DownloadCount": 191398
+    "DownloadCount": 191524
   },
   {
     "Author": "wah",
@@ -5652,7 +5652,7 @@
     "DalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 195,
+    "DownloadCount": 198,
     "LastUpdate": 0,
     "DownloadLinkInstall": "https://meowrs.com/https://github.com/MeowZWR/DragAndDropTexturing/releases/download/0.1.1.0-cn/DragAndDropTexturing.zip",
     "DownloadLinkTesting": "https://meowrs.com/https://github.com/MeowZWR/DragAndDropTexturing/releases/download/0.1.1.0-cn/DragAndDropTexturing.zip",
@@ -7722,7 +7722,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 160651,
+    "DownloadCount": 160782,
     "LastUpdate": 1618608322,
     "DownloadLinkInstall": "https://meowrs.com/https://github.com/MeowZWR/Glamourer-CN/releases/download/1.7.1.6-cn/Glamourer.zip",
     "DownloadLinkUpdate": "https://meowrs.com/https://github.com/MeowZWR/Glamourer-CN/releases/download/1.7.1.6-cn/Glamourer.zip",
@@ -9331,7 +9331,7 @@
     "DownloadLinkInstall": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
     "DownloadLinkTesting": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
     "DownloadLinkUpdate": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
-    "DownloadCount": 11670
+    "DownloadCount": 11679
   },
   {
     "Author": "J3",
@@ -11803,7 +11803,7 @@
     "DownloadLinkUpdate": "https://meowrs.com/https://github.com/MeowZWR/MogDub/releases/download/0.1.0.5-cn/MogDub.zip",
     "IconUrl": "https://static.meowrs.com/Plugins/MogDub/icon.png",
     "Changelog": "",
-    "DownloadCount": 530
+    "DownloadCount": 1014
   },
   {
     "Author": "yocopk",
@@ -11993,7 +11993,7 @@
     "Tags": [
       "Sea Of Stars"
     ],
-    "DownloadCount": 42668
+    "DownloadCount": 42691
   },
   {
     "Author": "Aless",
@@ -16320,7 +16320,7 @@
     "Tags": [
       "Sea Of Stars"
     ],
-    "DownloadCount": 80272
+    "DownloadCount": 80371
   },
   {
     "Author": "Asuna",
@@ -19482,7 +19482,7 @@
     "DalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 1788,
+    "DownloadCount": 1798,
     "LastUpdate": 0,
     "DownloadLinkInstall": "https://meowrs.com/https://github.com/MeowZWR/XivMediaPlayer/releases/download/0.1.7.6-cn/XivMediaPlayer.zip",
     "DownloadLinkTesting": "https://meowrs.com/https://github.com/MeowZWR/XivMediaPlayer/releases/download/0.1.7.6-cn/XivMediaPlayer.zip",
@@ -19690,7 +19690,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 1973,
+    "DownloadCount": 1980,
     "LastUpdate": 1746230400,
     "DownloadLinkInstall": "https://meowrs.com/https://github.com/MeowZWR/XIVWindowResizer/releases/download/2.0.0.2-x/XIVWindowResizerX.zip",
     "DownloadLinkUpdate": "https://meowrs.com/https://github.com/MeowZWR/XIVWindowResizer/releases/download/2.0.0.2-x/XIVWindowResizerX.zip",

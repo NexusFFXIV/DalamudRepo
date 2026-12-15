@@ -552,7 +552,7 @@
     ],
     "InternalName": "AutoDuty",
     "RepoUrl": "https://github.com/erdelf/AutoDuty",
-    "DownloadCount": 2526259,
+    "DownloadCount": 2526273,
     "LastUpdate": 1796443655,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.403/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.403/update/latest.zip",
@@ -830,7 +830,7 @@
     "Tags": [],
     "InternalName": "BossMod",
     "RepoUrl": "https://github.com/awgil/ffxiv_bossmod",
-    "DownloadCount": 3043260,
+    "DownloadCount": 3043399,
     "LastUpdate": 1797275066,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.26/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.26/update/latest.zip",
@@ -847,44 +847,6 @@
       "https://s3.puni.sh/media/plugin/30/image-nc231jzj2gb.png",
       "https://s3.puni.sh/media/plugin/30/image-3nufuhgwbhl.png"
     ]
-  },
-  {
-    "Author": "fenk19",
-    "Name": "BossMod Reborn (RSR Integration)",
-    "InternalName": "BossModReborn",
-    "Description": "Unofficial BossMod Reborn integration build with RotationSolverReborn movement request and feedback support.\n\nThis build keeps the original BossModReborn plugin identity so it replaces the original plugin in Dalamud. It includes RSR positional movement handling, movement feedback, melee-range-aware avoidance options, diagnostics, configuration import/export helpers, and kill-time statistics.",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": 15,
-    "TestingDalamudApiLevel": 0,
-    "Tags": [
-      "combat",
-      "boss",
-      "dodge",
-      "mechanics",
-      "pve",
-      "raids",
-      "trials"
-    ],
-    "LoadRequiredState": 0,
-    "LoadSync": false,
-    "CanUnloadAsync": false,
-    "LoadPriority": 0,
-    "IsTestingExclusive": false,
-    "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/BMR_Icon.png",
-    "Punchline": "Unofficial BMR build with RotationSolverReborn integration.",
-    "RepoUrl": "https://github.com/fenk19/DalamudPluginRepo",
-    "AcceptsFeedback": true,
-    "ImageUrls": [
-      "https://raw.githubusercontent.com/FFXIV-CombatReborn/BossmodReborn/master/Data/image1.png",
-      "https://raw.githubusercontent.com/FFXIV-CombatReborn/BossmodReborn/master/Data/image2.png",
-      "https://raw.githubusercontent.com/FFXIV-CombatReborn/BossmodReborn/master/Data/image3.png"
-    ],
-    "DownloadLinkInstall": "https://github.com/fenk19/DalamudPluginRepo/releases/download/99.0.1.0/BossModReborn-RSR-99.0.1.0.zip",
-    "DownloadLinkUpdate": "https://github.com/fenk19/DalamudPluginRepo/releases/download/99.0.1.0/BossModReborn-RSR-99.0.1.0.zip",
-    "AssemblyVersion": "99.0.1.0",
-    "Changelog": "Upstream changes synchronized; integration-specific RSR coordination retained.",
-    "DownloadCount": 0,
-    "LastUpdate": 1785668405
   },
   {
     "Author": "Kyuuso",
@@ -954,7 +916,7 @@
       "tools",
       "Sea Of Stars"
     ],
-    "DownloadCount": 191398
+    "DownloadCount": 191524
   },
   {
     "Author": "Abyeon",
@@ -1469,7 +1431,7 @@
     "DalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 195,
+    "DownloadCount": 198,
     "LastUpdate": 0,
     "DownloadLinkInstall": "https://github.com/MeowZWR/DragAndDropTexturing/releases/download/0.1.1.0-cn/DragAndDropTexturing.zip",
     "DownloadLinkTesting": "https://github.com/MeowZWR/DragAndDropTexturing/releases/download/0.1.1.0-cn/DragAndDropTexturing.zip",
@@ -2110,7 +2072,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 160651,
+    "DownloadCount": 160782,
     "LastUpdate": 1618608322,
     "DownloadLinkInstall": "https://github.com/MeowZWR/Glamourer-CN/releases/download/1.7.1.6-cn/Glamourer.zip",
     "DownloadLinkUpdate": "https://github.com/MeowZWR/Glamourer-CN/releases/download/1.7.1.6-cn/Glamourer.zip",
@@ -2210,7 +2172,7 @@
     ],
     "InternalName": "GlamourLog",
     "RepoUrl": "https://github.com/Jaksuhn/ffxiv_glamourlog",
-    "DownloadCount": 69500,
+    "DownloadCount": 69501,
     "LastUpdate": 1795285442,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/136/GlamourLog/versions/15.81/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/136/GlamourLog/versions/15.81/update/latest.zip",
@@ -2655,7 +2617,7 @@
     "Tags": [],
     "InternalName": "Henchman",
     "RepoUrl": "https://github.com/Knightmore/Henchman",
-    "DownloadCount": 285595,
+    "DownloadCount": 285599,
     "LastUpdate": 1796936958,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.11/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.11/update/latest.zip",
@@ -2664,44 +2626,6 @@
     "DalamudApiLevel": "15",
     "Changelog": "- Added compact UI spacing and Dalamud theme support. Optimized large lists.\n- Testy Trader checks Armoury Chest space, improves cross-world retainer access, and relays Boss errors.\n- Alex Andrite uses held maps first.\n- Fixed lingering movement after target approaches.",
     "IconUrl": "https://puni.sh/api/plugins/icon/85"
-  },
-  {
-    "Author": "The Enceladeum",
-    "Name": "HMapSync (HMS)",
-    "InternalName": "HMSync",
-    "Punchline": "Explore any zone together.",
-    "Description": "Load any in-game map client-side and explore it solo or with up to 20 friends, behind a packet filter that keeps the server seeing you as idle in your room. Shared weather, BGM and time; client-side mounts, emotes and minions; carpet floors for spots without collision; head-tilt and gaze sync for roleplay; and proximity say/yell passthrough. Co-op needs a relay key (closed beta); solo mode never connects to the relay.",
-    "Changelog": "Fixed: a stranger could take a friend's place in the lobby after they teleported away. Dungeon entrance, exit and shortcut curtains, boss-room barriers and the Entrance / Exit name and shield are hidden on HMS maps.",
-    "Tags": [
-      "exploration",
-      "zone",
-      "coop",
-      "multiplayer",
-      "roleplay",
-      "gpose",
-      "sightseeing",
-      "sync"
-    ],
-    "CategoryTags": [
-      "other"
-    ],
-    "IsHide": false,
-    "IsTestingExclusive": false,
-    "ApplicableVersion": "any",
-    "RepoUrl": "https://github.com/Enceladeum/HMapSync",
-    "AssemblyVersion": "1.1.1.2",
-    "DalamudApiLevel": 15,
-    "LoadRequiredState": 0,
-    "LoadSync": false,
-    "CanUnloadAsync": false,
-    "LoadPriority": 0,
-    "AcceptsFeedback": true,
-    "DownloadCount": 0,
-    "LastUpdate": 1796554129,
-    "DownloadLinkInstall": "https://github.com/Enceladeum/HMapSync/releases/latest/download/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Enceladeum/HMapSync/releases/latest/download/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Enceladeum/HMapSync/releases/latest/download/latest.zip",
-    "IconUrl": "https://raw.githubusercontent.com/Enceladeum/HMapSync/main/images/icon.png"
   },
   {
     "Author": "Nainaiowo",
@@ -3054,7 +2978,7 @@
     "DownloadLinkInstall": "https://github.com/ktisis-tools/Ktisis/releases/download/v0.4.1.2/latest.zip",
     "DownloadLinkTesting": "https://github.com/ktisis-tools/Ktisis/releases/download/v0.4.1.7-b/latest.zip",
     "DownloadLinkUpdate": "https://github.com/ktisis-tools/Ktisis/releases/download/v0.4.1.2/latest.zip",
-    "DownloadCount": 1264041,
+    "DownloadCount": 1264274,
     "Punchline": "集体动作姿势编辑工具。"
   },
   {
@@ -3744,7 +3668,7 @@
     ],
     "InternalName": "MogVault",
     "RepoUrl": "https://github.com/Knightmore/MogVault",
-    "DownloadCount": 3936,
+    "DownloadCount": 3953,
     "LastUpdate": 1797331996,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/186/MogVault/versions/1.0.0.6/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/186/MogVault/versions/1.0.0.6/update/latest.zip",
@@ -3773,7 +3697,7 @@
     "Tags": [
       "Sea Of Stars"
     ],
-    "DownloadCount": 42668
+    "DownloadCount": 42691
   },
   {
     "Author": "twelvehouse",
@@ -4029,7 +3953,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 234095,
+    "DownloadCount": 234214,
     "LastUpdate": 0,
     "LoadPriority": 69420,
     "LoadRequiredState": 2,
@@ -4610,41 +4534,6 @@
     "IconUrl": "https://raw.githubusercontent.com/Sebane1/RoleplayingVoiceDalamud/master/icon.png"
   },
   {
-    "Author": "fenk19",
-    "Name": "Rotation Solver Reborn (BMR Integration)",
-    "InternalName": "RotationSolver",
-    "Description": "Unofficial Rotation Solver Reborn integration build with BossModReborn movement and feedback support.\n\nThis build keeps the original RotationSolver plugin identity so it replaces the original plugin in Dalamud. It includes additional BMR positional movement requests, movement feedback handling, interrupt movement support, diagnostics, and configuration import/export helpers.\n\nIt is designed for `general combat`, not for savage or ultimate. Use it carefully.",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": 15,
-    "TestingDalamudApiLevel": 15,
-    "Tags": [
-      "combat",
-      "rotation",
-      "auto",
-      "solver",
-      "pve",
-      "pvp"
-    ],
-    "CategoryTags": [
-      "jobs"
-    ],
-    "LoadRequiredState": 0,
-    "LoadSync": false,
-    "CanUnloadAsync": false,
-    "LoadPriority": 0,
-    "IsTestingExclusive": false,
-    "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/RSR_Icon.png",
-    "Punchline": "Unofficial RSR build with BossModReborn movement integration.",
-    "RepoUrl": "https://github.com/fenk19/DalamudPluginRepo",
-    "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/fenk19/DalamudPluginRepo/releases/download/99.0.1.0/RotationSolver-BMR-99.0.1.0.zip",
-    "DownloadLinkUpdate": "https://github.com/fenk19/DalamudPluginRepo/releases/download/99.0.1.0/RotationSolver-BMR-99.0.1.0.zip",
-    "AssemblyVersion": "99.0.1.0",
-    "Changelog": "Upstream changes synchronized; integration-specific BMR coordination retained.",
-    "DownloadCount": 0,
-    "LastUpdate": 1785668405
-  },
-  {
     "Author": "XivHub",
     "Name": "SealHunter",
     "Punchline": "Clears your Grand Company or class/job hunting log for you.",
@@ -4792,7 +4681,7 @@
     "Tags": [
       "Sea Of Stars"
     ],
-    "DownloadCount": 80272
+    "DownloadCount": 80371
   },
   {
     "Author": "Shiro",
@@ -5406,7 +5295,7 @@
     "Tags": [],
     "InternalName": "vnavmesh",
     "RepoUrl": null,
-    "DownloadCount": 1995211,
+    "DownloadCount": 1995227,
     "LastUpdate": 1793814366,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/48/vnavmesh/versions/1.2.3.15/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/48/vnavmesh/versions/1.2.3.15/update/latest.zip",
@@ -5556,7 +5445,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 1973,
+    "DownloadCount": 1980,
     "LastUpdate": 1746230400,
     "DownloadLinkInstall": "https://github.com/MeowZWR/XIVWindowResizer/releases/download/2.0.0.2-x/XIVWindowResizerX.zip",
     "DownloadLinkUpdate": "https://github.com/MeowZWR/XIVWindowResizer/releases/download/2.0.0.2-x/XIVWindowResizerX.zip",
@@ -5596,7 +5485,7 @@
     "Tags": [],
     "InternalName": "YesAlready",
     "RepoUrl": "https://github.com/PunishXIV/YesAlready",
-    "DownloadCount": 1653703,
+    "DownloadCount": 1653707,
     "LastUpdate": 1795731283,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.8.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.8.0/update/latest.zip",

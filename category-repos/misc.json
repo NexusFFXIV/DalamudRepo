@@ -25,6 +25,53 @@
     ]
   },
   {
+    "Author": "DhogGPT",
+    "Name": "Botology",
+    "Punchline": "Compatibility manager for semi-passive plugins and bot overlap warnings.",
+    "Description": "Let's face it, you are a Botologist now, you need proper analysis of all of your tools so they work and play nice together.",
+    "InternalName": "botology",
+    "AssemblyVersion": "3.1.0.11",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/McVaxius/botology",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "ffxiv",
+      "botology",
+      "manager",
+      "dhog",
+      "aethertek"
+    ],
+    "CategoryTags": [
+      "utility"
+    ],
+    "DownloadLinkInstall": "https://github.com/McVaxius/botology/releases/download/v3.1.0.11/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/McVaxius/botology/releases/download/v3.1.0.11/latest.zip",
+    "IconUrl": "https://raw.githubusercontent.com/McVaxius/botology/main/botology/images/icon.png",
+    "DownloadCount": 3415,
+    "RepoTitle": "Dhog",
+    "SourceRepoName": "botology",
+    "SourceRepoUrl": "https://github.com/McVaxius/botology"
+  },
+  {
+    "Author": "Warpholomey",
+    "Name": "DozeAnywhere",
+    "InternalName": "DozeAnywhere",
+    "AssemblyVersion": "15.0.0.0",
+    "Description": "Allows you to sit or doze anywhere. This can be achieved without plugins by using a HEX editor, but some people may find it more convenient.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Warpholomey/DozeAnywhere/",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Warpholomey/DalamudPlugins/master/releases/DozeAnywhere/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Warpholomey/DalamudPlugins/master/releases/DozeAnywhere/latest.zip",
+    "Tags": [],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Sit or doze anywhere.",
+    "AcceptsFeedback": true
+  },
+  {
     "Author": "kawaii",
     "Name": "Dropbox",
     "Punchline": "Your personal vending machine.",
@@ -43,6 +90,32 @@
     "TestingAssemblyVersion": "1.0.2.14",
     "DownloadLinkTesting": "https://puni.sh/api/plugins/download/27/Dropbox/versions/1.0.2.14/install/testing.zip",
     "TestingDalamudApiLevel": "15"
+  },
+  {
+    "Author": "Aireil",
+    "Name": "FFlogs Viewer CN",
+    "InternalName": "FFLogsViewer",
+    "AssemblyVersion": "2.5.3.5",
+    "Description": "在游戏内查看 FF Logs 排名百分比。添加右键菜单来打开角色日志。布局、样式、统计、默认指标等均可在设置中自定义。",
+    "Punchline": "在游戏内查看 FF Logs 排名百分比。",
+    "AcceptsFeedback": false,
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Aireil/FFLogsViewer",
+    "Tags": [
+      "FFLogs"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "LoadPriority": 0,
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/FFLogsViewer/image1.png",
+      "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/FFLogsViewer/image2.png"
+    ],
+    "IconUrl": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/FFLogsViewer/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/FFLogsViewer/FFLogsViewer.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/FFLogsViewer/FFLogsViewer.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/FFLogsViewer/FFLogsViewer.zip"
   },
   {
     "Author": "Kaciexx, Aspher0",
@@ -150,6 +223,43 @@
     "LastUpdated": "1796985934"
   },
   {
+    "Author": "dajoey",
+    "Name": "Lazy Gear Collector",
+    "Punchline": "Track upgradable gear sets and what it costs to finish them",
+    "Description": "Tracks upgradable gear collections piece by piece. Starts with Occult Crescent: North Horn's Phantom Vision sets - all 7 roles, 5 slots, 4 tiers. Shows which pieces you own and at what tier, what the next upgrade costs, and the exact obol/fixative shortfall to finish a role or the whole collection. Every item ID and price is read from the game's own shop data at runtime, so it stays correct across patches. Also flags Arcanaut's gear you can trade up for free. Use /lazygear to open.",
+    "InternalName": "LazyGearCollector",
+    "AssemblyVersion": "0.0.2.5",
+    "TestingDalamudApiLevel": 15,
+    "TestingAssemblyVersion": "0.0.2.6",
+    "Changelog": "v0.0.2.6 (2026-11-16) [testing]\n- The collector window no longer re-plans every frame.\n\nv0.0.2.5 (2026-11-15) [testing]\n- The window was polished for the real in-game font and scale: text no longer clips or sits against card borders.\n- The window uses a branded top bar with Overview, Roles and Settings, a status pill and a close button, plus a page header and a two-line status footer.\n- Overview shows progress cards, a role progress list and a requirements card beside the settings.\n- Role pages list each piece with its owned state and the materials still needed, with long material names shown in full.\n- Search results open in a floating list under the search box so the page does not shift while typing, and narrow windows collapse the page choices into a dropdown.\n\nv0.0.2.4 (2026-11-15) [testing]\n- The collector window now presents role progress, material requirements, ownership and collection settings in a responsive card-based layout with custom navigation, a close button and search across roles and pages. Collection planning, ownership scanning, shop and trade-up logic, saved settings and hub quick controls are unchanged.\n\nv0.0.2.3 (2026-11-14) [testing]\n- The plugin windows have been rebuilt on the shared LalaUiKit: one consistent layout with themed section headers, unified spacing and colour accents. All settings and behaviour are unchanged, and existing configuration loads as-is.\n\nv0.0.2.2 (2026-11-10) [testing]\n- Rebuilt against the Dalamud 15.0.4.0 payload for game patch 7.58. No functional changes.\n\nv0.0.2.1 (2026-10-03) [testing]\n- **Quick controls for the Lazy Hub window.** The plugin now offers whether the saddlebag and retainers count and the target tier to Lazy Hub (`/lazy`) over Dalamud IPC, so they can be changed from one window next to the other lalalazy plugins. Each change does exactly what the matching setting in the plugin's own window does.\n- Testing channel only; the production channel is unchanged.\n- Without Lazy Hub installed the plugin behaves exactly as before.",
+    "RepoUrl": "https://github.com/dajoey/lalalazy/tree/main/src/LazyGearCollector",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/dajoey/lalalazy/releases/download/LazyGearCollector-v0.0.2.5/LazyGearCollector.zip",
+    "DownloadLinkUpdate": "https://github.com/dajoey/lalalazy/releases/download/LazyGearCollector-v0.0.2.5/LazyGearCollector.zip",
+    "DownloadLinkTesting": "https://github.com/dajoey/lalalazy/releases/download/LazyGearCollector-v0.0.2.6/LazyGearCollector-testing.zip",
+    "Tags": [
+      "occult",
+      "crescent",
+      "northhorn",
+      "phantomvision",
+      "gear",
+      "collection",
+      "tracker"
+    ],
+    "CategoryTags": [
+      "utility"
+    ],
+    "IconUrl": "https://raw.githubusercontent.com/dajoey/lalalazy/main/LalaImages/lazygearcollector-icon.png",
+    "ImageUrls": [
+      ""
+    ],
+    "DownloadCount": 0,
+    "LastUpdate": "0"
+  },
+  {
     "Author": "Paissa Heavy Industries",
     "Name": "Lemegeton",
     "Description": "Your ultimate ingame companion; spells and enchantments to make your gameplay experience a little more magical.",
@@ -169,6 +279,31 @@
     "DownloadLinkInstall": "https://github.com/paissaheavyindustries/Lemegeton/releases/download/v1.0.8.7/Lemegeton_1_0_8_7.zip",
     "DownloadLinkTesting": "https://github.com/paissaheavyindustries/Lemegeton/releases/download/v1.0.8.7/Lemegeton_1_0_8_7.zip",
     "DownloadLinkUpdate": "https://github.com/paissaheavyindustries/Lemegeton/releases/download/v1.0.8.7/Lemegeton_1_0_8_7.zip"
+  },
+  {
+    "Author": "GiR-Zippo, Anna(ascclemens)",
+    "Name": "Macrology",
+    "InternalName": "Macrology",
+    "AssemblyVersion": "1.0.5.0",
+    "Description": "Adds a better macro system to the game. Macrology allows for macros of infinite length, adds looping, allows comments, supports pausing, allows you to run multiple macros at once, and supports fractional waits.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/GiR-Zippo/Macrology",
+    "Tags": [
+      "Macrology",
+      "Macro"
+    ],
+    "LoadRequiredState": 0,
+    "LoadPriority": 0,
+    "LoadSync": "false",
+    "IconUrl": "",
+    "Punchline": "Adds a better macro system to the game.",
+    "IsHide": "false",
+    "IsTestingExclusive": "false",
+    "AcceptsFeedback": "false",
+    "LastUpdate": "1777498083",
+    "DownloadLinkInstall": "https://github.com/GiR-Zippo/Macrology/releases/download/1.0.5.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GiR-Zippo/Macrology/releases/download/1.0.5.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GiR-Zippo/Macrology/releases/download/1.0.5.0/latest.zip"
   },
   {
     "Author": "Ereti (w/ Minty)",
@@ -228,7 +363,7 @@
     ],
     "InternalName": "NecroLens",
     "RepoUrl": "https://github.com/Jukkales/NecroLens",
-    "DownloadCount": 78685,
+    "DownloadCount": 78686,
     "LastUpdate": 1777738526,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/53/NecroLens/versions/1.0.8.12/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/53/NecroLens/versions/1.0.8.12/update/latest.zip",
@@ -259,6 +394,25 @@
     "DownloadLinkUpdate": "https://github.com/Errerer/DalamudPlugins/raw/main/Plugins/neko/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/Errerer/DalamudPlugins/main/Plugins/neko/nekohackbox.png",
     "DownloadCount": 451212
+  },
+  {
+    "Author": "NightmareXIV",
+    "Name": "ObjectExplorer",
+    "Punchline": "A convenient way to explore current objects around you.",
+    "Description": "A convenient way to explore current objects around you. Currently supports players only.",
+    "Changelog": "- 7.5",
+    "IsHide": false,
+    "InternalName": "ObjectExplorer",
+    "AssemblyVersion": "1.0.0.11",
+    "IsTestingExclusive": false,
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "DownloadCount": 12729,
+    "LastUpdate": 1777528273,
+    "DownloadLinkInstall": "https://github.com/NightmareXIV/ObjectExplorer/releases/download/1.0.0.11/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/NightmareXIV/ObjectExplorer/releases/download/1.0.0.11/latest.zip",
+    "SupportsProfiles": true,
+    "IconUrl": ""
   },
   {
     "Author": "Avaflow, Ars Magna, Kelvin, Oku Katsu",
@@ -311,6 +465,55 @@
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/OopsAllRace/OopsAllRace.zip"
   },
   {
+    "Author": "kawaii, Ice",
+    "Name": "Palantir",
+    "Punchline": "Lost in a deep dungeon with nothing but dry bread and water?",
+    "Description": "Palantir is a spiritual successor to PalacePal, the popular deep dungeon trap ESP plugin created by Liza Carvelli. It reveals the locations of previously recorded traps and Accursed Hoards from a crowdsourced database.",
+    "Tags": [
+      "deep dungeon",
+      "palace of the dead",
+      "heaven-on-high",
+      "eureka orthos",
+      "pilgrim's traverse"
+    ],
+    "InternalName": "Palantir",
+    "RepoUrl": "https://github.com/PunishXIV/Palantir",
+    "DownloadCount": 27835,
+    "LastUpdate": 1794057617,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/169/Palantir/versions/0.0.0.10/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/169/Palantir/versions/0.0.0.10/update/latest.zip",
+    "AssemblyVersion": "0.0.0.10",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "IPC for bossmod",
+    "IconUrl": "https://puni.sh/api/plugins/icon/169"
+  },
+  {
+    "Author": "Asuna",
+    "Name": "PartyFinderEx",
+    "Punchline": "Enhanced Party Finder with filtering, sorting, search, and custom alerts.",
+    "Description": "View FFXIV party listings with advanced filtering, sorting, and search capabilities. Set up custom alerts for specific duties or conditions. Use /pfex to open.\n\nThis uses the https://xivpf.com website as it's datasource and will also contribute pf listings back to the site.",
+    "Tags": [
+      "party",
+      "finder",
+      "pf",
+      "listings",
+      "alerts",
+      "filter"
+    ],
+    "InternalName": "PartyFinderEx",
+    "RepoUrl": "https://projects.gamba.pro/Asuna/partyfinderex",
+    "DownloadCount": 1225,
+    "LastUpdate": 1794154177,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/150/PartyFinderEx/versions/0.1.0.0/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/150/PartyFinderEx/versions/0.1.0.0/update/latest.zip",
+    "AssemblyVersion": "0.1.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "Added  Does Not Contain options in the alert filters",
+    "IconUrl": "https://puni.sh/api/plugins/icon/150"
+  },
+  {
     "Author": "Originally by kcuY (Peeping Tim), Edited by BoxuChan",
     "Name": "Peeping Cat",
     "Punchline": "The cat sees all!",
@@ -340,6 +543,30 @@
     ]
   },
   {
+    "Author": "BeSlightly",
+    "Name": "Portrait Stealer",
+    "InternalName": "PortraitStealer",
+    "AssemblyVersion": "0.0.0.6",
+    "Description": "A plugin to export other player's portraits to PortraitHelper strings.",
+    "RepoUrl": "https://github.com/BeSlightly/PortraitStealer2",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Export other player's portrait data",
+    "AcceptsFeedback": false,
+    "IsTestingExclusive": "False",
+    "DownloadLinkInstall": "https://github.com/BeSlightly/PortraitStealer2/releases/download/v0.0.0.6/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/BeSlightly/PortraitStealer2/releases/download/v0.0.0.6/latest.zip",
+    "DownloadLinkTesting": "https://github.com/BeSlightly/PortraitStealer2/releases/download/v0.0.0.4/latest.zip",
+    "IconUrl": "https://raw.githubusercontent.com/BeSlightly/PortraitStealer2/main/images/logo.png",
+    "LastUpdate": 1777502898,
+    "Changelog": "Added attachable capture button to Adventurer Plates",
+    "DownloadCount": 409
+  },
+  {
     "Author": "C",
     "Name": "PosPluginNeo",
     "Description": "Carrying you!",
@@ -359,6 +586,63 @@
     "DownloadLinkUpdate": "https://github.com/WINDOWCOLLAPSIBLE/404notfound/raw/master/plugins/PosPluginNeo/latest.zip",
     "DownloadCount": 0,
     "LastUpdated": "1777591586"
+  },
+  {
+    "Author": "ThePromiseReturns",
+    "Name": "Project Second Promise",
+    "ApplicableVersion": "any",
+    "AssemblyVersion": "0.1.5",
+    "DalamudApiLevel": 15,
+    "Description": "Spawns npcs as a persistent client-side NPC companion. Interact with them to hear location-based dialogue using the native Talk window.\nhttps://raw.githubusercontent.com/Xverion/ThePromiseReturns/main/repo.json",
+    "DownloadCount": 0,
+    "DownloadLinkInstall": "https://github.com/Xverion/ThePromiseReturns/releases/latest/download/ProjectSecondPromise.zip",
+    "DownloadLinkTesting": "",
+    "DownloadLinkUpdate": "https://github.com/Xverion/ThePromiseReturns/releases/latest/download/ProjectSecondPromise.zip",
+    "IconUrl": "",
+    "ImageUrls": [],
+    "InternalName": "ProjectSecondPromise",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": "0",
+    "Punchline": "Make Final Fantasy feel more alive.",
+    "RepoUrl": "https://github.com/Xverion/ThePromiseReturns",
+    "Tags": [
+      "koana",
+      "npc",
+      "companion",
+      "dawntrail"
+    ],
+    "TestingAssemblyVersion": null
+  },
+  {
+    "Author": "Boxu",
+    "Name": "Skippy",
+    "Punchline": "Allows you to skip a lot of categories of cutscenes, including MSQ Roulette Dungeons & Trials, Inn Login Sequence, Ocean Fishing and more!",
+    "Description": "Skip all of the Cutscenes that bother you (MSQ Roulette for example) so you can actually play the game!",
+    "Tags": [
+      "Boxu",
+      "Skippy",
+      "SkipCutscene",
+      "Skip",
+      "Cutscene"
+    ],
+    "InternalName": "Skippy",
+    "RepoUrl": "https://github.com/BoxuChan/Skippy",
+    "DownloadCount": 10659,
+    "LastUpdate": 1797171315,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/130/Skippy/versions/2.3.2.0/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/130/Skippy/versions/2.3.2.0/update/latest.zip",
+    "AssemblyVersion": "2.3.2.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "Developer Mode: Ensured all Dev Hooks are fully disabled when powered off. Global: Ensured no functionality goes on when powered off.",
+    "TestingAssemblyVersion": "2.3.2.0",
+    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/130/Skippy/versions/2.3.2.0/install/testing.zip",
+    "TestingDalamudApiLevel": "15",
+    "IconUrl": "https://puni.sh/api/plugins/icon/130",
+    "ImageUrls": [
+      "https://s3.puni.sh/media/plugin/130/image-oxn9cs0hnsm.png"
+    ]
   },
   {
     "Author": "Oku Katsu",

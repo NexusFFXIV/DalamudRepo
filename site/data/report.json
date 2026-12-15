@@ -1,5 +1,5 @@
 {
-  "GeneratedAt": "2026-12-15T14:21:43.4839156Z",
+  "GeneratedAt": "2026-12-15T14:43:17.5995883Z",
   "Sources": [
     {
       "Status": "OK",
@@ -72846,9 +72846,9 @@
   "OfflineState": [
     {
       "Key": "external-repos|https://raw.githubusercontent.com/Seruthei/AetherPlugins/main/repo.json",
-      "Failures": 4,
+      "Failures": 5,
       "FirstFailure": "12/15/2026 13:38:01",
-      "LastFailure": "2026-12-15T14:20:49.1917185Z",
+      "LastFailure": "2026-12-15T14:42:26.9958130Z",
       "Disabled": false,
       "DisabledReason": ""
     },
@@ -72870,97 +72870,97 @@
     },
     {
       "Key": "external-repos-gen|https://karou.ca/xiv/repo.json",
-      "Failures": 19,
+      "Failures": 20,
       "FirstFailure": "12/06/2026 06:59:04",
-      "LastFailure": "2026-12-15T14:19:37.6697999Z",
+      "LastFailure": "2026-12-15T14:41:23.2794913Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/Groot0075/Ktisis/main/repo.json",
-      "Failures": 34,
+      "Failures": 35,
       "FirstFailure": "11/19/2026 06:57:32",
-      "LastFailure": "2026-12-15T14:19:37.7971442Z",
+      "LastFailure": "2026-12-15T14:41:23.4110284Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/Groot0075/XAT/main/repo.json",
-      "Failures": 34,
+      "Failures": 35,
       "FirstFailure": "11/19/2026 06:57:32",
-      "LastFailure": "2026-12-15T14:19:37.8343049Z",
+      "LastFailure": "2026-12-15T14:41:23.4369319Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/msew11/DalamudPlugins/master/pluginmaster.json",
-      "Failures": 39,
+      "Failures": 40,
       "FirstFailure": "11/15/2026 05:56:20",
-      "LastFailure": "2026-12-15T14:19:38.0987162Z",
+      "LastFailure": "2026-12-15T14:41:23.6970460Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/msew11/IINACT_CN/main/repo.json",
-      "Failures": 39,
+      "Failures": 40,
       "FirstFailure": "11/15/2026 05:56:20",
-      "LastFailure": "2026-12-15T14:19:38.1312950Z",
+      "LastFailure": "2026-12-15T14:41:23.7218676Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/keifufu/XivVoices/main/repo.json",
-      "Failures": 58,
+      "Failures": 59,
       "FirstFailure": "10/30/2026 05:22:18",
-      "LastFailure": "2026-12-15T14:19:38.0648669Z",
+      "LastFailure": "2026-12-15T14:41:23.6423155Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/hocng015/PFRemote-Repo/main/pluginmaster.json",
-      "Failures": 65,
+      "Failures": 66,
       "FirstFailure": "10/24/2026 04:11:05",
-      "LastFailure": "2026-12-15T14:19:37.9314546Z",
+      "LastFailure": "2026-12-15T14:41:23.5053298Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/hocng015/Tsunippy/main/pluginmaster.json",
-      "Failures": 65,
+      "Failures": 66,
       "FirstFailure": "10/24/2026 04:11:05",
-      "LastFailure": "2026-12-15T14:19:37.9738312Z",
+      "LastFailure": "2026-12-15T14:41:23.5359122Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/huntsffxiv/repo/main/repo.json",
-      "Failures": 70,
+      "Failures": 71,
       "FirstFailure": "10/19/2026 04:14:02",
-      "LastFailure": "2026-12-15T14:19:38.0112041Z",
+      "LastFailure": "2026-12-15T14:41:23.5749812Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/ArcaneAj/WachuMakeyMaking/master/repo.json",
-      "Failures": 90,
+      "Failures": 91,
       "FirstFailure": "10/07/2026 05:29:37",
-      "LastFailure": "2026-12-15T14:19:37.7588127Z",
+      "LastFailure": "2026-12-15T14:41:23.3781717Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/Yarukon/MakePlacePlugin/master/MakePlacePlugin.json",
-      "Failures": 90,
+      "Failures": 91,
       "FirstFailure": "10/07/2026 05:29:37",
-      "LastFailure": "2026-12-15T14:19:38.1681619Z",
+      "LastFailure": "2026-12-15T14:41:23.7476240Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/h1arc/plugin/main/repo.json",
-      "Failures": 97,
+      "Failures": 98,
       "FirstFailure": "10/06/2026 00:50:45",
-      "LastFailure": "2026-12-15T14:19:37.8816013Z",
+      "LastFailure": "2026-12-15T14:41:23.4813250Z",
       "Disabled": false,
       "DisabledReason": ""
     },
@@ -73143,8 +73143,8 @@
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/AtmoOmen/DalamudPlugins/main/pluginmaster.json",
       "Failures": 1,
-      "FirstFailure": "2026-12-15T14:20:48.7445919Z",
-      "LastFailure": "2026-12-15T14:20:48.7445919Z",
+      "FirstFailure": "2026-12-15T14:42:26.3588745Z",
+      "LastFailure": "2026-12-15T14:42:26.3588745Z",
       "Disabled": false,
       "DisabledReason": ""
     }
@@ -73192,17 +73192,17 @@
     },
     {
       "Name": "category-repos/combat.json",
-      "Count": 154,
+      "Count": 153,
       "Status": "OK"
     },
     {
       "Name": "category-repos/glamour.json",
-      "Count": 215,
+      "Count": 212,
       "Status": "OK"
     },
     {
       "Name": "category-repos/automation.json",
-      "Count": 288,
+      "Count": 286,
       "Status": "OK"
     },
     {
@@ -73212,12 +73212,12 @@
     },
     {
       "Name": "category-repos/qol.json",
-      "Count": 372,
+      "Count": 371,
       "Status": "OK"
     },
     {
       "Name": "category-repos/social.json",
-      "Count": 133,
+      "Count": 137,
       "Status": "OK"
     },
     {
@@ -73232,7 +73232,7 @@
     },
     {
       "Name": "category-repos/dev.json",
-      "Count": 150,
+      "Count": 22,
       "Status": "OK"
     },
     {
@@ -73242,24 +73242,24 @@
     },
     {
       "Name": "category-repos/misc.json",
-      "Count": 24,
+      "Count": 35,
       "Status": "OK"
     }
   ],
   "Categories": [
     {
       "Name": "combat",
-      "Count": 154,
+      "Count": 153,
       "File": "category-repos/combat.json"
     },
     {
       "Name": "glamour",
-      "Count": 215,
+      "Count": 212,
       "File": "category-repos/glamour.json"
     },
     {
       "Name": "automation",
-      "Count": 288,
+      "Count": 286,
       "File": "category-repos/automation.json"
     },
     {
@@ -73269,12 +73269,12 @@
     },
     {
       "Name": "qol",
-      "Count": 372,
+      "Count": 371,
       "File": "category-repos/qol.json"
     },
     {
       "Name": "social",
-      "Count": 133,
+      "Count": 137,
       "File": "category-repos/social.json"
     },
     {
@@ -73289,7 +73289,7 @@
     },
     {
       "Name": "dev",
-      "Count": 150,
+      "Count": 22,
       "File": "category-repos/dev.json"
     },
     {
@@ -73299,7 +73299,7 @@
     },
     {
       "Name": "misc",
-      "Count": 24,
+      "Count": 35,
       "File": "category-repos/misc.json"
     }
   ],
