@@ -17,7 +17,6 @@ externalRepos:
   - https://raw.githubusercontent.com/cloudesh/kupopop/main/plugin/releases/repo.json
   - https://raw.githubusercontent.com/Drakansoul/DisPlace/master/DisPlacePlugin.json
   - https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json
-  # InventoryPlus repository (maintainer-curated, API 15)
   - https://raw.githubusercontent.com/finor-a/inventory-plus-ffxiv-dalamud/master/repo.json
   - https://raw.githubusercontent.com/GitPaulo/FFXIVRankings/master/repo.json
   - https://raw.githubusercontent.com/H3ATS1NK/DalamudPlugins/main/repo.json
