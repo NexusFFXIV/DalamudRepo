@@ -161,3 +161,69 @@ categories:
     - qol
   YhumiFishing:
     - automation
+  ActiveVenueFinder:
+    - automation
+    - social
+  AnimationLog:
+    - glamour
+    - qol
+  BazookaLens:
+    - qol
+  BoneSmith:
+    - glamour
+    - qol
+  BossModReborn:
+    - combat
+    - automation
+    - qol
+  ChatGPTPlugin:
+    - qol
+    - social
+  ChronoLog:
+    - combat
+    - automation
+  CopeSeetheMeld:
+    - automation
+  GlamourerBackup:
+    - glamour
+    - qol
+  HMSync:
+    - social
+  NamazuFlippers:
+    - automation
+    - crafting
+  RotationSolver:
+    - combat
+    - automation
+    - qol
+  SkinTattoo:
+    - glamour
+    - social
+  TomestoneViewer:
+    - combat
+    - social
+  TruePing:
+    - qol
+  VMCPlugin:
+    - glamour
+  WhereIsMyHead:
+    - qol
+  XAHudNavigator:
+    - qol
+  XIVAICompanion:
+    - qol
+    - social
+  XIVRaidPlannerPlugin:
+    - combat
+    - qol
+  XIVRemoteChat:
+    - qol
+    - social
+  ascended-ezwondroustails:
+    - qol
+  ascended-ledger:
+    - automation
+    - crafting
+  footballer:
+    - glamour
+    - social
