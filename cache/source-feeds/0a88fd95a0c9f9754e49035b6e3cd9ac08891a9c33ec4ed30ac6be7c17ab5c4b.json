@@ -1,0 +1,59 @@
+[
+  {
+    "Author": "Sl0nderman",
+    "Name": "Ocean Fishin' (custom repo version)",
+    "InternalName": "OceanFishin",
+    "AssemblyVersion": "2.2.0.0",
+    "Punchline": "This version is broken. Please install the Dalamud testing version from the official repo.",
+    "Description": "",
+    "Tags": [
+      "fishing",
+      "bait",
+      "duty"
+    ],
+    "CategoryTags": [
+      "jobs"
+    ],
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/markjsosnowski/OceanFishin",
+    "DalamudApiLevel": 5,
+    "LoadPriority": 0,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "IconUrl": "https://raw.githubusercontent.com/markjsosnowski/OceanFishin/master/icon.png",
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/markjsosnowski/OceanFishin/master/preview1.png"
+    ],
+    "DownloadCount": 5,
+    "DownloadLinkInstall": "https://github.com/markjsosnowski/OceanFishin/releases/download/v2.2-alpha/latest.zip",
+    "DownloadLinkTesting": "https://github.com/markjsosnowski/OceanFishin/releases/download/v2.2-alpha/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/markjsosnowski/OceanFishin/releases/download/v2.2-alpha/latest.zip"
+  },
+  {
+    "Author": "Sl0nderman",
+    "Name": "Blue Mage Helper (custom repo version)",
+    "InternalName": "BlueMageHelper",
+    "AssemblyVersion": "1.0.0.0",
+    "Punchline": "This version is up to date with the Dalamud testing version in the official repo.",
+    "Description": "",
+    "Tags": [
+      "spells",
+      "spellbook",
+      "blu"
+    ],
+    "CategoryTags": [
+      "jobs"
+    ],
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/markjsosnowski/BlueMageHelper",
+    "DalamudApiLevel": 4,
+    "LoadPriority": 0,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "IconUrl": "https://raw.githubusercontent.com/markjsosnowski/BlueMageHelper/master/icon.png",
+    "DownloadCount": 5,
+    "DownloadLinkInstall": "https://github.com/markjsosnowski/BlueMageHelper/releases/download/1.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/markjsosnowski/BlueMageHelper/releases/download/1.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/markjsosnowski/BlueMageHelper/releases/download/1.0/latest.zip"
+  }
+]

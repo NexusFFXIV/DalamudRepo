@@ -1,0 +1,21 @@
+{
+  "Author": "Chirp, Cazzar, Bwuny and contributors",
+  "Name": "Ktisis",
+  "InternalName": "Ktisis",
+  "Description": "A robust posing tool for creating screenshots in GPose.",
+  "AssemblyVersion": "0.2.29",
+  "TestingAssemblyVersion": "0.3.11",
+  "RepoUrl": "https://github.com/cazzar/Ktisis",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 13,
+  "TestingDalamudApiLevel": 13,
+  "Tags": [
+    "gpose",
+    "posing",
+    "ktisis"
+  ],
+  "IconUrl": "https://github.com/ktisis-tools/Ktisis/raw/main/icon.png",
+  "DownloadLinkInstall": "https://github.com/ktisis-tools/Ktisis/releases/download/v0.2.29/latest.zip",
+  "DownloadLinkTesting": "https://github.com/Cazzar/Ktisis/releases/download/v0.3.65/latest-test.zip",
+  "DownloadLinkUpdate": "https://github.com/Cazzar/Ktisis/releases/download/v0.3.65/latest.zip"
+}

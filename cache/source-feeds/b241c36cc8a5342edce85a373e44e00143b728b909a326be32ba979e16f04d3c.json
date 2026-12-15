@@ -1,0 +1,24 @@
+{
+  "Author": "isaiahcat, catumin",
+  "Name": "Quest Tracker Reborn",
+  "Description": "For the quest completionist, now updated",
+  "InternalName": "QuestTrackerReborn",
+  "AssemblyVersion": "1.1.4.0",
+  "RepoUrl": "https://github.com/catumin/QuestTracker",
+  "IconUrl": "https://raw.githubusercontent.com/catumin/Dalamud-Repo/main/icons/QuestTracker.png",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "quest",
+    "quests",
+    "tracker",
+    "meow"
+  ],
+  "DalamudApiLevel": 15,
+  "IsHide": "False",
+  "IsTestingExclusive": "False",
+  "LastUpdated": 0,
+  "DownloadCount": 0,
+  "DownloadLinkInstall": "https://github.com/catumin/QuestTracker/releases/download/1.1.4.0/1.1.4.0.zip",
+  "DownloadLinkTesting": "https://github.com/catumin/QuestTracker/releases/download/1.1.4.0/1.1.4.0.zip",
+  "DownloadLinkUpdate": "https://github.com/catumin/QuestTracker/releases/download/1.1.4.0/1.1.4.0.zip"
+}

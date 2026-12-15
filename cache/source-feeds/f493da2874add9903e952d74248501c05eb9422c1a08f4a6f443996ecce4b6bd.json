@@ -1,0 +1,26 @@
+{
+  "Author": "Shifty Kiwi",
+  "Name": "Swami Sophie",
+  "Punchline": "The Great and Mystical Swami Sophie will give you chillingly accurate readings.",
+  "Description": "Draw arcane spreads and receive theatrical omen readings from Swami Sophie. Command: /swami",
+  "InternalName": "SwamiSophie",
+  "AssemblyVersion": "1.0.0.7",
+  "RepoUrl": "https://github.com/ShiftyKiwi/SwamiSophie",
+  "ApplicableVersion": "any",
+  "CategoryTags": [
+    "utility",
+    "other"
+  ],
+  "DalamudApiLevel": 14,
+  "IconUrl": "",
+  "ImageUrls": [
+    ""
+  ],
+  "DownloadLinkInstall": "https://github.com/ShiftyKiwi/SwamiSophie/releases/download/v1.0.0.7/latest.zip",
+  "IsHide": false,
+  "IsTestingExclusive": false,
+  "DownloadLinkTesting": "https://github.com/ShiftyKiwi/SwamiSophie/releases/download/v1.0.0.7/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/ShiftyKiwi/SwamiSophie/releases/download/v1.0.0.7/latest.zip",
+  "DownloadCount": 0,
+  "LastUpdate": "1775187176"
+}

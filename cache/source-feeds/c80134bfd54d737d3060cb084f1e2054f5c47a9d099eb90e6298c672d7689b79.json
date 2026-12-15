@@ -1,0 +1,18 @@
+{
+  "Author": "J2Slow",
+  "Name": "Flowline",
+  "InternalName": "Flowline",
+  "AssemblyVersion": "1.5.1.0",
+  "Description": "A rhythm-game style timeline overlay that displays configured actions at specific timestamps during duty encounters. Supports recording, playback, and multiple display modes.",
+  "Punchline": "Timeline overlay for encounter planning",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "Tags": [
+    "ui",
+    "overlay",
+    "combat"
+  ],
+  "RepoUrl": "https://github.com/J2Slow/Flowline",
+  "DownloadLinkInstall": "https://github.com/J2Slow/Flowline/releases/latest/download/Flowline.zip",
+  "DownloadLinkUpdate": "https://github.com/J2Slow/Flowline/releases/latest/download/Flowline.zip"
+}

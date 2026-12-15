@@ -1,0 +1,32 @@
+{
+  "Author": "MTVirux",
+  "Name": "Crystal Terror",
+  "Punchline": "A plugin to track crystals, shards and clusters across your FFXIV accounts.",
+  "Description": "DM @mtvirux on discord for assistance or bug reports.",
+  "Tags": [
+    "Inventory",
+    "Account",
+    "Tracking",
+    "Crystal",
+    "Shards",
+    "Clusters",
+    "Management",
+    "Terror",
+    "CT"
+  ],
+  "InternalName": "CrystalTerror",
+  "AssemblyVersion": "1.7.0.12",
+  "TestingAssemblyVersion": "1.7.0.12",
+  "RepoUrl": "https://github.com/MTVirux/CrystalTerror",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "TestingDalamudApiLevel": 15,
+  "IsHide": "False",
+  "IsTestingExclusive": "False",
+  "DownloadCount": 11037,
+  "LastUpdate": 1794675729,
+  "DownloadLinkInstall": "https://github.com/MTVirux/CrystalTerror/releases/download/1.7.0.12/CrystalTerror.zip",
+  "DownloadLinkUpdate": "https://github.com/MTVirux/CrystalTerror/releases/download/1.7.0.12/CrystalTerror.zip",
+  "DownloadLinkTesting": "https://github.com/MTVirux/CrystalTerror/releases/download/1.7.0.12/CrystalTerror.zip",
+  "IconUrl": "https://raw.githubusercontent.com/MTVirux/CrystalTerror/main/images/icon.png"
+}

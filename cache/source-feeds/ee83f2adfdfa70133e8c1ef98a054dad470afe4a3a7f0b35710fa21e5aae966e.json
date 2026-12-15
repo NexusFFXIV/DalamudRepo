@@ -1,0 +1,57 @@
+[
+  {
+    "Author": "KotoLetta",
+    "Name": "GlamSpy",
+    "Punchline": "Inspect items from character inspect windows.",
+    "Description": "Adds a context menu action to open hovered items in an external wiki.",
+    "InternalName": "GlamSpy",
+    "AssemblyVersion": "2.0.0.13",
+    "RepoUrl": "https://github.com/KotoLetta/kotoffxivrepo",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "DownloadLinkInstall": "https://github.com/KotoLetta/kotoffxivrepo/releases/latest/download/GlamSpy.zip",
+    "DownloadLinkUpdate": "https://github.com/KotoLetta/kotoffxivrepo/releases/latest/download/GlamSpy.zip",
+    "IconUrl": "https://raw.githubusercontent.com/KotoLetta/kotoffxivrepo/main/icon.png",
+    "Tags": [
+      "inspect",
+      "items",
+      "context-menu",
+      "glamour"
+    ],
+    "CategoryTags": [
+      "other"
+    ],
+    "Changelog": "Initial release.",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LoadPriority": 0
+  },
+  {
+    "Author": "KotoLetta",
+    "Name": "OOFs!",
+    "Punchline": "Play OOFs! on fall and/or death. The Only Plugin You Need!",
+    "Description": "Play the OOFs! sound on fall and/or death. Includes options for deaths, fall damage, and custom audio.",
+    "InternalName": "OofsPlugin",
+    "AssemblyVersion": "2.0.0.13",
+    "RepoUrl": "https://github.com/KotoLetta/kotoffxivrepo",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "DownloadLinkInstall": "https://github.com/KotoLetta/kotoffxivrepo/releases/latest/download/OofsPlugin.zip",
+    "DownloadLinkUpdate": "https://github.com/KotoLetta/kotoffxivrepo/releases/latest/download/OofsPlugin.zip",
+    "IconUrl": "https://raw.githubusercontent.com/KotoLetta/kotoffxivrepo/main/Data/logo.png",
+    "Tags": [
+      "oof",
+      "fall-damage",
+      "death",
+      "sound",
+      "notification"
+    ],
+    "CategoryTags": [
+      "other"
+    ],
+    "Changelog": "Initial release in this plugin collection.",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LoadPriority": 0
+  }
+]

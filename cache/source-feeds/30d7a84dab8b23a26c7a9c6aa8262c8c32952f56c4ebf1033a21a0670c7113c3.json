@@ -1,0 +1,21 @@
+{
+  "Author": "Pen-Pen",
+  "Name": "PenSynth",
+  "Punchline": "Pens' Synthesis",
+  "Description": "I'm lazy so i spent 20+ hours programming instead.",
+  "AssemblyVersion": "1.0.4",
+  "InternalName": "PenSynth",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "crafting",
+    "utility"
+  ],
+  "RepoUrl": "https://github.com/PenguiniVogel/PenSynthDistro",
+  "DalamudApiLevel": 9,
+  "IsHide": "False",
+  "IsTestingExclusive": "False",
+  "DownloadCount": 1,
+  "DownloadLinkInstall": "https://github.com/PenguiniVogel/PenSynthDistro/releases/download/1.0.4/latest.zip",
+  "DownloadLinkTesting": "https://github.com/PenguiniVogel/PenSynthDistro/releases/download/1.0.4/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/PenguiniVogel/PenSynthDistro/releases/download/1.0.4/latest.zip"
+}

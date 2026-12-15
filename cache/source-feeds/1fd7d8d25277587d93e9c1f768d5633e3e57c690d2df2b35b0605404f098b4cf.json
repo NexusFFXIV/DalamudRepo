@@ -1,0 +1,20 @@
+{
+  "Author": "Enthusiastus",
+  "Name": "Hunt Walker",
+  "InternalName": "HuntWalker",
+  "Description": "Automagically walks you around the world to find S and A ranks.",
+  "AssemblyVersion": "0.1.22.0",
+  "TestingAssemblyVersion": "0.1.22.0",
+  "RepoUrl": "https://github.com/Enthusiastus/hunt-walker",
+  "IconUrl": "https://github.com/Enthusiastus/hunt-walker/raw/main/icon.png",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "TestingDalamudApiLevel": 15,
+  "Tags": [
+    "hunt",
+    "vnavmesh"
+  ],
+  "DownloadLinkInstall": "https://github.com/Enthusiastus/hunt-walker/releases/download/v0.1.22.0/latest.zip",
+  "DownloadLinkTesting": "https://github.com/Enthusiastus/hunt-walker/releases/download/v0.1.22.0/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/Enthusiastus/hunt-walker/releases/download/v0.1.22.0/latest.zip"
+}

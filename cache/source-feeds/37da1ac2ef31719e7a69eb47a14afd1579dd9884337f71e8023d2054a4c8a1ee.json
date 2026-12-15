@@ -1,0 +1,26 @@
+{
+  "Author": "Churin",
+  "Name": "Understudy",
+  "InternalName": "Understudy",
+  "AssemblyVersion": "1.0.0.8",
+  "Description": "Tracks raid progression, tomestones, and gear.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/aventurescence/Understudy",
+  "Tags": [
+    "raid",
+    "tomestones",
+    "gear",
+    "tracking"
+  ],
+  "DalamudApiLevel": 14,
+  "LoadPriority": 0,
+  "IconUrl": "https://raw.githubusercontent.com/aventurescence/Understudy/main/Understudy/aSSETS/Understudy2.png",
+  "ImageUrls": [],
+  "Punchline": "Your raid progression and currency tracker.",
+  "AcceptsFeedback": true,
+  "_isDip17Plugin": true,
+  "_Dip17Channel": "stable",
+  "DownloadLinkInstall": "https://github.com/aventurescence/Understudy/releases/download/v1.0.0.8/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/aventurescence/Understudy/releases/download/v1.0.0.8/latest.zip",
+  "DownloadLinkTesting": "https://github.com/aventurescence/Understudy/releases/download/v1.0.0.8/latest.zip"
+}

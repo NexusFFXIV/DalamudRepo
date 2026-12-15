@@ -1,0 +1,32 @@
+{
+  "Author": "NaughtyNeko",
+  "Name": "NNeko's Situational Battle Mode",
+  "InternalName": "NNekoBattleMode",
+  "AssemblyVersion": "0.0.0.2",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "LoadPriority": 69,
+  "IsHide": "False",
+  "IsTestingExclusive": "true",
+  "Punchline": "Intelligent management of draw/sheathe actions.",
+  "Description": "Use one command to trigger the Draw and Sheathe emotes when possible, and reset enmity of striking dummies when sheathing.",
+  "Tags": [
+    "NaughtyNeko",
+    "NNeko",
+    "utility",
+    "other",
+    "conditions",
+    "chat",
+    "commands",
+    "QoL"
+  ],
+  "CategoryTags": [
+    "Utility",
+    "Other"
+  ],
+  "IconUrl": "https://raw.githubusercontent.com/NNekoPlugins/NNekoBattleMode/main/NNekoBattleMode/Data/NNeko.png",
+  "RepoUrl": "",
+  "DownloadLinkInstall": "https://github.com/NNekoPlugins/NNekoBattleMode/releases/download/v0.0.0.2/latest.zip",
+  "DownloadLinkTesting": "https://github.com/NNekoPlugins/NNekoBattleMode/releases/download/v0.0.0.2/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/NNekoPlugins/NNekoBattleMode/releases/download/v0.0.0.2/latest.zip"
+}

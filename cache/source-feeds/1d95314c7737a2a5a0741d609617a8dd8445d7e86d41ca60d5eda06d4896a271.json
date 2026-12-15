@@ -1,0 +1,160 @@
+[
+  {
+    "Author": "Akurosia",
+    "Name": "AkusEnemySkillTracking",
+    "InternalName": "AkusEnemySkillTracking",
+    "AssemblyVersion": "0.0.0",
+    "TestingAssemblyVersion": "0.0.0",
+    "Description": "Tracks actions used by battle NPCs/enemies in the current territory and exports observations as JSON and JSONL. Slash command: /akust",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Punchline": "Records enemy actions by zone for logdata collection.",
+    "RepoUrl": "https://github.com/Akurosia/AkusEnemySkillTracking",
+    "IconUrl": "https://github.com/Akurosia/AkusEnemySkillTracking/raw/main/AkusEnemySkillTracking/icon.png",
+    "DownloadLinkInstall": "https://github.com/Akurosia/AkusEnemySkillTracking/releases/download/v0.0.0.32/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Akurosia/AkusEnemySkillTracking/releases/download/v0.0.0.32/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Akurosia/AkusEnemySkillTracking/releases/download/v0.0.0.32/latest.zip",
+    "Tags": [
+      "logdata",
+      "enemy",
+      "skill",
+      "collection"
+    ]
+  },
+  {
+    "Author": "Akurosia",
+    "Name": "AkuItemSets",
+    "InternalName": "AkuItemSets",
+    "Description": "Scans inventory, armoury chest, saddlebag, retainers, glamour dresser, and armoire to show item set collection progress with job filters.",
+    "AssemblyVersion": "0.0.5",
+    "TestingAssemblyVersion": "0.0.5",
+    "RepoUrl": "https://github.com/Akurosia/AkuItemSets",
+    "IconUrl": "https://github.com/Akurosia/AkuItemSets/raw/main/icon.png",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "Tags": [
+      "items",
+      "collection",
+      "glamour",
+      "sets"
+    ],
+    "DownloadLinkInstall": "https://github.com/Akurosia/AkuItemSets/releases/download/v0.0.5/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Akurosia/AkuItemSets/releases/download/v0.0.5/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Akurosia/AkuItemSets/releases/download/v0.0.5/latest.zip"
+  },
+  {
+    "Author": "UnknownX, iRobsie, BeSlightly, Akurosia",
+    "Name": "DalamudRepoBrowser",
+    "Punchline": "Browse and add third party repositories in an instant",
+    "Description": "An interface for browsing and managing third party repositories.",
+    "Changelog": "",
+    "InternalName": "DalamudRepoBrowser",
+    "AssemblyVersion": "3.0.0.4",
+    "RepoUrl": "https://github.com/Akurosia/DalamudRepoBrowser",
+    "ApplicableVersion": "any",
+    "CategoryTags": [
+      "other"
+    ],
+    "DalamudApiLevel": 15,
+    "IconUrl": "https://raw.githubusercontent.com/Akurosia/DalamudRepoBrowser/master/images/logo.png",
+    "ImageUrls": [
+      ""
+    ],
+    "DownloadLinkInstall": "https://github.com/Akurosia/DalamudRepoBrowser/releases/download/v3.0.0.4/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkTesting": "https://github.com/Akurosia/DalamudRepoBrowser/releases/download/v3.0.0.4/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Akurosia/DalamudRepoBrowser/releases/download/v3.0.0.4/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": 1778749880
+  },
+  {
+    "Author": "Akurosia, PunishedPineapple",
+    "Name": "HP Difference Gauge",
+    "InternalName": "HPDiff",
+    "AssemblyVersion": "0.9.1.6",
+    "TestingAssemblyVersion": "0.9.1.6",
+    "Punchline": "Enemy HP Split Gauge",
+    "Description": "Provides a visual representation of the HP difference between two enemies on your aggro list.  Open the plugin config window to see a preview of the gauge and to change options.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Akurosia/HPDiff",
+    "IconUrl": "https://github.com/Akurosia/HPDiff/raw/main/icon.png",
+    "ImageUrls": [
+      "https://github.com/Akurosia/HPDiff/raw/main/docs/Images/image1.png"
+    ],
+    "Tags": [
+      "UI"
+    ],
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://github.com/Akurosia/HPDiff/releases/download/v0.9.1.6/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Akurosia/HPDiff/releases/download/v0.9.1.6/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Akurosia/HPDiff/releases/download/v0.9.1.6/latest.zip"
+  },
+  {
+    "Author": "goat, Maple, Akurosia",
+    "Name": "Fancy Loading Screens",
+    "InternalName": "Dalamud.LoadingImage",
+    "AssemblyVersion": "1.0.0.18",
+    "TestingAssemblyVersion": "1.0.0.18",
+    "Description": "This plugin shows the destination zone's concept art while loading.\nNOTE: ONLY LOOKS RIGHT ON 16:9 SCREENS! The concept art is not any bigger, and we can't expand/fix it. Sorry!",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "Punchline": "Shows the destination zone's concept art while loading",
+    "RepoUrl": "https://github.com/Akurosia/Dalamud.LoadingImage",
+    "IconUrl": "https://github.com/Akurosia/Dalamud.LoadingImage/raw/master/Dalamud.LoadingImage/icon.png",
+    "DownloadLinkInstall": "https://github.com/Akurosia/Dalamud.LoadingImage/releases/download/v1.0.0.18/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Akurosia/Dalamud.LoadingImage/releases/download/v1.0.0.18/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Akurosia/Dalamud.LoadingImage/releases/download/v1.0.0.18/latest.zip",
+    "Tags": [
+      "loading",
+      "ui",
+      "zones",
+      "cosmetic"
+    ]
+  },
+  {
+    "Author": "Aku",
+    "Name": "Aku XIV Collect",
+    "InternalName": "AkuXIVCollect",
+    "Description": "Adds /akuxivcollect to scan supported in-game collection unlocks and copy or save JSON for https://ffxivcollect.com/import.",
+    "AssemblyVersion": "0.1.29.0",
+    "TestingAssemblyVersion": "0.1.29.0",
+    "RepoUrl": "https://github.com/Akurosia/AkuXIVCollect",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "Punchline": "Export in-game collection progress for FFXIV Collect import.",
+    "Tags": [
+      "collection",
+      "ffxivcollect",
+      "export"
+    ],
+    "DownloadLinkInstall": "https://github.com/Akurosia/AkuXIVCollect/releases/download/latest/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Akurosia/AkuXIVCollect/releases/download/latest/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Akurosia/AkuXIVCollect/releases/download/latest/latest.zip"
+  },
+  {
+    "Author": "Enthusiastus",
+    "Name": "AkuTrack2",
+    "InternalName": "AkuTrack2",
+    "Description": "Shows an improved ingame (and outgame map) and collects the seen information to display later.",
+    "AssemblyVersion": "0.0.0.38",
+    "TestingAssemblyVersion": "0.0.0.38",
+    "RepoUrl": "https://github.com/amki/AkuTrack",
+    "IconUrl": "https://raw.githubusercontent.com/amki/AkuTrack/master/images/icon.png",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "Tags": [
+      "plugin",
+      "object"
+    ],
+    "DownloadLinkInstall": "https://github.com/Akurosia/AkuTrack/releases/download/v0.0.0.38/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Akurosia/AkuTrack/releases/download/v0.0.0.38/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Akurosia/AkuTrack/releases/download/v0.0.0.38/latest.zip"
+  }
+]

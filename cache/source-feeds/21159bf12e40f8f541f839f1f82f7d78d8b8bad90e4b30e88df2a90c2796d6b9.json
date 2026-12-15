@@ -1,0 +1,20 @@
+{
+  "Author": "Rodanco",
+  "Name": "Turbo GCD",
+  "InternalName": "TurboGCD",
+  "AssemblyVersion": "0.1.4.0",
+  "Description": "A plugin that allows you use Turbo Mode* for your gamepad and keyboard.\n*You hold a button and keep firing it.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/Rodanco/TurboGCD",
+  "Tags": [
+    "gamepad",
+    "controller",
+    "turbo"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadPriority": 0,
+  "Punchline": "Turbo actions for your Gamepad",
+  "DownloadLinkInstall": "https://github.com/Rodanco/TurboGCD/releases/download/Release/latest.zip",
+  "DownloadLinkTesting": "https://github.com/Rodanco/TurboGCD/releases/download/Release/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/Rodanco/TurboGCD/releases/download/Release/latest.zip"
+}

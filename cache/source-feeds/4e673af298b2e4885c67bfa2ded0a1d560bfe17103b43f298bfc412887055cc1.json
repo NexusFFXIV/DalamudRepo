@@ -1,0 +1,48 @@
+[
+  {
+    "Author": "lin",
+    "Name": "Hotswap",
+    "InternalName": "Hotswap",
+    "AssemblyVersion": "1.1.0.0",
+    "Description": "Like /hotbar but for macros",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Like /hotbar but for macros",
+    "AcceptsFeedback": true,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "LastUpdate": "1777664754",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mousseng/DalamudPlugins/main/plugins/Hotswap/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/mousseng/DalamudPlugins/main/plugins/Hotswap/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mousseng/DalamudPlugins/main/plugins/Hotswap/latest.zip"
+  },
+  {
+    "Author": "lin",
+    "Name": "omgcombo",
+    "InternalName": "omgcombo",
+    "AssemblyVersion": "3.3.0.0",
+    "Description": "Lazy one-button combos and stuff",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "combo"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/mousseng/omgcombo/main/123.png",
+    "Punchline": "For decrepit old gamers",
+    "AcceptsFeedback": true,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "LastUpdate": "1777664754",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mousseng/DalamudPlugins/main/plugins/omgcombo/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/mousseng/DalamudPlugins/main/plugins/omgcombo/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mousseng/DalamudPlugins/main/plugins/omgcombo/latest.zip"
+  }
+]

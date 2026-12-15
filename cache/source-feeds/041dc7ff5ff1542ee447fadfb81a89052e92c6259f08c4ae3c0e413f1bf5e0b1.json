@@ -1,0 +1,70 @@
+[
+  {
+    "Author": "erdelf, Herculezz",
+    "Name": "AutoDuty",
+    "Punchline": "Dungeons while you sleep, eat, or work. (Swimsuit Shtola made easy.)",
+    "Description": "A plugin to run dungeons for you with Trust, Duty Support, Squadrons, Variants, and Regular, Requires BossMod, vnavmesh and a Rotation Plugin (BossMod AutoRotation, Wrath or RotationSolverReborn)",
+    "Tags": [
+      "auto",
+      "duty",
+      "dungeon",
+      "trial",
+      "raid",
+      "unsync",
+      "level",
+      "erdelf"
+    ],
+    "InternalName": "AutoDuty",
+    "RepoUrl": "https://github.com/erdelf/AutoDuty",
+    "DownloadCount": 2526227,
+    "LastUpdate": 1796443655,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.403/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.403/update/latest.zip",
+    "AssemblyVersion": "0.0.0.403",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "## What's Changed\r\n* Disallowing deleting of locked loop actions by @erdelf in https://github.com/erdelf/AutoDuty/pull/661\r\n* BaseConfigs on continously during MultiBox by @erdelf in https://github.com/erdelf/AutoDuty/pull/662\r\n* Don't use GC tp ticket from barracks by @erdelf in https://github.com/erdelf/AutoDuty/pull/663\r\n\r\n\r\n**Full Changelog**: https://github.com/erdelf/AutoDuty/compare/0.0.0.402...0.0.0.403",
+    "TestingAssemblyVersion": "0.0.0.393",
+    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.393/install/testing.zip",
+    "TestingDalamudApiLevel": "15",
+    "IconUrl": "https://puni.sh/api/plugins/icon/54",
+    "ImageUrls": [
+      "https://s3.puni.sh/media/plugin/54/image-15l1o9gf3yg.png",
+      "https://s3.puni.sh/media/plugin/54/image-gc84lu4pdpb.png",
+      "https://s3.puni.sh/media/plugin/54/image-vkvtqki3ggh.png",
+      "https://s3.puni.sh/media/plugin/54/image-pw9lcsan22.png",
+      "https://s3.puni.sh/media/plugin/54/image-5lu04i95hz8.png"
+    ]
+  },
+  {
+    "Author": "erdelf",
+    "Name": "FC Tracker",
+    "Punchline": "Keeping an eye on all your subsidiaries, so you don’t have to.",
+    "Description": "Tracks FCs and related info. Especially ideal for creating new sub FCs.",
+    "Tags": [
+      "track",
+      "fc",
+      "company",
+      "subs",
+      "erdelf"
+    ],
+    "InternalName": "FCTracker",
+    "RepoUrl": "https://github.com/erdelf/ffxiv_FCTracker",
+    "DownloadCount": 7442,
+    "LastUpdate": 1797087187,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/135/FCTracker/versions/0.0.0.44/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/135/FCTracker/versions/0.0.0.44/update/latest.zip",
+    "AssemblyVersion": "0.0.0.44",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "[Data Center assignment fix](https://github.com/erdelf/ffxiv_FCTracker/commit/c1c552628d866ac9c71364fa6d3031b3fb8cdca1)\r\n\r\n**Full Changelog**: https://github.com/erdelf/ffxiv_FCTracker/compare/0.0.0.43...0.0.0.44",
+    "TestingAssemblyVersion": "0.0.0.35",
+    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/135/FCTracker/versions/0.0.0.35/install/testing.zip",
+    "TestingDalamudApiLevel": "15",
+    "IconUrl": "https://puni.sh/api/plugins/icon/135",
+    "ImageUrls": [
+      "https://s3.puni.sh/media/plugin/135/image-tb56dnwd3u7.png",
+      "https://s3.puni.sh/media/plugin/135/image-o2i6wu08hz.png"
+    ]
+  }
+]

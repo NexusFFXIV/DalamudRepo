@@ -1,0 +1,28 @@
+[
+  {
+    "Author": "SlashNephy modified by Medlinya",
+    "Name": "AetheryteLinkInChat",
+    "InternalName": "AetheryteLinkInChat",
+    "AssemblyVersion": "1.0.0.2",
+    "Description": "Display a teleport link to the nearest aetherite for the map link from the in-game chat. Type /alic to configure the plugin.",
+    "RepoUrl": "https://medlinya.github.io/MedlinyaPlugins/",
+    "DownloadLinkInstall": "https://github.com/Medlinya/MedlinyaPlugins/raw/refs/heads/main/AetheryteLinkInChat.zip",
+    "DownloadLinkTesting": "https://github.com/Medlinya/MedlinyaPlugins/raw/refs/heads/main/AetheryteLinkInChat.zip",
+    "DownloadLinkUpdate": "https://github.com/Medlinya/MedlinyaPlugins/raw/refs/heads/main/AetheryteLinkInChat.zip",
+    "DalamudApiLevel": 15,
+    "IsHide": false
+  },
+  {
+    "Author": "SlashNephy modified by Medlinya",
+    "Name": "FaloopIntegration",
+    "InternalName": "FaloopIntegration",
+    "AssemblyVersion": "1.0.0.2",
+    "Description": "Show Faloop mob spawn notifications in in-game chat. Type /faloop to configure the plugin.",
+    "RepoUrl": "https://medlinya.github.io/MedlinyaPlugins/",
+    "DownloadLinkInstall": "https://github.com/Medlinya/MedlinyaPlugins/raw/refs/heads/main/FaloopIntegration.zip",
+    "DownloadLinkTesting": "https://github.com/Medlinya/MedlinyaPlugins/raw/refs/heads/main/FaloopIntegration.zip",
+    "DownloadLinkUpdate": "https://github.com/Medlinya/MedlinyaPlugins/raw/refs/heads/main/FaloopIntegration.zip",
+    "DalamudApiLevel": 15,
+    "IsHide": false
+  }
+]

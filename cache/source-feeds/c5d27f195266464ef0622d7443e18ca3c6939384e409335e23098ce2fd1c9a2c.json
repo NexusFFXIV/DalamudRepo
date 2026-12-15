@@ -1,0 +1,93 @@
+[
+  {
+    "Author": "Caraxi, N'esswen Latteh",
+    "Name": "Adventurer in Need (N'esswen's variant)",
+    "InternalName": "AdventurerInNeed2",
+    "AssemblyVersion": "1.0.8.2",
+    "Description": "Adventurer in Need (N'esswen's variant)",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "Utility"
+    ],
+    "DalamudApiLevel": 8,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "Punchline": "Adventurer in Need (N'esswen's variant)",
+    "AcceptsFeedback": true,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "DownloadCount": 0,
+    "LastUpdate": 0,
+    "LoadPriority": 0,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/arcticnw/DalamudPlugins/master/AdventurerInNeed2/latest.zip"
+  },
+  {
+    "Author": "N'esswen Latteh",
+    "Name": "N'esswen's Chat Tools",
+    "InternalName": "NesswensChatTools",
+    "AssemblyVersion": "1.0.9.0",
+    "Description": "N'esswen's chat tools for additional message filtering. Use /nct to set up.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "Utility"
+    ],
+    "DalamudApiLevel": 9,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "Punchline": "N'esswen's chat tools for additional message filtering.",
+    "AcceptsFeedback": true,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "DownloadCount": 0,
+    "LastUpdate": 0,
+    "LoadPriority": 0,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/arcticnw/DalamudPlugins/master/NesswensChatTools/latest.zip"
+  },
+  {
+    "Author": "N'esswen Latteh",
+    "Name": "N'esswen's Macro Repeater",
+    "InternalName": "NesswensMacroRepeater",
+    "AssemblyVersion": "1.0.9.0",
+    "Description": "Adds a /nmr command that will repeat current macro from the beginning.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "Utility"
+    ],
+    "DalamudApiLevel": 9,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "Punchline": "N'esswen's macro repeater.",
+    "AcceptsFeedback": true,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "DownloadCount": 0,
+    "LastUpdate": 0,
+    "LoadPriority": 0,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/arcticnw/DalamudPlugins/master/NesswensMacroRepeater/latest.zip"
+  },
+  {
+    "Author": "N'esswen Latteh",
+    "Name": "N'esswen's Retainer Notes",
+    "InternalName": "NesswensRetainerNotes",
+    "AssemblyVersion": "1.0.9.0",
+    "Description": "Adds a new column for retainers for a note. Use /nrn to set up the notes.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "Utility"
+    ],
+    "DalamudApiLevel": 9,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "Punchline": "N'esswen's Retainer Notes.",
+    "AcceptsFeedback": true,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "DownloadCount": 0,
+    "LastUpdate": 0,
+    "LoadPriority": 0,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/arcticnw/DalamudPlugins/master/NesswensRetainerNotes/latest.zip"
+  }
+]

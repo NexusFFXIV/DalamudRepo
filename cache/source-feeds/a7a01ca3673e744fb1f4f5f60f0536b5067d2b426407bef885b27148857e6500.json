@@ -1,0 +1,20 @@
+{
+  "Author": "Treezy",
+  "Name": "Gearset Sort",
+  "Punchline": "Better Gearset Sorting",
+  "Description": "A cleaner interface to sort your gearsets that allows both swap/insert methods.",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "GearsetSort",
+    "Gearset"
+  ],
+  "InternalName": "GearsetSort",
+  "RepoUrl": "https://github.com/Ryan-RH/GearsetSort",
+  "DownloadCount": 0,
+  "DownloadLinkInstall": "https://github.com/Ryan-RH/GearsetSort/releases/download/v0.0.6.1/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/Ryan-RH/GearsetSort/releases/download/v0.0.6.1/latest.zip",
+  "AssemblyVersion": "0.0.6.1",
+  "DalamudApiLevel": "14",
+  "Changelog": "New Context Menu that includes Equip, Update, Rename and Delete. Double Click equip. And more (I forgor)",
+  "IconUrl": "https://raw.githubusercontent.com/Ryan-RH/GearsetSort/master/images/icon.png"
+}

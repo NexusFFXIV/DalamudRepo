@@ -1,0 +1,23 @@
+{
+  "Author": "kawaii, jukka",
+  "Name": "Palace Pal",
+  "Punchline": "Shows possible trap & Accursed Hoard locations in Palace of The Dead, Heaven on High, and Eureka Orthos.",
+  "Description": "Shows possible trap & Accursed Hoard locations in Palace of The Dead, Heaven on High, and Eureka Orthos.\n\nThis plugin requires Splatoon in order to render various draws on the screen.",
+  "Tags": [
+    "potd",
+    "hoh",
+    "splatoon",
+    "palace"
+  ],
+  "InternalName": "PalacePal",
+  "RepoUrl": "https://github.com/PunishXIV/PalacePal",
+  "DownloadCount": 80872,
+  "LastUpdate": 1732038865708,
+  "DownloadLinkInstall": "https://puni.sh/api/plugins/download/32/PalacePal/versions/latest.zip",
+  "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/32/PalacePal/versions/latest.zip",
+  "AssemblyVersion": "4.11.0.0",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": "11",
+  "Changelog": "api11",
+  "IconUrl": "https://s3.puni.sh/media/plugin/32/icon-vrl2a8dqi3h.png"
+}

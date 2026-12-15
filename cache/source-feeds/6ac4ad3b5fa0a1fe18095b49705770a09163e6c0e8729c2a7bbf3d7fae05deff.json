@@ -1,0 +1,24 @@
+{
+  "Author": "GitPaulo",
+  "Name": "RightClickSearchInfo",
+  "Description": "Allows you to search a player in-game and on the web by right-clicking them.",
+  "InternalName": "RightClickSearchInfo",
+  "AssemblyVersion": "4.0.0",
+  "RepoUrl": "https://github.com/GitPaulo/RightClickSearchInfo",
+  "IconUrl": "https://raw.githubusercontent.com/GitPaulo/RightClickSearchInfo/master/Data/icon.png",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "dalamud",
+    "search",
+    "info",
+    "lodestone",
+    "GitPaulo",
+    "artin"
+  ],
+  "DalamudApiLevel": 12,
+  "IsHide": "False",
+  "IsTestingExclusive": "False",
+  "DownloadLinkInstall": "https://github.com/GitPaulo/RightClickSearchInfo/releases/download/3.0.0/latest.zip",
+  "DownloadLinkTesting": "https://github.com/GitPaulo/RightClickSearchInfo/releases/download/3.0.0/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/GitPaulo/RightClickSearchInfo/releases/download/3.0.0/latest.zip"
+}

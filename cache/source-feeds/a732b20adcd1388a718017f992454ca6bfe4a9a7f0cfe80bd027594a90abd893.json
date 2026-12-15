@@ -1,0 +1,20 @@
+{
+  "Author": "Chirp",
+  "Name": "GoodOmen",
+  "InternalName": "GoodOmen",
+  "Punchline": "Accessibility plugin for modifying AoE colors.",
+  "Description": "Accessibility plugin for modifying AoE colors.",
+  "AssemblyVersion": "0.2.7.1",
+  "TestingAssemblyVersion": "0.2.7.1",
+  "RepoUrl": "https://github.com/chirpxiv/GoodOmen",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "Tags": [
+    "omen",
+    "aoe",
+    "color"
+  ],
+  "DownloadLinkInstall": "https://github.com/chirpxiv/GoodOmen/releases/download/v0.2.7.1/latest.zip",
+  "DownloadLinkTesting": "https://github.com/chirpxiv/GoodOmen/releases/download/v0.2.7.1/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/chirpxiv/GoodOmen/releases/download/v0.2.7.1/latest.zip"
+}

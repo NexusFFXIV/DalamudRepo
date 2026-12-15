@@ -1,0 +1,21 @@
+{
+  "Author": "attick, daemitus, alymphocyte, grammernatzi, kam",
+  "Name": "XIV Combo Kamified",
+  "Punchline": "Condenses combos and mutually exclusive abilities onto a single button. Plus extras.",
+  "Description": "This is an enhanced version of XIVCombo with a variety of new added features.\nThis is mutually exclusive with other XIVCombo versions, so make sure they do not conflict!\nUpdated for API5",
+  "InternalName": "XIVComboExpandedest",
+  "AssemblyVersion": "1.4.0.3",
+  "RepoUrl": "https://github.com/captainbinary/XIVComboPluginKamified",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 7,
+  "LoadPriority": 0,
+  "IconUrl": "https://raw.githubusercontent.com/captainbinary/XIVComboPluginKamified/master/res/icon.png",
+  "ImageUrls": [],
+  "DownloadLinkInstall": "https://github.com/captainbinary/MyDalamudPlugins/raw/master/plugins/XIVComboKamified/latest.zip",
+  "IsHide": false,
+  "IsTestingExclusive": false,
+  "DownloadLinkTesting": "https://github.com/captainbinary/MyDalamudPlugins/raw/master/plugins/XIVComboKamified/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/captainbinary/MyDalamudPlugins/raw/master/plugins/XIVComboKamified/latest.zip",
+  "DownloadCount": 0,
+  "LastUpdated": "1661385560"
+}

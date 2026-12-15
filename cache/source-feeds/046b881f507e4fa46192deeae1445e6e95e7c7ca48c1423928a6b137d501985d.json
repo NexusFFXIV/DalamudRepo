@@ -1,0 +1,22 @@
+{
+  "Author": "Rrathmal",
+  "Name": "Goldfinger Cosmoliner",
+  "InternalName": "GFSurfLines",
+  "AssemblyVersion": "1.0.3.1",
+  "Description": "Starts and stops playing Superman by Goldfinger whenever riding the Cosmoliner. Because I'm a superman.",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "plugin",
+    "music"
+  ],
+  "DalamudApiLevel": 12,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "Plays Superman by Goldfinger when using the Cosmoliner",
+  "AcceptsFeedback": true,
+  "DownloadLinkInstall": "https://github.com/Rrathmal/GoldfingerCosmoliner/releases/download/v1.0.3.1/latest.zip",
+  "DownloadLinkTesting": "https://github.com/Rrathmal/GoldfingerCosmoliner/releases/download/v1.0.3.1/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/Rrathmal/GoldfingerCosmoliner/releases/download/v1.0.3.1/latest.zip"
+}

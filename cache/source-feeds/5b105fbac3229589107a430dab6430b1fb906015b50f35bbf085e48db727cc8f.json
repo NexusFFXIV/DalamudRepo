@@ -1,0 +1,23 @@
+{
+  "Author": "Frogworks Interactive",
+  "Name": "Easy Inventory Sort",
+  "Punchline": "sort your inventory a little faster",
+  "Description": "description",
+  "InternalName": "EasySort",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "sort",
+    "plugin",
+    "inventory"
+  ],
+  "DalamudApiLevel": 8,
+  "RepoUrl": "https://github.com/Frogworks-Interactive/EasySort",
+  "AssemblyVersion": "0.0.0.5",
+  "IsHide": "False",
+  "IsTestingExclusive": "False",
+  "LastUpdated": 1684918732,
+  "DownloadCount": 0,
+  "DownloadLinkInstall": "https://github.com/Frogworks-Interactive/EasySort/releases/download/0.0.0.5-alpha/latest.zip",
+  "DownloadLinkTesting": "https://github.com/Frogworks-Interactive/EasySort/releases/download/0.0.0.5-alpha/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/Frogworks-Interactive/EasySort/releases/download/0.0.0.5-alpha/latest.zip"
+}

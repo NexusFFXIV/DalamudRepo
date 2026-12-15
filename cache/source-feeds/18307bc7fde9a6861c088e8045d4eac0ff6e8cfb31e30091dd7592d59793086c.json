@@ -1,0 +1,30 @@
+{
+  "Author": "rail",
+  "Name": "Aether Blackbox",
+  "Punchline": "A visual replay of positions before death",
+  "Description": "Replay positions and events before death. /abb to open. Connects to an external websocket relay for opt-in live sync mode (no PII sent) at blackbox.aetherdraw.me",
+  "Changelog": "v7.51.0.0: ult aoe added post wipe\nv7.50.2.6:status icon toggle, more robust hp% display fix\nv7.50.2.5: o8s maps for UMAD, boss hp% display fix\nv7.50.2.4: mouse scroll on scrubbar, time entry and nudge buttons\nv7.50.2.3: code clean up\nv7.50.2.2: pull list groupin\nv7.50.2.1: Added Main button to installer, fixed status icon aspect ratio, fixed stale status effects bug\nv7.50.2: party list clickable, calibration and live sync/laser/select tool always available, status load crash fix\nv7.59.1: code clean up\nv7.5.0:api 15, patch 7.5",
+  "Tags": [
+    "viewer",
+    "strategy",
+    "image",
+    "encounter",
+    "death",
+    "positions"
+  ],
+  "IsHide": false,
+  "InternalName": "AetherBlackbox",
+  "AssemblyVersion": "7.51.0.0",
+  "TestingAssemblyVersion": "7.51.0.0",
+  "IsTestingExclusive": false,
+  "RepoUrl": "https://github.com/rail2025/AetherBlackbox",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "TestingDalamudApiLevel": 15,
+  "LoadPriority": 0,
+  "DownloadLinkInstall": "https://github.com/rail2025/AetherBlackbox/releases/download/v7.51.0.0/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/rail2025/AetherBlackbox/releases/download/v7.51.0.0/latest.zip",
+  "DownloadLinkTesting": "https://github.com/rail2025/AetherBlackbox/releases/download/v7.51.0.0/latest.zip",
+  "SupportsProfiles": true,
+  "IconUrl": "https://raw.githubusercontent.com/rail2025/AetherBlackbox/master/icon.png"
+}

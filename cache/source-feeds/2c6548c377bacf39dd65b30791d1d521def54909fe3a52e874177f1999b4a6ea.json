@@ -1,0 +1,29 @@
+{
+  "Author": "VPF",
+  "Name": "VPF",
+  "InternalName": "VPF",
+  "AssemblyVersion": "0.0.0.8",
+  "Description": "This plugin reinitializes the Party Finder automatically as soon as it has run out after one hour.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/Solandus/FFXIVPlugins",
+  "Tags": [
+    "VPF",
+    "Party",
+    "Finder",
+    "PF",
+    "Partyfinder"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "A plugin for refreshing the party finder when it ended.",
+  "AcceptsFeedback": false,
+  "IsHide": "False",
+  "IsTestingExclusive": "False",
+  "DownloadCount": 0,
+  "LastUpdate": 0,
+  "ChangeLog": "- Updated to Dalamud API level 15",
+  "DownloadLinkInstall": "https://github.com/Solandus/FFXIVPlugins/raw/main/plugins/VPF/latest.zip"
+}

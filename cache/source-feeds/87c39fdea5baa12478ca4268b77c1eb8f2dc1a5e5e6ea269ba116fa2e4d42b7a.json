@@ -1,0 +1,29 @@
+{
+  "Name": "MateriaQoL",
+  "InternalName": "MateriaQoL",
+  "Author": "Marci696",
+  "Punchline": "Some quality of life improvements for materia",
+  "Description": "Currently you can use it to retrieve all materia from a gear piece and also queue multiple in succession via an added context menu option on items.\n\nEspecially helpful for penta melded gear, where you normally have to wait for each individual retrieval to finish.",
+  "RepoUrl": "https://github.com/Marci696/MateriaQoL",
+  "Tags": [
+    "Materia",
+    "Retrieval",
+    "QoL",
+    "Quality of Life"
+  ],
+  "AssemblyVersion": "0.1.6.11",
+  "TestingAssemblyVersion": null,
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 14,
+  "IsHide": false,
+  "IsTestingExclusive": false,
+  "ImageUrls": [
+    "https://raw.githubusercontent.com/Marci696/MateriaQoL/master/Data/inventory_context_menu.png",
+    "https://raw.githubusercontent.com/Marci696/MateriaQoL/master/Data/confirm_sub_context_menu.png",
+    "https://raw.githubusercontent.com/Marci696/MateriaQoL/master/Data/materia_attach_context_menu.png"
+  ],
+  "IconUrl": "https://raw.githubusercontent.com/Marci696/MateriaQoL/master/Data/materia_qol_icon.png",
+  "DownloadLinkInstall": "https://github.com/Marci696/MateriaQoL/releases/download/latest/MateriaQoL.zip",
+  "DownloadLinkUpdate": "https://github.com/Marci696/MateriaQoL/releases/download/latest/MateriaQoL.zip",
+  "LastUpdate": "1772386890"
+}

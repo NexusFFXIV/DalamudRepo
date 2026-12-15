@@ -1,0 +1,54 @@
+[
+  {
+    "Author": "Mara",
+    "Name": "OOFingway",
+    "Punchline": "Play the OOF! sound on fall and/or death.",
+    "Description": "Fork of the OOF! Plugin made by Frogworks-Interactive\n           \nfeatures\n  - oof on party & alliance deaths!\n  - use custom mp3 sounds! \n  - DBO (Distance Based Oof)!\n  - instant access to the hour long documentary on oof by hbomberguy!\n  - fully featured settings window!\n          ",
+    "InternalName": "OofPluginFixed",
+    "AssemblyVersion": "1.2.1.2",
+    "RepoUrl": "https://github.com/Mara-Dawn/OOF",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "Oof",
+      "Fall Damage",
+      "Death",
+      "Play",
+      "Alarm",
+      "Roblox",
+      "Obby",
+      "Sound"
+    ],
+    "DalamudApiLevel": 9,
+    "LoadPriority": 0,
+    "DownloadLinkInstall": "https://github.com/Mara-Dawn/MyDalamudPlugins/raw/master/plugins/OofPluginFixed/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkTesting": "https://github.com/Mara-Dawn/MyDalamudPlugins/raw/master/plugins/OofPluginFixed/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Mara-Dawn/MyDalamudPlugins/raw/master/plugins/OofPluginFixed/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": "1743196355"
+  },
+  {
+    "Author": "Kaminaris, kij",
+    "Name": "NextUIOverlay",
+    "Punchline": "OverlayPlugin for Dalamud with built in HUD replacement",
+    "Description": "OverlayPlugin replacement for Dalamud, works similarly to BrowserHost with addition to having more options and built in websocket server.",
+    "InternalName": "NextUIOverlay",
+    "AssemblyVersion": "1.0.5.0",
+    "RepoUrl": "https://gitlab.com/kaminariss/nextui-plugin",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "UI"
+    ],
+    "DalamudApiLevel": 12,
+    "LoadPriority": 0,
+    "IconUrl": "https://gitlab.com/kaminariss/nextui-plugin/-/raw/master/icon.png",
+    "DownloadLinkInstall": "https://github.com/Mara-Dawn/MyDalamudPlugins/raw/master/plugins/NextUIOverlay/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkTesting": "https://github.com/Mara-Dawn/MyDalamudPlugins/raw/master/plugins/NextUIOverlay/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Mara-Dawn/MyDalamudPlugins/raw/master/plugins/NextUIOverlay/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": "1743196355"
+  }
+]

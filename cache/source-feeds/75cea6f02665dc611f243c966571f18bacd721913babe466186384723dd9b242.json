@@ -1,0 +1,22 @@
+{
+  "Author": "cecilia-sanare",
+  "Name": "Puppets",
+  "Description": "Enables you to easily and automatically sync emotes via party chat!",
+  "Punchline": "Simple emote syncing!",
+  "Tags": [
+    "Emote",
+    "Syncing"
+  ],
+  "InternalName": "Puppets",
+  "AssemblyVersion": "1.2.1.4",
+  "TestingAssemblyVersion": "1.2.1.4",
+  "IconUrl": "https://raw.githubusercontent.com/ribbon-studios/Puppets/main/images/icon.png",
+  "RepoUrl": "https://github.com/ribbon-studios/Puppets",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 9,
+  "IsHide": "False",
+  "IsTestingExclusive": "False",
+  "DownloadLinkInstall": "https://github.com/ribbon-studios/Puppets/raw/main/!Dist/latest.zip",
+  "DownloadLinkTesting": "https://github.com/ribbon-studios/Puppets/raw/main/!Dist/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/ribbon-studios/Puppets/raw/main/!Dist/latest.zip"
+}

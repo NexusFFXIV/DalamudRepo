@@ -1,0 +1,55 @@
+[
+  {
+    "Author": "Gerry of Ravine",
+    "Name": "SimonSays",
+    "InternalName": "SimonSays",
+    "AssemblyVersion": "1.0.3.1",
+    "Description": "Syncs emotes by using the chat itself, read Usage tab!",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/RaylaValdez/SimonSays",
+    "Tags": [
+      "emote",
+      "sync"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "LoadPriority": 0,
+    "ImageUrls": [
+      "https://imgpile.com/images/dG9ogk.png"
+    ],
+    "IconUrl": "https://imgpile.com/images/dG9ogk.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/RaylaValdez/dalamudrepo/main/plugins/SimonSays/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/RaylaValdez/dalamudrepo/main/plugins/SimonSays/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/RaylaValdez/dalamudrepo/main/plugins/SimonSays/latest.zip",
+    "Punchline": "Sync emotes like never before!",
+    "AcceptsFeedback": true,
+    "Changelog": "Updated for Dalamud API 15 (patch 7.5): .NET 10, new ImGui bindings, native chat sending via ClientStructs, positional sync and UI fixes.",
+    "LastUpdate": 1788732056
+  },
+  {
+    "Author": "Gerry of Ravine",
+    "Name": "ClickToMove",
+    "InternalName": "ClickToMove",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "Click where you wanna go!",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/RaylaValdez/ClickToMove",
+    "Tags": [
+      "movement",
+      "utility"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/RaylaValdez/ClickToMove/main/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/RaylaValdez/dalamudrepo/main/plugins/ClickToMove/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/RaylaValdez/dalamudrepo/main/plugins/ClickToMove/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/RaylaValdez/dalamudrepo/main/plugins/ClickToMove/latest.zip",
+    "Punchline": "Click where you wanna go!",
+    "AcceptsFeedback": true,
+    "Changelog": "Initial release.",
+    "LastUpdate": 1788720515
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "ApplicableVersion": "any",
+    "AssemblyVersion": "1.0.0.5",
+    "Author": "Haplo064, joshua.software.dev",
+    "Changelog": "Update to 7.4, API 14",
+    "DalamudApiLevel": 14,
+    "Description": "An updated port of the older version of Pixel Perfect. Show a representation of your real character hitbox on screen.",
+    "DownloadCount": 0,
+    "DownloadLinkInstall": "https://codeberg.org/joshua-software-dev/PixelerPerfectArtifacts/releases/download/1.0.0.5/latest.zip",
+    "DownloadLinkTesting": "https://codeberg.org/joshua-software-dev/PixelerPerfectArtifacts/releases/download/1.0.0.5/latest.zip",
+    "DownloadLinkUpdate": "https://codeberg.org/joshua-software-dev/PixelerPerfectArtifacts/releases/download/1.0.0.5/latest.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Haplo064/PixelPerfect/master/images/icon.png",
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/Haplo064/PixelPerfect/master/images/image1.png",
+      "https://raw.githubusercontent.com/Haplo064/PixelPerfect/master/images/image2.png",
+      "https://raw.githubusercontent.com/Haplo064/PixelPerfect/master/images/image3.png"
+    ],
+    "InternalName": "PixelPerfectLegacy",
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "LastUpdate": 1768949035,
+    "Name": "Pixel Perfect Legacy",
+    "RepoUrl": "https://gitlab.com/joshua.software.dev/PixelerPerfect"
+  },
+  {
+    "ApplicableVersion": "any",
+    "AssemblyVersion": "2.0.0.3",
+    "Author": "Haplo064, joshua.software.dev",
+    "Changelog": "Update to 7.4, API 14",
+    "DalamudApiLevel": 14,
+    "Description": "A modern version of Pixel Perfect with a more simple design. Show a representation of your real character hitbox on screen.",
+    "DownloadCount": 0,
+    "DownloadLinkInstall": "https://codeberg.org/joshua-software-dev/PixelerPerfectArtifacts/releases/download/2.0.0.3/latest.zip",
+    "DownloadLinkTesting": "https://codeberg.org/joshua-software-dev/PixelerPerfectArtifacts/releases/download/2.0.0.3/latest.zip",
+    "DownloadLinkUpdate": "https://codeberg.org/joshua-software-dev/PixelerPerfectArtifacts/releases/download/2.0.0.3/latest.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Haplo064/PixelPerfect/master/images/icon.png",
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/Haplo064/PixelPerfect/master/images/image1.png",
+      "https://raw.githubusercontent.com/Haplo064/PixelPerfect/master/images/image2.png",
+      "https://raw.githubusercontent.com/Haplo064/PixelPerfect/master/images/image3.png"
+    ],
+    "InternalName": "PixelerPerfect",
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "LastUpdate": 1768949035,
+    "Name": "Pixeler Perfect",
+    "RepoUrl": "https://gitlab.com/joshua.software.dev/PixelerPerfect"
+  }
+]

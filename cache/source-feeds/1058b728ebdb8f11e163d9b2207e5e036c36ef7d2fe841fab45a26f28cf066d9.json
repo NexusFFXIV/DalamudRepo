@@ -1,0 +1,25 @@
+{
+  "Author": "deansheather",
+  "Name": "Teleport to Aethernet",
+  "Punchline": "Chat commands for teleporting to Aethernet Shards in towns.",
+  "Description": "Teleports to the town's Aetheryte, then automatically opens the Aethernet menu on the Aetheryte and selects the correct Aethernet destination.",
+  "Tags": [
+    "Teleport",
+    "Aethernet",
+    "Aetheryte"
+  ],
+  "InternalName": "teleportaethernet",
+  "AssemblyVersion": "0.1.0.0",
+  "TestingAssemblyVersion": "0.1.0.0",
+  "RepoUrl": "https://github.com/deansheather/TeleportAethernet",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 10,
+  "IsHide": "False",
+  "IsTestingExclusive": "False",
+  "DownloadCount": 1,
+  "LastUpdate": 1720075292,
+  "DownloadLinkInstall": "https://github.com/deansheather/TeleportAethernet/releases/download/0.1.0.0/TeleportAethernet.zip",
+  "DownloadLinkUpdate": "https://github.com/deansheather/TeleportAethernet/releases/download/0.1.0.0/TeleportAethernet.zip",
+  "DownloadLinkTesting": "https://github.com/deansheather/TeleportAethernet/releases/download/0.1.0.0/TeleportAethernet.zip",
+  "IconUrl": "https://raw.githubusercontent.com/deansheather/TeleportAethernet/main/images/icon.png"
+}

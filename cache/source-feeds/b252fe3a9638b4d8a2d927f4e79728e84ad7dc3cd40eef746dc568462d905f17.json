@@ -1,0 +1,92 @@
+[
+  {
+    "Author": "Anomek",
+    "Name": "AnoMech",
+    "Punchline": "Another FFXIV mechanics simulator. Go to an inn and start practice.",
+    "Description": "Spawns fake party members and bosses client-side so you can practice raid mechanics without a full party.",
+    "InternalName": "AnoMech",
+    "AssemblyVersion": "0.5.3.0",
+    "RepoUrl": "https://github.com/anomek/AnoMech",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "top",
+      "umad",
+      "dmu",
+      "kefka",
+      "omega",
+      "protocol",
+      "ultimate",
+      "practice",
+      "simulator"
+    ],
+    "DalamudApiLevel": 15,
+    "IconUrl": "https://raw.githubusercontent.com/anomek/AnoMech/master/images/icon.png",
+    "DownloadLinkInstall": "https://github.com/anomek/AnoMech/releases/latest/download/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkTesting": "https://github.com/anomek/AnoMech/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/anomek/AnoMech/releases/latest/download/latest.zip",
+    "DownloadCount": 7357,
+    "LastUpdate": "1796805500"
+  },
+  {
+    "Author": "Anomek",
+    "Name": "Auto Travel",
+    "Punchline": "Travel between Data Centers with single click.",
+    "Description": "Automates Data Center travel process. Select your destination and enjoy, while plugin is going through all menus.",
+    "Changelog": "https://github.com/anomek/AutoTravel/releases",
+    "InternalName": "AutoTravel",
+    "AssemblyVersion": "0.0.8.1",
+    "RepoUrl": "https://github.com/Anomek/AutoTravel",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "dc",
+      "data",
+      "center",
+      "travel"
+    ],
+    "DalamudApiLevel": 15,
+    "IconUrl": "https://github.com/Anomek/AutoTravel/raw/master/images/icon.png",
+    "ImageUrls": [
+      "https://github.com/anomek/AutoTravel/raw/master/images/image1.png",
+      "https://github.com/anomek/AutoTravel/raw/master/images/image2.png"
+    ],
+    "DownloadLinkInstall": "https://github.com/Anomek/AutoTravel/releases/latest/download/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkTesting": "https://github.com/Anomek/AutoTravel/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Anomek/AutoTravel/releases/latest/download/latest.zip",
+    "DownloadCount": 1119,
+    "LastUpdate": "1782589111"
+  },
+  {
+    "Author": "Anomek",
+    "Name": "Tomestone Viewer",
+    "Punchline": "View Tomestone.gg in-game.",
+    "Description": "Check prog points in savage and ultimate raids for your party or any player, straight from Tomestone.gg.\n    • Context menu entry to view anyone's prog\n    • FFLogs (optional, needs your own FFLogs API client): clear counts for cleared encounters\n    • PlayerTrack: if installed, your notes about players next to their name\n    • PF Radar (optional, off by default): check who's in a party finder listing and their prog point before you join",
+    "Changelog": "https://github.com/anomek/TomestoneViewer/releases",
+    "InternalName": "TomestoneViewer",
+    "AssemblyVersion": "0.3.0.3",
+    "RepoUrl": "https://github.com/Anomek/TomestoneViewer",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "FFLogs",
+      "Tomestone",
+      "Party Finder"
+    ],
+    "DalamudApiLevel": 15,
+    "IconUrl": "https://github.com/Anomek/TomestoneViewer/raw/master/images/icon.png",
+    "ImageUrls": [
+      "https://github.com/anomek/TomestoneViewer/raw/master/images/party.png",
+      "https://github.com/anomek/TomestoneViewer/raw/master/images/pf_radar_small.png",
+      "https://github.com/anomek/TomestoneViewer/raw/master/images/config.png"
+    ],
+    "DownloadLinkInstall": "https://github.com/Anomek/TomestoneViewer/releases/latest/download/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkTesting": "https://github.com/Anomek/TomestoneViewer/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Anomek/TomestoneViewer/releases/latest/download/latest.zip",
+    "DownloadCount": 3064,
+    "LastUpdate": "1796792123"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "Author": "Lynesth",
+  "Name": "Unsnap Your Doze",
+  "Punchline": "Prevents snapping to furniture when using /doze",
+  "Description": "",
+  "InternalName": "UnsnapYourDoze",
+  "AssemblyVersion": "1.1.0",
+  "RepoUrl": "https://github.com/Lynesth/UnsnapYourDoze",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "doze",
+    "emote"
+  ],
+  "DalamudApiLevel": 9,
+  "IsHide": "False",
+  "IsTestingExclusive": "False",
+  "LastUpdated": 1697028686,
+  "DownloadLinkInstall": "https://github.com/Lynesth/UnsnapYourDoze/releases/download/1.1.0/UnsnapYourDoze.zip",
+  "DownloadLinkTesting": "https://github.com/Lynesth/UnsnapYourDoze/releases/download/1.1.0/UnsnapYourDoze.zip",
+  "DownloadLinkUpdate": "https://github.com/Lynesth/UnsnapYourDoze/releases/download/1.1.0/UnsnapYourDoze.zip"
+}

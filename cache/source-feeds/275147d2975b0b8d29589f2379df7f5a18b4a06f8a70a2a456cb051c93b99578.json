@@ -1,0 +1,26 @@
+{
+  "Author": "tancred423",
+  "Name": "MitDisplay",
+  "InternalName": "MitDisplay",
+  "Description": "Displays total physical and magical mitigation from active party buffs on you and debuffs on your current target. Use /mit to toggle the overlay.",
+  "IconUrl": "https://gitlab.com/tancred/mit-display/-/raw/main/Data/glorpShield.png",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "Tags": [
+    "mitigation",
+    "combat",
+    "overlay",
+    "tank"
+  ],
+  "CategoryTags": [
+    "UI",
+    "jobs"
+  ],
+  "IsTestingExclusive": false,
+  "Punchline": "Real-time mitigation calculator for party buffs and enemy debuffs.",
+  "AcceptsFeedback": true,
+  "DownloadLinkInstall": "https://gitlab.com/tancred/mit-display/-/raw/main/releases/v0.0.0.5/latest.zip",
+  "AssemblyVersion": "0.0.0.5",
+  "DownloadLinkUpdate": "https://gitlab.com/tancred/mit-display/-/raw/main/releases/v0.0.0.5/latest.zip",
+  "DownloadCount": 0
+}

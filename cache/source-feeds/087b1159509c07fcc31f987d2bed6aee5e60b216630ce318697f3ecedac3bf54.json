@@ -1,0 +1,26 @@
+{
+  "Author": "Lemage",
+  "Name": "Inviter-Fork",
+  "Punchline": "A fix for inviter",
+  "Description": "Invite people automatically",
+  "Changelog": "Updated 7.2",
+  "InternalName": "Inviter",
+  "AssemblyVersion": "7.2",
+  "RepoUrl": "https://github.com/Lemagex/Inviter",
+  "ApplicableVersion": "any",
+  "CategoryTags": [
+    "utility"
+  ],
+  "DalamudApiLevel": 12,
+  "IconUrl": "https://github.com/Lemagex/Inviter/blob/96870100eb325fea4d51eb358d0d8bef429f1d6e/images/icon.png",
+  "ImageUrls": [
+    "https://github.com/Lemagex/Inviter/blob/96870100eb325fea4d51eb358d0d8bef429f1d6e/images/icon.png"
+  ],
+  "DownloadLinkInstall": "https://github.com/Lemagex/Inviter/releases/latest/download/inviter.zip",
+  "IsHide": false,
+  "IsTestingExclusive": false,
+  "DownloadLinkTesting": "https://github.com/Lemagex/Inviter/releases/latest/download/inviter.zip",
+  "DownloadLinkUpdate": "https://github.com/Lemagex/Inviter/releases/latest/download/inviter.zip",
+  "DownloadCount": 1,
+  "LastUpdate": "1745885672"
+}

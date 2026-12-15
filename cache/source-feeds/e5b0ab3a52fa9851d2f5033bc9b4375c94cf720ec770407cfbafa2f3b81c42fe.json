@@ -1,0 +1,21 @@
+{
+  "Author": "Toyako",
+  "Name": "DM Helper Tool",
+  "Punchline": "Encounter management tool for DMs.",
+  "Description": "Send help I've been trapped in a sweatshop dear god please",
+  "InternalName": "DMHelper",
+  "AssemblyVersion": "0.0.0.1",
+  "RepoUrl": "https://github.com/Yanami17/DM-helper",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 14,
+  "Tags": [
+    "utility",
+    "combat",
+    "dm"
+  ],
+  "IsHide": false,
+  "IsTestingExclusive": false,
+  "DownloadLinkInstall": "https://github.com/Yanami17/DM-helper/releases/latest/download/DMHelper.zip",
+  "DownloadLinkUpdate": "https://github.com/Yanami17/DM-helper/releases/latest/download/DMHelper.zip",
+  "LastUpdate": 1740000000
+}

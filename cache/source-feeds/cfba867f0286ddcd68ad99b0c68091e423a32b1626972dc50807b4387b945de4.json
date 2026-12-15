@@ -1,0 +1,19 @@
+{
+  "Author": "mayo, lunar rain, irvine",
+  "Name": "Anatoli Iliou",
+  "Description": "This plugin will synchronize your Penumbra mods and current Glamourer state with other paired clients automatically.",
+  "RepoUrl": "https://git.heyitsmayo.com/MareMirror/client",
+  "InternalName": "AnatoliIliou",
+  "DalamudApiLevel": 15,
+  "AssemblyVersion": "2.18.20",
+  "DownloadLinkInstall": "https://github.com/Mayo66/moon/releases/download/2.18/2.18.20.zip",
+  "ApplicableVersion": "any",
+  "LoadPriority": 0,
+  "Punchline": "Let others see you as you see yourself.",
+  "IsHide": false,
+  "IsTestingExclusive": false,
+  "TestingDalamudApiLevel": 15,
+  "TestingAssemblyVersion": "2.19.1",
+  "DownloadLinkTesting": "https://github.com/Mayo66/moon/releases/download/2.19/2.19.1.zip",
+  "IconUrl": "https://raw.githubusercontent.com/Mayo66/moon/refs/heads/main/logosmall.png"
+}
