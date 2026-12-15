@@ -36,6 +36,7 @@ foreach ($categoryFile in @(Get-ChildItem -LiteralPath (Join-Path $root 'categor
     $feedDefinitions += @{ Id = $category; File = "category-repos/$($categoryFile.Name)"; Url = "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/$($categoryFile.Name)" }
 }
 $feedMembers = @{}
+$artifactDateCache = @{}
 foreach ($feed in $feedDefinitions) {
     $feedPath = Join-Path $root $feed.File
     if (-not (Test-Path -LiteralPath $feedPath)) { continue }
@@ -56,6 +57,23 @@ $catalog = foreach ($entry in $entries) {
         foreach ($fallback in $fallbacks) {
             $repo = Get-RepositoryUrlFromArtifactUrl ([string]$fallback)
             if ($repo) { $copy['RepoUrl'] = $repo; break }
+        }
+    }
+    $lastUpdate = Get-PluginLastUpdateTimestamp $entry
+    if ($lastUpdate -gt 0) {
+        $copy['LastUpdate'] = $lastUpdate
+    } else {
+        foreach ($artifact in @($copy['DownloadLinkInstall'], $copy['DownloadLinkUpdate'], $copy['DownloadLinkTesting'])) {
+            $artifactUrl = [string]$artifact
+            if ([string]::IsNullOrWhiteSpace($artifactUrl)) { continue }
+            if (-not $artifactDateCache.ContainsKey($artifactUrl)) {
+                $artifactDateCache[$artifactUrl] = Get-ArtifactLastModifiedTimestamp $artifactUrl
+            }
+            $lastUpdate = [long]$artifactDateCache[$artifactUrl]
+            if ($lastUpdate -gt 0) {
+                $copy['LastUpdate'] = $lastUpdate
+                break
+            }
         }
     }
     $copy['Categories'] = @(Get-PluginCategories $entry $overrides)
