@@ -217,7 +217,7 @@
     ],
     "InternalName": "Artisan",
     "RepoUrl": "https://github.com/PunishXIV/Artisan",
-    "DownloadCount": 6496650,
+    "DownloadCount": 6496704,
     "LastUpdate": 1797081853,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.4.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.4.0/update/latest.zip",
@@ -308,7 +308,7 @@
     ],
     "InternalName": "AutoDuty",
     "RepoUrl": "https://github.com/erdelf/AutoDuty",
-    "DownloadCount": 2526247,
+    "DownloadCount": 2526253,
     "LastUpdate": 1796443655,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.403/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.403/update/latest.zip",
@@ -532,7 +532,7 @@
     ],
     "InternalName": "BetterDeaths",
     "RepoUrl": "https://github.com/Nainaiowo/better-deaths",
-    "DownloadCount": 24680,
+    "DownloadCount": 24681,
     "LastUpdate": 1797084137,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/160/BetterDeaths/versions/1.0.0.86/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/160/BetterDeaths/versions/1.0.0.86/update/latest.zip",
@@ -607,6 +607,25 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/RaidenvBlack/RaidenvPlugins/main/BlackjackSolver.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/RaidenvBlack/RaidenvPlugins/main/BlackjackSolver.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/RaidenvBlack/RaidenvPlugins/main/BlackjackSolver.zip"
+  },
+  {
+    "Author": "JoeXL",
+    "Name": "BLM Copium",
+    "Description": "Attempt to make BLM fun again",
+    "InternalName": "BlmCopium",
+    "AssemblyVersion": "1.0.0.3",
+    "RepoUrl": "https://github.com/JoeXL/BlmCopiumPlugin",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "dalamud",
+      "blm"
+    ],
+    "DalamudApiLevel": 15,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "DownloadLinkInstall": "https://github.com/JoeXL/BlmCopiumPlugin/releases/download/v1.0.0.3/BLM.Copium.zip",
+    "DownloadLinkTesting": "https://github.com/JoeXL/BlmCopiumPlugin/releases/download/v1.0.0.3/BLM.Copium.zip",
+    "DownloadLinkUpdate": "https://github.com/JoeXL/BlmCopiumPlugin/releases/download/v1.0.0.3/BLM.Copium.zip"
   },
   {
     "Author": "Tischel",
@@ -693,7 +712,7 @@
     "Tags": [],
     "InternalName": "BossMod",
     "RepoUrl": "https://github.com/awgil/ffxiv_bossmod",
-    "DownloadCount": 3043130,
+    "DownloadCount": 3043203,
     "LastUpdate": 1797275066,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.26/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.26/update/latest.zip",
@@ -951,6 +970,28 @@
     "DownloadLinkUpdate": "https://github.com/paissaheavyindustries/Chibi-Omega/releases/download/v1.0.1.7/Chibi_Omega_1_0_1_7.zip"
   },
   {
+    "Author": "nainaiowo",
+    "Name": "Chibi Chaos",
+    "Punchline": "Scale down Chaos",
+    "Description": "Scales down Chaos in DMU for visibility.",
+    "Tags": [
+      "chaos",
+      "scale",
+      "ultimate"
+    ],
+    "InternalName": "ChibiChaos",
+    "RepoUrl": "https://github.com/Nainaiowo/chibi-chaos",
+    "DownloadCount": 423,
+    "LastUpdate": 1782971187,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/161/ChibiChaos/versions/0.1.17.7/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/161/ChibiChaos/versions/0.1.17.7/update/latest.zip",
+    "AssemblyVersion": "0.1.17.7",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "",
+    "IconUrl": "https://puni.sh/api/plugins/icon/161"
+  },
+  {
     "Author": "J3",
     "Name": "Chocobot",
     "InternalName": "Chocobot",
@@ -1059,6 +1100,21 @@
     ],
     "LastUpdated": 1778932461,
     "DownloadCount": 0
+  },
+  {
+    "Author": "smrq",
+    "Name": "Critical HP Indicator",
+    "InternalName": "CriticalHPIndicator",
+    "Description": "Shows party list HP bars in red when HP is critical.",
+    "AssemblyVersion": "0.0.0.3",
+    "TestingAssemblyVersion": "0.0.0.3",
+    "RepoUrl": "https://github.com/smrq/CriticalHPIndicator",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "IconUrl": "https://github.com/smrq/CriticalHPIndicator/raw/master/icon.png",
+    "DownloadLinkInstall": "https://github.com/smrq/CriticalHPIndicator/releases/download/v0.0.0.3/CriticalHPIndicator.zip",
+    "DownloadLinkTesting": "https://github.com/smrq/CriticalHPIndicator/releases/download/v0.0.0.3/CriticalHPIndicator.zip",
+    "DownloadLinkUpdate": "https://github.com/smrq/CriticalHPIndicator/releases/download/v0.0.0.3/CriticalHPIndicator.zip"
   },
   {
     "Author": "Sneakiestbear",
@@ -1904,7 +1960,7 @@
     "Tags": [],
     "InternalName": "Henchman",
     "RepoUrl": "https://github.com/Knightmore/Henchman",
-    "DownloadCount": 285590,
+    "DownloadCount": 285593,
     "LastUpdate": 1796936958,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.11/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.11/update/latest.zip",
@@ -2029,6 +2085,32 @@
     "DalamudApiLevel": "15",
     "Changelog": "API15 finally",
     "IconUrl": "https://puni.sh/api/plugins/icon/121"
+  },
+  {
+    "Author": "Usagi",
+    "Name": "IINACT",
+    "InternalName": "IINACT",
+    "AssemblyVersion": "2.10.4.3",
+    "TestingAssemblyVersion": "2.10.4.3",
+    "Description": "一个在类ACT环境中运行FFXIV_ACT_Plugin的插件，包含为现代.NET重写的Overlay Plugin",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/MeowZWR/IINACT",
+    "Tags": [
+      "parsing",
+      "plugin",
+      "ACT",
+      "Pants"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "IconUrl": "https://static.meowrs.com/Plugins/IINACT/icon.png",
+    "Punchline": "A parsing plugin.",
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "DownloadLinkInstall": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
+    "DownloadLinkTesting": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
+    "DownloadLinkUpdate": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
+    "DownloadCount": 11670
   },
   {
     "Author": "J3",
@@ -2664,6 +2746,31 @@
     ]
   },
   {
+    "Author": "UnknownX",
+    "Name": "NoClippy [Bees]",
+    "Punchline": "Reduces the effects of lag on certain aspects of the game, and can show GCD clips",
+    "Description": "Reduces the effects of lag on certain aspects of the game, such as weaving and statuses. Usable as an alternative, or in addition, to XivAlexander.",
+    "Changelog": "Fixed for 7.5 (Thanks to Zeffuro)",
+    "InternalName": "NoClippy",
+    "AssemblyVersion": "0.5.0.24",
+    "RepoUrl": "https://github.com/UnknownX7/NoClippy",
+    "ApplicableVersion": "any",
+    "CategoryTags": [
+      "jobs",
+      "utility"
+    ],
+    "DalamudApiLevel": 15,
+    "IconUrl": "",
+    "ImageUrls": [
+      ""
+    ],
+    "DownloadLinkInstall": "https://github.com/bees-xiv/bees-repo/releases/latest/download/NoClippy.zip",
+    "IsTestingExclusive": false,
+    "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/NoClippy.zip",
+    "DownloadCount": 69696969,
+    "LastUpdate": "1777510404"
+  },
+  {
     "Author": "The Combat Reborn Team",
     "Name": "No Silly Reborn",
     "InternalName": "NoSillyReborn",
@@ -2739,6 +2846,31 @@
     "RepoUrl": "https://github.com/RoseOfficial/Olympus"
   },
   {
+    "Author": "lin",
+    "Name": "omgcombo",
+    "InternalName": "omgcombo",
+    "AssemblyVersion": "3.3.0.0",
+    "Description": "Lazy one-button combos and stuff",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "combo"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/mousseng/omgcombo/main/123.png",
+    "Punchline": "For decrepit old gamers",
+    "AcceptsFeedback": true,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "LastUpdate": "1777664754",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mousseng/DalamudPlugins/main/plugins/omgcombo/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/mousseng/DalamudPlugins/main/plugins/omgcombo/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mousseng/DalamudPlugins/main/plugins/omgcombo/latest.zip"
+  },
+  {
     "Author": "KotoLetta",
     "Name": "OOFs!",
     "Punchline": "Play OOFs! on fall and/or death. The Only Plugin You Need!",
@@ -2790,6 +2922,24 @@
     "DownloadCount": 2277
   },
   {
+    "Author": "kawaii, NightmareXIV",
+    "Name": "Orbwalker",
+    "Punchline": "S P A C E G L I D I N G",
+    "Description": "Locks player movement while casting and allows for maximum caster uptime during the course of a fight.",
+    "Tags": [],
+    "InternalName": "Orbwalker",
+    "RepoUrl": "https://github.com/PunishXIV/Orbwalker",
+    "DownloadCount": 95235,
+    "LastUpdate": 1796162486,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/12/Orbwalker/versions/1.0.1.11/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/12/Orbwalker/versions/1.0.1.11/update/latest.zip",
+    "AssemblyVersion": "1.0.1.11",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "- 7.58h fixes",
+    "IconUrl": "https://puni.sh/api/plugins/icon/12"
+  },
+  {
     "Author": "altan",
     "Name": "P4 Helper",
     "Punchline": "A toggleable helper to track real/fake debuffs for the monkes.",
@@ -2812,6 +2962,32 @@
     "DownloadLinkUpdate": "https://github.com/altaint/MyDalamudPlugins/raw/main/plugins/P4Helper/latest.zip",
     "DownloadCount": 0,
     "LastUpdate": "1784237696"
+  },
+  {
+    "Author": "a cat",
+    "Name": "PalaceBuddy",
+    "InternalName": "PalaceBuddy",
+    "AssemblyVersion": "0.0.4.0",
+    "TestingAssemblyVersion": "0.0.4.0",
+    "Description": "A cool circle drawer for deep dungeons.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/helpful-fox-senko-san/PalaceBuddy",
+    "Tags": [
+      "splatoon",
+      "potd",
+      "hoh"
+    ],
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/helpful-fox-senko-san/PalaceBuddy/master/Resources/icon.png",
+    "Punchline": "A cool circle drawer for deep dungeons.",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/helpful-fox-senko-san/PalaceBuddy/releases/download/PalaceBuddy-v0.0.4.0/PalaceBuddy-v0.0.4.0.zip",
+    "DownloadLinkTesting": "https://github.com/helpful-fox-senko-san/PalaceBuddy/releases/download/PalaceBuddy-v0.0.4.0/PalaceBuddy-v0.0.4.0.zip",
+    "DownloadLinkUpdate": "https://github.com/helpful-fox-senko-san/PalaceBuddy/releases/download/PalaceBuddy-v0.0.4.0/PalaceBuddy-v0.0.4.0.zip",
+    "DownloadCount": 847
   },
   {
     "Author": "The Combat Reborn Team",
@@ -2928,6 +3104,38 @@
     "IconUrl": "https://raw.githubusercontent.com/H3ATS1NK/PrimeChat/main/images/icon.png",
     "LastUpdate": 1797198914,
     "SourceRepo": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json"
+  },
+  {
+    "Author": "Valiice",
+    "Name": "ProvokeCounter",
+    "InternalName": "ProvokeCounter",
+    "AssemblyVersion": "1.3.0.0",
+    "Description": "Displays a counter badge on the party list for each party member who uses Provoke. Resets per zone. Toggle with /provokecounter, reset with /provokecounter reset.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Valiice/ProvokeCounter",
+    "Tags": [
+      "party",
+      "tank",
+      "provoke",
+      "counter",
+      "fun"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Counts how many times tanks provoke in your party.",
+    "Changelog": "- chore: bump version to 1.3.0\n- feat: show provoke badges on alliance lists\n- ci: use 4-part assembly version in release workflow",
+    "DownloadLinkInstall": "https://github.com/Valiice/ProvokeCounter/releases/download/v1.3.0/ProvokeCounter.zip",
+    "DownloadLinkTesting": "https://github.com/Valiice/ProvokeCounter/releases/download/v1.3.0/ProvokeCounter.zip",
+    "DownloadLinkUpdate": "https://github.com/Valiice/ProvokeCounter/releases/download/v1.3.0/ProvokeCounter.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "AcceptsFeedback": false,
+    "LastUpdate": 1795647588,
+    "ImageUrls": [],
+    "DownloadCount": 132
   },
   {
     "Author": "Thunderz96",
@@ -3092,6 +3300,25 @@
     "DownloadLinkInstall": "https://github.com/AemiliusXIV/QuietTips/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/AemiliusXIV/QuietTips/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/AemiliusXIV/QuietTips/releases/latest/download/latest.zip"
+  },
+  {
+    "Author": "KangasZ",
+    "Name": "Radar Plugin",
+    "Punchline": "See everything through walls",
+    "Description": "Radar to see enemies, objects, and interactables through walls.\nThis is an ESP, please don't use it to call aliens down.\nPlease report any issues to the author.",
+    "Changelog": "Castbars, bringing back font editing, and devex.\nCombined local mobs ui with customization ui\nAdded health bar support",
+    "InternalName": "RadarPlugin",
+    "AssemblyVersion": "2.2.1.3",
+    "RepoUrl": "https://github.com/KangasZ/RadarPlugin",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "DownloadLinkInstall": "https://github.com/KangasZ/DalamudPluginRepository/raw/main/plugins/RadarPlugin/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkTesting": "https://github.com/KangasZ/DalamudPluginRepository/raw/main/plugins/RadarPlugin/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/KangasZ/DalamudPluginRepository/raw/main/plugins/RadarPlugin/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": "1786476252"
   },
   {
     "Author": "zysilm",
@@ -3259,6 +3486,25 @@
     "LastUpdate": 1797285046
   },
   {
+    "Author": "strawberry-cc",
+    "Name": "Rolling Battery",
+    "Description": "Tracks your Machinist battery usage. When using your battery, the value is saved onto an on-screen tracker. The previous two values are stored and displayed by this plugin",
+    "InternalName": "RollingBattery",
+    "AssemblyVersion": "1.3.0.2",
+    "TestingAssemblyVersion": null,
+    "RepoUrl": "https://github.com/strawberry-cc/RolanberryCollection",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Punchline": "Displays your previously used battery gauge value.",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/strawberry-cc/RolanberryCollection/releases/latest/download/latest.zip",
+    "DownloadLinkTesting": "https://github.com/strawberry-cc/RolanberryCollection/releases/download/testing/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/strawberry-cc/RolanberryCollection/releases/latest/download/latest.zip",
+    "IconUrl": "https://raw.githubusercontent.com/strawberry-cc/RolanberryCollection/master/Data/icon.png",
+    "LastUpdate": "1701231234"
+  },
+  {
     "Author": "fenk19",
     "Name": "Rotation Solver Reborn (BMR Integration)",
     "InternalName": "RotationSolver",
@@ -3388,6 +3634,26 @@
     ],
     "LastUpdated": 1778838960,
     "DownloadCount": 0
+  },
+  {
+    "Author": "Lichie, Iryoku",
+    "Name": "SmartStrafe",
+    "Description": "Improves strafing under legacy movement controls",
+    "InternalName": "SmartStrafe",
+    "AssemblyVersion": "0.1.0.1",
+    "TestingAssemblyVersion": "0.1.0.1",
+    "RepoUrl": "https://github.com/lichie567/SmartStrafe",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "DownloadCount": 0,
+    "LastUpdate": 0,
+    "LoadPriority": 69420,
+    "DownloadLinkInstall": "https://github.com/lichie567/SmartStrafe/releases/download/0.1.0.1/SmartStrafe.zip",
+    "DownloadLinkTesting": "https://github.com/lichie567/SmartStrafe/releases/download/0.1.0.1/SmartStrafe.zip",
+    "DownloadLinkUpdate": "https://github.com/lichie567/SmartStrafe/releases/download/0.1.0.1/SmartStrafe.zip",
+    "IconUrl": "https://raw.githubusercontent.com/lichie567/SmartStrafe/main/SmartStrafe/Media/Images/icon.png"
   },
   {
     "Author": "Thunderz96",
@@ -3759,7 +4025,7 @@
     ],
     "InternalName": "WrathCombo",
     "RepoUrl": "https://github.com/PunishXIV/WrathCombo",
-    "DownloadCount": 1320689,
+    "DownloadCount": 1320694,
     "LastUpdate": 1796223532,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/update/latest.zip",

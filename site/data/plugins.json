@@ -54,7 +54,7 @@
     "DownloadCount": 1645,
     "LastUpdate": "1777995656",
     "Categories": [
-      "misc"
+      "qol"
     ]
   },
   {
@@ -500,7 +500,7 @@
     "SourceRepoName": "Aethertek-Plugin-Manager",
     "SourceRepoUrl": "https://github.com/xa-io/Aethertek-Plugin-Manager",
     "Categories": [
-      "misc"
+      "dev"
     ]
   },
   {
@@ -730,7 +730,7 @@
     "DownloadLinkTesting": "https://github.com/Akurosia/AkuXIVCollect/releases/download/latest/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Akurosia/AkuXIVCollect/releases/download/latest/latest.zip",
     "Categories": [
-      "misc"
+      "qol"
     ]
   },
   {
@@ -1060,7 +1060,7 @@
     "DownloadLinkUpdate": "https://github.com/MeowZWR/AntiAfkKick/releases/download/2.1.0.12-cn/antiafkkick-dalamud.zip",
     "DownloadCount": 23028,
     "Categories": [
-      "misc"
+      "qol"
     ]
   },
   {
@@ -1108,7 +1108,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/AoAoEnergy/AoAoEnergy.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/AoAoEnergy/AoAoEnergy.zip",
     "Categories": [
-      "misc"
+      "glamour"
     ]
   },
   {
@@ -1380,7 +1380,7 @@
     ],
     "InternalName": "Artisan",
     "RepoUrl": "https://github.com/PunishXIV/Artisan",
-    "DownloadCount": 6496650,
+    "DownloadCount": 6496704,
     "LastUpdate": 1797081853,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.4.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.4.0/update/latest.zip",
@@ -1764,7 +1764,7 @@
     ],
     "InternalName": "AutoDuty",
     "RepoUrl": "https://github.com/erdelf/AutoDuty",
-    "DownloadCount": 2526247,
+    "DownloadCount": 2526253,
     "LastUpdate": 1796443655,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.403/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.403/update/latest.zip",
@@ -1983,7 +1983,7 @@
     ],
     "InternalName": "AutoHook",
     "RepoUrl": "https://github.com/PunishXIV/AutoHook",
-    "DownloadCount": 3182234,
+    "DownloadCount": 3182454,
     "LastUpdate": 1797330660,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/47/AutoHook/versions/6.1.1.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/47/AutoHook/versions/6.1.1.7/update/latest.zip",
@@ -2348,7 +2348,7 @@
     ],
     "InternalName": "Automaton",
     "RepoUrl": "https://github.com/Jaksuhn/Automaton",
-    "DownloadCount": 1187485,
+    "DownloadCount": 1187486,
     "LastUpdate": 1796321246,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/34/Automaton/versions/69.240/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/34/Automaton/versions/69.240/update/latest.zip",
@@ -2519,7 +2519,7 @@
     "Tags": [],
     "InternalName": "AutoRetainer",
     "RepoUrl": "https://github.com/PunishXIV/AutoRetainer",
-    "DownloadCount": 2905193,
+    "DownloadCount": 2905229,
     "LastUpdate": 1796944317,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.32/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.32/update/latest.zip",
@@ -3242,7 +3242,7 @@
     ],
     "InternalName": "BetterDeaths",
     "RepoUrl": "https://github.com/Nainaiowo/better-deaths",
-    "DownloadCount": 24680,
+    "DownloadCount": 24681,
     "LastUpdate": 1797084137,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/160/BetterDeaths/versions/1.0.0.86/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/160/BetterDeaths/versions/1.0.0.86/update/latest.zip",
@@ -3332,7 +3332,7 @@
     "DownloadCount": 0,
     "LastUpdated": "1788647228",
     "Categories": [
-      "misc"
+      "automation"
     ]
   },
   {
@@ -3397,7 +3397,7 @@
     "DownloadLinkTesting": "https://github.com/Eauldane/BigMac/releases/download/1.2.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Eauldane/BigMac/releases/download/1.2.0.0/latest.zip",
     "Categories": [
-      "misc"
+      "qol"
     ]
   },
   {
@@ -3501,7 +3501,7 @@
     "DownloadLinkTesting": "https://github.com/JoeXL/BlmCopiumPlugin/releases/download/v1.0.0.3/BLM.Copium.zip",
     "DownloadLinkUpdate": "https://github.com/JoeXL/BlmCopiumPlugin/releases/download/v1.0.0.3/BLM.Copium.zip",
     "Categories": [
-      "misc"
+      "combat"
     ]
   },
   {
@@ -3688,7 +3688,7 @@
     "Tags": [],
     "InternalName": "BossMod",
     "RepoUrl": "https://github.com/awgil/ffxiv_bossmod",
-    "DownloadCount": 3043130,
+    "DownloadCount": 3043203,
     "LastUpdate": 1797275066,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.26/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.26/update/latest.zip",
@@ -3905,7 +3905,7 @@
     ],
     "InternalName": "Buildingway",
     "RepoUrl": "https://github.com/Abyeon/Buildingway",
-    "DownloadCount": 1448,
+    "DownloadCount": 1449,
     "LastUpdate": 1781761294,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/120/Buildingway/versions/1.0.1.6/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/120/Buildingway/versions/1.0.1.6/update/latest.zip",
@@ -3976,7 +3976,7 @@
     "Changelog": "v1.0.0.1:\n- Maintenance release",
     "IconUrl": "https://puni.sh/api/plugins/icon/123",
     "Categories": [
-      "misc"
+      "qol"
     ]
   },
   {
@@ -4153,7 +4153,7 @@
     "IsTestingExclusive": false,
     "LastUpdate": "1792401527",
     "Categories": [
-      "misc"
+      "qol"
     ]
   },
   {
@@ -4393,7 +4393,7 @@
     "IconUrl": "https://raw.githubusercontent.com/Errerer/DalamudPlugins/main/Plugins/CharaCradThief/cct.png",
     "DownloadCount": 490111,
     "Categories": [
-      "misc"
+      "glamour"
     ]
   },
   {
@@ -4612,7 +4612,7 @@
     "Changelog": "",
     "IconUrl": "https://puni.sh/api/plugins/icon/161",
     "Categories": [
-      "misc"
+      "combat"
     ]
   },
   {
@@ -4627,7 +4627,7 @@
     ],
     "InternalName": "ChilledLeves",
     "RepoUrl": "https://github.com/LeontopodiumNivale14/LeveItAlone",
-    "DownloadCount": 162083,
+    "DownloadCount": 162085,
     "LastUpdate": 1796734927,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/68/ChilledLeves/versions/1.0.2.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/68/ChilledLeves/versions/1.0.2.7/update/latest.zip",
@@ -4835,7 +4835,7 @@
     "Changelog": "- Refactored UI\n- Added Cast Warning option (see tooltip)\n- Major code cleanup",
     "IconUrl": "https://puni.sh/api/plugins/icon/102",
     "Categories": [
-      "misc"
+      "qol"
     ]
   },
   {
@@ -5343,7 +5343,7 @@
     "DownloadLinkTesting": "https://github.com/smrq/CriticalHPIndicator/releases/download/v0.0.0.3/CriticalHPIndicator.zip",
     "DownloadLinkUpdate": "https://github.com/smrq/CriticalHPIndicator/releases/download/v0.0.0.3/CriticalHPIndicator.zip",
     "Categories": [
-      "misc"
+      "combat"
     ]
   },
   {
@@ -5842,7 +5842,7 @@
     "DownloadLinkUpdate": "https://github.com/TomestoneGG/Dalamud.Tomestone/releases/download/0.4.0.14/Dalamud.Tomestone.zip",
     "IconUrl": "https://raw.githubusercontent.com/TomestoneGG/Dalamud.Tomestone/master/Data/tomestone.png",
     "Categories": [
-      "misc"
+      "social"
     ]
   },
   {
@@ -6076,7 +6076,7 @@
     "Changelog": "API 15 Bump",
     "IconUrl": "https://puni.sh/api/plugins/icon/79",
     "Categories": [
-      "misc"
+      "automation"
     ]
   },
   {
@@ -6491,7 +6491,7 @@
     "DownloadLinkUpdate": "https://github.com/MeowZWR/DragAndDropTexturing/releases/download/0.1.1.0-cn/DragAndDropTexturing.zip",
     "IconUrl": "",
     "Categories": [
-      "misc"
+      "glamour"
     ]
   },
   {
@@ -6973,7 +6973,7 @@
     "DownloadLinkUpdate": "https://github.com/jfraygit/EchoXIV/releases/download/latest/EchoNav-latest.zip",
     "DownloadLinkTesting": "https://github.com/jfraygit/EchoXIV/releases/download/latest/EchoNav-latest.zip",
     "Categories": [
-      "misc"
+      "automation"
     ]
   },
   {
@@ -7351,7 +7351,7 @@
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Ookura-Risona/DalamudPlugins/master/EurekaDelevel/latest.zip",
     "DownloadCount": 0,
     "Categories": [
-      "misc"
+      "automation"
     ]
   },
   {
@@ -7411,7 +7411,7 @@
     ],
     "InternalName": "ExplorersIcebox",
     "RepoUrl": "https://github.com/LeontopodiumNivale14/Explorers-Icebox/tree/master",
-    "DownloadCount": 55933,
+    "DownloadCount": 55934,
     "LastUpdate": 1779884677,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/64/ExplorersIcebox/versions/1.1.0.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/64/ExplorersIcebox/versions/1.1.0.3/update/latest.zip",
@@ -7782,7 +7782,7 @@
     "IsTestingExclusive": false,
     "LastUpdate": 1777523165,
     "Categories": [
-      "misc"
+      "social"
     ]
   },
   {
@@ -7824,7 +7824,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 27,
+    "DownloadCount": 29,
     "LastUpdate": 1796740700,
     "DownloadLinkInstall": "https://github.com/extrant/FFXIVNetworkPacketAnalysisTool/releases/latest/download/FFXIVNetworkPacketAnalysisTool.zip",
     "DownloadLinkUpdate": "https://github.com/extrant/FFXIVNetworkPacketAnalysisTool/releases/latest/download/FFXIVNetworkPacketAnalysisTool.zip",
@@ -7873,7 +7873,7 @@
     "IsTestingExclusive": false,
     "LastUpdate": 1788473957,
     "Categories": [
-      "misc"
+      "social"
     ]
   },
   {
@@ -8120,7 +8120,7 @@
     "DownloadCount": 0,
     "LastUpdated": "1777511226",
     "Categories": [
-      "misc"
+      "dev"
     ]
   },
   {
@@ -8616,7 +8616,7 @@
     ],
     "InternalName": "GatherChill",
     "RepoUrl": "https://github.com/LeontopodiumNivale14/Gather-Chill",
-    "DownloadCount": 9599,
+    "DownloadCount": 9619,
     "LastUpdate": 1797342796,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/138/GatherChill/versions/1.0.0.12/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/138/GatherChill/versions/1.0.0.12/update/latest.zip",
@@ -8677,7 +8677,7 @@
     "Changelog": "API 15",
     "IconUrl": "https://puni.sh/api/plugins/icon/98",
     "Categories": [
-      "misc"
+      "qol"
     ]
   },
   {
@@ -8767,7 +8767,7 @@
       "solver"
     ],
     "Categories": [
-      "misc"
+      "qol"
     ]
   },
   {
@@ -9483,7 +9483,7 @@
     "DownloadCount": 0,
     "LastUpdated": "1793810616",
     "Categories": [
-      "misc"
+      "dev"
     ]
   },
   {
@@ -9793,7 +9793,7 @@
     "Tags": [],
     "InternalName": "Henchman",
     "RepoUrl": "https://github.com/Knightmore/Henchman",
-    "DownloadCount": 285590,
+    "DownloadCount": 285593,
     "LastUpdate": 1796936958,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.11/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.11/update/latest.zip",
@@ -9955,7 +9955,7 @@
     "_isDip17Plugin": true,
     "_Dip17Channel": "testing-live",
     "Categories": [
-      "misc"
+      "social"
     ]
   },
   {
@@ -10080,7 +10080,7 @@
     "DownloadLinkTesting": "https://github.com/tigurand/HotKeyIt/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/tigurand/HotKeyIt/releases/latest/download/latest.zip",
     "Categories": [
-      "misc"
+      "qol"
     ]
   },
   {
@@ -10104,7 +10104,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/mousseng/DalamudPlugins/main/plugins/Hotswap/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/mousseng/DalamudPlugins/main/plugins/Hotswap/latest.zip",
     "Categories": [
-      "misc"
+      "qol"
     ]
   },
   {
@@ -10384,7 +10384,7 @@
     ],
     "InternalName": "HuntAlerts",
     "RepoUrl": "https://projects.gamba.pro/Asuna/HuntAlerts",
-    "DownloadCount": 20345,
+    "DownloadCount": 20347,
     "LastUpdate": 1797140859,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/143/HuntAlerts/versions/1.4.1.16/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/143/HuntAlerts/versions/1.4.1.16/update/latest.zip",
@@ -10713,7 +10713,8 @@
     "DownloadLinkUpdate": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
     "DownloadCount": 11670,
     "Categories": [
-      "misc"
+      "dev",
+      "combat"
     ]
   },
   {
@@ -10887,6 +10888,7 @@
     "DownloadLinkInstall": "https://github.com/finor-a/inventory-plus-ffxiv-dalamud/releases/download/v0.3.6/InventoryPlus.zip",
     "DownloadLinkUpdate": "https://github.com/finor-a/inventory-plus-ffxiv-dalamud/releases/download/v0.3.6/InventoryPlus.zip",
     "LastUpdate": "1797338496",
+    "SourceRepo": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json",
     "Categories": [
       "automation",
       "crafting",
@@ -10944,7 +10946,7 @@
     "DownloadCount": 0,
     "LastUpdate": "1786476252",
     "Categories": [
-      "misc"
+      "qol"
     ]
   },
   {
@@ -10968,7 +10970,7 @@
     "DownloadCount": 0,
     "LastUpdate": "1793885668",
     "Categories": [
-      "misc"
+      "automation"
     ]
   },
   {
@@ -11019,7 +11021,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/KeyKing/KeyKing.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/KeyKing/KeyKing.zip",
     "Categories": [
-      "misc"
+      "automation"
     ]
   },
   {
@@ -11146,7 +11148,7 @@
     ],
     "Changelog": "### Fixed\n- The event extender offers to keep an ended event only in zones that hold its scenery, and each such zone gets its own offer; before, whichever zone you stood in consumed the only offer, even with nothing there to keep\n- A queued scenery change that the game applied late, after Komos had stopped waiting for it, is no longer mistaken for server scenery, so disabling Komos restores the real server state in that case too\n\n### New\n- Keep and Dismiss buttons in the window for ended events; the chat command still works\n- Zone names in the window and in chat replies instead of bare territory numbers\n- The installer listing now carries the release notes and a category",
     "Categories": [
-      "misc"
+      "glamour"
     ]
   },
   {
@@ -11297,7 +11299,8 @@
     "DownloadLinkTesting": "https://github.com/LaciSynchroni/client/releases/download/testing_2.0.15.3/LaciSynchroni_v2.0.15.3.zip",
     "IconUrl": "https://raw.githubusercontent.com/LaciSynchroni/repo/main/images/icon.png",
     "Categories": [
-      "misc"
+      "glamour",
+      "social"
     ]
   },
   {
@@ -11491,7 +11494,7 @@
     "TestingAssemblyVersion": "1.3.1.9",
     "TestingDalamudApiLevel": 15,
     "Categories": [
-      "misc"
+      "qol"
     ]
   },
   {
@@ -11774,7 +11777,7 @@
     ],
     "InternalName": "LazyLoot",
     "RepoUrl": "https://github.com/PunishXIV/LazyLoot",
-    "DownloadCount": 261292,
+    "DownloadCount": 261294,
     "LastUpdate": 1796753221,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/9/LazyLoot/versions/5.4.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/9/LazyLoot/versions/5.4.0.0/update/latest.zip",
@@ -12223,7 +12226,7 @@
     "AcceptsFeedback": true,
     "DownloadCount": 0,
     "Categories": [
-      "misc"
+      "qol"
     ]
   },
   {
@@ -12311,7 +12314,7 @@
     "DownloadLinkUpdate": "https://github.com/Scytraiin/ffxiv-loot-distribution/releases/download/v2.0.1/latest.zip",
     "Changelog": "Loot History v2.0.1 release.",
     "Categories": [
-      "misc"
+      "social"
     ]
   },
   {
@@ -12467,7 +12470,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Cyenia/DalamudPlugins/master/plugins/MacroChaining/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Cyenia/DalamudPlugins/master/plugins/MacroChaining/latest.zip",
     "Categories": [
-      "misc"
+      "qol"
     ]
   },
   {
@@ -12694,7 +12697,7 @@
     "IsTestingExclusive": false,
     "LastUpdate": "1781783482",
     "Categories": [
-      "misc"
+      "qol"
     ]
   },
   {
@@ -12915,7 +12918,7 @@
     ],
     "InternalName": "Marketbuddy",
     "RepoUrl": null,
-    "DownloadCount": 26954,
+    "DownloadCount": 26955,
     "LastUpdate": 1777575334,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/131/Marketbuddy/versions/0.2.4.2/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/131/Marketbuddy/versions/0.2.4.2/update/latest.zip",
@@ -13042,7 +13045,7 @@
     "AssemblyVersion": "0.2.0.0",
     "DalamudApiLevel": 15,
     "LastUpdate": 1781309607,
-    "DownloadCount": 682,
+    "DownloadCount": 691,
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://github.com/doomzao/mask-of-kefka/releases/latest/download/latest.zip",
@@ -13673,7 +13676,7 @@
     ],
     "InternalName": "MogVault",
     "RepoUrl": "https://github.com/Knightmore/MogVault",
-    "DownloadCount": 3918,
+    "DownloadCount": 3928,
     "LastUpdate": 1797331996,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/186/MogVault/versions/1.0.0.6/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/186/MogVault/versions/1.0.0.6/update/latest.zip",
@@ -13882,7 +13885,7 @@
     "Punchline": "Skip cutscenes in \"Castrum Meridianum\", \"The Praetorium\", and \"The Porta Decumana\"!",
     "AcceptsFeedback": false,
     "Categories": [
-      "misc"
+      "qol"
     ]
   },
   {
@@ -13904,7 +13907,7 @@
     "Punchline": "MSQ gauge, by the way.",
     "AcceptsFeedback": true,
     "Categories": [
-      "misc"
+      "qol"
     ]
   },
   {
@@ -14421,7 +14424,8 @@
     "DownloadCount": 69696969,
     "LastUpdate": "1777510404",
     "Categories": [
-      "misc"
+      "qol",
+      "combat"
     ]
   },
   {
@@ -14532,7 +14536,7 @@
     "AssemblyVersion": "0.2.0.0",
     "DownloadLinkInstall": "https://github.com/Waitsnake/NotesPal/releases/download/0.2.0/Release.zip",
     "Categories": [
-      "misc"
+      "social"
     ]
   },
   {
@@ -14657,7 +14661,7 @@
     "DownloadLinkUpdate": "https://github.com/flawedBliss/occultbuddy/releases/download/v1.0.0.6/latest.zip",
     "LastUpdate": "1779120150",
     "Categories": [
-      "misc"
+      "automation"
     ]
   },
   {
@@ -14808,7 +14812,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/mousseng/DalamudPlugins/main/plugins/omgcombo/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/mousseng/DalamudPlugins/main/plugins/omgcombo/latest.zip",
     "Categories": [
-      "misc"
+      "combat"
     ]
   },
   {
@@ -14880,7 +14884,7 @@
     "DownloadLinkTesting": "https://github.com/helpful-fox-senko-san/OnlyTurbo/releases/download/OnlyTurbo-v0.0.0.4/OnlyTurbo-v0.0.0.4.zip",
     "DownloadLinkUpdate": "https://github.com/helpful-fox-senko-san/OnlyTurbo/releases/download/OnlyTurbo-v0.0.0.4/OnlyTurbo-v0.0.0.4.zip",
     "Categories": [
-      "misc"
+      "qol"
     ]
   },
   {
@@ -15050,7 +15054,7 @@
     "Changelog": "- 7.58h fixes",
     "IconUrl": "https://puni.sh/api/plugins/icon/12",
     "Categories": [
-      "misc"
+      "combat"
     ]
   },
   {
@@ -15116,7 +15120,7 @@
     ],
     "InternalName": "PaissaWah",
     "RepoUrl": "https://github.com/Brappp/PaissaWah",
-    "DownloadCount": 954,
+    "DownloadCount": 956,
     "LastUpdate": 1797297792,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/139/PaissaWah/versions/20.0.0.2/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/139/PaissaWah/versions/20.0.0.2/update/latest.zip",
@@ -15154,7 +15158,7 @@
     "DownloadLinkUpdate": "https://github.com/helpful-fox-senko-san/PalaceBuddy/releases/download/PalaceBuddy-v0.0.4.0/PalaceBuddy-v0.0.4.0.zip",
     "DownloadCount": 847,
     "Categories": [
-      "misc"
+      "combat"
     ]
   },
   {
@@ -15197,7 +15201,7 @@
     ],
     "InternalName": "Palantir",
     "RepoUrl": "https://github.com/PunishXIV/Palantir",
-    "DownloadCount": 27829,
+    "DownloadCount": 27830,
     "LastUpdate": 1794057617,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/169/Palantir/versions/0.0.0.10/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/169/Palantir/versions/0.0.0.10/update/latest.zip",
@@ -15223,7 +15227,7 @@
     ],
     "InternalName": "PandorasBox",
     "RepoUrl": "https://github.com/PunishXIV/PandorasBox",
-    "DownloadCount": 1595001,
+    "DownloadCount": 1595060,
     "LastUpdate": 1797244629,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.7.0.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.7.0.7/update/latest.zip",
@@ -15765,7 +15769,7 @@
     "DownloadCount": 58,
     "LastUpdate": "1778693958",
     "Categories": [
-      "misc"
+      "social"
     ]
   },
   {
@@ -16031,11 +16035,8 @@
     "TestingDalamudApiLevel": 15,
     "SourceRepo": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json",
     "Categories": [
-      "glamour",
-      "automation",
-      "qol",
       "social",
-      "dev"
+      "qol"
     ]
   },
   {
@@ -16187,7 +16188,7 @@
     "DownloadLinkUpdate": "https://github.com/flawedBliss/PopulationTracker/releases/download/v0.1.1.4/latest.zip",
     "LastUpdate": "1777755709",
     "Categories": [
-      "misc"
+      "social"
     ]
   },
   {
@@ -16259,7 +16260,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 13304,
+    "DownloadCount": 13446,
     "LastUpdate": 1796892766,
     "DownloadLinkInstall": "https://github.com/extrant/Posegraph/releases/latest/download/Posegraph.zip",
     "DownloadLinkUpdate": "https://github.com/extrant/Posegraph/releases/latest/download/Posegraph.zip",
@@ -16571,7 +16572,7 @@
     "ImageUrls": [],
     "DownloadCount": 132,
     "Categories": [
-      "misc"
+      "combat"
     ]
   },
   {
@@ -16625,7 +16626,7 @@
       "network"
     ],
     "Categories": [
-      "misc"
+      "dev"
     ]
   },
   {
@@ -17148,7 +17149,7 @@
     "DownloadCount": 0,
     "LastUpdate": "1786476252",
     "Categories": [
-      "misc"
+      "combat"
     ]
   },
   {
@@ -17266,7 +17267,7 @@
     "DownloadCount": 0,
     "LastUpdate": "1779875691",
     "Categories": [
-      "misc"
+      "automation"
     ]
   },
   {
@@ -17385,7 +17386,7 @@
     "FeedbackMessage": null,
     "FeedbackWebhook": null,
     "Categories": [
-      "misc"
+      "glamour"
     ]
   },
   {
@@ -18034,7 +18035,7 @@
     "IconUrl": "https://raw.githubusercontent.com/strawberry-cc/RolanberryCollection/master/Data/icon.png",
     "LastUpdate": "1701231234",
     "Categories": [
-      "misc"
+      "combat"
     ]
   },
   {
@@ -18176,7 +18177,7 @@
     ],
     "InternalName": "Saucy",
     "RepoUrl": "https://github.com/PunishXIV/Saucy",
-    "DownloadCount": 1343670,
+    "DownloadCount": 1343760,
     "LastUpdate": 1797268405,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/7/Saucy/versions/2.2.3.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/7/Saucy/versions/2.2.3.0/update/latest.zip",
@@ -18253,7 +18254,7 @@
     "FeedbackMessage": null,
     "FeedbackWebhook": null,
     "Categories": [
-      "misc"
+      "dev"
     ]
   },
   {
@@ -18366,7 +18367,7 @@
     "SupportsProfiles": true,
     "IconUrl": "https://raw.githubusercontent.com/NightmareXIV/SelectString/master/SelectString/images/icon.png",
     "Categories": [
-      "misc"
+      "qol"
     ]
   },
   {
@@ -18505,7 +18506,7 @@
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/AiriTsukino/ShopHelper/main/ShopHelper.zip",
     "LastUpdate": "1781307189",
     "Categories": [
-      "misc"
+      "automation"
     ]
   },
   {
@@ -18732,7 +18733,7 @@
       "https://s3.puni.sh/media/plugin/141/image-22fadvpfbgc.png"
     ],
     "Categories": [
-      "misc"
+      "social"
     ]
   },
   {
@@ -19015,7 +19016,7 @@
     "DownloadCount": 102,
     "LastUpdate": 1797285061,
     "Categories": [
-      "misc"
+      "automation"
     ]
   },
   {
@@ -19039,7 +19040,7 @@
     "DownloadLinkUpdate": "https://github.com/Ricimon/FFXIV-SmartPings/releases/download/v0.3.15-beta/SmartPings_v0.3.15.zip",
     "Changelog": "Fix crash with pinging castbars",
     "Categories": [
-      "misc"
+      "social"
     ]
   },
   {
@@ -19062,7 +19063,7 @@
     "DownloadLinkUpdate": "https://github.com/lichie567/SmartStrafe/releases/download/0.1.0.1/SmartStrafe.zip",
     "IconUrl": "https://raw.githubusercontent.com/lichie567/SmartStrafe/main/SmartStrafe/Media/Images/icon.png",
     "Categories": [
-      "misc"
+      "combat"
     ]
   },
   {
@@ -19360,7 +19361,7 @@
       "minigame"
     ],
     "Categories": [
-      "misc"
+      "social"
     ]
   },
   {
@@ -19480,7 +19481,7 @@
     "DownloadCount": 22379,
     "LastUpdate": 1797299313,
     "Categories": [
-      "misc"
+      "social"
     ]
   },
   {
@@ -19549,7 +19550,7 @@
     "Changelog": "API15",
     "IconUrl": "https://puni.sh/api/plugins/icon/101",
     "Categories": [
-      "misc"
+      "automation"
     ]
   },
   {
@@ -19569,7 +19570,7 @@
     "DownloadCount": 0,
     "LastUpdate": "1793885668",
     "Categories": [
-      "misc"
+      "automation"
     ]
   },
   {
@@ -19591,7 +19592,7 @@
     "DownloadLinkUpdate": "https://github.com/NightmareXIV/StandalonePluginManager/releases/download/1.0.0.5/latest.zip",
     "SupportsProfiles": true,
     "Categories": [
-      "misc"
+      "dev"
     ]
   },
   {
@@ -19732,7 +19733,7 @@
     "SupportsProfiles": true,
     "IconUrl": "https://raw.githubusercontent.com/NightmareXIV/Stylist/main/Stylist/images/icon.png",
     "Categories": [
-      "misc"
+      "glamour"
     ]
   },
   {
@@ -20401,7 +20402,7 @@
     "DownloadCount": 0,
     "LastUpdate": "1784237696",
     "Categories": [
-      "misc"
+      "social"
     ]
   },
   {
@@ -20427,7 +20428,7 @@
     "AssemblyVersion": "0.1.2.0",
     "DalamudApiLevel": 15,
     "LastUpdate": 1781674994,
-    "DownloadCount": 169,
+    "DownloadCount": 171,
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://github.com/doomzao/true-ping/releases/latest/download/latest.zip",
@@ -20618,7 +20619,7 @@
     "DownloadCount": 0,
     "LastUpdate": "1679000000",
     "Categories": [
-      "misc"
+      "dev"
     ]
   },
   {
@@ -21300,7 +21301,7 @@
     "Tags": [],
     "InternalName": "visland",
     "RepoUrl": "https://github.com/awgil/ffxiv_visland",
-    "DownloadCount": 950351,
+    "DownloadCount": 950353,
     "LastUpdate": 1794757512,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/28/visland/versions/0.0.0.153/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/28/visland/versions/0.0.0.153/update/latest.zip",
@@ -21381,7 +21382,7 @@
     "Tags": [],
     "InternalName": "vnavmesh",
     "RepoUrl": null,
-    "DownloadCount": 1995205,
+    "DownloadCount": 1995208,
     "LastUpdate": 1793814366,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/48/vnavmesh/versions/1.2.3.15/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/48/vnavmesh/versions/1.2.3.15/update/latest.zip",
@@ -21470,7 +21471,7 @@
     "Tags": [],
     "InternalName": "vsatisfy",
     "RepoUrl": null,
-    "DownloadCount": 203145,
+    "DownloadCount": 203147,
     "LastUpdate": 1795646629,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/58/vsatisfy/versions/0.0.0.51/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/58/vsatisfy/versions/0.0.0.51/update/latest.zip",
@@ -21496,7 +21497,7 @@
     ],
     "InternalName": "wahbuttons",
     "RepoUrl": "https://github.com/wahtf/wahbuttons",
-    "DownloadCount": 314,
+    "DownloadCount": 315,
     "LastUpdate": 1797297970,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/181/wahbuttons/versions/20.0.0.5/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/181/wahbuttons/versions/20.0.0.5/update/latest.zip",
@@ -21516,7 +21517,7 @@
     "Tags": [],
     "InternalName": "WahJumps",
     "RepoUrl": "https://git.wahapp.com/wah/WahJumps",
-    "DownloadCount": 3825,
+    "DownloadCount": 3826,
     "LastUpdate": 1797297836,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/93/WahJumps/versions/20.0.0.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/93/WahJumps/versions/20.0.0.3/update/latest.zip",
@@ -21544,14 +21545,14 @@
     ],
     "InternalName": "WahTools",
     "RepoUrl": "https://git.wahapp.com/wah/WahTools",
-    "DownloadCount": 25516,
+    "DownloadCount": 25536,
     "LastUpdate": 1797342870,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/180/WahTools/versions/20.0.0.95/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/180/WahTools/versions/20.0.0.95/update/latest.zip",
     "AssemblyVersion": "20.0.0.95",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "**Fishing**\n- Fixed getting stuck on stored bait while Surface Slap is up (Ruby Dragon)\n- Added the mooch loop to 11 more fish: The Horned King, Kuno the Killer, Ninja Betta, Ndendecki, Bobgoblin Bass, Pearl Pipira, Moxutural Greatgar, Stardust Sleeper, Chain Shark, Xty'iinbek Sleeper and Yak T'el Crab\n- Fixed lines you cast by hand being reeled in right away\n\n**Hunter**\n- Added 107 monsters from shared sightings, including 66 hunt marks\n- Added 261 quest and levequest monsters, shown only while you have that quest or levequest\n- Monster details show which quest or levequest it's for\n\n**Look**\n- Fixed the left edge of pages being cut off by a pixel on some screens",
+    "Changelog": "**Fishing**\n- Fixed getting stuck on stored bait while Surface Slap is up (Ruby Dragon)\n- Added the mooch loop to 11 more fish: The Horned King, Kuno the Killer, Ninja Betta, Ndendecki, Bobgoblin Bass, Pearl Pipira, Moxutural Greatgar, Stardust Sleeper, Chain Shark, Xty'iinbek Sleeper and Yak T'el Crab\n- Fixed lines you cast by hand being reeled in right away\n\n**Hunter**\n- Added 107 monsters from shared sightings, including 66 hunt marks\n- Added 261 quest and levequest monsters, shown only while you have that quest or levequest\n- Monster details show which quest or levequest it's for\n\n**UI**\n- Fixed the left edge of pages being cut off by a pixel on some screens",
     "IconUrl": "https://puni.sh/api/plugins/icon/180",
     "Categories": [
       "automation",
@@ -21567,7 +21568,7 @@
     "Tags": [],
     "InternalName": "wahventory",
     "RepoUrl": "https://git.wahapp.com/wah/wahventory",
-    "DownloadCount": 66451,
+    "DownloadCount": 66456,
     "LastUpdate": 1797297933,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/91/wahventory/versions/20.0.0.12/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/91/wahventory/versions/20.0.0.12/update/latest.zip",
@@ -21769,7 +21770,7 @@
     "DownloadLinkUpdate": "https://github.com/NightmareXIV/WExtras/releases/download/1.0.0.10/latest.zip",
     "SupportsProfiles": true,
     "Categories": [
-      "misc"
+      "qol"
     ]
   },
   {
@@ -21822,7 +21823,7 @@
     "DownloadLinkTesting": "https://github.com/paissaheavyindustries/WheresMouse/releases/download/v1.0.0.9/WheresMouse_1_0_0_9.zip",
     "DownloadLinkUpdate": "https://github.com/paissaheavyindustries/WheresMouse/releases/download/v1.0.0.9/WheresMouse_1_0_0_9.zip",
     "Categories": [
-      "misc"
+      "qol"
     ]
   },
   {
@@ -21938,7 +21939,7 @@
     ],
     "InternalName": "WrathCombo",
     "RepoUrl": "https://github.com/PunishXIV/WrathCombo",
-    "DownloadCount": 1320689,
+    "DownloadCount": 1320694,
     "LastUpdate": 1796223532,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/update/latest.zip",
@@ -22101,7 +22102,7 @@
     "SourceRepoName": "XA-Zod",
     "SourceRepoUrl": "https://github.com/xa-io/XA-Zod",
     "Categories": [
-      "misc"
+      "dev"
     ]
   },
   {
@@ -22342,7 +22343,8 @@
     "DownloadLinkUpdate": "https://github.com/MeowZWR/XivMediaPlayer/releases/download/0.1.7.6-cn/XivMediaPlayer.zip",
     "IconUrl": "",
     "Categories": [
-      "misc"
+      "audio",
+      "social"
     ]
   },
   {
@@ -22376,7 +22378,7 @@
     "DownloadCount": 0,
     "LastUpdate": "1793560647",
     "Categories": [
-      "misc"
+      "qol"
     ]
   },
   {
@@ -22624,7 +22626,7 @@
     "Tags": [],
     "InternalName": "YesAlready",
     "RepoUrl": "https://github.com/PunishXIV/YesAlready",
-    "DownloadCount": 1653696,
+    "DownloadCount": 1653699,
     "LastUpdate": 1795731283,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.8.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.8.0/update/latest.zip",
@@ -22665,7 +22667,7 @@
     "SupportsProfiles": true,
     "IconUrl": "",
     "Categories": [
-      "misc"
+      "automation"
     ]
   },
   {

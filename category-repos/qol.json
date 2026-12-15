@@ -25,6 +25,32 @@
     ]
   },
   {
+    "Author": "SHOEGAZEssb",
+    "Name": "AchManager",
+    "Punchline": "Get notifications for achievement progress!",
+    "Description": "Lets you watch achievements that will be checked for progress when certain things happen.",
+    "Changelog": "",
+    "InternalName": "AchManager",
+    "AssemblyVersion": "1.7.0.0",
+    "RepoUrl": "https://github.com/SHOEGAZEssb/AchManager",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "achievements"
+    ],
+    "DalamudApiLevel": 15,
+    "IconUrl": "",
+    "ImageUrls": [
+      ""
+    ],
+    "DownloadLinkInstall": "https://github.com/SHOEGAZEssb/AchManager/releases/download/v1.7.0.0/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkTesting": "https://github.com/SHOEGAZEssb/AchManager/releases/download/v1.7.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/SHOEGAZEssb/AchManager/releases/download/v1.7.0.0/latest.zip",
+    "DownloadCount": 1645,
+    "LastUpdate": "1777995656"
+  },
+  {
     "Author": "The Combat Reborn Team",
     "Name": "ActionTimeline Reborn",
     "InternalName": "ActionTimelineReborn",
@@ -381,6 +407,27 @@
     "DownloadLinkUpdate": "https://github.com/Akurosia/AkuTrack/releases/download/v0.0.0.38/latest.zip"
   },
   {
+    "Author": "Aku",
+    "Name": "Aku XIV Collect",
+    "InternalName": "AkuXIVCollect",
+    "Description": "Adds /akuxivcollect to scan supported in-game collection unlocks and copy or save JSON for https://ffxivcollect.com/import.",
+    "AssemblyVersion": "0.1.29.0",
+    "TestingAssemblyVersion": "0.1.29.0",
+    "RepoUrl": "https://github.com/Akurosia/AkuXIVCollect",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "Punchline": "Export in-game collection progress for FFXIV Collect import.",
+    "Tags": [
+      "collection",
+      "ffxivcollect",
+      "export"
+    ],
+    "DownloadLinkInstall": "https://github.com/Akurosia/AkuXIVCollect/releases/download/latest/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Akurosia/AkuXIVCollect/releases/download/latest/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Akurosia/AkuXIVCollect/releases/download/latest/latest.zip"
+  },
+  {
     "Author": "QiongHHHZZZ",
     "Name": "AllHud",
     "InternalName": "AllHud",
@@ -575,6 +622,25 @@
     "DownloadLinkTesting": "https://github.com/elchupi/AnimSwapper/releases/latest/download/latest.zip",
     "Changelog": "Fix idle pose passthrough from Penumbra. Race swap targets now resolve through Penumbra so user mods chain correctly on redraw.",
     "AcceptsFeedback": true
+  },
+  {
+    "Author": "NightmareXIV",
+    "Name": "AntiAfkKick",
+    "Punchline": "防止挂机被自动踢下线，安装后生效，没设置项。",
+    "Description": "",
+    "InternalName": "AntiAfkKick-Dalamud",
+    "AssemblyVersion": "2.1.0.12",
+    "RepoUrl": "https://github.com/MeowZWR/AntiAfkKick",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "IconUrl": "https://static.meowrs.com/Plugins/AntiAfkKick-Dalamud/icon.png",
+    "ImageUrls": [],
+    "IsHide": "False",
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/MeowZWR/AntiAfkKick/releases/download/2.1.0.12-cn/antiafkkick-dalamud.zip",
+    "DownloadLinkTesting": "https://github.com/MeowZWR/AntiAfkKick/releases/download/2.1.0.12-cn/antiafkkick-dalamud.zip",
+    "DownloadLinkUpdate": "https://github.com/MeowZWR/AntiAfkKick/releases/download/2.1.0.12-cn/antiafkkick-dalamud.zip",
+    "DownloadCount": 23028
   },
   {
     "Author": "NaughtyNeko",
@@ -924,7 +990,7 @@
     ],
     "InternalName": "AutoDuty",
     "RepoUrl": "https://github.com/erdelf/AutoDuty",
-    "DownloadCount": 2526247,
+    "DownloadCount": 2526253,
     "LastUpdate": 1796443655,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.403/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.403/update/latest.zip",
@@ -1547,6 +1613,31 @@
     "LastUpdate": 1779681142
   },
   {
+    "Author": "Eauldane",
+    "Name": "BigMac",
+    "InternalName": "BigMac",
+    "AssemblyVersion": "1.2.0.0",
+    "TestingAssemblyVersion": "1.2.0.0",
+    "Description": "Extends macro capabilities with conditionals, extra functions, and a few other nice things.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Eauldane/BigMac",
+    "Tags": [
+      "macros",
+      "scripting"
+    ],
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "IconUrl": "https://eauldane.com/logos/bigmac.png",
+    "Punchline": "Macros with a bit of sauce.",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "CanUnloadAsync": true,
+    "DownloadLinkInstall": "https://github.com/Eauldane/BigMac/releases/download/1.2.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Eauldane/BigMac/releases/download/1.2.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Eauldane/BigMac/releases/download/1.2.0.0/latest.zip"
+  },
+  {
     "Author": "Valenth Siveria",
     "Name": "BlackJack Buttler",
     "Punchline": "Good evening. I'm your BlackJack Buttler - quietly tracking the table and offering the right hint at the right time.",
@@ -1796,7 +1887,7 @@
     ],
     "InternalName": "Buildingway",
     "RepoUrl": "https://github.com/Abyeon/Buildingway",
-    "DownloadCount": 1448,
+    "DownloadCount": 1449,
     "LastUpdate": 1781761294,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/120/Buildingway/versions/1.0.1.6/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/120/Buildingway/versions/1.0.1.6/update/latest.zip",
@@ -1836,6 +1927,27 @@
       "inventory",
       "utility"
     ]
+  },
+  {
+    "Author": "Valenth Siveria",
+    "Name": "Burnout",
+    "Punchline": "Don't get a burnout by using burnout",
+    "Description": "Don't get a burnout by using burnout",
+    "Tags": [
+      "helper",
+      "calendar"
+    ],
+    "InternalName": "Burnout",
+    "RepoUrl": "https://github.com/NeoGriever/Burnout",
+    "DownloadCount": 449,
+    "LastUpdate": 1780417356,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/123/Burnout/versions/1.0.0.1/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/123/Burnout/versions/1.0.0.1/update/latest.zip",
+    "AssemblyVersion": "1.0.0.1",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "v1.0.0.1:\n- Maintenance release",
+    "IconUrl": "https://puni.sh/api/plugins/icon/123"
   },
   {
     "Author": "ScytRaiin",
@@ -1881,6 +1993,38 @@
     "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/Cammy.zip",
     "DownloadCount": 69696969,
     "LastUpdate": "1777904465"
+  },
+  {
+    "Author": "Just-Chaldea",
+    "Name": "CarbunclePartner",
+    "InternalName": "CarbunclePartner",
+    "AssemblyVersion": "1.5.0.0",
+    "Description": "Companion to the carbuncleplushy FFXIV Fish Tracker: tracks which fish you've caught, with website-matching filters and one-click export.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Just-Chaldea/CarbunclePartner",
+    "Tags": [
+      "fishing",
+      "fish",
+      "tracker",
+      "carbuncleplushy"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/Just-Chaldea/DalamudPluginRepo/main/icon.png",
+    "Punchline": "Track your caught fish in-game, matched to the carbuncleplushy fish tracker.",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Just-Chaldea/DalamudPluginRepo/main/plugins/CarbunclePartner/1.5.0.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Just-Chaldea/DalamudPluginRepo/main/plugins/CarbunclePartner/1.5.0.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Just-Chaldea/DalamudPluginRepo/main/plugins/CarbunclePartner/1.5.0.0.zip",
+    "TestingAssemblyVersion": "1.5.0.0",
+    "CategoryTags": [
+      "utility"
+    ],
+    "IsTestingExclusive": false,
+    "LastUpdate": "1792401527"
   },
   {
     "Author": "Pistachio Herald",
@@ -2153,7 +2297,7 @@
     ],
     "InternalName": "ChilledLeves",
     "RepoUrl": "https://github.com/LeontopodiumNivale14/LeveItAlone",
-    "DownloadCount": 162083,
+    "DownloadCount": 162085,
     "LastUpdate": 1796734927,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/68/ChilledLeves/versions/1.0.2.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/68/ChilledLeves/versions/1.0.2.7/update/latest.zip",
@@ -2237,6 +2381,29 @@
       "https://s3.puni.sh/media/plugin/157/image-fovhyoalvh.png",
       "https://s3.puni.sh/media/plugin/157/image-gqjmkrr8lmv.png"
     ]
+  },
+  {
+    "Author": "Akechi",
+    "Name": "Chroma",
+    "Punchline": "Taste the rainbow.",
+    "Description": "Chroma is a simple accessibility tool that allows full color customization of all AOE omens/indicators - and then some.",
+    "Tags": [
+      "accessibility",
+      "omens",
+      "indicators",
+      "color"
+    ],
+    "InternalName": "Chroma",
+    "RepoUrl": "https://github.com/Akechi-kun/Chroma",
+    "DownloadCount": 1323,
+    "LastUpdate": 1792829963,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/102/Chroma/versions/1.3.0.0/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/102/Chroma/versions/1.3.0.0/update/latest.zip",
+    "AssemblyVersion": "1.3.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "- Refactored UI\n- Added Cast Warning option (see tooltip)\n- Major code cleanup",
+    "IconUrl": "https://puni.sh/api/plugins/icon/102"
   },
   {
     "Author": "perchbird",
@@ -3279,7 +3446,7 @@
     ],
     "InternalName": "ExplorersIcebox",
     "RepoUrl": "https://github.com/LeontopodiumNivale14/Explorers-Icebox/tree/master",
-    "DownloadCount": 55933,
+    "DownloadCount": 55934,
     "LastUpdate": 1779884677,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/64/ExplorersIcebox/versions/1.1.0.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/64/ExplorersIcebox/versions/1.1.0.3/update/latest.zip",
@@ -3823,6 +3990,27 @@
     "DownloadLinkUpdate": "https://github.com/belzaru17/GatheringOptimizer/releases/download/0.10.2.1/GatheringOptimizer.zip"
   },
   {
+    "Author": "vera.lyn",
+    "Name": "Gearsetter",
+    "Punchline": "Find gear upgrades",
+    "Description": "Browse through all gear pieces available for each class/job and show possible upgrades",
+    "Tags": [
+      "gearset",
+      "gearsets"
+    ],
+    "InternalName": "Gearsetter",
+    "RepoUrl": "https://git.carvel.li/liza/Gearsetter",
+    "DownloadCount": 41688,
+    "LastUpdate": 1777759856,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/98/Gearsetter/versions/4.3/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/98/Gearsetter/versions/4.3/update/latest.zip",
+    "AssemblyVersion": "4.3",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "API 15",
+    "IconUrl": "https://puni.sh/api/plugins/icon/98"
+  },
+  {
     "Author": "yagi2",
     "Name": "GilDelta",
     "InternalName": "GilDelta",
@@ -3871,6 +4059,32 @@
     "Punchline": "Tweaking the game to how you want it",
     "Tags": [
       "tweaks"
+    ]
+  },
+  {
+    "Author": "Chris",
+    "Name": "Glaive's Wondrous Tails Solver",
+    "AcceptsFeedback": true,
+    "ApplicableVersion": "any",
+    "AssemblyVersion": "7.5.0.1",
+    "CanUnloadAsync": false,
+    "Changelog": "Updated for 7.5",
+    "DalamudApiLevel": 15,
+    "Description": "A Dalamud plugin that adds row probabilities to the Wondrous Tails display\nhttps://raw.githubusercontent.com/Glaives-of-Eorzea/FFXIV.Plugin.Distribution/refs/heads/main/pluginmaster.json",
+    "DownloadLinkInstall": "https://github.com/Glaives-of-Eorzea/FFXIV.Plugin.Distribution/raw/main/plugins/Glaives.Plugin.WondrousTailsSolver/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Glaives-of-Eorzea/FFXIV.Plugin.Distribution/raw/main/plugins/Glaives.Plugin.WondrousTailsSolver/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Glaives-of-Eorzea/FFXIV.Plugin.Distribution/raw/main/plugins/Glaives.Plugin.WondrousTailsSolver/latest.zip",
+    "InternalName": "Glaives.Plugin.WondrousTailsSolver",
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "LastUpdate": "1796581370",
+    "LoadPriority": 0,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "Punchline": "But what are the odds of this happening?",
+    "Tags": [
+      "wonderoustails",
+      "solver"
     ]
   },
   {
@@ -4418,6 +4632,49 @@
     "DownloadCount": "379"
   },
   {
+    "Author": "Lucille",
+    "Name": "HotKeyIt",
+    "InternalName": "HotKeyIt",
+    "AssemblyVersion": "1.1.0.2",
+    "Description": "Use hotkey on your keyboard to execute macro instead of using hotbar.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/tigurand/HotKeyIt",
+    "Tags": [
+      "hotkey",
+      "macro"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/tigurand/HotKeyIt/refs/heads/main/image/icon.png",
+    "Punchline": "Hotkey your macro.",
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "DownloadLinkInstall": "https://github.com/tigurand/HotKeyIt/releases/latest/download/latest.zip",
+    "DownloadLinkTesting": "https://github.com/tigurand/HotKeyIt/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/tigurand/HotKeyIt/releases/latest/download/latest.zip"
+  },
+  {
+    "Author": "lin",
+    "Name": "Hotswap",
+    "InternalName": "Hotswap",
+    "AssemblyVersion": "1.1.0.0",
+    "Description": "Like /hotbar but for macros",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Like /hotbar but for macros",
+    "AcceptsFeedback": true,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "LastUpdate": "1777664754",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mousseng/DalamudPlugins/main/plugins/Hotswap/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/mousseng/DalamudPlugins/main/plugins/Hotswap/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mousseng/DalamudPlugins/main/plugins/Hotswap/latest.zip"
+  },
+  {
     "Author": "The Enceladeum",
     "Name": "HOutfits",
     "InternalName": "HOutfits",
@@ -4697,7 +4954,26 @@
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://github.com/finor-a/inventory-plus-ffxiv-dalamud/releases/download/v0.3.6/InventoryPlus.zip",
     "DownloadLinkUpdate": "https://github.com/finor-a/inventory-plus-ffxiv-dalamud/releases/download/v0.3.6/InventoryPlus.zip",
-    "LastUpdate": "1797338496"
+    "LastUpdate": "1797338496",
+    "SourceRepo": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json"
+  },
+  {
+    "Author": "KangasZ",
+    "Name": "Kangas Tweaks Plugin",
+    "Punchline": "Weather tracker and daily/weekly reset tracker",
+    "Description": "Weather tracker and daily/weekly reset tracker",
+    "InternalName": "KangasTweaks",
+    "AssemblyVersion": "0.0.7.6",
+    "RepoUrl": "https://github.com/KangasZ/KangasTweaks",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "DownloadLinkInstall": "https://github.com/KangasZ/DalamudPluginRepository/raw/main/plugins/KangasTweaks/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkTesting": "https://github.com/KangasZ/DalamudPluginRepository/raw/main/plugins/KangasTweaks/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/KangasZ/DalamudPluginRepository/raw/main/plugins/KangasTweaks/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": "1786476252"
   },
   {
     "Author": "Knightmore",
@@ -4850,6 +5126,38 @@
     "LastUpdate": "0"
   },
   {
+    "Author": "Blackcatz1911, dajoey",
+    "Name": "Lazy Currency Spender",
+    "Punchline": "Find the absolute best way to spend all your FFXIV currencies.",
+    "Description": "Fork of CurrencySpender by Blackcatz1911. Never wonder 'What should I do with this?' again. Access real-time prices from Universalis, identify missing collectibles tied to your currencies, and unlock new possibilities for utilizing your in-game resources effectively.",
+    "InternalName": "LazyCurrencySpender",
+    "AssemblyVersion": "1.3.1.8",
+    "Changelog": "v1.3.1.9 (2026-11-30) [testing]\n- **The TP button can travel with the Mapping the Realm plugin.** When Mapping the Realm is loaded, TP routes all the way to the shop NPC by the shortest walk, flight, ferry or teleport route it plans, instead of teleporting to the nearest aetheryte. Planning can pause for a few seconds; chat shows a routing line. A shop that can only be reached from inside its own zone keeps the aetheryte teleport.\n- A new setting, \"Use MappingTheRealm for the TP button\", on the settings page (on by default).\n- With Mapping the Realm absent, switched off, busy with another plugin's route or failing, TP is exactly the aetheryte teleport that shipped before. A route that fails after it started falls back to that teleport once and says so in chat.\n- Testing channel only; the production channel is unchanged.\n\nv1.3.1.8 (2026-11-15) [testing]\n- The windows were polished for the real in-game font and scale: text no longer clips or sits against card borders.\n- The main, settings, spending-guide, debug and setup windows share one look: a header bar with brand, status and window buttons, a navigation band, a page title block and a status footer.\n- Currency balances and spending-guide tables use fixed, right-aligned number columns and framed Flag, TP and Spend it buttons; long names are shortened with the full name on hover.\n- In narrow windows the tables keep their sideways scroll and a readable name column, so every button stays reachable.\n- The settings window gains a framed Minimum sales field and a full-width separator list, and the instructions use numbered step cards.\n\nv1.3.1.7 (2026-11-15) [testing]\n- The plugin windows now use responsive card-based layouts with custom close and minimize controls in place of the native title bars, clear currency state indicators, and scrollable settings, wizard and table content. Currency calculations, spending behavior and saved configuration are unchanged.\n- Testing channel only; the production channel is unchanged.\n\nv1.3.1.6 (2026-11-15) [testing]\n- The main and debug windows now register under their own window IDs (Windows/MainTabWindow.cs and Windows/DebugTabWindow.cs constructors): since 1.3.1.5 both were created with a blank internal window ID, so on every launch the second registration threw and the plugin's startup stopped before its interface, task manager and currency list were built - the plugin appeared to do nothing. Both windows now open normally every session.\n- Testing channel only; the production channel is unchanged.\n\nv1.3.1.5 (2026-11-14) [testing]\n- The plugin windows have been rebuilt on the shared LalaUiKit: one consistent layout with themed section headers, unified spacing and colour accents. All settings and behaviour are unchanged, and existing configuration loads as-is.\n\nv1.3.1.4 (2026-11-10) [testing]\n- Rebuilt against the Dalamud 15.0.4.0 payload for game patch 7.58. No functional changes.",
+    "RepoUrl": "https://github.com/dajoey/lalalazy/tree/main/src/LazyCurrencySpender",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/dajoey/lalalazy/releases/download/LazyCurrencySpender-v1.3.1.8/LazyCurrencySpender.zip",
+    "DownloadLinkUpdate": "https://github.com/dajoey/lalalazy/releases/download/LazyCurrencySpender-v1.3.1.8/LazyCurrencySpender.zip",
+    "DownloadLinkTesting": "https://github.com/dajoey/lalalazy/releases/download/LazyCurrencySpender-v1.3.1.9/LazyCurrencySpender-testing.zip",
+    "Tags": [
+      "currency",
+      "poetics",
+      "tomestone",
+      "lazy"
+    ],
+    "CategoryTags": null,
+    "IconUrl": "https://raw.githubusercontent.com/dajoey/lalalazy/main/LalaImages/lazycurrencyspender-icon.png",
+    "ImageUrls": [
+      ""
+    ],
+    "DownloadCount": 0,
+    "LastUpdate": "0",
+    "TestingAssemblyVersion": "1.3.1.9",
+    "TestingDalamudApiLevel": 15
+  },
+  {
     "Author": "dajoey",
     "Name": "Lazy Fish Sitter",
     "Punchline": "Sits you down while you fish. That's it.",
@@ -4967,7 +5275,7 @@
     ],
     "InternalName": "LazyLoot",
     "RepoUrl": "https://github.com/PunishXIV/LazyLoot",
-    "DownloadCount": 261292,
+    "DownloadCount": 261294,
     "LastUpdate": 1796753221,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/9/LazyLoot/versions/5.4.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/9/LazyLoot/versions/5.4.0.0/update/latest.zip",
@@ -5079,6 +5387,30 @@
     "DownloadLinkTesting": "https://github.com/devoreofox/LittleLuxuries/releases/latest/download/LittleLuxuries.zip"
   },
   {
+    "DownloadLinkInstall": "https://github.com/Jrogo7/LocationInfo/releases/download/3.3.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Jrogo7/LocationInfo/releases/download/3.3.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Jrogo7/LocationInfo/releases/download/3.3.0/latest.zip",
+    "Author": "Jrogo",
+    "Name": "Location Info",
+    "InternalName": "LocationInfo",
+    "AssemblyVersion": "3.3.0",
+    "Punchline": "See current player coordinates.",
+    "Description": "Displays current player coordinates.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Jrogo7/LocationInfo",
+    "Tags": [
+      "tools"
+    ],
+    "DalamudApiLevel": 13,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/Jrogo7/LocationInfo/master/images/icon.png",
+    "AcceptsFeedback": true,
+    "DownloadCount": 0
+  },
+  {
     "Author": "Cordelia, AndrielChaoti",
     "Name": "Loci",
     "InternalName": "Loci",
@@ -5179,6 +5511,27 @@
     "DownloadLinkUpdate": "https://github.com/senko-forks/LopVisibility/releases/download/LopVisibility-v1.1.10.0/LopVisibility-v1.1.10.0.zip"
   },
   {
+    "Author": "Cyenia",
+    "Name": "Macro Chaining",
+    "InternalName": "MacroChaining",
+    "AssemblyVersion": "1.7.5.0",
+    "Description": "Run multiple macros one after the another. Even in a loop.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Cyenia/MacroChaining",
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Run multiple macros one after the another. Even in a loop.",
+    "Changelog": "api12 update",
+    "AcceptsFeedback": true,
+    "LastUpdate": 1777500240,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Cyenia/DalamudPlugins/master/plugins/MacroChaining/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Cyenia/DalamudPlugins/master/plugins/MacroChaining/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Cyenia/DalamudPlugins/master/plugins/MacroChaining/latest.zip"
+  },
+  {
     "Author": "Aida Enna",
     "Name": "Macro Chain Redux",
     "Description": "Allows for a macro to continue onto the next macro by using '/nextmacro' on the last line of a macro.\nAdding '/nextmacro' on the last line of Macro #01 will automatically execute Macro #02\nAdding '/nextmacro down' on the last line of Macro #01 will automatically execute Macro #11\nAlso allows executing any macro from chat using '/runmacro'\nYou can repeat a macro by using /runmacro inside the macro followed by the number of the macro you're editing\nUsing '/macrocancel' will stop the currently running macro",
@@ -5269,6 +5622,35 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "AcceptsFeedback": true
+  },
+  {
+    "Author": "Just-Chaldea",
+    "Name": "MahjongAdvisor",
+    "InternalName": "MahjongAdvisor",
+    "AssemblyVersion": "1.2.1.11",
+    "Description": "Reads the Doman Mahjong board and recommends each move: discard, calls, riichi, and defense.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Just-Chaldea/Mahjong-Advisor",
+    "Tags": [
+      "mahjong"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/Just-Chaldea/DalamudPluginRepo/main/icon.png",
+    "Punchline": "Move-by-move advice for Doman Mahjong.",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Just-Chaldea/DalamudPluginRepo/main/plugins/MahjongAdvisor/1.2.1.11.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Just-Chaldea/DalamudPluginRepo/main/plugins/MahjongAdvisor/1.2.1.11.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Just-Chaldea/DalamudPluginRepo/main/plugins/MahjongAdvisor/1.2.1.11.zip",
+    "TestingAssemblyVersion": "1.2.1.11",
+    "CategoryTags": [
+      "utility"
+    ],
+    "IsTestingExclusive": false,
+    "LastUpdate": "1781783482"
   },
   {
     "Author": "Ruby Blaire",
@@ -5500,7 +5882,7 @@
     "AssemblyVersion": "0.2.0.0",
     "DalamudApiLevel": 15,
     "LastUpdate": 1781309607,
-    "DownloadCount": 682,
+    "DownloadCount": 691,
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://github.com/doomzao/mask-of-kefka/releases/latest/download/latest.zip",
@@ -5852,7 +6234,7 @@
     ],
     "InternalName": "MogVault",
     "RepoUrl": "https://github.com/Knightmore/MogVault",
-    "DownloadCount": 3918,
+    "DownloadCount": 3928,
     "LastUpdate": 1797331996,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/186/MogVault/versions/1.0.0.6/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/186/MogVault/versions/1.0.0.6/update/latest.zip",
@@ -5940,6 +6322,52 @@
     "DownloadLinkUpdate": "https://github.com/WINDOWCOLLAPSIBLE/someutils/raw/master/plugins/MPTickBarFork/latest.zip",
     "DownloadCount": 0,
     "LastUpdated": "1793810616"
+  },
+  {
+    "Author": "Stack",
+    "Name": "MSQ Cutscene Skipper",
+    "InternalName": "MSQCutsceneSkipper",
+    "AssemblyVersion": "1.3.1.0",
+    "Description": "Skip cutscenes in \"Castrum Meridianum\", \"The Praetorium\", and \"The Porta Decumana\"!",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/StackBLU/MSQCutsceneSkipper",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/StackBLU/MSQCutsceneSkipper/main/releaseUploads/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/StackBLU/MSQCutsceneSkipper/main/releaseUploads/latest.zip",
+    "Tags": [
+      "cutscene",
+      "skip",
+      "msq"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "ImageUrls": [
+      ""
+    ],
+    "IconUrl": "",
+    "Punchline": "Skip cutscenes in \"Castrum Meridianum\", \"The Praetorium\", and \"The Porta Decumana\"!",
+    "AcceptsFeedback": false
+  },
+  {
+    "Author": "Warpholomey",
+    "Name": "MSQGauge",
+    "InternalName": "MSQGauge",
+    "AssemblyVersion": "15.0.0.0",
+    "Description": "Adds a new gauge (which behaves like other gauges), which shows the progress of the MSQ.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Warpholomey/MSQGauge/",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Warpholomey/DalamudPlugins/master/releases/MSQGauge/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Warpholomey/DalamudPlugins/master/releases/MSQGauge/latest.zip",
+    "Tags": [],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "MSQ gauge, by the way.",
+    "AcceptsFeedback": true
   },
   {
     "Author": "Kyaeh / Pastalix / Lianh Procyon",
@@ -6234,6 +6662,31 @@
     ]
   },
   {
+    "Author": "UnknownX",
+    "Name": "NoClippy [Bees]",
+    "Punchline": "Reduces the effects of lag on certain aspects of the game, and can show GCD clips",
+    "Description": "Reduces the effects of lag on certain aspects of the game, such as weaving and statuses. Usable as an alternative, or in addition, to XivAlexander.",
+    "Changelog": "Fixed for 7.5 (Thanks to Zeffuro)",
+    "InternalName": "NoClippy",
+    "AssemblyVersion": "0.5.0.24",
+    "RepoUrl": "https://github.com/UnknownX7/NoClippy",
+    "ApplicableVersion": "any",
+    "CategoryTags": [
+      "jobs",
+      "utility"
+    ],
+    "DalamudApiLevel": 15,
+    "IconUrl": "",
+    "ImageUrls": [
+      ""
+    ],
+    "DownloadLinkInstall": "https://github.com/bees-xiv/bees-repo/releases/latest/download/NoClippy.zip",
+    "IsTestingExclusive": false,
+    "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/NoClippy.zip",
+    "DownloadCount": 69696969,
+    "LastUpdate": "1777510404"
+  },
+  {
     "Author": "Paparogue",
     "Name": "NoClippyUnchained",
     "Punchline": "Feel the full extent of no animation locks.",
@@ -6343,6 +6796,27 @@
     "LastUpdate": "1777568268"
   },
   {
+    "Author": "a cat",
+    "Name": "OnlyTurbo",
+    "InternalName": "OnlyTurbo",
+    "AssemblyVersion": "0.0.0.4",
+    "Description": "Turbo horbar buttons only. Conflicts with and copied from ReAction by UnknownX7.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/helpful-fox-senko-san/OnlyTurbo",
+    "Tags": [
+      "hotbar"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "Punchline": "Turbo hotbar buttons.",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 105,
+    "DownloadLinkInstall": "https://github.com/helpful-fox-senko-san/OnlyTurbo/releases/download/OnlyTurbo-v0.0.0.4/OnlyTurbo-v0.0.0.4.zip",
+    "DownloadLinkTesting": "https://github.com/helpful-fox-senko-san/OnlyTurbo/releases/download/OnlyTurbo-v0.0.0.4/OnlyTurbo-v0.0.0.4.zip",
+    "DownloadLinkUpdate": "https://github.com/helpful-fox-senko-san/OnlyTurbo/releases/download/OnlyTurbo-v0.0.0.4/OnlyTurbo-v0.0.0.4.zip"
+  },
+  {
     "Author": "mirage",
     "Name": "Oracle",
     "Punchline": "Right skill. Right second. Every pull.",
@@ -6401,7 +6875,7 @@
     ],
     "InternalName": "PandorasBox",
     "RepoUrl": "https://github.com/PunishXIV/PandorasBox",
-    "DownloadCount": 1595001,
+    "DownloadCount": 1595060,
     "LastUpdate": 1797244629,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.7.0.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.7.0.7/update/latest.zip",
@@ -7664,6 +8138,30 @@
     "IconUrl": "https://raw.github.com/Paparogue/SearchCommentUltimate/ef0a47920387ed29b2a599572156bbe9cfab4ea9/CommentSearch.png"
   },
   {
+    "Author": "NightmareXIV",
+    "Name": "SelectString",
+    "Punchline": "Select items in menus via 0-9 keys rather than mouse.",
+    "Description": "Numpad is also supported.",
+    "Changelog": "- Added support for AirShipExplorationDetail and SubmarineExplorationMapSelect (by [alydevs](https://github.com/alydevs))",
+    "IsHide": false,
+    "InternalName": "SelectString",
+    "AssemblyVersion": "1.0.1.12",
+    "TestingAssemblyVersion": "1.0.1.13",
+    "IsTestingExclusive": false,
+    "IsAvailableForTesting": true,
+    "RepoUrl": "https://github.com/NightmareXIV/SelectString",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "DownloadCount": 18822,
+    "LastUpdate": 1779087487,
+    "DownloadLinkInstall": "https://github.com/NightmareXIV/SelectString/releases/download/1.0.1.12/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/NightmareXIV/SelectString/releases/download/1.0.1.12/latest.zip",
+    "DownloadLinkTesting": "https://github.com/NightmareXIV/SelectString/releases/download/1.0.1.13/latest.zip",
+    "SupportsProfiles": true,
+    "IconUrl": "https://raw.githubusercontent.com/NightmareXIV/SelectString/master/SelectString/images/icon.png"
+  },
+  {
     "Author": "Meow",
     "Name": "Shadowgaze",
     "ApplicableVersion": "any",
@@ -8333,7 +8831,7 @@
     "AssemblyVersion": "0.1.2.0",
     "DalamudApiLevel": 15,
     "LastUpdate": 1781674994,
-    "DownloadCount": 169,
+    "DownloadCount": 171,
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://github.com/doomzao/true-ping/releases/latest/download/latest.zip",
@@ -8678,7 +9176,7 @@
     "Tags": [],
     "InternalName": "vnavmesh",
     "RepoUrl": null,
-    "DownloadCount": 1995205,
+    "DownloadCount": 1995208,
     "LastUpdate": 1793814366,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/48/vnavmesh/versions/1.2.3.15/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/48/vnavmesh/versions/1.2.3.15/update/latest.zip",
@@ -8704,7 +9202,7 @@
     ],
     "InternalName": "wahbuttons",
     "RepoUrl": "https://github.com/wahtf/wahbuttons",
-    "DownloadCount": 314,
+    "DownloadCount": 315,
     "LastUpdate": 1797297970,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/181/wahbuttons/versions/20.0.0.5/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/181/wahbuttons/versions/20.0.0.5/update/latest.zip",
@@ -8727,14 +9225,14 @@
     ],
     "InternalName": "WahTools",
     "RepoUrl": "https://git.wahapp.com/wah/WahTools",
-    "DownloadCount": 25516,
+    "DownloadCount": 25536,
     "LastUpdate": 1797342870,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/180/WahTools/versions/20.0.0.95/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/180/WahTools/versions/20.0.0.95/update/latest.zip",
     "AssemblyVersion": "20.0.0.95",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "**Fishing**\n- Fixed getting stuck on stored bait while Surface Slap is up (Ruby Dragon)\n- Added the mooch loop to 11 more fish: The Horned King, Kuno the Killer, Ninja Betta, Ndendecki, Bobgoblin Bass, Pearl Pipira, Moxutural Greatgar, Stardust Sleeper, Chain Shark, Xty'iinbek Sleeper and Yak T'el Crab\n- Fixed lines you cast by hand being reeled in right away\n\n**Hunter**\n- Added 107 monsters from shared sightings, including 66 hunt marks\n- Added 261 quest and levequest monsters, shown only while you have that quest or levequest\n- Monster details show which quest or levequest it's for\n\n**Look**\n- Fixed the left edge of pages being cut off by a pixel on some screens",
+    "Changelog": "**Fishing**\n- Fixed getting stuck on stored bait while Surface Slap is up (Ruby Dragon)\n- Added the mooch loop to 11 more fish: The Horned King, Kuno the Killer, Ninja Betta, Ndendecki, Bobgoblin Bass, Pearl Pipira, Moxutural Greatgar, Stardust Sleeper, Chain Shark, Xty'iinbek Sleeper and Yak T'el Crab\n- Fixed lines you cast by hand being reeled in right away\n\n**Hunter**\n- Added 107 monsters from shared sightings, including 66 hunt marks\n- Added 261 quest and levequest monsters, shown only while you have that quest or levequest\n- Monster details show which quest or levequest it's for\n\n**UI**\n- Fixed the left edge of pages being cut off by a pixel on some screens",
     "IconUrl": "https://puni.sh/api/plugins/icon/180"
   },
   {
@@ -8745,7 +9243,7 @@
     "Tags": [],
     "InternalName": "wahventory",
     "RepoUrl": "https://git.wahapp.com/wah/wahventory",
-    "DownloadCount": 66451,
+    "DownloadCount": 66456,
     "LastUpdate": 1797297933,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/91/wahventory/versions/20.0.0.12/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/91/wahventory/versions/20.0.0.12/update/latest.zip",
@@ -8876,6 +9374,48 @@
     ]
   },
   {
+    "Author": "NightmareXIV",
+    "Name": "WeathermanExtras",
+    "Punchline": "Experimental Weatherman functions. ",
+    "Description": "Experimental Weatherman functions. Use at your own risk.",
+    "Changelog": "- 7.5",
+    "IsHide": false,
+    "InternalName": "WExtras",
+    "AssemblyVersion": "1.0.0.10",
+    "IsTestingExclusive": false,
+    "RepoUrl": "https://github.com/NightmareXIV/WExtras",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "DownloadCount": 15971,
+    "LastUpdate": 1777528042,
+    "DownloadLinkInstall": "https://github.com/NightmareXIV/WExtras/releases/download/1.0.0.10/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/NightmareXIV/WExtras/releases/download/1.0.0.10/latest.zip",
+    "SupportsProfiles": true
+  },
+  {
+    "Author": "Paissa Heavy Industries",
+    "Name": "Where's Mouse?",
+    "Description": "An accessibility plugin to help you locate your mouse cursor when you need it the most.",
+    "InternalName": "WheresMouse",
+    "AssemblyVersion": "1.0.0.9",
+    "RepoUrl": "https://github.com/paissaheavyindustries/WheresMouse",
+    "IconUrl": "https://raw.githubusercontent.com/paissaheavyindustries/Dalamud-Repo/main/icons/wheresmouse.png",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "mouse",
+      "accessibility",
+      "meow"
+    ],
+    "DalamudApiLevel": 15,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "LastUpdated": 0,
+    "DownloadCount": 0,
+    "DownloadLinkInstall": "https://github.com/paissaheavyindustries/WheresMouse/releases/download/v1.0.0.9/WheresMouse_1_0_0_9.zip",
+    "DownloadLinkTesting": "https://github.com/paissaheavyindustries/WheresMouse/releases/download/v1.0.0.9/WheresMouse_1_0_0_9.zip",
+    "DownloadLinkUpdate": "https://github.com/paissaheavyindustries/WheresMouse/releases/download/v1.0.0.9/WheresMouse_1_0_0_9.zip"
+  },
+  {
     "Author": "goat, Maple, DukePantarei",
     "Name": "Ultrawide Cutscenes",
     "ApplicableVersion": "any",
@@ -8920,7 +9460,7 @@
     ],
     "InternalName": "WrathCombo",
     "RepoUrl": "https://github.com/PunishXIV/WrathCombo",
-    "DownloadCount": 1320689,
+    "DownloadCount": 1320694,
     "LastUpdate": 1796223532,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/update/latest.zip",
@@ -9118,6 +9658,37 @@
     ]
   },
   {
+    "Author": "Youri",
+    "Name": "FFXIV Money Tracker",
+    "Punchline": "For when you want to know how much you spend/earn in ffxiv!",
+    "Description": "For when you want to know how much you spend/earn in ffxiv!",
+    "Changelog": "- Sorry for letting this plugin gather dust. I have fixed the graph functionality now.\r\n-Updated to API15 \r\n- Forced to disable the graph for now, I will revise this in a future update.",
+    "InternalName": "XIVMoneyTracker",
+    "AssemblyVersion": "0.0.10.2",
+    "RepoUrl": "https://github.com/yschuurmans/FFXIVMoneyTracker",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "money",
+      "plugin",
+      "tracker"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/yschuurmans/FFXIVMoneyTracker/master/res/icon.png",
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/yschuurmans/FFXIVMoneyTracker/master/res/images/image1.png",
+      "https://raw.githubusercontent.com/yschuurmans/FFXIVMoneyTracker/master/res/images/image2.png",
+      "https://raw.githubusercontent.com/yschuurmans/FFXIVMoneyTracker/master/res/images/image3.png"
+    ],
+    "DownloadLinkInstall": "https://github.com/yschuurmans/MyDalamudPlugins/raw/master/plugins/XIVMoneyTracker/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkTesting": "https://github.com/yschuurmans/MyDalamudPlugins/raw/master/plugins/XIVMoneyTracker/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/yschuurmans/MyDalamudPlugins/raw/master/plugins/XIVMoneyTracker/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": "1793560647"
+  },
+  {
     "Author": "FFXIV Raid Planner",
     "Name": "XIV Raid Planner",
     "ApplicableVersion": "any",
@@ -9255,7 +9826,7 @@
     "Tags": [],
     "InternalName": "YesAlready",
     "RepoUrl": "https://github.com/PunishXIV/YesAlready",
-    "DownloadCount": 1653696,
+    "DownloadCount": 1653699,
     "LastUpdate": 1795731283,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.8.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.8.0/update/latest.zip",
