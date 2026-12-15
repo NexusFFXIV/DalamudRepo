@@ -1,2 +1,163 @@
 # Optional manual category corrections. A plugin may belong to multiple feeds.
-categories: {}
+categories:
+  PlayerNexusTracker:
+    - social
+    - qol
+  AchManager:
+    - qol
+  AethertekPluginManager:
+    - dev
+  AkuXIVCollect:
+    - qol
+  AntiAfkKick-Dalamud:
+    - qol
+  AoAoEnergy:
+    - glamour
+  BetterFateList:
+    - automation
+  BigMac:
+    - qol
+  BlmCopium:
+    - combat
+  Burnout:
+    - qol
+  CarbunclePartner:
+    - qol
+  CharaCradThief:
+    - glamour
+  ChibiChaos:
+    - combat
+  Chroma:
+    - qol
+  CriticalHPIndicator:
+    - combat
+  Dalamud.Tomestone:
+    - social
+  Deliveroo:
+    - automation
+  DragAndDropTexturing:
+    - glamour
+  EchoNav.Plugin:
+    - automation
+  EurekaDelevel:
+    - automation
+  FFXIVBingo4All:
+    - social
+  FFXIVRaffle4All:
+    - social
+  FPSPlugin-fork:
+    - dev
+  Gearsetter:
+    - qol
+  Glaives.Plugin.WondrousTailsSolver:
+    - qol
+  HardwareInfo:
+    - dev
+  HonorificBees:
+    - social
+  HotKeyIt:
+    - qol
+  Hotswap:
+    - qol
+  IINACT:
+    - dev
+    - combat
+  KangasTweaks:
+    - qol
+  KeyboundBrawler:
+    - automation
+  KeyKing:
+    - automation
+  Komos:
+    - glamour
+  LaciSynchroni:
+    - glamour
+    - social
+  LazyCurrencySpender:
+    - qol
+  LocationInfo:
+    - qol
+  LootDistributionInfo:
+    - social
+  MacroChaining:
+    - qol
+  MahjongAdvisor:
+    - qol
+  MSQCutsceneSkipper:
+    - qol
+  MSQGauge:
+    - qol
+  NoClippy:
+    - qol
+    - combat
+  NotesPal:
+    - social
+  OccultBuddy:
+    - automation
+  omgcombo:
+    - combat
+  OnlyTurbo:
+    - qol
+  Orbwalker:
+    - combat
+  PalaceBuddy:
+    - combat
+  PFReport:
+    - social
+  PopulationTracker:
+    - social
+  ProvokeCounter:
+    - combat
+  ProxyPlugin:
+    - dev
+  RadarPlugin:
+    - combat
+  RankSSpawnHelper:
+    - automation
+  Rebound:
+    - glamour
+  RollingBattery:
+    - combat
+  Scripter:
+    - dev
+  SelectString:
+    - qol
+  ShopHelper:
+    - automation
+  SimpleMiniGames:
+    - social
+  SmartExpertDelivery:
+    - automation
+  SmartPings:
+    - social
+  SmartStrafe:
+    - combat
+  SpamrollGiveaway:
+    - social
+  SpotifyHonorific:
+    - social
+  Squadronista:
+    - automation
+  SSMinionBoradcast:
+    - automation
+  StandalonePluginManager:
+    - dev
+  Stylist:
+    - glamour
+  TripleTriadTracker:
+    - social
+  uDev:
+    - dev
+  WExtras:
+    - qol
+  WheresMouse:
+    - qol
+  XAZod:
+    - dev
+  XivMediaPlayer:
+    - audio
+    - social
+  XIVMoneyTracker:
+    - qol
+  YhumiFishing:
+    - automation

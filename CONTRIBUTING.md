@@ -145,7 +145,7 @@ The plugin's own release workflow needs to:
 - Upload its DalamudPackager-generated `<InternalName>.json` as a release asset (next to the `.zip`)
 - Send a `repository_dispatch` to this repo on tag push (see [PlayerNexusTracker's release workflow](https://github.com/NexusFFXIV/PlayerNexusTracker/blob/main/.github/workflows/release.yml) for the pattern)
 
-### A third-party Dalamud repo wholesale
+### A third-party Dalamud repo or individual plugin
 
 Append the URL to `external-repos.yml`:
 
@@ -153,6 +153,26 @@ Append the URL to `external-repos.yml`:
 externalRepos:
   - https://raw.githubusercontent.com/SomeAuthor/SomeRepo/main/pluginmaster.json
 ```
+
+The URL may point either to a complete repository feed or directly to one
+published plugin manifest. A single-plugin manifest is a JSON object containing
+at least `InternalName`, a version, an API level, and usable download metadata:
+
+```yaml
+externalRepos:
+  - https://raw.githubusercontent.com/SomeAuthor/SomePlugin/main/SomePlugin.json
+```
+
+Use the raw, stable manifest URL—not a release page, ZIP URL, or authenticated
+endpoint. The importer accepts both an array of plugin entries and a single
+manifest object. The entry is then deduplicated and published like any other
+source; if another feed has the same plugin, the normal version/source priority
+rules apply.
+
+Category assignment is best-effort. The catalogue derives categories from the
+manifest name, punchline, description, author and tags. If no category matches,
+the plugin is published in `misc`; contributors do not need to add a manual
+category just to make a new-plugin PR pass validation.
 
 PRs that add repositories to `sources/external-repos.yml` are handled by the
 automatic external-repository workflow. It accepts additions to that file
@@ -166,7 +186,10 @@ The plugins from the added repository are then published in
 the complete `full-repo.json`. They do not go into `external-repo.json`;
 that file is reserved for the disabled legacy `external-plugins.yml` source.
 
-### A third-party plugin by name
+### What is not supported
 
-Add its repository URL to `external-repos.yml` instead. Direct imports by
+Do not add an `InternalName` without a public manifest URL. Direct imports by
 `InternalName` from the official PluginMaster are intentionally unsupported.
+If Aetheryte lists a direct feed in `data/sources.json`, that URL can be used;
+curating it in `external-repos.yml` is preferred when the source should remain
+available independently of discovery.

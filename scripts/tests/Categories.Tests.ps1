@@ -5,7 +5,10 @@ $housing = [pscustomobject]@{ InternalName='HomeTools'; Name='Housing Tools'; De
 $unknown = [pscustomobject]@{ InternalName='SomethingElse'; Name='Something Else' }
 if ('combat' -notin (Get-PluginCategories $combat)) { throw 'combat category missing' }
 if ('housing' -notin (Get-PluginCategories $housing)) { throw 'housing category missing' }
-if ('misc' -notin (Get-PluginCategories $unknown)) { throw 'misc fallback missing' }
+$unknownCategories = @(Get-PluginCategories $unknown)
+if ($unknownCategories.Count -ne 1 -or $unknownCategories[0] -ne 'misc') {
+    throw 'unknown plugins must use the misc fallback'
+}
 $override = @{ SomethingElse = @('dev') }
 if ('dev' -notin (Get-PluginCategories $unknown $override)) { throw 'override missing' }
 $feeds = Get-CategoryFeedEntries @($combat,$housing,$unknown) $override
