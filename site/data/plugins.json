@@ -14,7 +14,7 @@
     ],
     "InternalName": "AchieveEx",
     "IsHide": false,
-    "LastUpdate": "1783359093",
+    "LastUpdate": 1783359093,
     "Punchline": "Track achievements with native Achievement-window assisted refreshes.",
     "RepoUrl": "https://github.com/vauxra/achieve-ex",
     "Tags": [
@@ -74,7 +74,7 @@
     "DownloadLinkTesting": "https://github.com/SHOEGAZEssb/AchManager/releases/download/v1.7.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/SHOEGAZEssb/AchManager/releases/download/v1.7.0.0/latest.zip",
     "DownloadCount": 1645,
-    "LastUpdate": "1777995656",
+    "LastUpdate": 1777995656,
     "Categories": [
       "qol"
     ],
@@ -117,6 +117,7 @@
     "DownloadLinkTesting": "https://github.com/RenNagasaki/FFXIVActionEffectRange/releases/download/2.0.1.6/ActionEffectRange.zip",
     "DownloadLinkUpdate": "https://github.com/RenNagasaki/FFXIVActionEffectRange/releases/download/2.0.1.6/ActionEffectRange.zip",
     "IconUrl": "https://raw.githubusercontent.com/RenNagasaki/FFXIVActionEffectRange/main/ActionEffectRange.png",
+    "LastUpdate": 1796473709,
     "Categories": [
       "glamour"
     ],
@@ -167,6 +168,7 @@
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/releases/download/7.5.8.4/ActionTimelineReborn.zip",
     "Changelog": "## What's Changed\r\n* Update RebornMaterial nuget for fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/pull/29\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/compare/7.5.8.3...7.5.8.4",
     "DownloadCount": 48191,
+    "LastUpdate": 1797211993,
     "Categories": [
       "combat",
       "qol"
@@ -219,7 +221,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "DownloadCount": 0,
-    "LastUpdate": 0,
+    "LastUpdate": 1781977668,
     "DownloadLinkInstall": "https://github.com/papapachin/ActionTimelineReplacement/releases/download/1.0.0.4/latest.zip",
     "DownloadLinkTesting": "https://github.com/papapachin/ActionTimelineReplacement/releases/download/1.0.0.4/latest.zip",
     "DownloadLinkUpdate": "https://github.com/papapachin/ActionTimelineReplacement/releases/download/1.0.0.4/latest.zip",
@@ -391,6 +393,7 @@
     "DownloadLinkUpdate": "https://github.com/lnjanos/adrunner/releases/download/Release/1.2.0.0.zip",
     "DownloadLinkTesting": "https://github.com/lnjanos/adrunner/releases/download/Release/1.0.0.0.zip",
     "IconUrl": "https://raw.githubusercontent.com/lnjanos/crystalsync/refs/heads/main/icon.png",
+    "LastUpdate": 1778000819,
     "Categories": [
       "automation"
     ],
@@ -445,6 +448,7 @@
     "RepoTitle": "Dhog",
     "SourceRepoName": "ADS",
     "SourceRepoUrl": "https://github.com/McVaxius/ADS",
+    "LastUpdate": 1797248977,
     "Categories": [
       "automation",
       "qol"
@@ -668,7 +672,7 @@
     ],
     "InternalName": "AetherLovePlugin",
     "RepoUrl": "https://github.com/FFXIV-Aetherlove/Aetherlove",
-    "DownloadCount": 149175,
+    "DownloadCount": 149176,
     "LastUpdate": 1792844912,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/154/AetherLovePlugin/versions/2.8.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/154/AetherLovePlugin/versions/2.8.0.0/update/latest.zip",
@@ -717,7 +721,7 @@
     "Author": "Sevii",
     "DalamudApiLevel": 15,
     "Description": "Auto updates mods and allows for more customization such as color and compositing onto other files",
-    "DownloadCount": 275062,
+    "DownloadCount": 275064,
     "DownloadLinkInstall": "https://aetherment.sevii.dev/plugin/install",
     "DownloadLinkTesting": "https://aetherment.sevii.dev/plugin/install",
     "DownloadLinkUpdate": "https://aetherment.sevii.dev/plugin/update",
@@ -808,7 +812,7 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "DownloadCount": 695724,
-    "LastUpdate": "1797020763",
+    "LastUpdate": 1797020763,
     "originRepository": "https://aetherphone.net/repo.json",
     "Categories": [
       "qol",
@@ -856,6 +860,7 @@
       "chat",
       "customization"
     ],
+    "LastUpdate": 1789170944,
     "Categories": [
       "glamour",
       "qol",
@@ -1013,6 +1018,7 @@
     "DownloadLinkInstall": "https://github.com/Dregan234/AetherVoice/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Dregan234/AetherVoice/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/Dregan234/AetherVoice/releases/latest/download/latest.zip",
+    "LastUpdate": 1777527260,
     "Categories": [
       "combat",
       "qol",
@@ -1070,7 +1076,7 @@
     "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/AetheryteLinkInChat/latest.zip",
     "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/AetheryteLinkInChat/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1796480882",
+    "LastUpdate": 1796480882,
     "RepoUrl": "https://github.com/NiGuangOwO/DalamudPlugins",
     "Categories": [
       "qol"
@@ -1122,6 +1128,7 @@
     "DownloadLinkInstall": "https://github.com/YuuNoce/AIRoleplay/releases/download/v1.0.0.2/latest.zip",
     "DownloadLinkUpdate": "https://github.com/YuuNoce/AIRoleplay/releases/download/v1.0.0.2/latest.zip",
     "SourceRepo": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json",
+    "LastUpdate": 1789412259,
     "Categories": [
       "glamour",
       "automation",
@@ -1246,6 +1253,7 @@
     "DownloadLinkInstall": "https://github.com/Akurosia/AkuItemSets/releases/download/v0.0.5/latest.zip",
     "DownloadLinkTesting": "https://github.com/Akurosia/AkuItemSets/releases/download/v0.0.5/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Akurosia/AkuItemSets/releases/download/v0.0.5/latest.zip",
+    "LastUpdate": 1778698838,
     "Categories": [
       "glamour",
       "automation",
@@ -1340,6 +1348,7 @@
     "DownloadLinkInstall": "https://github.com/Akurosia/AkuTrack/releases/download/v0.0.0.38/latest.zip",
     "DownloadLinkTesting": "https://github.com/Akurosia/AkuTrack/releases/download/v0.0.0.38/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Akurosia/AkuTrack/releases/download/v0.0.0.38/latest.zip",
+    "LastUpdate": 1785509742,
     "Categories": [
       "qol"
     ],
@@ -1381,6 +1390,7 @@
     "DownloadLinkInstall": "https://github.com/Akurosia/AkuXIVCollect/releases/download/latest/latest.zip",
     "DownloadLinkTesting": "https://github.com/Akurosia/AkuXIVCollect/releases/download/latest/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Akurosia/AkuXIVCollect/releases/download/latest/latest.zip",
+    "LastUpdate": 1781718374,
     "Categories": [
       "qol"
     ],
@@ -1422,6 +1432,7 @@
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://github.com/QiongHHHZZZ/AllHud/releases/download/v0.0.0.1/latest.zip",
     "DownloadLinkUpdate": "https://github.com/QiongHHHZZZ/AllHud/releases/download/v0.0.0.1/latest.zip",
+    "LastUpdate": 1781767142,
     "Categories": [
       "combat",
       "qol"
@@ -1537,6 +1548,7 @@
       "export",
       "teamcraft"
     ],
+    "LastUpdate": 1794749397,
     "Categories": [
       "crafting",
       "qol",
@@ -1596,6 +1608,7 @@
       "almondcookie",
       "almondzoom"
     ],
+    "LastUpdate": 1795100179,
     "Categories": [
       "qol"
     ],
@@ -1635,6 +1648,7 @@
     "TestingAssemblyVersion": "2.19.1",
     "DownloadLinkTesting": "https://github.com/Mayo66/moon/releases/download/2.19/2.19.1.zip",
     "IconUrl": "https://raw.githubusercontent.com/Mayo66/moon/refs/heads/main/logosmall.png",
+    "LastUpdate": 1781851292,
     "Categories": [
       "glamour",
       "automation"
@@ -1692,6 +1706,7 @@
     "SourceRepoName": "AnimaHelper",
     "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins",
     "RepoUrl": "https://github.com/Kyuuso/dalamud-plugins",
+    "LastUpdate": 1796852326,
     "Categories": [
       "automation",
       "qol"
@@ -1816,6 +1831,7 @@
     "DownloadLinkTesting": "https://github.com/elchupi/AnimSwapper/releases/latest/download/latest.zip",
     "Changelog": "Fix idle pose passthrough from Penumbra. Race swap targets now resolve through Penumbra so user mods chain correctly on redraw.",
     "AcceptsFeedback": true,
+    "LastUpdate": 1778881228,
     "Categories": [
       "glamour",
       "automation",
@@ -1925,7 +1941,7 @@
     "DownloadLinkTesting": "https://github.com/anomek/AnoMech/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/anomek/AnoMech/releases/latest/download/latest.zip",
     "DownloadCount": 7357,
-    "LastUpdate": "1796805500",
+    "LastUpdate": 1796805500,
     "Categories": [
       "combat"
     ],
@@ -1966,6 +1982,7 @@
     "DownloadLinkTesting": "https://github.com/MeowZWR/AntiAfkKick/releases/download/2.1.0.12-cn/antiafkkick-dalamud.zip",
     "DownloadLinkUpdate": "https://github.com/MeowZWR/AntiAfkKick/releases/download/2.1.0.12-cn/antiafkkick-dalamud.zip",
     "DownloadCount": 23042,
+    "LastUpdate": 1777626561,
     "Categories": [
       "qol"
     ],
@@ -2012,7 +2029,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "DownloadCount": 0,
-    "LastUpdate": 0,
+    "LastUpdate": 1791196238,
     "LoadPriority": 69420,
     "LoadRequiredState": 2,
     "LoadSync": true,
@@ -2114,6 +2131,7 @@
       "rp",
       "AQR"
     ],
+    "LastUpdate": 1778191076,
     "Categories": [
       "automation",
       "qol"
@@ -2158,7 +2176,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "DownloadCount": 0,
-    "LastUpdate": 0,
+    "LastUpdate": 1795224871,
     "DownloadLinkInstall": "https://github.com/Sebane1/AQuestReborn/releases/download/0.3.0.4/AQuestReborn.zip",
     "DownloadLinkTesting": "https://github.com/Sebane1/AQuestReborn/releases/download/0.3.0.4/AQuestReborn.zip",
     "DownloadLinkUpdate": "https://github.com/Sebane1/AQuestReborn/releases/download/0.3.0.4/AQuestReborn.zip",
@@ -2187,60 +2205,6 @@
         "Id": "automation",
         "File": "category-repos/automation.json",
         "Url": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/automation.json"
-      }
-    ]
-  },
-  {
-    "Author": "The Archipendium Contributors",
-    "Name": "Archipendium",
-    "Description": "A plugin for giving hints for your Archipelago games.\n\nHint tokens obtained from:\n- Fates\n- Gold Saucer\n- PvP\n- The Hunt\n- Crafting Collectables\n- Gathering Collectables\n- Ishgard Restoration\n- Allied Society Quests\n- Faux Hallows\n- Island Sanctuary\n- Cosmic Exploration\n- Eureka\n- Bozja\n- Occult Cresent\n- Endwalker & Dawntrail Extreme Trials\n- Endwalker & Dawntrail Savage Raids\n- Dawntrail Alliance Raids\n- Dawntrail Chaotic Raids\n- Ultimate Raids",
-    "InternalName": "Archipendium",
-    "AssemblyVersion": "3.0.4.0",
-    "RepoUrl": "https://github.com/andrewbabbittdev/archipendium",
-    "IconUrl": "https://raw.githubusercontent.com/andrewbabbittdev/archipendium/main/assets/nuget.png",
-    "ApplicableVersion": "any",
-    "Tags": [
-      "Archipelago",
-      "Archipendium"
-    ],
-    "DalamudApiLevel": 15,
-    "IsHide": "False",
-    "IsTestingExclusive": "False",
-    "LastUpdated": 0,
-    "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/andrewbabbittdev/archipendium/releases/download/3.0.4/Archipendium.3.0.4.zip",
-    "DownloadLinkUpdate": "https://github.com/andrewbabbittdev/archipendium/releases/download/3.0.4/Archipendium.3.0.4.zip",
-    "DownloadLinkTesting": "https://github.com/andrewbabbittdev/archipendium/releases/download/3.0.4/Archipendium.3.0.4.zip",
-    "Categories": [
-      "combat",
-      "automation",
-      "crafting"
-    ],
-    "FeedMembership": [
-      {
-        "Id": "gen",
-        "File": "gen-repo.json",
-        "Url": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/gen-repo.json"
-      },
-      {
-        "Id": "full",
-        "File": "full-repo.json",
-        "Url": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/full-repo.json"
-      },
-      {
-        "Id": "automation",
-        "File": "category-repos/automation.json",
-        "Url": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/automation.json"
-      },
-      {
-        "Id": "combat",
-        "File": "category-repos/combat.json",
-        "Url": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/combat.json"
-      },
-      {
-        "Id": "crafting",
-        "File": "category-repos/crafting.json",
-        "Url": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/crafting.json"
       }
     ]
   },
@@ -2462,7 +2426,7 @@
       ""
     ],
     "DownloadCount": 0,
-    "LastUpdate": "0",
+    "LastUpdate": 1794801670,
     "TestingAssemblyVersion": "0.5.7.6",
     "TestingDalamudApiLevel": 15,
     "Categories": [
@@ -2530,6 +2494,7 @@
     ],
     "LastUpdated": 1778847324,
     "DownloadCount": 0,
+    "LastUpdate": 1778847324,
     "Categories": [
       "qol"
     ],
@@ -2567,7 +2532,7 @@
     ],
     "InternalName": "Artisan",
     "RepoUrl": "https://github.com/PunishXIV/Artisan",
-    "DownloadCount": 6497157,
+    "DownloadCount": 6497211,
     "LastUpdate": 1797081853,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.4.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.4.0/update/latest.zip",
@@ -2636,7 +2601,7 @@
     "InternalName": "ArtisanBuddy",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1777662790",
+    "LastUpdate": 1777662790,
     "Punchline": "Pauses Artisan while GatherBuddy Reborn has work, then resumes it during dead windows.",
     "RepoUrl": "https://github.com/OrionCloudrunner/ArtisanBuddy",
     "Tags": [
@@ -2711,6 +2676,7 @@
     "DownloadLinkUpdate": "https://github.com/Rowsai/ArtisansMaterialBoard/releases/download/v1.0.0.1/latest.zip",
     "DownloadLinkTesting": "https://github.com/Rowsai/ArtisansMaterialBoard/releases/download/v1.0.0.1/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/Rowsai/ArtisansMaterialBoard/main/icon-128.png",
+    "LastUpdate": 1792335100,
     "Categories": [
       "crafting",
       "qol"
@@ -3044,6 +3010,7 @@
     "DownloadLinkUpdate": "https://github.com/Athavar/Athavar.FFXIV.Plugin/releases/download/v2.5.1.0/latest.zip",
     "DownloadCount": 0,
     "LastUpdated": "1788903062",
+    "LastUpdate": 1788903062,
     "Categories": [
       "combat",
       "glamour",
@@ -3157,7 +3124,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "DownloadCount": 0,
-    "LastUpdate": 0,
+    "LastUpdate": 1791197571,
     "LoadPriority": 69420,
     "LoadRequiredState": 2,
     "LoadSync": true,
@@ -3222,7 +3189,7 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "DownloadCount": 40559,
-    "LastUpdate": "1795964376",
+    "LastUpdate": 1795964376,
     "TestingDalamudApiLevel": 15,
     "Changelog": "Works with Questionable 16.0 testing builds: runs no longer stop at the 'Prevent quest completion' check.\nWith Questionable 16, held hand-ins, rank checks between dailies and seasonal quests follow its new routing, quest start and live event list.\nWith Questionable 16, Ixal fishing dailies need WahTools instead of AutoHook, and a skipped daily says when Questionable refused to start it.",
     "originRepository": "https://grindless.pages.dev/repo.json",
@@ -3281,7 +3248,7 @@
     ],
     "InternalName": "AutoDuty",
     "RepoUrl": "https://github.com/erdelf/AutoDuty",
-    "DownloadCount": 2526339,
+    "DownloadCount": 2526353,
     "LastUpdate": 1796443655,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.403/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.403/update/latest.zip",
@@ -3439,7 +3406,7 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "DownloadCount": 89076,
-    "LastUpdate": "1795333901",
+    "LastUpdate": 1795333901,
     "TestingDalamudApiLevel": 15,
     "originRepository": "https://grindless.pages.dev/repo.json",
     "Categories": [
@@ -3500,6 +3467,7 @@
     "IconUrl": "https://raw.githubusercontent.com/exatrines/AutoFrontline/main/AutoFrontline/Data/plugin-icon.png",
     "ImageUrl": "",
     "DownloadCount": 278,
+    "LastUpdate": 1791814685,
     "Categories": [
       "combat",
       "automation",
@@ -3618,7 +3586,7 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "DownloadCount": 1961,
-    "LastUpdate": "1795335389",
+    "LastUpdate": 1795335389,
     "TestingDalamudApiLevel": 15,
     "Changelog": "Expert Delivery shows protected items and expected seals before you hand anything in.",
     "originRepository": "https://grindless.pages.dev/repo.json",
@@ -3675,7 +3643,7 @@
     "IconUrl": "https://raw.githubusercontent.com/AiriTsukino/AutoGreet/main/AutoGreet/Resources/AGLogo.png",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/AiriTsukino/AutoGreet/main/AutoGreet.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/AiriTsukino/AutoGreet/main/AutoGreet.zip",
-    "LastUpdate": "1760000200",
+    "LastUpdate": 1760000200,
     "Categories": [
       "automation",
       "social",
@@ -3726,7 +3694,7 @@
     ],
     "InternalName": "AutoHook",
     "RepoUrl": "https://github.com/PunishXIV/AutoHook",
-    "DownloadCount": 3184395,
+    "DownloadCount": 3184622,
     "LastUpdate": 1797330660,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/47/AutoHook/versions/6.1.1.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/47/AutoHook/versions/6.1.1.7/update/latest.zip",
@@ -3805,7 +3773,7 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "DownloadCount": 1535,
-    "LastUpdate": "1795333901",
+    "LastUpdate": 1795333901,
     "TestingDalamudApiLevel": 15,
     "originRepository": "https://grindless.pages.dev/repo.json",
     "Categories": [
@@ -3887,7 +3855,7 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "DownloadCount": 13573,
-    "LastUpdate": "1795333901",
+    "LastUpdate": 1795333901,
     "TestingDalamudApiLevel": 15,
     "originRepository": "https://grindless.pages.dev/repo.json",
     "Categories": [
@@ -3951,7 +3919,7 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "DownloadCount": 5219,
-    "LastUpdate": "1795333901",
+    "LastUpdate": 1795333901,
     "TestingDalamudApiLevel": 15,
     "originRepository": "https://grindless.pages.dev/repo.json",
     "Categories": [
@@ -4011,6 +3979,7 @@
     "DownloadLinkInstall": "https://github.com/LockonS483/AutoJailMarker/releases/download/3.4.3.1/AutoJailMarker.zip",
     "DownloadLinkTesting": "https://github.com/LockonS483/AutoJailMarker/releases/download/3.4.3.1/AutoJailMarker.zip",
     "DownloadLinkUpdate": "https://github.com/LockonS483/AutoJailMarker/releases/download/3.4.3.1/AutoJailMarker.zip",
+    "LastUpdate": 1777497341,
     "Categories": [
       "automation"
     ],
@@ -4060,7 +4029,7 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "DownloadCount": 13144,
-    "LastUpdate": "1795333901",
+    "LastUpdate": 1795333901,
     "TestingDalamudApiLevel": 15,
     "originRepository": "https://grindless.pages.dev/repo.json",
     "Categories": [
@@ -4114,7 +4083,7 @@
     "InternalName": "AutoList",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1793574536",
+    "LastUpdate": 1793574536,
     "LoadPriority": 0,
     "LoadRequiredState": 0,
     "LoadSync": false,
@@ -4187,6 +4156,7 @@
     "DownloadLinkInstall": "https://github.com/Aida-Enna/XIVPlugins/blob/main/Plogon/AutoLogin.zip?raw=true",
     "DownloadLinkTesting": "https://github.com/Aida-Enna/XIVPlugins/blob/main/Plogon/AutoLogin.zip?raw=true",
     "DownloadLinkUpdate": "https://github.com/Aida-Enna/XIVPlugins/blob/main/Plogon/AutoLogin.zip?raw=true",
+    "LastUpdate": 1795183154,
     "Categories": [
       "glamour",
       "automation"
@@ -4246,6 +4216,7 @@
     "DownloadLinkUpdate": "https://github.com/Rowsai/AutoMakeTimeline/releases/latest/download/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
+    "LastUpdate": 1789905463,
     "Categories": [
       "combat",
       "automation",
@@ -4306,6 +4277,7 @@
       "automation",
       "marketbuddy"
     ],
+    "LastUpdate": 1794606218,
     "Categories": [
       "automation",
       "crafting",
@@ -4424,7 +4396,7 @@
     ],
     "InternalName": "Automaton",
     "RepoUrl": "https://github.com/Jaksuhn/Automaton",
-    "DownloadCount": 1187529,
+    "DownloadCount": 1187533,
     "LastUpdate": 1796321246,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/34/Automaton/versions/69.240/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/34/Automaton/versions/69.240/update/latest.zip",
@@ -4535,6 +4507,7 @@
     "DownloadCount": 0,
     "LastUpdated": "1796985934",
     "RepoUrl": "https://github.com/NaokiEgusa/NaokiEgusaPlugins",
+    "LastUpdate": 1796985934,
     "Categories": [
       "automation"
     ],
@@ -4580,6 +4553,7 @@
     "DownloadLinkInstall": "https://github.com/Aida-Enna/XIVPlugins/blob/main/Plogon/AutoPillion.zip?raw=true",
     "DownloadLinkTesting": "https://github.com/Aida-Enna/XIVPlugins/blob/main/Plogon/AutoPillion.zip?raw=true",
     "DownloadLinkUpdate": "https://github.com/Aida-Enna/XIVPlugins/blob/main/Plogon/AutoPillion.zip?raw=true",
+    "LastUpdate": 1795332517,
     "Categories": [
       "automation"
     ],
@@ -4637,7 +4611,7 @@
       ""
     ],
     "DownloadCount": 0,
-    "LastUpdate": "0",
+    "LastUpdate": 1795800531,
     "TestingAssemblyVersion": "0.2.5.10",
     "TestingDalamudApiLevel": 15,
     "Categories": [
@@ -4698,7 +4672,7 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "DownloadCount": 26729,
-    "LastUpdate": "1795335390",
+    "LastUpdate": 1795335390,
     "TestingDalamudApiLevel": 15,
     "Changelog": "The Grind page shows which plugin handles limit breaks or whether they are turned off.",
     "originRepository": "https://grindless.pages.dev/repo.json",
@@ -4748,7 +4722,7 @@
     "Tags": [],
     "InternalName": "AutoRetainer",
     "RepoUrl": "https://github.com/PunishXIV/AutoRetainer",
-    "DownloadCount": 2905575,
+    "DownloadCount": 2905609,
     "LastUpdate": 1796944317,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.32/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.32/update/latest.zip",
@@ -4815,6 +4789,7 @@
     "DownloadLinkUpdate": "https://github.com/penguin4glte/AutoRetainerSellList/releases/download/1.2.6/latest.zip",
     "Changelog": "Fixed wrong selling prices (higher than the actual lowest listing) when used together with Marketbuddy. Marketbuddy clicks \"Compare Prices\" automatically when the sell window opens, so two market board requests were sent for the same item; the second one reset the game's listing data and its response could be delayed or never arrive, and the price was then calculated from incomplete listings. The plugin now pauses Marketbuddy's automatic actions (via its IPC lock) while the automation is running, reuses a request that was already made for the open sell window instead of sending a second one, and waits until all listings have been received before calculating the price.",
     "DownloadCount": 150,
+    "LastUpdate": 1794665667,
     "Categories": [
       "automation",
       "crafting",
@@ -4878,7 +4853,7 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "DownloadCount": 2067,
-    "LastUpdate": "1795335389",
+    "LastUpdate": 1795335389,
     "TestingDalamudApiLevel": 15,
     "Changelog": "After a restart, conflicting confirmations for the same sale are flagged for review.",
     "originRepository": "https://grindless.pages.dev/repo.json",
@@ -4948,7 +4923,7 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "DownloadCount": 2656,
-    "LastUpdate": "1795335390",
+    "LastUpdate": 1795335390,
     "TestingDalamudApiLevel": 15,
     "Changelog": "After a restart, conflicting confirmations for the same purchase are flagged for review.",
     "originRepository": "https://grindless.pages.dev/repo.json",
@@ -5019,7 +4994,7 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "DownloadCount": 7483,
-    "LastUpdate": "1792642717",
+    "LastUpdate": 1792642717,
     "originRepository": "https://grindless.pages.dev/repo.json",
     "Categories": [
       "automation",
@@ -5081,6 +5056,7 @@
     "DownloadLinkUpdate": "https://github.com/Rowsai/AutoStrategyBoardPagination/releases/latest/download/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
+    "LastUpdate": 1787636254,
     "Categories": [
       "combat",
       "automation",
@@ -5147,7 +5123,7 @@
     "DownloadLinkTesting": "https://github.com/Anomek/AutoTravel/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Anomek/AutoTravel/releases/latest/download/latest.zip",
     "DownloadCount": 1119,
-    "LastUpdate": "1782589111",
+    "LastUpdate": 1782589111,
     "Categories": [
       "automation"
     ],
@@ -5200,7 +5176,7 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "DownloadCount": 2323,
-    "LastUpdate": "1795335390",
+    "LastUpdate": 1795335390,
     "TestingDalamudApiLevel": 15,
     "Changelog": "Set loot rolls per item. Automatic rolls apply only to verified map coffers.",
     "originRepository": "https://grindless.pages.dev/repo.json",
@@ -5277,7 +5253,7 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "DownloadCount": 8599,
-    "LastUpdate": "1795335389",
+    "LastUpdate": 1795335389,
     "Changelog": "Cached decks are checked against your cards and the current match rules before reuse.",
     "originRepository": "https://grindless.pages.dev/repo.json",
     "Categories": [
@@ -5388,7 +5364,7 @@
     ],
     "InternalName": "Avarice",
     "RepoUrl": "https://github.com/PunishXIV/Avarice",
-    "DownloadCount": 409941,
+    "DownloadCount": 409942,
     "LastUpdate": 1785546003,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/11/Avarice/versions/2.2.0.13/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/11/Avarice/versions/2.2.0.13/update/latest.zip",
@@ -5445,6 +5421,7 @@
     "InternalName": "AygeaChat2",
     "Punchline": "Whisper management with tell target dropdown and quick-reply.",
     "RepoUrl": "https://github.com/itsaygea/myChat2",
+    "LastUpdate": 1780124918,
     "Categories": [
       "qol"
     ],
@@ -5479,6 +5456,7 @@
     "InternalName": "AygeaMarketInsight",
     "Punchline": "See craft cost vs market price at a glance.",
     "RepoUrl": "https://github.com/itsaygea/Aygeas-Market-Insight",
+    "LastUpdate": 1781175967,
     "Categories": [
       "crafting",
       "qol"
@@ -5539,6 +5517,7 @@
     ],
     "LastUpdated": 1778838253,
     "DownloadCount": 0,
+    "LastUpdate": 1778838253,
     "Categories": [
       "qol"
     ],
@@ -5639,7 +5618,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "DownloadCount": 62310,
-    "LastUpdate": "1792091327",
+    "LastUpdate": 1792091327,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/BardToolbox/BardToolbox-Release/master/plugins/BardToolbox/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/BardToolbox/BardToolbox-Release/master/plugins/BardToolbox/latest.zip",
     "TestingAssemblyVersion": "3.1.0.0",
@@ -5705,7 +5684,7 @@
     "IconUrl": "https://raw.githubusercontent.com/AiriTsukino/BarManager/main/BarManager/Resources/BMLogo.png",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/AiriTsukino/BarManager/main/BarManager.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/AiriTsukino/BarManager/main/BarManager.zip",
-    "LastUpdate": "1780710500",
+    "LastUpdate": 1780710500,
     "Categories": [
       "social"
     ],
@@ -5805,7 +5784,7 @@
     "DownloadLinkTesting": "https://github.com/KangasZ/DalamudPluginRepository/raw/main/plugins/BattleLog/latest.zip",
     "DownloadLinkUpdate": "https://github.com/KangasZ/DalamudPluginRepository/raw/main/plugins/BattleLog/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1786476252",
+    "LastUpdate": 1786476252,
     "Categories": [
       "combat",
       "qol"
@@ -5966,6 +5945,7 @@
     "DownloadLinkInstall": "https://github.com/LeonBlade/BDTHPlugin/releases/download/1.7.4.2/BDTHPlugin.zip",
     "DownloadLinkTesting": "https://github.com/LeonBlade/BDTHPlugin/releases/download/1.7.4.2/BDTHPlugin.zip",
     "DownloadLinkUpdate": "https://github.com/LeonBlade/BDTHPlugin/releases/download/1.7.4.2/BDTHPlugin.zip",
+    "LastUpdate": 1791948306,
     "Categories": [
       "housing"
     ],
@@ -6225,6 +6205,7 @@
     "DownloadLinkUpdate": "https://github.com/VariableVixen/MyDalamudPlugins/raw/master/plugins/BetterFateList/latest.zip",
     "DownloadCount": 0,
     "LastUpdated": "1788647228",
+    "LastUpdate": 1788647228,
     "Categories": [
       "automation"
     ],
@@ -6341,6 +6322,7 @@
     "DownloadLinkInstall": "https://github.com/Eauldane/BigMac/releases/download/1.2.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/Eauldane/BigMac/releases/download/1.2.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Eauldane/BigMac/releases/download/1.2.0.0/latest.zip",
+    "LastUpdate": 1794691171,
     "Categories": [
       "qol"
     ],
@@ -6487,6 +6469,7 @@
     "Changelog": "Version 2.3.1.0: fixed Party Finder recruit button hook for API 15.",
     "DownloadLinkTesting": "",
     "IconUrl": "https://raw.githubusercontent.com/rrbailey89/blameserena-plugin/master/Data/logo.png",
+    "LastUpdate": 1777502152,
     "Categories": [
       "social"
     ],
@@ -6526,6 +6509,7 @@
     "DownloadLinkInstall": "https://github.com/JoeXL/BlmCopiumPlugin/releases/download/v1.0.0.3/BLM.Copium.zip",
     "DownloadLinkTesting": "https://github.com/JoeXL/BlmCopiumPlugin/releases/download/v1.0.0.3/BLM.Copium.zip",
     "DownloadLinkUpdate": "https://github.com/JoeXL/BlmCopiumPlugin/releases/download/v1.0.0.3/BLM.Copium.zip",
+    "LastUpdate": 1786920846,
     "Categories": [
       "combat"
     ],
@@ -6560,7 +6544,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "DownloadCount": 0,
-    "LastUpdate": 0,
+    "LastUpdate": 1777667950,
     "LoadPriority": 69420,
     "DownloadLinkInstall": "https://github.com/Tischel/BLMInTheShell/releases/download/0.7.0.0/BLMInTheShell.zip",
     "DownloadLinkTesting": "https://github.com/Tischel/BLMInTheShell/releases/download/0.7.0.0/BLMInTheShell.zip",
@@ -6614,6 +6598,7 @@
     "DownloadLinkInstall": "https://github.com/felpssantarosa/bloom-bell/releases/download/v0.1.3.1/latest.zip",
     "DownloadLinkUpdate": "https://github.com/felpssantarosa/bloom-bell/releases/download/v0.1.3.1/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/felpssantarosa/bloom-bell/master/BloomBell/resources/icon.png",
+    "LastUpdate": 1777915402,
     "Categories": [
       "combat",
       "social"
@@ -6669,6 +6654,7 @@
     "RepoTitle": "Dhog",
     "SourceRepoName": "BMRVariantLoader-Public",
     "SourceRepoUrl": "https://github.com/McVaxius/BMRVariantLoader-Public",
+    "LastUpdate": 1797293625,
     "Categories": [
       "combat",
       "glamour",
@@ -6741,6 +6727,7 @@
     "DownloadLinkUpdate": "https://github.com/OhKannaDuh/BOCCHI/releases/latest/download/latest.zip",
     "DownloadCount": 320704,
     "LastUpdated": 1797108887732,
+    "LastUpdate": 1797108888,
     "Categories": [
       "glamour",
       "automation",
@@ -6799,6 +6786,7 @@
     "DownloadLinkInstall": "https://github.com/miragiumxiv/BodyFlux/releases/download/0.8.3.2/BodyFlux.zip",
     "DownloadLinkUpdate": "https://github.com/miragiumxiv/BodyFlux/releases/download/0.8.3.2/BodyFlux.zip",
     "DownloadLinkTesting": "https://github.com/miragiumxiv/BodyFlux/releases/download/0.8.3.2/BodyFlux.zip",
+    "LastUpdate": 1788014686,
     "Categories": [
       "glamour",
       "qol"
@@ -6854,6 +6842,7 @@
       "Appearance",
       "Utility"
     ],
+    "LastUpdate": 1779020530,
     "Categories": [
       "glamour",
       "qol"
@@ -6894,7 +6883,7 @@
     "Tags": [],
     "InternalName": "BossMod",
     "RepoUrl": "https://github.com/awgil/ffxiv_bossmod",
-    "DownloadCount": 3043990,
+    "DownloadCount": 3044098,
     "LastUpdate": 1797275066,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.26/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.26/update/latest.zip",
@@ -7057,6 +7046,7 @@
     "RepoTitle": "Dhog",
     "SourceRepoName": "botology",
     "SourceRepoUrl": "https://github.com/McVaxius/botology",
+    "LastUpdate": 1797103180,
     "Categories": [
       "misc"
     ],
@@ -7119,6 +7109,7 @@
     "SourceRepoName": "BozjaSuite",
     "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins",
     "RepoUrl": "https://github.com/Kyuuso/dalamud-plugins",
+    "LastUpdate": 1796852356,
     "Categories": [
       "combat",
       "glamour",
@@ -7204,6 +7195,7 @@
       "Sea Of Stars"
     ],
     "DownloadCount": 191524,
+    "LastUpdate": 1793927167,
     "Categories": [
       "glamour",
       "qol"
@@ -7481,6 +7473,7 @@
     "DownloadLinkUpdate": "https://github.com/Aspher0/BypassEmote/releases/download/v2.4.0.3/latest.zip",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/Aspher0/BypassEmote",
+    "LastUpdate": 1793934485,
     "Categories": [
       "glamour",
       "social"
@@ -7522,7 +7515,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 0,
+    "LastUpdate": 1777954445,
     "LoadPriority": 0,
     "DownloadLinkInstall": "https://codeberg.org/joshua-software-dev/CactusWatcher/releases/download/v1.0.0.11/latest.zip",
     "DownloadLinkTesting": "https://codeberg.org/joshua-software-dev/CactusWatcher/releases/download/v1.0.0.11/latest.zip",
@@ -7701,7 +7694,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/Cammy.zip",
     "DownloadCount": 69696969,
-    "LastUpdate": "1777904465",
+    "LastUpdate": 1777904465,
     "Categories": [
       "qol"
     ],
@@ -7759,7 +7752,7 @@
       "utility"
     ],
     "IsTestingExclusive": false,
-    "LastUpdate": "1792401527",
+    "LastUpdate": 1792401527,
     "Categories": [
       "qol"
     ],
@@ -7877,6 +7870,7 @@
     "DownloadLinkInstall": "https://github.com/sodaohoh/ff14-duolingo/releases/latest/download/CastBarTranslator.zip",
     "DownloadLinkTesting": "https://github.com/sodaohoh/ff14-duolingo/releases/latest/download/CastBarTranslator.zip",
     "DownloadLinkUpdate": "https://github.com/sodaohoh/ff14-duolingo/releases/latest/download/CastBarTranslator.zip",
+    "LastUpdate": 1790273804,
     "Categories": [
       "qol"
     ],
@@ -7924,6 +7918,7 @@
     "DownloadLinkInstall": "https://github.com/helpful-fox-senko-san/CatScan/releases/download/CatScan-v0.9.12.6/CatScan-v0.9.12.6.zip",
     "DownloadLinkTesting": "https://github.com/helpful-fox-senko-san/CatScan/releases/download/CatScan-v0.9.12.6/CatScan-v0.9.12.6.zip",
     "DownloadLinkUpdate": "https://github.com/helpful-fox-senko-san/CatScan/releases/download/CatScan-v0.9.12.6/CatScan-v0.9.12.6.zip",
+    "LastUpdate": 1796999805,
     "Categories": [
       "combat",
       "automation"
@@ -8085,7 +8080,7 @@
     "InternalName": "CCAutoLeave",
     "RepoUrl": "https://github.com/rennalol/CCAutoLeave",
     "DownloadCount": 0,
-    "LastUpdate": 0,
+    "LastUpdate": 1779487383,
     "DownloadLinkInstall": "https://github.com/rennalol/CCAutoLeave/releases/download/1.0.0.1/latest.zip",
     "DownloadLinkUpdate": "https://github.com/rennalol/CCAutoLeave/releases/download/1.0.0.1/latest.zip",
     "AssemblyVersion": "1.0.0.1",
@@ -8242,6 +8237,7 @@
       "Select"
     ],
     "TestingAssemblyVersion": "2.1.2.2",
+    "LastUpdate": 1788025522,
     "Categories": [
       "glamour",
       "qol",
@@ -8291,6 +8287,7 @@
     "InternalName": "ChatCasino",
     "Punchline": "Play casino games in XIV!",
     "RepoUrl": "https://github.com/a325245/ChatCasino",
+    "LastUpdate": 1781303490,
     "Categories": [
       "qol"
     ],
@@ -8399,6 +8396,7 @@
     "DownloadLinkUpdate": "https://github.com/Eisenhuth/dalamud-chatgpt/releases/latest/download/latest.zip",
     "DownloadCount": 3714,
     "LastUpdated": 1777602960,
+    "LastUpdate": 1777602960,
     "Categories": [
       "qol",
       "social"
@@ -8453,7 +8451,7 @@
     "DownloadLinkInstall": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/ChatInputSoftWrap/latest.zip",
     "DownloadLinkUpdate": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/ChatInputSoftWrap/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1797327730",
+    "LastUpdate": 1797327730,
     "RepoUrl": "https://github.com/twelvehouse/DalamudPlugins",
     "Categories": [
       "qol",
@@ -8506,7 +8504,7 @@
     "DalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "LastUpdate": 1777573804615,
+    "LastUpdate": 1777573805,
     "DownloadCount": 10236,
     "DownloadLinkInstall": "https://github.com/serifine/XIV-Chat-Tools/releases/download/5.0.2/ChatTools.zip",
     "DownloadLinkTesting": "https://github.com/serifine/XIV-Chat-Tools/releases/download/5.0.2/ChatTools.zip",
@@ -8568,6 +8566,7 @@
     "DownloadLinkInstall": "https://github.com/paissaheavyindustries/Chibi-Omega/releases/download/v1.0.1.7/Chibi_Omega_1_0_1_7.zip",
     "DownloadLinkTesting": "https://github.com/paissaheavyindustries/Chibi-Omega/releases/download/v1.0.1.7/Chibi_Omega_1_0_1_7.zip",
     "DownloadLinkUpdate": "https://github.com/paissaheavyindustries/Chibi-Omega/releases/download/v1.0.1.7/Chibi_Omega_1_0_1_7.zip",
+    "LastUpdate": 1777539733,
     "Categories": [
       "combat"
     ],
@@ -8650,7 +8649,7 @@
     ],
     "InternalName": "ChilledLeves",
     "RepoUrl": "https://github.com/LeontopodiumNivale14/LeveItAlone",
-    "DownloadCount": 162107,
+    "DownloadCount": 162109,
     "LastUpdate": 1796734927,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/68/ChilledLeves/versions/1.0.2.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/68/ChilledLeves/versions/1.0.2.7/update/latest.zip",
@@ -8726,6 +8725,7 @@
     "RepoTitle": "Dhog",
     "SourceRepoName": "ChocoboColourized",
     "SourceRepoUrl": "https://github.com/McVaxius/ChocoboColourized",
+    "LastUpdate": 1797084859,
     "Categories": [
       "automation",
       "qol"
@@ -8868,6 +8868,7 @@
     "DownloadLinkInstall": "https://github.com/J3sven/J3Plugins/releases/download/chocobot-v0.1.1.0/Chocobot.zip",
     "DownloadLinkTesting": "https://github.com/J3sven/J3Plugins/releases/download/chocobot-v0.1.1.0/Chocobot.zip",
     "DownloadLinkUpdate": "https://github.com/J3sven/J3Plugins/releases/download/chocobot-v0.1.1.0/Chocobot.zip",
+    "LastUpdate": 1778272991,
     "Categories": [
       "combat"
     ],
@@ -8970,6 +8971,7 @@
     "RepoTitle": "Dhog",
     "SourceRepoName": "ChokeAbo",
     "SourceRepoUrl": "https://github.com/McVaxius/ChokeAbo",
+    "LastUpdate": 1797248933,
     "Categories": [
       "automation"
     ],
@@ -9060,7 +9062,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "DownloadCount": 0,
-    "LastUpdate": 0,
+    "LastUpdate": 1796140556,
     "DownloadLinkInstall": "https://github.com/ProjectChronofoil/Chronofoil.Plugin/releases/download/1.0.4.21/Chronofoil.Plugin.zip",
     "DownloadLinkTesting": "https://github.com/ProjectChronofoil/Chronofoil.Plugin/releases/download/1.0.4.21/Chronofoil.Plugin.zip",
     "DownloadLinkUpdate": "https://github.com/ProjectChronofoil/Chronofoil.Plugin/releases/download/1.0.4.21/Chronofoil.Plugin.zip",
@@ -9118,6 +9120,7 @@
     "DownloadLinkInstall": "https://github.com/AemiliusXIV/ChronoLog/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/AemiliusXIV/ChronoLog/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/AemiliusXIV/ChronoLog/releases/latest/download/latest.zip",
+    "LastUpdate": 1783959769,
     "Categories": [
       "combat",
       "automation"
@@ -9175,6 +9178,7 @@
     "DownloadLinkInstall": "https://github.com/AemiliusXIV/Clarion/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/AemiliusXIV/Clarion/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/AemiliusXIV/Clarion/releases/latest/download/latest.zip",
+    "LastUpdate": 1797157496,
     "Categories": [
       "automation",
       "qol"
@@ -9315,6 +9319,7 @@
       "codex",
       "olympia"
     ],
+    "LastUpdate": 1793700503,
     "Categories": [
       "glamour",
       "automation",
@@ -9370,6 +9375,7 @@
       "simulation",
       "training"
     ],
+    "LastUpdate": 1796588930,
     "Categories": [
       "combat"
     ],
@@ -9424,6 +9430,7 @@
     ],
     "LastUpdated": 1778932461,
     "DownloadCount": 0,
+    "LastUpdate": 1778932461,
     "Categories": [
       "combat"
     ],
@@ -9533,6 +9540,7 @@
       "autoretainer",
       "lifestream"
     ],
+    "LastUpdate": 1792184509,
     "Categories": [
       "glamour",
       "automation",
@@ -9640,6 +9648,7 @@
     "RepoTitle": "Dhog",
     "SourceRepoName": "Coppelia",
     "SourceRepoUrl": "https://github.com/McVaxius/Coppelia",
+    "LastUpdate": 1797084861,
     "Categories": [
       "social"
     ],
@@ -9689,6 +9698,7 @@
     "DownloadLinkInstall": "https://github.com/dodingdaga/DalamudPlugins/releases/download/7.5.0.0/latest_cc.zip",
     "DownloadLinkTesting": "https://github.com/dodingdaga/DalamudPlugins/releases/download/7.5.0.0/latest_cc.zip",
     "DownloadLinkUpdate": "https://github.com/dodingdaga/DalamudPlugins/releases/download/7.5.0.0/latest_cc.zip",
+    "LastUpdate": 1777699342,
     "Categories": [
       "social"
     ],
@@ -9871,6 +9881,7 @@
     "DownloadLinkUpdate": "https://github.com/Rowsai/Crescent-Isle-Useful-Tool/releases/latest/download/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
+    "LastUpdate": 1786284350,
     "Categories": [
       "automation"
     ],
@@ -9911,6 +9922,7 @@
     "DownloadLinkInstall": "https://github.com/smrq/CriticalHPIndicator/releases/download/v0.0.0.3/CriticalHPIndicator.zip",
     "DownloadLinkTesting": "https://github.com/smrq/CriticalHPIndicator/releases/download/v0.0.0.3/CriticalHPIndicator.zip",
     "DownloadLinkUpdate": "https://github.com/smrq/CriticalHPIndicator/releases/download/v0.0.0.3/CriticalHPIndicator.zip",
+    "LastUpdate": 1780857826,
     "Categories": [
       "combat"
     ],
@@ -9958,6 +9970,7 @@
     ],
     "AcceptsFeedback": true,
     "Changelog": "v0.31.0.0: dependency preload for the bridge - ECommons/Dalamud/FFXIVClientStructs are loaded into the default context before the ACR assemblies so their exact-version references bind. v0.30.0.0: bridge opt-in, degree defaults to First.",
+    "LastUpdate": 1793826857,
     "Categories": [
       "automation"
     ],
@@ -10129,6 +10142,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "SourceRepo": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json",
+    "LastUpdate": 1789346006,
     "Categories": [
       "glamour",
       "qol"
@@ -10346,6 +10360,7 @@
     "DownloadLinkInstall": "https://github.com/J3sven/J3Plugins/releases/download/cursor-indicator-v0.1.0.0/CursorTrailIndicators.zip",
     "DownloadLinkTesting": "https://github.com/J3sven/J3Plugins/releases/download/cursor-indicator-v0.1.0.0/CursorTrailIndicators.zip",
     "DownloadLinkUpdate": "https://github.com/J3sven/J3Plugins/releases/download/cursor-indicator-v0.1.0.0/CursorTrailIndicators.zip",
+    "LastUpdate": 1778193446,
     "Categories": [
       "qol"
     ],
@@ -10388,7 +10403,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "DownloadCount": 0,
-    "LastUpdate": 0,
+    "LastUpdate": 1791304547,
     "LoadPriority": 0,
     "DownloadLinkInstall": "https://github.com/aniachan/CustomizePlus/releases/download/2.2.1.101/CustomizePlus.zip",
     "DownloadLinkUpdate": "https://github.com/aniachan/CustomizePlus/releases/download/2.2.1.101/CustomizePlus.zip",
@@ -10460,6 +10475,7 @@
     "DownloadLinkInstall": "https://github.com/J3sven/J3Plugins/releases/download/cutscene-transcripts-v0.1.3.0/CutsceneTranscripts.zip",
     "DownloadLinkTesting": "https://github.com/J3sven/J3Plugins/releases/download/cutscene-transcripts-v0.1.3.0/CutsceneTranscripts.zip",
     "DownloadLinkUpdate": "https://github.com/J3sven/J3Plugins/releases/download/cutscene-transcripts-v0.1.3.0/CutsceneTranscripts.zip",
+    "LastUpdate": 1778433447,
     "Categories": [
       "automation",
       "audio"
@@ -10524,6 +10540,7 @@
     "RepoTitle": "Dhog",
     "SourceRepoName": "dad",
     "SourceRepoUrl": "https://github.com/McVaxius/dad",
+    "LastUpdate": 1797249073,
     "Categories": [
       "glamour",
       "automation"
@@ -10581,7 +10598,7 @@
     "DownloadLinkTesting": "https://github.com/SHOEGAZEssb/Dagobert/releases/download/v1.15.1.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/SHOEGAZEssb/Dagobert/releases/download/v1.15.1.0/latest.zip",
     "DownloadCount": 28645,
-    "LastUpdate": "1794591364",
+    "LastUpdate": 1794591364,
     "Categories": [
       "automation",
       "crafting",
@@ -10792,7 +10809,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "DownloadCount": 0,
-    "LastUpdate": 0,
+    "LastUpdate": 1778461734,
     "LoadPriority": 69420,
     "DownloadLinkInstall": "https://github.com/TomestoneGG/Dalamud.Tomestone/releases/download/0.4.0.14/Dalamud.Tomestone.zip",
     "DownloadLinkTesting": "https://github.com/TomestoneGG/Dalamud.Tomestone/releases/download/0.4.0.14/Dalamud.Tomestone.zip",
@@ -10843,7 +10860,7 @@
     "IconUrl": "https://raw.githubusercontent.com/NiGuangOwO/DalamudMCP/main/src/DalamudMCP/images/icon.png",
     "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudMCP/releases/download/v1.0.0.68/latest.zip",
     "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudMCP/releases/download/v1.0.0.68/latest.zip",
-    "LastUpdate": "1796990758",
+    "LastUpdate": 1796990758,
     "DownloadCount": 0,
     "Categories": [
       "glamour",
@@ -11063,6 +11080,7 @@
       "glamour",
       "qol"
     ],
+    "LastUpdate": 1795455240,
     "Categories": [
       "glamour",
       "automation",
@@ -11129,6 +11147,7 @@
     "RepoTitle": "Dhog",
     "SourceRepoName": "dduck-public",
     "SourceRepoUrl": "https://github.com/McVaxius/dduck-public",
+    "LastUpdate": 1797245808,
     "Categories": [
       "combat",
       "glamour",
@@ -11201,6 +11220,7 @@
       "salvage",
       "automation"
     ],
+    "LastUpdate": 1786986772,
     "Categories": [
       "automation",
       "crafting",
@@ -11364,6 +11384,7 @@
     "DownloadLinkUpdate": "https://github.com/Rowsai/devLibra/releases/latest/download/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
+    "LastUpdate": 1792944079,
     "Categories": [
       "dev"
     ],
@@ -11416,6 +11437,7 @@
     "RepoTitle": "Dhog",
     "SourceRepoName": "dheacon",
     "SourceRepoUrl": "https://github.com/McVaxius/dheacon",
+    "LastUpdate": 1797084861,
     "Categories": [
       "combat",
       "automation",
@@ -11482,6 +11504,7 @@
     "RepoTitle": "Dhog",
     "SourceRepoName": "DhogGPT",
     "SourceRepoUrl": "https://github.com/McVaxius/DhogGPT",
+    "LastUpdate": 1797084889,
     "Categories": [
       "glamour",
       "qol"
@@ -11540,6 +11563,7 @@
     "RepoTitle": "Dhog",
     "SourceRepoName": "dhognav-public",
     "SourceRepoUrl": "https://github.com/McVaxius/dhognav-public",
+    "LastUpdate": 1797085340,
     "Categories": [
       "glamour",
       "qol",
@@ -11773,6 +11797,7 @@
     "DownloadLinkUpdate": "https://github.com/Drakansoul/DisPlace/releases/download/v7.5.1/DisPlacePlugin.zip",
     "_isDip17Plugin": false,
     "_Dip17Channel": null,
+    "LastUpdate": 1777762757,
     "Categories": [
       "automation",
       "qol",
@@ -11993,6 +12018,7 @@
     "RepoTitle": "Dhog",
     "SourceRepoName": "DPS",
     "SourceRepoUrl": "https://github.com/McVaxius/DPS",
+    "LastUpdate": 1797293415,
     "Categories": [
       "combat",
       "glamour",
@@ -12050,7 +12076,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "DownloadCount": 198,
-    "LastUpdate": 0,
+    "LastUpdate": 1793017634,
     "DownloadLinkInstall": "https://github.com/MeowZWR/DragAndDropTexturing/releases/download/0.1.1.0-cn/DragAndDropTexturing.zip",
     "DownloadLinkTesting": "https://github.com/MeowZWR/DragAndDropTexturing/releases/download/0.1.1.0-cn/DragAndDropTexturing.zip",
     "DownloadLinkUpdate": "https://github.com/MeowZWR/DragAndDropTexturing/releases/download/0.1.1.0-cn/DragAndDropTexturing.zip",
@@ -12102,6 +12128,7 @@
     "DalamudApiLevel": 15,
     "DownloadCount": 2141,
     "DownloadLinkInstall": "https://github.com/emyxiv/Dresser/releases/download/v0.7.1.0/latest.zip",
+    "LastUpdate": 1785880019,
     "Categories": [
       "glamour",
       "qol"
@@ -12251,6 +12278,7 @@
     "IconUrl": "https://raw.githubusercontent.com/exatrines/DTROverlay/main/DTROverlay/Data/plugin-icon.png",
     "ImageUrl": "",
     "DownloadCount": 520,
+    "LastUpdate": 1791814743,
     "Categories": [
       "qol"
     ],
@@ -12444,6 +12472,7 @@
       "eScape"
     ],
     "RepoUrl": "https://github.com/NightmareXIV/DynamicBridge",
+    "LastUpdate": 1789879758,
     "Categories": [
       "glamour",
       "automation"
@@ -12501,7 +12530,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "True",
     "DownloadCount": 0,
-    "LastUpdate": 0,
+    "LastUpdate": 1792447872,
     "DownloadLinkInstall": "https://github.com/Exter-N/Dynamis/releases/download/0.0.0.0/Dynamis.zip",
     "DownloadLinkTesting": "https://github.com/Exter-N/Dynamis/releases/download/testing_0.1.4.3/Dynamis.zip",
     "DownloadLinkUpdate": "https://github.com/Exter-N/Dynamis/releases/download/0.0.0.0/Dynamis.zip",
@@ -12547,7 +12576,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "True",
     "DownloadCount": 0,
-    "LastUpdate": 0,
+    "LastUpdate": 1792447876,
     "DownloadLinkInstall": "https://github.com/Exter-N/Dynamis/releases/download/0.0.0.0/DynamisWithSMA.zip",
     "DownloadLinkTesting": "https://github.com/Exter-N/Dynamis/releases/download/testing_0.1.4.3/DynamisWithSMA.zip",
     "DownloadLinkUpdate": "https://github.com/Exter-N/Dynamis/releases/download/0.0.0.0/DynamisWithSMA.zip",
@@ -12708,6 +12737,7 @@
       "Camera"
     ],
     "TestingDalamudApiLevel": 15,
+    "LastUpdate": 1777635110,
     "Categories": [
       "combat",
       "qol"
@@ -12817,6 +12847,7 @@
     "DownloadLinkTesting": "https://github.com/RenNagasaki/Echokraut/releases/download/0.20.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/RenNagasaki/Echokraut/releases/download/0.20.0.0/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/RenNagasaki/Echokraut/master/Echokraut.png",
+    "LastUpdate": 1796936584,
     "Categories": [
       "audio"
     ],
@@ -13113,7 +13144,7 @@
     "InternalName": "EmoteCounter",
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "LastUpdate": 0,
+    "LastUpdate": 1777661553,
     "LoadPriority": 0,
     "Punchline": "Ever wondered how many times an emote is used on you? Now is the time to know!",
     "RepoUrl": "https://github.com/BoxuChan/EmoteCounter",
@@ -13162,7 +13193,7 @@
     "InternalName": "EmoteCounterHonorific",
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "LastUpdate": 0,
+    "LastUpdate": 1777661493,
     "LoadPriority": 0,
     "Punchline": "EmoteCounter Adaptation to Honorific - PatMeCounter",
     "RepoUrl": "https://github.com/BoxuChan/EmoteCounterHonorific",
@@ -13283,6 +13314,7 @@
     "DownloadLinkInstall": "https://github.com/devckuw/EmoteReact/releases/download/0.1.0.3/latest.zip",
     "DownloadLinkTesting": "https://github.com/devckuw/EmoteReact/releases/download/0.1.0.3/latest.zip",
     "DownloadLinkUpdate": "https://github.com/devckuw/EmoteReact/releases/download/0.1.0.3/latest.zip",
+    "LastUpdate": 1778399907,
     "Categories": [
       "social"
     ],
@@ -13389,6 +13421,7 @@
       "Penumbra"
     ],
     "TestingAssemblyVersion": "1.0.1.2",
+    "LastUpdate": 1787781338,
     "Categories": [
       "glamour",
       "automation",
@@ -13450,6 +13483,7 @@
       "ui"
     ],
     "DownloadCount": 1091,
+    "LastUpdate": 1797054003,
     "Categories": [
       "qol"
     ],
@@ -13499,6 +13533,7 @@
       "ui"
     ],
     "DownloadCount": 1508,
+    "LastUpdate": 1796438154,
     "Categories": [
       "qol"
     ],
@@ -13540,7 +13575,7 @@
     "ImageUrls": [],
     "DownloadLinkInstall": "https://github.com/fuzzycore/EorzeaLink/releases/download/v0.1.7/EorzeaLink.zip",
     "DownloadLinkUpdate": "https://github.com/fuzzycore/EorzeaLink/releases/download/v0.1.7/EorzeaLink.zip",
-    "LastUpdate": "1779680436",
+    "LastUpdate": 1779680436,
     "Categories": [
       "glamour"
     ],
@@ -13642,6 +13677,7 @@
     "SourceRepoName": "EurekaSuite-releases",
     "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins",
     "RepoUrl": "https://github.com/Kyuuso/dalamud-plugins",
+    "LastUpdate": 1796852367,
     "Categories": [
       "combat",
       "automation",
@@ -13776,6 +13812,7 @@
     "DownloadLinkInstall": "https://github.com/helpful-fox-senko-san/Falooping/releases/download/Falooping-v0.0.0.3/Falooping-v0.0.0.3.zip",
     "DownloadLinkTesting": "https://github.com/helpful-fox-senko-san/Falooping/releases/download/Falooping-v0.0.0.3/Falooping-v0.0.0.3.zip",
     "DownloadLinkUpdate": "https://github.com/helpful-fox-senko-san/Falooping/releases/download/Falooping-v0.0.0.3/Falooping-v0.0.0.3.zip",
+    "LastUpdate": 1796982122,
     "Categories": [
       "automation"
     ],
@@ -14012,6 +14049,7 @@
     "DownloadLinkInstall": "https://github.com/dexcss/FCTracker/releases/latest/download/FCTracker.zip",
     "DownloadLinkUpdate": "https://github.com/dexcss/FCTracker/releases/latest/download/FCTracker.zip",
     "DownloadLinkTesting": "https://github.com/dexcss/FCTracker/releases/latest/download/FCTracker.zip",
+    "LastUpdate": 1792388424,
     "Categories": [
       "glamour",
       "automation",
@@ -14189,6 +14227,7 @@
     ],
     "DalamudApiLevel": 15,
     "Punchline": "Upload combat logs to FFLogs directly from the game",
+    "LastUpdate": 1786005674,
     "Categories": [
       "combat"
     ],
@@ -14276,7 +14315,7 @@
     "InternalName": "FFToD",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 0,
+    "LastUpdate": 1784950872,
     "LoadPriority": 0,
     "LoadRequiredState": 0,
     "LoadSync": false,
@@ -14344,6 +14383,7 @@
       "vibration",
       "wave"
     ],
+    "LastUpdate": 1779432099,
     "Categories": [
       "misc"
     ],
@@ -14430,6 +14470,7 @@
     "DownloadLinkUpdate": "https://github.com/AEBus/FFXIV-Login-Commands/releases/download/v1.1.6.0/FFXIVLoginCommands.zip",
     "DalamudApiLevel": 15,
     "TestingDalamudApiLevel": 15,
+    "LastUpdate": 1777665634,
     "Categories": [
       "automation",
       "qol"
@@ -14706,6 +14747,7 @@
     "Tags": [
       "vr"
     ],
+    "LastUpdate": 1794381479,
     "Categories": [
       "glamour"
     ],
@@ -14794,7 +14836,7 @@
     "DownloadLinkTesting": "https://github.com/Nukoooo/DalamudPlugins/raw/dev/plugins/FishersIntuition/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Nukoooo/DalamudPlugins/raw/dev/plugins/FishersIntuition/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1779875691",
+    "LastUpdate": 1779875691,
     "Categories": [
       "qol"
     ],
@@ -14839,6 +14881,7 @@
     "RepoUrl": "https://github.com/J2Slow/Flowline",
     "DownloadLinkInstall": "https://github.com/J2Slow/Flowline/releases/latest/download/Flowline.zip",
     "DownloadLinkUpdate": "https://github.com/J2Slow/Flowline/releases/latest/download/Flowline.zip",
+    "LastUpdate": 1783435114,
     "Categories": [
       "combat",
       "glamour",
@@ -14908,6 +14951,7 @@
     "RepoTitle": "Dhog",
     "SourceRepoName": "footballer",
     "SourceRepoUrl": "https://github.com/McVaxius/footballer",
+    "LastUpdate": 1797085483,
     "Categories": [
       "glamour",
       "social"
@@ -15018,6 +15062,7 @@
     "DownloadCount": 0,
     "LastUpdated": "1777511226",
     "RepoUrl": "https://github.com/cielo-h/c-pluginrepo",
+    "LastUpdate": 1777511226,
     "Categories": [
       "dev"
     ],
@@ -15062,7 +15107,7 @@
     "DownloadLinkTesting": "https://github.com/Catphinaud/FreeCompanyHideSpecifcLoginLogout/releases/download/v0.0.0.7/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Catphinaud/FreeCompanyHideSpecifcLoginLogout/releases/download/v0.0.0.7/latest.zip",
     "DownloadCount": 56,
-    "LastUpdate": "1777576587",
+    "LastUpdate": 1777576587,
     "Categories": [
       "qol",
       "social"
@@ -15119,6 +15164,7 @@
     "RepoTitle": "Dhog",
     "SourceRepoName": "FrenRider",
     "SourceRepoUrl": "https://github.com/McVaxius/FrenRider",
+    "LastUpdate": 1797248958,
     "Categories": [
       "combat",
       "glamour",
@@ -15175,7 +15221,7 @@
     "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/FuckAnimationLock/latest.zip",
     "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/FuckAnimationLock/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1793885668",
+    "LastUpdate": 1793885668,
     "RepoUrl": "https://github.com/NiGuangOwO/DalamudPlugins",
     "Categories": [
       "glamour"
@@ -15217,7 +15263,7 @@
     ],
     "Changelog": "[自动构建]\n-性能优化\n- 代理池调整 移除失效代理\n- 主库插件翻译更新",
     "RepoUrl": "https://github.com/decorwdyun/FuckDalamudCN",
-    "LastUpdate": "1795790994",
+    "LastUpdate": 1795790994,
     "DownloadLinkInstall": "https://github.com/decorwdyun/FuckDalamudCN/releases/download/v2.1.0.0/FuckDalamudCN-2.1.0.0.zip",
     "DownloadLinkUpdate": "https://github.com/decorwdyun/FuckDalamudCN/releases/download/v2.1.0.0/FuckDalamudCN-2.1.0.0.zip",
     "AssemblyVersion": "2.1.0.0",
@@ -15267,6 +15313,7 @@
     "DownloadLinkUpdate": "https://github.com/Rowsai/FullCopyHudLayout/releases/latest/download/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
+    "LastUpdate": 1791113627,
     "Categories": [
       "combat",
       "qol"
@@ -15314,7 +15361,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://github.com/gerulla/fullparty-plugin/releases/download/v0.0.25/FullParty.zip",
     "DownloadLinkUpdate": "https://github.com/gerulla/fullparty-plugin/releases/download/v0.0.25/FullParty.zip",
-    "LastUpdate": "1783552846",
+    "LastUpdate": 1783552846,
     "Tags": [
       "party",
       "utility"
@@ -15418,6 +15465,7 @@
     "DownloadLinkUpdate": "https://github.com/fyteclubplugin/fyteclub/releases/latest/download/FyteClub-Plugin.zip",
     "DownloadCount": 0,
     "LastUpdated": "2026-08-09T00:25:59Z",
+    "LastUpdate": 1786235159,
     "Categories": [
       "glamour",
       "social"
@@ -15464,7 +15512,7 @@
     "InternalName": "Gaia",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1778989381",
+    "LastUpdate": 1778989381,
     "Punchline": "Because gardening shouldn't be a full-time job.",
     "RepoUrl": "https://github.com/Lunauryae/Gaia",
     "Tags": [
@@ -15516,7 +15564,7 @@
     "IconUrl": "https://raw.githubusercontent.com/AiriTsukino/GambaAssistant/main/GambaAssistant/Resources/GALogo.png",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/AiriTsukino/GambaAssistant/main/GambaAssistant.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/AiriTsukino/GambaAssistant/main/GambaAssistant.zip",
-    "LastUpdate": "1780889334",
+    "LastUpdate": 1780889334,
     "Categories": [
       "social"
     ],
@@ -15564,6 +15612,7 @@
     "IsTestingExclusive": "False",
     "DownloadLinkInstall": "https://github.com/rumia-moe/PatMeMoodles/releases/download/gamba-1.0.1.2/latest.zip",
     "DownloadLinkUpdate": "https://github.com/rumia-moe/PatMeMoodles/releases/download/gamba-1.0.1.2/latest.zip",
+    "LastUpdate": 1777537047,
     "Categories": [
       "glamour"
     ],
@@ -15679,7 +15728,7 @@
     "DownloadLinkUpdate": "https://github.com/zunetrix/GameChest/releases/download/v1.15.0.22/GameChest-1.15.0.22.zip",
     "IconUrl": "https://i.imgur.com/WECX7n9.png",
     "InternalName": "GameChest",
-    "LastUpdate": "1796577965",
+    "LastUpdate": 1796577965,
     "Punchline": "Plugin for Final Fantasy XIV that gives Game Masters a suite of roll-based and chat-based mini-games for use in roleplay events",
     "RepoUrl": "https://github.com/zunetrix/GameChest",
     "Tags": [
@@ -15847,6 +15896,7 @@
     "TestingAssemblyVersion": "7.5.8.24",
     "Changelog": "## What's Changed\r\n* RBMT color and text QOL by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/703\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.24...7.5.8.25",
     "DownloadCount": 1286417,
+    "LastUpdate": 1797339879,
     "Categories": [
       "combat",
       "automation",
@@ -15914,14 +15964,14 @@
     ],
     "InternalName": "GatherChill",
     "RepoUrl": "https://github.com/LeontopodiumNivale14/Gather-Chill",
-    "DownloadCount": 9905,
-    "LastUpdate": 1797346973,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/138/GatherChill/versions/1.0.0.13/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/138/GatherChill/versions/1.0.0.13/update/latest.zip",
-    "AssemblyVersion": "1.0.0.13",
+    "DownloadCount": 9942,
+    "LastUpdate": 1797351582,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/138/GatherChill/versions/1.0.0.14/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/138/GatherChill/versions/1.0.0.14/update/latest.zip",
+    "AssemblyVersion": "1.0.0.14",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "- Added a level check to \"Can Gather\" and will report back the itemId if it can't gather said item\n- Removing items no longer require holding the shift button",
+    "Changelog": "- Fixed an issue with the searchbar, sometimes it just wouldn't load. Should be good now (also added scrolling)\n- Maps now have the internal timer actually added, and will be skipped if you can't gather anymore\n- Timed nodes will *-also-* be skipped if you're not on your home world (I don't want to talk about how many times that's bitten me in the ass)",
     "IconUrl": "https://puni.sh/api/plugins/icon/138",
     "Categories": [
       "automation",
@@ -15976,6 +16026,7 @@
     "DownloadLinkInstall": "https://github.com/belzaru17/GatheringOptimizer/releases/download/0.10.2.1/GatheringOptimizer.zip",
     "DownloadLinkTesting": "https://github.com/belzaru17/GatheringOptimizer/releases/download/0.10.2.1/GatheringOptimizer.zip",
     "DownloadLinkUpdate": "https://github.com/belzaru17/GatheringOptimizer/releases/download/0.10.2.1/GatheringOptimizer.zip",
+    "LastUpdate": 1778101281,
     "Categories": [
       "automation",
       "crafting",
@@ -16020,7 +16071,7 @@
     ],
     "InternalName": "Gearsetter",
     "RepoUrl": "https://git.carvel.li/liza/Gearsetter",
-    "DownloadCount": 41693,
+    "DownloadCount": 41694,
     "LastUpdate": 1777759856,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/98/Gearsetter/versions/4.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/98/Gearsetter/versions/4.3/update/latest.zip",
@@ -16081,6 +16132,7 @@
     "Changelog": "0.1.0.0 — Initial release.",
     "IsHide": false,
     "IsTestingExclusive": false,
+    "LastUpdate": 1778061432,
     "Categories": [
       "combat",
       "glamour",
@@ -16148,7 +16200,7 @@
     "InternalName": "Glaives.Plugin.Tweaks",
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "LastUpdate": "1796581370",
+    "LastUpdate": 1796581370,
     "LoadPriority": 0,
     "LoadRequiredState": 0,
     "LoadSync": false,
@@ -16195,7 +16247,7 @@
     "InternalName": "Glaives.Plugin.WondrousTailsSolver",
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "LastUpdate": "1796581370",
+    "LastUpdate": 1796581370,
     "LoadPriority": 0,
     "LoadRequiredState": 0,
     "LoadSync": false,
@@ -16240,7 +16292,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "DownloadCount": 0,
-    "LastUpdate": 0,
+    "LastUpdate": 1777551696,
     "LoadPriority": 69420,
     "DownloadLinkInstall": "https://github.com/lichie567/GlamApply/releases/download/0.1.0.3/GlamApply.zip",
     "DownloadLinkTesting": "https://github.com/lichie567/GlamApply/releases/download/0.1.0.3/GlamApply.zip",
@@ -16300,7 +16352,7 @@
     "DownloadLinkTesting": "https://github.com/Catphinaud/GlamHouse/releases/download/v1.0.5.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Catphinaud/GlamHouse/releases/download/v1.0.5.0/latest.zip",
     "DownloadCount": 52,
-    "LastUpdate": "1784228544",
+    "LastUpdate": 1784228544,
     "Categories": [
       "glamour",
       "housing"
@@ -16351,6 +16403,7 @@
     "DownloadLinkUpdate": "https://github.com/ElyFura/GlamourDocumenter/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/ElyFura/GlamourDocumenter/releases/latest/download/latest.zip",
     "DownloadCount": 0,
+    "LastUpdate": 1789696928,
     "Categories": [
       "glamour",
       "automation"
@@ -16477,6 +16530,7 @@
     "LoadSync": false,
     "CanUnloadAsync": true,
     "SupportsProfiles": true,
+    "LastUpdate": 1786896769,
     "Categories": [
       "glamour",
       "qol"
@@ -16625,7 +16679,7 @@
     ],
     "InternalName": "GlamourLog",
     "RepoUrl": "https://github.com/Jaksuhn/ffxiv_glamourlog",
-    "DownloadCount": 69507,
+    "DownloadCount": 69508,
     "LastUpdate": 1795285442,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/136/GlamourLog/versions/15.81/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/136/GlamourLog/versions/15.81/update/latest.zip",
@@ -16689,6 +16743,7 @@
     ],
     "AcceptsFeedback": true,
     "Changelog": "v1.3.0.19: Spare copies are no longer planned as stores — a piece whose appearance is already in the dresser is dropped from the set plan and reported as a duplicate (the bag copy can be sold), which also removes the HQ leftovers that made the game refuse outfit stores. Skipped sets are always reported now (1.3.0.18 dropped them from the result list), and the plan card note text is fixed. v1.3.0.18: Outfit stores now hand in NQ pieces only — every HQ hand-in made the game refuse the combination silently (all successful stores in the 21:15-21:30 run used NQ pieces, all refusals involved HQ). HQ-only sets are reported as \"the dresser will not take HQ gear as an outfit glamour\" instead of failing after a click. Slot diagnostics also show each planned piece's quality. v1.3.0.17: Failed outfit stores now report the game's own reason — chat messages printed during the attempt are logged under \"game said:\" and the result reads \"The game did not accept this outfit (left for manual review)\", so the remaining refusals can be identified exactly instead of guessed. v1.3.0.16: Confirmation now clicks the real Yes button first (what a player does), then falls back to callback event 2 and event 0 in stages — the seasonal dialog was closing without depositing when only callbacks were fired. Combined with 1.3.0.15, \"already in the stored outfit\" is reported as ALREADY and is no longer counted as a store. v1.3.0.15: Honest results — \"Already in the stored outfit — nothing to add\" is now its own ALREADY state and no longer counts as a successful store; the tally reads stored / already there / need attention / failed. The store step also logs the click and, if no confirmation opens within 2 s, fires the addon's Store as Glamour callback (18) before giving up. v1.3.0.14: Diagnosis + fallback for the seasonal Outfit Glamour Creation stalls — the store step now logs the addon state, hand-in counts and every slot (item id, inventory type, flag), and if no confirmation opens within 2 s it fires the addon's Store as Glamour callback (18) as a fallback. v1.3.0.13: Quality consistency for outfit hand-ins — the outfit window only accepts pieces of one quality (\"Only items of the same quality may be selected\") and a mixed HQ/NQ selection made the game silently refuse the store while leaving the window open. The plugin now anchors on the quality it holds most of and hands in only pieces of that quality, logging any piece skipped for quality. v1.3.0.12: Checkbox-dialog fix — the confirm ladder now ticks the \"Store as Outfit Glamour\" checkbox first (synthetic ButtonClick + SetChecked) and fires Yes once the game enables it, instead of firing the default-confirm callback first, which closed the dialog without depositing on several sets (the \"checkbox was never selected\" symptom). The default-confirm callback is kept as a fallback for dialogs whose Yes cannot be enabled from the checkbox. v1.3.0.11: Cross-set outfit mismatch guard — a glamour piece can belong to more than one outfit set, and the game may open a different set's stored outfit when completing; the plugin now compares the opened outfit's item id with the planned set and skips with \"left for manual review\" instead of handing the piece into the wrong outfit and reporting a false failure. The store log keeps the dialog mode and prism-box index so any remaining case is diagnosable. v1.3.0.10: Fix the \"No deposit detected\" failures on outfit completions. The hand-in loop was allowed to target a slot already marked Filled (the outfit already contained that piece), which the game silently refused; it now only hands into Unfilled slots, and a set whose planned pieces are all already inside the outfit reports \"Already in the stored outfit — nothing to add\" instead of attempting a store. The native StoreExistingOutfit retry from 1.3.0.9 is removed — it returns success but deposits nothing unless the Glamour Creation window drives it. v1.3.0.9: Fix false \"No deposit detected\" results when completing an outfit — the game's confirm dialog sometimes closes without depositing for outfits that were only just created. After 1.5 s without a change the plugin now sends the same request the dialog sends (StoreExistingOutfit/StoreNewOutfit) once, then re-checks; store logs also report the dialog mode and prism-box index for diagnosis. v1.3.0.8: Withdraw tab clarity — the action buttons now state what they will do and grey out with an explicit empty-state label: \"No duplicates to withdraw\", \"No singles to withdraw\", and \"No sets to withdraw & re-deposit\" when there is nothing to pack (otherwise \"Withdraw & re-deposit sets (N)\" with counts). The consolidation description now explains the withdraw-then-pack-as-outfit loop and the slot saving. v1.3.0.7: Fix a window render crash when the set-consolidation loop ran with no loose set pieces left to start (the empty candidate list was indexed directly) — it now reports \"Nothing to consolidate\" instead. The consolidation pump is also exception-guarded so a future error cannot take the whole window down. v1.3.0.6: Set consolidation now runs in bag-sized batches — it withdraws one set's loose pieces (only as many as your free bag slots can hold), stores that set as a single outfit glamour, then repeats automatically. Before this the button tried to withdraw every loose set piece at once (359 items against 63 free slots) and was refused. v1.3.0.5: Dresser-full handling — at 800/800 the store run now stops with a clear 'Glamour Dresser is full' result instead of failing every remaining item with 'no deposit detected'. New \"set pieces stored loose\" detector on the Withdraw tab: it finds items the dresser stores individually that belong to an outfit set, shows how many pieces/sets and the approximate slots that would be freed, withdraws them (arm-then-confirm), then automatically runs the store pass that packs each set into one outfit glamour. v1.3.0.4: Single-item deposits now work — loose glamour items (not part of an outfit set) are stored with the game's own prism-box request command (the same request the Glamour Creation window's Yes button sends) instead of trying to open the outfit-store window, which the game only opens for set items. Each item costs one glamour prism (checked first) and the result reports \"Stored item (dresser X->Y)\". Outfit sets keep the existing flow. v1.3.0.3: Withdraw fix — the extractor was waiting on the dresser's 'requested' flag, which stays set while the data is loaded, so a run could stop before sending anything (\"the dresser data stayed busy\"); it now only gates on the loaded flag and retries refused sends. Store: the hand-in window is allowed to finish populating before the fill step decides nothing can be handed over. UI: two pages — Deposit (scan/store) and Withdraw (extractor) — with Abort reachable on the active page. v1.3.0.2: Gear-set protection hardening — items saved in a gear set are now detected from the saved gearset entries as well as the game's gear-set icon check (a 1.3.0.0 test scan saw 110 protected pieces on one pass and only 1 on another, so a piece could be misfiled as sortable). Deposit verification now reads the dresser list from MirageManager, so a dresser window that is momentarily unreadable no longer turns a successful deposit into a false \"couldn't read the dresser\" warning. v1.3.0.1: Fixes from the first 1.3.0.0 test. The dresser's \"Add to pre-existing outfit glamour?\" Yes/No prompt (shown when completing a stored outfit) is now answered automatically — before this it left the store flow stuck with the prompt on screen and froze the run. The Abort button stays clickable while a run is in progress. New watchdogs stop a set whose store window never opens or never produces its confirmation instead of stalling the rest of the run. Extractor: a refused RestorePrismBoxItem is retried (the client briefly refuses while a previous restore settles), waits for the dresser data request to finish, and skips further copies of a unique item (the game cannot give you a second copy while you hold one) instead of stopping the whole run; log lines now name the refused item. v1.3.0.0: Loose items — glamour-able items that belong to no outfit set are now stored as well, one at a time, and skipped when that item is already anywhere in the dresser. Extractor — withdraw dresser items back into your bags: all loose items, duplicates only (keeps one of each), or one item or item type such as all rings, with a live progress line. Item names and icons — planned pieces, duplicates and results now show the item icon, name and category instead of a raw item id. v1.2.0.1: Audit fixes. Completing an existing outfit works again — the pieces a stored outfit is still missing are planned as needed and are no longer listed as sellable duplicates. Deposit verification also accepts the planned pieces leaving your bags, so completing an outfit (or storing with a nearly full dresser) reports correctly instead of \"No deposit detected\". Store steps can no longer drop a set silently when a window does not open or the dresser closes mid-run, the store loop retries briefly while the dresser data reloads instead of stopping the rest of the run, and the Armoire toggle is locked while storing. /xllog now logs the scanned dresser/held counts for troubleshooting. v1.2.0.0: Full audit. Gear-set protection — pieces registered to a saved gear set are now left in your bags (the same check the game uses for its gear-set icon mark), instead of being pulled out of your gear sets. Smarter duplicates — stored outfit glamours are expanded into their pieces, so a second copy of an already-stored piece is flagged as sellable instead of being re-stored. The dresser's expanded item list is scanned, and a never-fill guard skips window slots the game already marks as part of the stored outfit. New model-duplicate hints show when a planned piece shares its appearance with something already stored. Deposit verification now retries briefly instead of failing on a single read. UI: version in the title, live progress tally while storing, MANUAL tag priority, gear-set and model-duplicate sections. Removed diagnostic logging. v1.1.1.0: The Store as Outfit Glamour checkbox dialog is now automated (synthetic checkbox click + default-confirm callback); all sets route to the dresser. v1.1.0.0: Armoire routing added.",
+    "LastUpdate": 1793436022,
     "Categories": [
       "glamour",
       "automation",
@@ -16752,6 +16807,7 @@
     "DownloadLinkInstall": "https://github.com/Tiberius1OOO/glamour_this/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Tiberius1OOO/glamour_this/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/Tiberius1OOO/glamour_this/releases/latest/download/latest.zip",
+    "LastUpdate": 1780754698,
     "Categories": [
       "glamour",
       "qol"
@@ -16878,6 +16934,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadPriority": 0,
+    "LastUpdate": 1777669446,
     "Categories": [
       "glamour"
     ],
@@ -16916,6 +16973,7 @@
     "IconUrl": "https://raw.githubusercontent.com/rphubco/glance/master/icon.png",
     "DownloadLinkInstall": "https://github.com/rphubco/glance/releases/latest/download/latest.zip",
     "AcceptsFeedback": true,
+    "LastUpdate": 1797002112,
     "Categories": [
       "glamour",
       "qol",
@@ -16983,7 +17041,7 @@
       ""
     ],
     "DownloadCount": 0,
-    "LastUpdate": "1790560588",
+    "LastUpdate": 1790560588,
     "TestingAssemblyVersion": "1.0.4.350",
     "TestingDalamudApiLevel": 15,
     "Categories": [
@@ -17033,7 +17091,7 @@
     "ImageUrls": [],
     "DownloadLinkInstall": "https://github.com/fuzzycore/ffxivrepo/releases/download/godlike-v0.0.16/Godlike.zip",
     "DownloadLinkUpdate": "https://github.com/fuzzycore/ffxivrepo/releases/download/godlike-v0.0.16/Godlike.zip",
-    "LastUpdate": "1784000930",
+    "LastUpdate": 1784000930,
     "Categories": [
       "combat",
       "social",
@@ -17091,6 +17149,7 @@
     "DownloadLinkInstall": "https://github.com/exatrines/Goetia/releases/download/v1.1.2/Goetia.zip",
     "DownloadLinkUpdate": "https://github.com/exatrines/Goetia/releases/download/v1.1.2/Goetia.zip",
     "DownloadCount": 146,
+    "LastUpdate": 1792349135,
     "Categories": [
       "combat"
     ],
@@ -17134,7 +17193,7 @@
     "InternalName": "GoldSaucerCasino",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1779797345",
+    "LastUpdate": 1779797345,
     "LoadPriority": 0,
     "LoadRequiredState": 0,
     "LoadSync": false,
@@ -17191,6 +17250,7 @@
     "DownloadLinkInstall": "https://github.com/chirpxiv/GoodOmen/releases/download/v0.2.7.1/latest.zip",
     "DownloadLinkTesting": "https://github.com/chirpxiv/GoodOmen/releases/download/v0.2.7.1/latest.zip",
     "DownloadLinkUpdate": "https://github.com/chirpxiv/GoodOmen/releases/download/v0.2.7.1/latest.zip",
+    "LastUpdate": 1782797517,
     "Categories": [
       "glamour"
     ],
@@ -17229,6 +17289,7 @@
     "DownloadLinkInstall": "https://github.com/Laboon2501/GposeCameraSaver/releases/latest/download/GposeCameraSaver.zip",
     "DownloadLinkUpdate": "https://github.com/Laboon2501/GposeCameraSaver/releases/latest/download/GposeCameraSaver.zip",
     "DownloadLinkTesting": "https://github.com/Laboon2501/GposeCameraSaver/releases/latest/download/GposeCameraSaver.zip",
+    "LastUpdate": 1778850552,
     "Categories": [
       "glamour",
       "qol"
@@ -17433,6 +17494,7 @@
       "meter",
       "dps"
     ],
+    "LastUpdate": 1781757773,
     "Categories": [
       "combat",
       "qol"
@@ -17482,6 +17544,7 @@
     "DownloadLinkUpdate": "https://github.com/Rowsai/HappyTrigger/releases/latest/download/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
+    "LastUpdate": 1792162448,
     "Categories": [
       "combat",
       "qol"
@@ -17538,6 +17601,7 @@
     "DownloadCount": 0,
     "LastUpdated": "1793810616",
     "RepoUrl": "https://github.com/WINDOWCOLLAPSIBLE/someutils",
+    "LastUpdate": 1793810616,
     "Categories": [
       "dev"
     ],
@@ -18016,6 +18080,7 @@
     "RepoTitle": "Dhog",
     "SourceRepoName": "HelloFellowHuman",
     "SourceRepoUrl": "https://github.com/McVaxius/HelloFellowHuman",
+    "LastUpdate": 1797084864,
     "Categories": [
       "combat",
       "automation",
@@ -18069,7 +18134,7 @@
     "Tags": [],
     "InternalName": "Henchman",
     "RepoUrl": "https://github.com/Knightmore/Henchman",
-    "DownloadCount": 285610,
+    "DownloadCount": 285612,
     "LastUpdate": 1796936958,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.11/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.11/update/latest.zip",
@@ -18429,6 +18494,7 @@
     ],
     "TestingAssemblyVersion": "0.9.22",
     "TestingDalamudApiLevel": "15",
+    "LastUpdate": 1782760740,
     "Categories": [
       "glamour",
       "automation"
@@ -18546,6 +18612,7 @@
     "DownloadLinkInstall": "https://github.com/tigurand/HotKeyIt/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/tigurand/HotKeyIt/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/tigurand/HotKeyIt/releases/latest/download/latest.zip",
+    "LastUpdate": 1782065648,
     "Categories": [
       "qol"
     ],
@@ -18589,7 +18656,7 @@
     "AcceptsFeedback": true,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "LastUpdate": "1777664754",
+    "LastUpdate": 1777664754,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/mousseng/DalamudPlugins/main/plugins/Hotswap/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/mousseng/DalamudPlugins/main/plugins/Hotswap/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/mousseng/DalamudPlugins/main/plugins/Hotswap/latest.zip",
@@ -18642,6 +18709,7 @@
     "DownloadLinkInstall": "https://github.com/dexcss/HousingLottoTracker/releases/latest/download/HousingLottoTracker.zip",
     "DownloadLinkUpdate": "https://github.com/dexcss/HousingLottoTracker/releases/latest/download/HousingLottoTracker.zip",
     "DownloadLinkTesting": "https://github.com/dexcss/HousingLottoTracker/releases/latest/download/HousingLottoTracker.zip",
+    "LastUpdate": 1792385730,
     "Categories": [
       "glamour",
       "automation",
@@ -18707,6 +18775,7 @@
       "universalis"
     ],
     "TestingAssemblyVersion": "1.1.1.0",
+    "LastUpdate": 1781652612,
     "Categories": [
       "automation",
       "crafting",
@@ -18762,7 +18831,7 @@
     "DownloadLinkTesting": "https://github.com/Catphinaud/HousingSweepy/releases/download/v1.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Catphinaud/HousingSweepy/releases/download/v1.1.0.0/latest.zip",
     "DownloadCount": 78,
-    "LastUpdate": "1778869498",
+    "LastUpdate": 1778869498,
     "Categories": [
       "automation",
       "housing"
@@ -18818,6 +18887,7 @@
     "DownloadLinkInstall": "https://github.com/dexcss/HousingUnlocked/releases/latest/download/HousingUnlocked.zip",
     "DownloadLinkTesting": "https://github.com/dexcss/HousingUnlocked/releases/latest/download/HousingUnlocked.zip",
     "DownloadLinkUpdate": "https://github.com/dexcss/HousingUnlocked/releases/latest/download/HousingUnlocked.zip",
+    "LastUpdate": 1793339843,
     "Categories": [
       "combat",
       "housing"
@@ -18943,6 +19013,7 @@
     "DownloadLinkInstall": "https://github.com/Akurosia/HPDiff/releases/download/v0.9.1.6/latest.zip",
     "DownloadLinkTesting": "https://github.com/Akurosia/HPDiff/releases/download/v0.9.1.6/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Akurosia/HPDiff/releases/download/v0.9.1.6/latest.zip",
+    "LastUpdate": 1778750980,
     "Categories": [
       "qol"
     ],
@@ -18991,7 +19062,7 @@
     "DownloadLinkTesting": "https://github.com/ArcanineLS/HrothgarMakeCoin/releases/download/v1.14.4.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/ArcanineLS/HrothgarMakeCoin/releases/download/v1.14.4.0/latest.zip",
     "DownloadCount": 118,
-    "LastUpdate": "1784087398",
+    "LastUpdate": 1784087398,
     "Categories": [
       "automation",
       "crafting",
@@ -19059,7 +19130,7 @@
     "DownloadLinkTesting": "https://github.com/ArcanineLS/HrothgarScent/releases/download/v1.2.0.1/latest.zip",
     "DownloadLinkUpdate": "https://github.com/ArcanineLS/HrothgarScent/releases/download/v1.2.0.1/latest.zip",
     "DownloadCount": 61,
-    "LastUpdate": "1784426607",
+    "LastUpdate": 1784426607,
     "Categories": [
       "qol",
       "social"
@@ -19105,7 +19176,7 @@
     ],
     "InternalName": "HuntAlerts",
     "RepoUrl": "https://projects.gamba.pro/Asuna/HuntAlerts",
-    "DownloadCount": 20357,
+    "DownloadCount": 20358,
     "LastUpdate": 1797140859,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/143/HuntAlerts/versions/1.4.1.16/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/143/HuntAlerts/versions/1.4.1.16/update/latest.zip",
@@ -19170,6 +19241,7 @@
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/releases/download/7.5.8.4/latest.zip",
     "Changelog": "## What's Changed\r\n* Added smaller window option, updated local hunt overlay by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/pull/4\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/compare/7.5.8.3...7.5.8.4",
     "DownloadCount": 1961,
+    "LastUpdate": 1797237457,
     "Categories": [
       "combat",
       "automation"
@@ -19418,6 +19490,7 @@
     "DownloadLinkInstall": "https://github.com/Enthusiastus/hunt-walker/releases/download/v0.1.22.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/Enthusiastus/hunt-walker/releases/download/v0.1.22.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Enthusiastus/hunt-walker/releases/download/v0.1.22.0/latest.zip",
+    "LastUpdate": 1791738148,
     "Categories": [
       "automation"
     ],
@@ -19510,6 +19583,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "AcceptsFeedback": false,
+    "LastUpdate": 1778955551,
     "Categories": [
       "glamour"
     ],
@@ -19553,7 +19627,7 @@
     "Punchline": "Companion plugin for enhanced functionality.",
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "LastUpdate": "1777498139",
+    "LastUpdate": 1777498139,
     "DownloadLinkInstall": "https://github.com//GiR-Zippo/Hypnotoad-Plugin/releases/download/0.0.3.2/latest.zip",
     "DownloadLinkTesting": "https://github.com//GiR-Zippo/Hypnotoad-Plugin/releases/download/0.0.3.2/latest.zip",
     "DownloadLinkUpdate": "https://github.com//GiR-Zippo/Hypnotoad-Plugin/releases/download/0.0.3.2/latest.zip",
@@ -19663,6 +19737,7 @@
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://github.com/QiongHHHZZZ/Ices-Cosmic-Exploration/releases/download/v1.0.0.7000/ICE.zip",
     "DownloadLinkUpdate": "https://github.com/QiongHHHZZZ/Ices-Cosmic-Exploration/releases/download/v1.0.0.7000/ICE.zip",
+    "LastUpdate": 1796040609,
     "Categories": [
       "automation",
       "crafting"
@@ -19787,6 +19862,7 @@
     "DownloadLinkInstall": "https://github.com/J3sven/J3Plugins/releases/download/iinact-native-overlay-v0.2.2.0/IINACTNativeOverlay.zip",
     "DownloadLinkTesting": "https://github.com/J3sven/J3Plugins/releases/download/iinact-native-overlay-v0.2.2.0/IINACTNativeOverlay.zip",
     "DownloadLinkUpdate": "https://github.com/J3sven/J3Plugins/releases/download/iinact-native-overlay-v0.2.2.0/IINACTNativeOverlay.zip",
+    "LastUpdate": 1778323046,
     "Categories": [
       "combat",
       "qol"
@@ -19881,7 +19957,7 @@
     "DownloadLinkUpdate": "https://github.com/WigglyMuffin/Influx/releases/download/v7.5.4/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/WigglyMuffin/DalamudPlugins/main/icons/Influx.png",
     "InternalName": "Influx",
-    "LastUpdate": "1779242297",
+    "LastUpdate": 1779242297,
     "Name": "Influx",
     "Punchline": "Sync game stats to InfluxDB or QuestDB",
     "RepoUrl": "https://github.com/WigglyMuffin/Influx",
@@ -20048,7 +20124,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://github.com/finor-a/inventory-plus-ffxiv-dalamud/releases/download/v0.3.6/InventoryPlus.zip",
     "DownloadLinkUpdate": "https://github.com/finor-a/inventory-plus-ffxiv-dalamud/releases/download/v0.3.6/InventoryPlus.zip",
-    "LastUpdate": "1797338496",
+    "LastUpdate": 1797338496,
     "SourceRepo": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json",
     "Categories": [
       "automation",
@@ -20159,7 +20235,7 @@
     "DownloadLinkTesting": "https://github.com/KangasZ/DalamudPluginRepository/raw/main/plugins/KangasTweaks/latest.zip",
     "DownloadLinkUpdate": "https://github.com/KangasZ/DalamudPluginRepository/raw/main/plugins/KangasTweaks/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1786476252",
+    "LastUpdate": 1786476252,
     "Categories": [
       "qol"
     ],
@@ -20201,7 +20277,7 @@
     "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/KeyboundBrawler/latest.zip",
     "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/KeyboundBrawler/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1793885668",
+    "LastUpdate": 1793885668,
     "RepoUrl": "https://github.com/NiGuangOwO/DalamudPlugins",
     "Categories": [
       "automation"
@@ -20384,6 +20460,7 @@
     "DownloadLinkUpdate": "https://github.com/ShiftyKiwi/KiwiRichPresence/releases/latest/download/KiwiRichPresence-latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/ShiftyKiwi/KiwiRichPresence/main/KiwiRichPresence/icon.png",
     "Changelog": "Added Beastmaster (BST) support for FFXIV Patch 7.56.",
+    "LastUpdate": 1789583813,
     "Categories": [
       "social"
     ],
@@ -20523,6 +20600,7 @@
       "utility"
     ],
     "Changelog": "### Fixed\n- The event extender offers to keep an ended event only in zones that hold its scenery, and each such zone gets its own offer; before, whichever zone you stood in consumed the only offer, even with nothing there to keep\n- A queued scenery change that the game applied late, after Komos had stopped waiting for it, is no longer mistaken for server scenery, so disabling Komos restores the real server state in that case too\n\n### New\n- Keep and Dismiss buttons in the window for ended events; the chat command still works\n- Zone names in the window and in chat replies instead of bare territory numbers\n- The installer listing now carries the release notes and a category",
+    "LastUpdate": 1788632624,
     "Categories": [
       "glamour"
     ],
@@ -20570,6 +20648,7 @@
     "RepoTitle": "Dhog",
     "SourceRepoName": "Krangler",
     "SourceRepoUrl": "https://github.com/McVaxius/Krangler",
+    "LastUpdate": 1797084884,
     "Categories": [
       "glamour",
       "qol"
@@ -20627,6 +20706,7 @@
     "DownloadLinkUpdate": "https://github.com/ktisis-tools/Ktisis/releases/download/v0.4.1.2/latest.zip",
     "DownloadCount": 1264274,
     "Punchline": "集体动作姿势编辑工具。",
+    "LastUpdate": 1789584369,
     "Categories": [
       "glamour"
     ],
@@ -20843,7 +20923,7 @@
     "DownloadLinkInstall": "https://github.com/OkuKatsu/DalamudRepo/raw/master/Plugins/LalaName/latest.zip",
     "DownloadLinkUpdate": "https://github.com/OkuKatsu/DalamudRepo/raw/master/Plugins/LalaName/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1778936058",
+    "LastUpdate": 1778936058,
     "RepoUrl": "https://github.com/OkuKatsu/DalamudRepo",
     "Categories": [
       "glamour"
@@ -20934,6 +21014,7 @@
     "DownloadCount": 0,
     "LastUpdated": "1796985934",
     "RepoUrl": "https://github.com/NaokiEgusa/NaokiEgusaPlugins",
+    "LastUpdate": 1796985934,
     "Categories": [
       "misc"
     ],
@@ -20990,7 +21071,7 @@
       ""
     ],
     "DownloadCount": 0,
-    "LastUpdate": "0",
+    "LastUpdate": 1794800272,
     "Categories": [
       "automation",
       "crafting"
@@ -21060,7 +21141,7 @@
       ""
     ],
     "DownloadCount": 0,
-    "LastUpdate": "0",
+    "LastUpdate": 1794801623,
     "Categories": [
       "combat",
       "automation",
@@ -21128,7 +21209,7 @@
       ""
     ],
     "DownloadCount": 0,
-    "LastUpdate": "0",
+    "LastUpdate": 1794800233,
     "TestingAssemblyVersion": "1.3.1.9",
     "TestingDalamudApiLevel": 15,
     "Categories": [
@@ -21190,7 +21271,7 @@
       ""
     ],
     "DownloadCount": 0,
-    "LastUpdate": "0",
+    "LastUpdate": 1794800253,
     "TestingAssemblyVersion": "0.0.3.15",
     "TestingDalamudApiLevel": 15,
     "Categories": [
@@ -21265,7 +21346,7 @@
       ""
     ],
     "DownloadCount": 0,
-    "LastUpdate": "0",
+    "LastUpdate": 1794804312,
     "Categories": [
       "glamour",
       "qol",
@@ -21335,7 +21416,7 @@
       ""
     ],
     "DownloadCount": 0,
-    "LastUpdate": "0",
+    "LastUpdate": 1794801650,
     "Changelog": "v0.1.5.6 (2026-11-15) [testing]\n- The Refresh threshold and Low-food warning sliders accept a typed value again (Ctrl+click or double-click) and keyboard or gamepad steps.\n- The help text of the Log food decisions switch names the log line prefix again, and the helper line under the master switch is back.\n- The What's new window and the Report a problem popup now use the same custom window style as the plugin windows.\n\nv0.1.5.5 (2026-11-15) [testing]\n- The window was polished for the real in-game font and scale: text no longer clips or sits against card borders.\n- The settings window scrolls as one page with even side margins, so toggles, buttons and values sit well inside their cards.\n- On wide windows the two columns are balanced: Diagnostics sits under Food selection, leaving no large empty card at the end of the page.\n- Job and food pickers are bordered fields with a chevron; the list opens with the search box, then None or Default, then the entries.\n- The title bar has a bordered brand chip, a fixed-width status pill showing only the state word and a drawn close button with a tooltip; the footer Stop button is red-tinted.\n\nv0.1.5.4 (2026-11-15) [testing]\n- The settings window has been redesigned as a responsive card layout: a custom header with a close button instead of the native title bar, no outer scrollbar, switch-style toggles, live requirements and counts, cards that adapt to the window size, and a persistent footer with the live state and a Stop button that only turns the automation off. Food selection, fallback behavior, saved settings and automation are unchanged.\n\nv0.1.5.3 (2026-11-14) [testing]\n- The plugin windows have been rebuilt on the shared LalaUiKit: one consistent layout with themed section headers, unified spacing and colour accents. All settings and behaviour are unchanged, and existing configuration loads as-is.\n\nv0.1.5.2 (2026-11-10) [testing]\n- Rebuilt against the Dalamud 15.0.4.0 payload for game patch 7.58. No functional changes.\n\nv0.1.5.1 (2026-10-03) [testing]\n- **Quick controls for the Lazy Hub window.** The plugin now offers auto-eating, \"Only in combat duties\", the minutes of food left before eating again and the low-food warning with its count to Lazy Hub (`/lazy`) over Dalamud IPC, so they can be changed from one window next to the other lalalazy plugins. Each change does exactly what the matching setting in the plugin's own window does.\n- Testing channel only; the production channel is unchanged.\n- Without Lazy Hub installed the plugin behaves exactly as before.",
     "TestingDalamudApiLevel": 15,
     "TestingAssemblyVersion": "0.1.5.6",
@@ -21407,7 +21488,7 @@
       ""
     ],
     "DownloadCount": 0,
-    "LastUpdate": "0",
+    "LastUpdate": 1794800207,
     "Categories": [
       "misc"
     ],
@@ -21468,7 +21549,7 @@
       ""
     ],
     "DownloadCount": 0,
-    "LastUpdate": "0",
+    "LastUpdate": 1794062514,
     "Categories": [
       "combat",
       "automation",
@@ -21541,7 +21622,7 @@
       ""
     ],
     "DownloadCount": 0,
-    "LastUpdate": "0",
+    "LastUpdate": 1796055737,
     "Categories": [
       "automation",
       "qol"
@@ -21632,7 +21713,7 @@
     ],
     "InternalName": "LazyLoot",
     "RepoUrl": "https://github.com/PunishXIV/LazyLoot",
-    "DownloadCount": 261327,
+    "DownloadCount": 261330,
     "LastUpdate": 1796753221,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/9/LazyLoot/versions/5.4.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/9/LazyLoot/versions/5.4.0.0/update/latest.zip",
@@ -21707,7 +21788,7 @@
       ""
     ],
     "DownloadCount": 0,
-    "LastUpdate": "0",
+    "LastUpdate": 1794850769,
     "Categories": [
       "automation",
       "crafting"
@@ -21774,7 +21855,7 @@
       ""
     ],
     "DownloadCount": 0,
-    "LastUpdate": "0",
+    "LastUpdate": 1794800155,
     "Categories": [
       "glamour",
       "automation"
@@ -21839,7 +21920,7 @@
       ""
     ],
     "DownloadCount": 0,
-    "LastUpdate": "0",
+    "LastUpdate": 1794804331,
     "TestingAssemblyVersion": "0.0.3.8",
     "TestingDalamudApiLevel": 15,
     "Categories": [
@@ -21899,7 +21980,7 @@
       ""
     ],
     "DownloadCount": 0,
-    "LastUpdate": "0",
+    "LastUpdate": 1794800132,
     "TestingAssemblyVersion": "3.2.3.31",
     "TestingDalamudApiLevel": 15,
     "Categories": [
@@ -21943,7 +22024,7 @@
     "InternalName": "LeaderTargetSync",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 0,
+    "LastUpdate": 1780527590,
     "Punchline": "Repeatedly assists the party leader.",
     "RepoUrl": "https://github.com/Naru6780/LeaderTargetSync",
     "Tags": [
@@ -21992,7 +22073,7 @@
     "DownloadLinkInstall": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/LeashPlugin/latest.zip",
     "DownloadLinkUpdate": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/LeashPlugin/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1797327730",
+    "LastUpdate": 1797327730,
     "RepoUrl": "https://github.com/twelvehouse/DalamudPlugins",
     "Categories": [
       "glamour",
@@ -22054,6 +22135,7 @@
     "DownloadLinkInstall": "https://github.com/Eauldane/Ledger/releases/download/2.0.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/Eauldane/Ledger/releases/download/2.0.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Eauldane/Ledger/releases/download/2.0.0.0/latest.zip",
+    "LastUpdate": 1795084125,
     "Categories": [
       "audio"
     ],
@@ -22101,6 +22183,7 @@
     "DownloadLinkInstall": "https://github.com/paissaheavyindustries/Lemegeton/releases/download/v1.0.8.7/Lemegeton_1_0_8_7.zip",
     "DownloadLinkTesting": "https://github.com/paissaheavyindustries/Lemegeton/releases/download/v1.0.8.7/Lemegeton_1_0_8_7.zip",
     "DownloadLinkUpdate": "https://github.com/paissaheavyindustries/Lemegeton/releases/download/v1.0.8.7/Lemegeton_1_0_8_7.zip",
+    "LastUpdate": 1790775748,
     "Categories": [
       "misc"
     ],
@@ -22142,7 +22225,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/yasatoma/MyDalamudPlugins/master/plugins/LeveDelivery/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/yasatoma/MyDalamudPlugins/master/plugins/LeveDelivery/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1777601186",
+    "LastUpdate": 1777601186,
     "Categories": [
       "automation"
     ],
@@ -22292,6 +22375,7 @@
     "DownloadLinkTesting": "https://git.lightless-sync.org/Lightless-Sync/LightlessClient/releases/download/testing/LightlessClient.zip",
     "DownloadLinkUpdate": "https://git.lightless-sync.org/Lightless-Sync/LightlessClient/releases/download/3.3.3.0/LightlessClient.zip",
     "SourceRepo": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json",
+    "LastUpdate": 1795438037,
     "Categories": [
       "glamour",
       "automation"
@@ -22348,6 +22432,7 @@
     "DownloadLinkInstall": "https://github.com/devoreofox/LittleLuxuries/releases/latest/download/LittleLuxuries.zip",
     "DownloadLinkUpdate": "https://github.com/devoreofox/LittleLuxuries/releases/latest/download/LittleLuxuries.zip",
     "DownloadLinkTesting": "https://github.com/devoreofox/LittleLuxuries/releases/latest/download/LittleLuxuries.zip",
+    "LastUpdate": 1794405581,
     "Categories": [
       "qol"
     ],
@@ -22386,7 +22471,7 @@
     "DalamudApiLevel": 15,
     "IsTestingExclusive": "False",
     "DownloadCount": 69696969,
-    "LastUpdate": 0,
+    "LastUpdate": 1797343852,
     "LoadPriority": 69420,
     "DownloadLinkInstall": "https://github.com/bees-xiv/bees-repo/releases/latest/download/LMeter.zip",
     "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/LMeter.zip",
@@ -22446,6 +22531,7 @@
     "IconUrl": "https://raw.githubusercontent.com/Jrogo7/LocationInfo/master/images/icon.png",
     "AcceptsFeedback": true,
     "DownloadCount": 0,
+    "LastUpdate": 1777858850,
     "Categories": [
       "qol"
     ],
@@ -22501,6 +22587,7 @@
     "DownloadLinkInstall": "https://github.com/CordeliaMist/Loci/releases/download/0.1.3.13/Loci_v0.1.3.13.zip",
     "DownloadLinkUpdate": "https://github.com/CordeliaMist/Loci/releases/download/0.1.3.13/Loci_v0.1.3.13.zip",
     "DownloadLinkTesting": "https://github.com/CordeliaMist/Loci/releases/download/0.1.3.13/Loci_v0.1.3.13.zip",
+    "LastUpdate": 1792678861,
     "Categories": [
       "glamour",
       "qol"
@@ -22560,6 +22647,7 @@
     "DownloadLinkUpdate": "https://github.com/Eisenhuth/dalamud-logchamp/releases/latest/download/latest.zip",
     "DownloadCount": 8778,
     "LastUpdated": 1777603005,
+    "LastUpdate": 1777603005,
     "Categories": [
       "automation"
     ],
@@ -22678,6 +22766,7 @@
     "RepoTitle": "Dhog",
     "SourceRepoName": "LootGoblin",
     "SourceRepoUrl": "https://github.com/McVaxius/LootGoblin",
+    "LastUpdate": 1797249045,
     "Categories": [
       "automation",
       "qol"
@@ -22734,6 +22823,7 @@
     "DownloadLinkInstall": "https://plugin.lop-sync.com/download/LoporritSync-v1.15.3.0.zip",
     "DownloadLinkTesting": "https://plugin.lop-sync.com/download/LoporritSync-v1.15.3.0.zip",
     "DownloadLinkUpdate": "https://plugin.lop-sync.com/download/LoporritSync-v1.15.3.0.zip",
+    "LastUpdate": 1795397883,
     "Categories": [
       "glamour",
       "automation",
@@ -22797,6 +22887,7 @@
     "DownloadLinkInstall": "https://github.com/senko-forks/LopVisibility/releases/download/LopVisibility-v1.1.10.0/LopVisibility-v1.1.10.0.zip",
     "DownloadLinkTesting": "https://github.com/senko-forks/LopVisibility/releases/download/LopVisibility-v1.1.10.0/LopVisibility-v1.1.10.0.zip",
     "DownloadLinkUpdate": "https://github.com/senko-forks/LopVisibility/releases/download/LopVisibility-v1.1.10.0/LopVisibility-v1.1.10.0.zip",
+    "LastUpdate": 1786198621,
     "Categories": [
       "qol"
     ],
@@ -22833,7 +22924,7 @@
     "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/LuckyStar/latest.zip",
     "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/LuckyStar/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1793885668",
+    "LastUpdate": 1793885668,
     "RepoUrl": "https://github.com/NiGuangOwO/DalamudPlugins",
     "Categories": [
       "automation"
@@ -22922,6 +23013,7 @@
     "DownloadLinkInstall": "https://github.com/Aida-Enna/XIVPlugins/blob/main/Plogon/MacroChainRedux.zip?raw=true",
     "DownloadLinkTesting": "https://github.com/Aida-Enna/XIVPlugins/blob/main/Plogon/MacroChainRedux.zip?raw=true",
     "DownloadLinkUpdate": "https://github.com/Aida-Enna/XIVPlugins/blob/main/Plogon/MacroChainRedux.zip?raw=true",
+    "LastUpdate": 1766041915,
     "Categories": [
       "glamour",
       "automation",
@@ -22981,7 +23073,7 @@
     "IsHide": "false",
     "IsTestingExclusive": "false",
     "AcceptsFeedback": "false",
-    "LastUpdate": "1777498083",
+    "LastUpdate": 1777498083,
     "DownloadLinkInstall": "https://github.com/GiR-Zippo/Macrology/releases/download/1.0.5.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GiR-Zippo/Macrology/releases/download/1.0.5.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GiR-Zippo/Macrology/releases/download/1.0.5.0/latest.zip",
@@ -23153,6 +23245,7 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "AcceptsFeedback": true,
+    "LastUpdate": 1793302155,
     "Categories": [
       "automation",
       "qol"
@@ -23216,7 +23309,7 @@
     "DownloadLinkUpdate": "https://grindless.pages.dev/plugins/Mahjong.Plugin.Dalamud/0.2.1.0/latest.zip",
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/Mahjong.Plugin.Dalamud/0.2.1.0/latest.zip",
     "AcceptsFeedback": true,
-    "LastUpdate": "1793718801",
+    "LastUpdate": 1793718801,
     "originRepository": "https://grindless.pages.dev/repo.json",
     "Categories": [
       "automation"
@@ -23277,7 +23370,7 @@
       "utility"
     ],
     "IsTestingExclusive": false,
-    "LastUpdate": "1781783482",
+    "LastUpdate": 1781783482,
     "Categories": [
       "qol"
     ],
@@ -23331,6 +23424,7 @@
     ],
     "Changelog": "Updated for Dalamud API 15 and FFXIV Patch 7.5 dye consolidation.",
     "TestingChangelog": "Testing build updated for Dalamud API 15 and FFXIV Patch 7.5 dye consolidation.",
+    "LastUpdate": 1779037634,
     "Categories": [
       "crafting",
       "qol",
@@ -23399,6 +23493,7 @@
     "SourceRepoName": "MandervilleHelper",
     "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins",
     "RepoUrl": "https://github.com/Kyuuso/dalamud-plugins",
+    "LastUpdate": 1796852010,
     "Categories": [
       "automation",
       "crafting",
@@ -23528,6 +23623,7 @@
     "DownloadLinkInstall": "https://github.com/tigurand/MapFocus/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/tigurand/MapFocus/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/tigurand/MapFocus/releases/latest/download/latest.zip",
+    "LastUpdate": 1793134562,
     "Categories": [
       "qol"
     ],
@@ -23567,7 +23663,7 @@
     ],
     "InternalName": "MappingTheRealm",
     "RepoUrl": "https://github.com/Knightmore/MappingTheRealm",
-    "DownloadCount": 65023,
+    "DownloadCount": 65033,
     "LastUpdate": 1797083287,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/189/MappingTheRealm/versions/1.0.0.24/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/189/MappingTheRealm/versions/1.0.0.24/update/latest.zip",
@@ -23684,6 +23780,7 @@
     "DownloadLinkInstall": "https://delivery-enam.playersync.io/download/plugin/install.zip",
     "DownloadLinkTesting": "https://delivery-enam.playersync.io/download/plugin/testing.zip",
     "DownloadLinkUpdate": "https://delivery-enam.playersync.io/download/plugin/update.zip",
+    "LastUpdate": 1796150921,
     "Categories": [
       "glamour",
       "automation"
@@ -23793,6 +23890,7 @@
     "DownloadLinkInstall": "https://github.com/dexcss/MarketHelper/releases/latest/download/MarketHelper.zip",
     "DownloadLinkUpdate": "https://github.com/dexcss/MarketHelper/releases/latest/download/MarketHelper.zip",
     "DownloadLinkTesting": "https://github.com/dexcss/MarketHelper/releases/latest/download/MarketHelper.zip",
+    "LastUpdate": 1793479795,
     "Categories": [
       "glamour",
       "automation",
@@ -23858,7 +23956,7 @@
     "InternalName": "Mascaron",
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "LastUpdate": 0,
+    "LastUpdate": 1794686278,
     "Punchline": "Sculpt your face visually. (and send it straight to Customize+)",
     "RepoUrl": "https://github.com/amatiramisu/mascaron",
     "Tags": [
@@ -24019,7 +24117,7 @@
     "IconUrl": "https://i.imgur.com/uFq8py7.png",
     "Changelog": "Bars: submenus now honor No background. New layout options for the bar and each submenu: background color (with transparency), button color and opacity; each button can also set its own background color.",
     "DownloadCount": 0,
-    "LastUpdate": "1797276096",
+    "LastUpdate": 1797276096,
     "DownloadLinkInstall": "https://github.com/zunetrix/MasterOfPuppets/releases/download/v1.15.0.286/MasterOfPuppets-1.15.0.286.zip",
     "DownloadLinkUpdate": "https://github.com/zunetrix/MasterOfPuppets/releases/download/v1.15.0.286/MasterOfPuppets-1.15.0.286.zip",
     "originRepository": "https://raw.githubusercontent.com/zunetrix/DalamudPlugins/main/pluginmaster.json",
@@ -24079,7 +24177,7 @@
     "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/MechanicSim/latest.zip",
     "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/MechanicSim/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1793885668",
+    "LastUpdate": 1793885668,
     "RepoUrl": "https://github.com/NiGuangOwO/DalamudPlugins",
     "Categories": [
       "misc"
@@ -24121,6 +24219,7 @@
     ],
     "TestingAssemblyVersion": "0.1.58.1",
     "TestingDalamudApiLevel": 15,
+    "LastUpdate": 1794474299,
     "Categories": [
       "glamour"
     ],
@@ -24231,7 +24330,7 @@
     "IsHide": false,
     "IsTestingExclusive": "False",
     "DownloadCount": 221454,
-    "LastUpdate": "1790833598",
+    "LastUpdate": 1790833598,
     "DownloadLinkInstall": "https://github.com/pffxivtools/ffxiv-bard-plugins-linux/releases/download/MidiBard2-3.2.5.6/MidiBard2-3.2.5.6.zip",
     "DownloadLinkTesting": "https://github.com/pffxivtools/ffxiv-bard-plugins-linux/releases/download/MidiBard2-3.2.5.6/MidiBard2-3.2.5.6.zip",
     "DownloadLinkUpdate": "https://github.com/pffxivtools/ffxiv-bard-plugins-linux/releases/download/MidiBard2-3.2.5.6/MidiBard2-3.2.5.6.zip",
@@ -24300,6 +24399,7 @@
     "DownloadLinkInstall": "https://github.com/ghosy27/Mingi-Synchronos-client/releases/download/v1.0.4.1/MingiSynchronos.zip",
     "DownloadLinkTesting": "https://github.com/ghosy27/Mingi-Synchronos-client/releases/download/v1.0.4.1/MingiSynchronos.zip",
     "DownloadLinkUpdate": "https://github.com/ghosy27/Mingi-Synchronos-client/releases/download/v1.0.4.1/MingiSynchronos.zip",
+    "LastUpdate": 1786315787,
     "Categories": [
       "glamour",
       "automation"
@@ -24494,6 +24594,7 @@
     ],
     "LastUpdated": 1778923750,
     "DownloadCount": 0,
+    "LastUpdate": 1778923750,
     "Categories": [
       "combat",
       "glamour",
@@ -24562,6 +24663,7 @@
     "DownloadLinkInstall": "https://github.com/InitialDet/MinionRoulette/releases/download/1.2.0.3/latest.zip",
     "DownloadLinkTesting": "https://github.com/InitialDet/MinionRoulette/releases/download/1.2.0.3/latest.zip",
     "DownloadLinkUpdate": "https://github.com/InitialDet/MinionRoulette/releases/download/1.2.0.3/latest.zip",
+    "LastUpdate": 1778193330,
     "Categories": [
       "qol"
     ],
@@ -24714,7 +24816,7 @@
     "DownloadLinkInstall": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/MixArmoireIntoDresser/latest.zip",
     "DownloadLinkUpdate": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/MixArmoireIntoDresser/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1797327730",
+    "LastUpdate": 1797327730,
     "RepoUrl": "https://github.com/twelvehouse/DalamudPlugins",
     "Categories": [
       "glamour",
@@ -24778,6 +24880,7 @@
       "utility"
     ],
     "Changelog": "### New — First Public Release\n- One window for all your characters: every character down the left, one character's checklist on the right. A character appears after you log into it once with Mnemosyne running\n- Seven categories read from the game (story, jobs, events, dailies and weeklies, content, collections, money) and My tasks, the tasks you add yourself\n- All tasks: everything still to do on any character in one list, with pin, priority, snooze until the next reset, and hide\n- All characters: a sortable table of every character, with gil, ventures ready, bag space and company seals\n- Totals: each currency added up across your characters, and a graph of your gil over time\n- Roles: give a character a role, such as a retainer mule, and only what the role tracks counts toward its number\n- One chat line at login and a count in the server info bar; optional reminders for the daily reset, events ending, Wondrous Tails, house visits and My tasks before reset\n- Export and import, to move your characters to another PC or keep a copy\n- An optional button that switches to a character through Lifestream\n- Nothing leaves your PC: Mnemosyne has no network code, does not use the Lodestone, and never writes to the game",
+    "LastUpdate": 1791297128,
     "Categories": [
       "glamour"
     ],
@@ -24892,6 +24995,7 @@
     "IconUrl": "https://static.meowrs.com/Plugins/MogDub/icon.png",
     "Changelog": "",
     "DownloadCount": 1014,
+    "LastUpdate": 1797261912,
     "Categories": [
       "qol"
     ],
@@ -25088,6 +25192,7 @@
     "RepoTitle": "Dhog",
     "SourceRepoName": "MOGTOME",
     "SourceRepoUrl": "https://github.com/McVaxius/MOGTOME",
+    "LastUpdate": 1797204690,
     "Categories": [
       "combat",
       "automation",
@@ -25141,7 +25246,7 @@
     ],
     "InternalName": "MogVault",
     "RepoUrl": "https://github.com/Knightmore/MogVault",
-    "DownloadCount": 4005,
+    "DownloadCount": 4017,
     "LastUpdate": 1797331996,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/186/MogVault/versions/1.0.0.6/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/186/MogVault/versions/1.0.0.6/update/latest.zip",
@@ -25214,6 +25319,7 @@
     "DownloadLinkInstall": "https://github.com/RoseOfficial/Moirai/releases/download/v0.5.0/Moirai.zip",
     "DownloadLinkTesting": "https://github.com/RoseOfficial/Moirai/releases/download/v0.5.0/Moirai.zip",
     "DownloadLinkUpdate": "https://github.com/RoseOfficial/Moirai/releases/download/v0.5.0/Moirai.zip",
+    "LastUpdate": 1791781266,
     "Categories": [
       "automation"
     ],
@@ -25261,6 +25367,7 @@
     "RepoTitle": "Dhog",
     "SourceRepoName": "mom-public",
     "SourceRepoUrl": "https://github.com/McVaxius/mom-public",
+    "LastUpdate": 1797085325,
     "Categories": [
       "qol"
     ],
@@ -25308,6 +25415,7 @@
       "Sea Of Stars"
     ],
     "DownloadCount": 42691,
+    "LastUpdate": 1780644075,
     "Categories": [
       "glamour"
     ],
@@ -25475,6 +25583,7 @@
     "DownloadLinkUpdate": "https://github.com/WINDOWCOLLAPSIBLE/someutils/raw/master/plugins/MPTickBarFork/latest.zip",
     "DownloadCount": 0,
     "LastUpdated": "1793810616",
+    "LastUpdate": 1793810616,
     "Categories": [
       "combat",
       "automation",
@@ -25632,6 +25741,7 @@
       "deezer",
       "spotify"
     ],
+    "LastUpdate": 1781724448,
     "Categories": [
       "qol",
       "audio"
@@ -25675,7 +25785,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "DownloadCount": 0,
-    "LastUpdate": 0,
+    "LastUpdate": 1782266521,
     "LoadPriority": 0,
     "LoadRequiredState": 0,
     "LoadSync": false,
@@ -25731,6 +25841,7 @@
     "DownloadLinkUpdate": "https://github.com/Eisenhuth/dalamud-nael/releases/latest/download/latest.zip",
     "DownloadCount": 18992,
     "LastUpdated": 1777603048,
+    "LastUpdate": 1777603048,
     "Categories": [
       "qol"
     ],
@@ -25820,7 +25931,7 @@
     "InternalName": "NamazuFlippers",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1783224738",
+    "LastUpdate": 1783224738,
     "LoadPriority": 0,
     "LoadRequiredState": 0,
     "LoadSync": false,
@@ -25900,6 +26011,7 @@
       "ui",
       "raiding"
     ],
+    "LastUpdate": 1795165913,
     "Categories": [
       "combat",
       "qol"
@@ -25945,7 +26057,7 @@
     "DownloadLinkInstall": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/NearCameraVisible/latest.zip",
     "DownloadLinkUpdate": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/NearCameraVisible/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1797327730",
+    "LastUpdate": 1797327730,
     "RepoUrl": "https://github.com/twelvehouse/DalamudPlugins",
     "Categories": [
       "glamour",
@@ -26115,6 +26227,7 @@
     "DownloadLinkTesting": "https://github.com/Meisterlala/NekoFans/releases/download/1.0.11-NSFW/NekoFansLewd.zip",
     "DownloadLinkUpdate": "https://github.com/Meisterlala/NekoFans/releases/download/1.0.11-NSFW/NekoFansLewd.zip",
     "IsThirdParty": "True",
+    "LastUpdate": 1777643992,
     "Categories": [
       "nsfw"
     ],
@@ -26167,6 +26280,7 @@
       "commands",
       "QoL"
     ],
+    "LastUpdate": 1778191207,
     "Categories": [
       "combat",
       "glamour",
@@ -26288,6 +26402,7 @@
       "Other"
     ],
     "Version": "0.0.4.8",
+    "LastUpdate": 1780579985,
     "Categories": [
       "combat",
       "glamour",
@@ -26351,6 +26466,7 @@
       "Other"
     ],
     "Version": "0.0.2.0",
+    "LastUpdate": 1779201175,
     "Categories": [
       "glamour",
       "qol"
@@ -26460,7 +26576,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/NoClippy.zip",
     "DownloadCount": 69696969,
-    "LastUpdate": "1777510404",
+    "LastUpdate": 1777510404,
     "Categories": [
       "qol",
       "combat"
@@ -26514,6 +26630,7 @@
     "DownloadLinkUpdate": "https://github.com/Paparogue/NoClippyUnchained/releases/download/v1.0.4/NCU_v.1.0.4.zip",
     "DownloadLinkTesting": "https://github.com/Paparogue/NoClippyUnchained/releases/download/v1.0.4/NCU_v.1.0.4.zip",
     "IconUrl": "https://raw.githubusercontent.com/Paparogue/NoClippyUnchained/master/noclippyunchained.png",
+    "LastUpdate": 1777604863,
     "Categories": [
       "glamour",
       "qol"
@@ -26568,6 +26685,7 @@
     "Changelog": "",
     "TestingAssemblyVersion": "0.5.2",
     "IconUrl": "https://raw.githubusercontent.com/nomenclature-xiv/Nomenclature/main/Images/nomenclature.png",
+    "LastUpdate": 1746332595,
     "Categories": [
       "qol"
     ],
@@ -26623,6 +26741,7 @@
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/releases/download/7.5.8.4/latest.zip",
     "Changelog": "## What's Changed\r\n* Update RebornMaterial for fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/NoSillyReborn/pull/9\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/NoSillyReborn/compare/7.5.8.3...7.5.8.4",
     "DownloadCount": 10484,
+    "LastUpdate": 1797212324,
     "Categories": [
       "combat",
       "automation"
@@ -26679,6 +26798,7 @@
     ],
     "AssemblyVersion": "0.2.0.0",
     "DownloadLinkInstall": "https://github.com/Waitsnake/NotesPal/releases/download/0.2.0/Release.zip",
+    "LastUpdate": 1777648678,
     "Categories": [
       "social"
     ],
@@ -26723,7 +26843,7 @@
     "DownloadLinkUpdate": "https://github.com/D3FVLT/Notificator/releases/latest/download/Notificator.zip",
     "IconUrl": "https://raw.githubusercontent.com/D3FVLT/Notificator/main/images/icon.png",
     "InternalName": "Notificator",
-    "LastUpdate": "1746090120",
+    "LastUpdate": 1746090120,
     "Punchline": "Telegram notifications for FFXIV events",
     "RepoUrl": "https://github.com/D3FVLT/Notificator",
     "Tags": [
@@ -26769,7 +26889,7 @@
     "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/NyaDamagePrediction/latest.zip",
     "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/NyaDamagePrediction/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1793885668",
+    "LastUpdate": 1793885668,
     "RepoUrl": "https://github.com/NiGuangOwO/DalamudPlugins",
     "Categories": [
       "combat"
@@ -26810,7 +26930,7 @@
     "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/NyaDraw/latest.zip",
     "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/NyaDraw/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1795849303",
+    "LastUpdate": 1795849303,
     "RepoUrl": "https://github.com/NiGuangOwO/DalamudPlugins",
     "Categories": [
       "glamour"
@@ -26914,7 +27034,7 @@
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://github.com/flawedBliss/occultbuddy/releases/download/v1.0.0.6/latest.zip",
     "DownloadLinkUpdate": "https://github.com/flawedBliss/occultbuddy/releases/download/v1.0.0.6/latest.zip",
-    "LastUpdate": "1779120150",
+    "LastUpdate": 1779120150,
     "Categories": [
       "automation"
     ],
@@ -26957,7 +27077,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://github.com/gerulla/occultwindowbegone/releases/download/v1.0.1/OccultWindowBeGone.zip",
     "DownloadLinkUpdate": "https://github.com/gerulla/occultwindowbegone/releases/download/v1.0.1/OccultWindowBeGone.zip",
-    "LastUpdate": "1783727721",
+    "LastUpdate": 1783727721,
     "Tags": [
       "occult crescent",
       "widget",
@@ -27014,6 +27134,7 @@
       "emote",
       "target"
     ],
+    "LastUpdate": 1778499189,
     "Categories": [
       "qol",
       "social"
@@ -27064,7 +27185,7 @@
     "DownloadLinkTesting": "https://github.com/Catphinaud/OhHey-Fork/releases/download/v0.0.0.17/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Catphinaud/OhHey-Fork/releases/download/v0.0.0.17/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1777568268",
+    "LastUpdate": 1777568268,
     "Categories": [
       "qol",
       "social"
@@ -27108,7 +27229,7 @@
     "DownloadLinkInstall": "https://github.com/OkuKatsu/DalamudRepo/raw/master/Plugins/OkuLalafell/latest.zip",
     "DownloadLinkUpdate": "https://github.com/OkuKatsu/DalamudRepo/raw/master/Plugins/OkuLalafell/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1778936058",
+    "LastUpdate": 1778936058,
     "RepoUrl": "https://github.com/OkuKatsu/DalamudRepo",
     "Categories": [
       "misc"
@@ -27152,6 +27273,7 @@
     "IsTestingExclusive": false,
     "Punchline": "Intelligent rotation assistant for all combat jobs",
     "RepoUrl": "https://github.com/RoseOfficial/Olympus",
+    "LastUpdate": 1778103466,
     "Categories": [
       "combat"
     ],
@@ -27194,7 +27316,7 @@
     "AcceptsFeedback": true,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "LastUpdate": "1777664754",
+    "LastUpdate": 1777664754,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/mousseng/DalamudPlugins/main/plugins/omgcombo/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/mousseng/DalamudPlugins/main/plugins/omgcombo/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/mousseng/DalamudPlugins/main/plugins/omgcombo/latest.zip",
@@ -27228,7 +27350,7 @@
     "InternalName": "OnePiece",
     "RepoUrl": "https://github.com/dalamudx/onepiece",
     "DownloadCount": 67,
-    "LastUpdate": 1786379968000,
+    "LastUpdate": 1786379968,
     "DownloadLinkInstall": "https://github.com/dalamudx/onepiece/releases/download/v1.0.4.1/OnePiece.zip",
     "DownloadLinkUpdate": "https://github.com/dalamudx/onepiece/releases/download/v1.0.4.1/OnePiece.zip",
     "AssemblyVersion": "1.0.4.1",
@@ -27322,6 +27444,7 @@
     "DownloadLinkInstall": "https://github.com/helpful-fox-senko-san/OnlyTurbo/releases/download/OnlyTurbo-v0.0.0.4/OnlyTurbo-v0.0.0.4.zip",
     "DownloadLinkTesting": "https://github.com/helpful-fox-senko-san/OnlyTurbo/releases/download/OnlyTurbo-v0.0.0.4/OnlyTurbo-v0.0.0.4.zip",
     "DownloadLinkUpdate": "https://github.com/helpful-fox-senko-san/OnlyTurbo/releases/download/OnlyTurbo-v0.0.0.4/OnlyTurbo-v0.0.0.4.zip",
+    "LastUpdate": 1788913506,
     "Categories": [
       "qol"
     ],
@@ -27370,6 +27493,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadPriority": 0,
+    "LastUpdate": 1777669446,
     "Categories": [
       "combat",
       "audio"
@@ -27416,6 +27540,7 @@
     "DownloadLinkUpdate": "https://github.com/kelvin124124/OopsAllLalafellsSRE/releases/latest/download/latest.zip",
     "DownloadCount": 1,
     "LastUpdated": "1789217850",
+    "LastUpdate": 1789217850,
     "Categories": [
       "misc"
     ],
@@ -27459,6 +27584,7 @@
     "DownloadLinkTesting": "https://github.com/senko-forks/OopsAllNaked/releases/download/OopsAllNaked-v2.0.2.10/OopsAllNaked-v2.0.2.10.zip",
     "DownloadLinkUpdate": "https://github.com/senko-forks/OopsAllNaked/releases/download/OopsAllNaked-v2.0.2.10/OopsAllNaked-v2.0.2.10.zip",
     "DownloadCount": 595,
+    "LastUpdate": 1777731069,
     "Categories": [
       "nsfw"
     ],
@@ -27500,6 +27626,7 @@
     "DownloadLinkInstall": "https://github.com/tigurand/OopsAllNudist/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/tigurand/OopsAllNudist/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/tigurand/OopsAllNudist/releases/latest/download/latest.zip",
+    "LastUpdate": 1790945546,
     "Categories": [
       "nsfw"
     ],
@@ -27583,6 +27710,7 @@
     "DownloadLinkInstall": "https://github.com/exatrines/Oracle/releases/download/v1.3.4/Oracle.zip",
     "DownloadLinkUpdate": "https://github.com/exatrines/Oracle/releases/download/v1.3.4/Oracle.zip",
     "DownloadCount": 2277,
+    "LastUpdate": 1793344585,
     "Categories": [
       "combat",
       "automation",
@@ -27630,7 +27758,7 @@
     "Tags": [],
     "InternalName": "Orbwalker",
     "RepoUrl": "https://github.com/PunishXIV/Orbwalker",
-    "DownloadCount": 95249,
+    "DownloadCount": 95250,
     "LastUpdate": 1796162486,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/12/Orbwalker/versions/1.0.1.11/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/12/Orbwalker/versions/1.0.1.11/update/latest.zip",
@@ -27693,6 +27821,7 @@
     "DownloadLinkInstall": "https://github.com/AemiliusXIV/OrchestrionPlugin/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/AemiliusXIV/OrchestrionPlugin/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/AemiliusXIV/OrchestrionPlugin/releases/latest/download/latest.zip",
+    "LastUpdate": 1783892862,
     "Categories": [
       "audio"
     ],
@@ -27742,7 +27871,7 @@
     "DownloadLinkTesting": "https://github.com/altaint/MyDalamudPlugins/raw/main/plugins/P4Helper/latest.zip",
     "DownloadLinkUpdate": "https://github.com/altaint/MyDalamudPlugins/raw/main/plugins/P4Helper/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1784237696",
+    "LastUpdate": 1784237696,
     "Categories": [
       "combat"
     ],
@@ -27839,6 +27968,7 @@
     "DownloadLinkTesting": "https://github.com/helpful-fox-senko-san/PalaceBuddy/releases/download/PalaceBuddy-v0.0.4.0/PalaceBuddy-v0.0.4.0.zip",
     "DownloadLinkUpdate": "https://github.com/helpful-fox-senko-san/PalaceBuddy/releases/download/PalaceBuddy-v0.0.4.0/PalaceBuddy-v0.0.4.0.zip",
     "DownloadCount": 847,
+    "LastUpdate": 1777489363,
     "Categories": [
       "combat"
     ],
@@ -27918,7 +28048,7 @@
     ],
     "InternalName": "Palantir",
     "RepoUrl": "https://github.com/PunishXIV/Palantir",
-    "DownloadCount": 27845,
+    "DownloadCount": 27850,
     "LastUpdate": 1794057617,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/169/Palantir/versions/0.0.0.10/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/169/Palantir/versions/0.0.0.10/update/latest.zip",
@@ -27972,7 +28102,7 @@
     ],
     "InternalName": "PandorasBox",
     "RepoUrl": "https://github.com/PunishXIV/PandorasBox",
-    "DownloadCount": 1595556,
+    "DownloadCount": 1595609,
     "LastUpdate": 1797244629,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.7.0.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.7.0.7/update/latest.zip",
@@ -28034,6 +28164,7 @@
     "AssemblyVersion": "1.0.1.0",
     "DownloadLinkInstall": "https://github.com/Averthian/Papers-Please-Dalamud/releases/download/v1.0.1/PapersPlease.zip",
     "DownloadLinkUpdate": "https://github.com/Averthian/Papers-Please-Dalamud/releases/download/v1.0.1/PapersPlease.zip",
+    "LastUpdate": 1778211302,
     "Categories": [
       "glamour"
     ],
@@ -28176,6 +28307,7 @@
     "DownloadLinkInstall": "https://github.com/AemiliusXIV/PartySorter/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/AemiliusXIV/PartySorter/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/AemiliusXIV/PartySorter/releases/latest/download/latest.zip",
+    "LastUpdate": 1797121873,
     "Categories": [
       "glamour",
       "automation",
@@ -28249,6 +28381,7 @@
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.6/latest.zip",
     "Changelog": "## What's Changed\r\n* Update RebornMaterial nuget for various fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/pull/42\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/compare/7.5.8.5...7.5.8.6",
     "DownloadCount": 87861,
+    "LastUpdate": 1797211691,
     "Categories": [
       "combat"
     ],
@@ -28362,6 +28495,7 @@
     "IsTestingExclusive": "False",
     "DownloadLinkInstall": "https://github.com/rumia-moe/PatMeMoodles/releases/download/1.0.1.4/latest.zip",
     "DownloadLinkUpdate": "https://github.com/rumia-moe/PatMeMoodles/releases/download/1.0.1.4/latest.zip",
+    "LastUpdate": 1777536712,
     "Categories": [
       "glamour",
       "social"
@@ -28404,7 +28538,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "DownloadCount": 206,
-    "LastUpdate": 0,
+    "LastUpdate": 1797259196,
     "LoadPriority": 0,
     "DownloadLinkInstall": "https://github.com/BoxuChan/PeepingCat/releases/download/2.8.5.0/PeepingCat.zip",
     "DownloadLinkTesting": "https://github.com/BoxuChan/PeepingCat/releases/download/2.8.5.0/PeepingCat.zip",
@@ -28543,7 +28677,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "DownloadCount": 234214,
-    "LastUpdate": 0,
+    "LastUpdate": 1792400670,
     "LoadPriority": 69420,
     "LoadRequiredState": 2,
     "LoadSync": true,
@@ -28610,6 +28744,7 @@
     "DownloadLinkTesting": "https://github.com/monstersghost/PenumbraOrganizerPlugin/releases/download/0.7.2.0/PenumbraOrganizer.Plugin.zip",
     "IconUrl": "https://raw.githubusercontent.com/monstersghost/PenumbraOrganizerPlugin/main/PenumbraOrganizer.Plugin/images/icon.png",
     "RepoUrl": "https://github.com/monstersghost/PenumbraOrganizerPlugin",
+    "LastUpdate": 1796223914,
     "Categories": [
       "glamour"
     ],
@@ -28714,6 +28849,7 @@
     "LastUpdated": 0,
     "IsHide": false,
     "IsTestingExclusive": false,
+    "LastUpdate": 1780937225,
     "Categories": [
       "glamour"
     ],
@@ -28762,6 +28898,7 @@
     "DownloadLinkInstall": "https://github.com/devoreofox/persona/releases/latest/download/persona.zip",
     "DownloadLinkUpdate": "https://github.com/devoreofox/persona/releases/latest/download/persona.zip",
     "DownloadLinkTesting": "https://github.com/devoreofox/persona/releases/latest/download/persona.zip",
+    "LastUpdate": 1793239475,
     "Categories": [
       "glamour",
       "automation",
@@ -28865,6 +29002,7 @@
     "DownloadLinkTesting": "https://github.com/Milesnocte/PFLogs/releases/download/0.0.1.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Milesnocte/PFLogs/releases/download/0.0.1.0/latest.zip",
     "AcceptsFeedback": true,
+    "LastUpdate": 1777576209,
     "Categories": [
       "qol"
     ],
@@ -28951,7 +29089,7 @@
     "DownloadLinkTesting": "https://github.com/Catphinaud/PFReport/releases/download/v0.0.0.7/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Catphinaud/PFReport/releases/download/v0.0.0.7/latest.zip",
     "DownloadCount": 58,
-    "LastUpdate": "1778693958",
+    "LastUpdate": 1778693958,
     "Categories": [
       "social"
     ],
@@ -29004,6 +29142,7 @@
     "SourceRepoName": "PhantomHelper",
     "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins",
     "RepoUrl": "https://github.com/Kyuuso/dalamud-plugins",
+    "LastUpdate": 1796852337,
     "Categories": [
       "automation",
       "qol"
@@ -29063,6 +29202,7 @@
     "DownloadLinkInstall": "https://github.com/helpful-fox-senko-san/PhantomJobSwitcher/releases/download/PhantomJobSwitcher-v1.0.2.0/PhantomJobSwitcher-v1.0.2.0.zip",
     "DownloadLinkTesting": "https://github.com/helpful-fox-senko-san/PhantomJobSwitcher/releases/download/PhantomJobSwitcher-v1.0.2.0/PhantomJobSwitcher-v1.0.2.0.zip",
     "DownloadLinkUpdate": "https://github.com/helpful-fox-senko-san/PhantomJobSwitcher/releases/download/PhantomJobSwitcher-v1.0.2.0/PhantomJobSwitcher-v1.0.2.0.zip",
+    "LastUpdate": 1786035034,
     "Categories": [
       "qol"
     ],
@@ -29106,6 +29246,7 @@
     "DownloadLinkUpdate": "https://github.com/Rowsai/PhaseDpsChecker/releases/latest/download/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
+    "LastUpdate": 1787213501,
     "Categories": [
       "combat"
     ],
@@ -29151,7 +29292,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/yasatoma/MyDalamudPlugins/master/plugins/PikuminMarker/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/yasatoma/MyDalamudPlugins/master/plugins/PikuminMarker/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1778316814",
+    "LastUpdate": 1778316814,
     "Categories": [
       "automation",
       "qol"
@@ -29212,6 +29353,7 @@
       "social",
       "quiz"
     ],
+    "LastUpdate": 1777705627,
     "Categories": [
       "automation",
       "qol",
@@ -29454,7 +29596,7 @@
     "InternalName": "PluginList",
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "LastUpdate": 0,
+    "LastUpdate": 1796345910,
     "LoadPriority": 0,
     "Punchline": "Pin your favourite plugins, commands and macros to a sleek hover dock on any screen edge!",
     "RepoUrl": "https://github.com/BoxuChan/PluginList",
@@ -29501,7 +29643,7 @@
     ],
     "InternalName": "PluginPresetManager",
     "RepoUrl": "https://git.wahapp.com/wah/PluginPresetManager",
-    "DownloadCount": 1181,
+    "DownloadCount": 1182,
     "LastUpdate": 1797209840,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/105/PluginPresetManager/versions/20.0.0.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/105/PluginPresetManager/versions/20.0.0.3/update/latest.zip",
@@ -29613,6 +29755,7 @@
       "tickets",
       "minigame"
     ],
+    "LastUpdate": 1781898586,
     "Categories": [
       "automation",
       "qol"
@@ -29666,7 +29809,7 @@
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://github.com/flawedBliss/PopulationTracker/releases/download/v0.1.1.4/latest.zip",
     "DownloadLinkUpdate": "https://github.com/flawedBliss/PopulationTracker/releases/download/v0.1.1.4/latest.zip",
-    "LastUpdate": "1777755709",
+    "LastUpdate": 1777755709,
     "Categories": [
       "social"
     ],
@@ -29717,6 +29860,7 @@
     "DownloadLinkInstall": "https://github.com/Aida-Enna/XIVPlugins/blob/main/Plogon/PortraitFixer.zip?raw=true",
     "DownloadLinkTesting": "https://github.com/Aida-Enna/XIVPlugins/blob/main/Plogon/PortraitFixer.zip?raw=true",
     "DownloadLinkUpdate": "https://github.com/Aida-Enna/XIVPlugins/blob/main/Plogon/PortraitFixer.zip?raw=true",
+    "LastUpdate": 1795312393,
     "Categories": [
       "automation"
     ],
@@ -29912,6 +30056,7 @@
     "DownloadCount": 0,
     "LastUpdated": "1777591586",
     "RepoUrl": "https://github.com/WINDOWCOLLAPSIBLE/404notfound",
+    "LastUpdate": 1777591586,
     "Categories": [
       "misc"
     ],
@@ -30183,6 +30328,7 @@
     "DownloadLinkTesting": "https://github.com/dexcss/PrivateRoulette/releases/latest/download/PrivateRoulette.zip",
     "DownloadLinkUpdate": "https://github.com/dexcss/PrivateRoulette/releases/latest/download/PrivateRoulette.zip",
     "AcceptsFeedback": false,
+    "LastUpdate": 1792542080,
     "Categories": [
       "qol"
     ],
@@ -30239,6 +30385,7 @@
       "Lovense",
       "Control"
     ],
+    "LastUpdate": 1794096848,
     "Categories": [
       "glamour",
       "nsfw"
@@ -30283,7 +30430,7 @@
     "InternalName": "ProjectSecondPromise",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "0",
+    "LastUpdate": 1777636261,
     "Punchline": "Make Final Fantasy feel more alive.",
     "RepoUrl": "https://github.com/Xverion/ThePromiseReturns",
     "Tags": [
@@ -30461,6 +30608,7 @@
       "mirror",
       "network"
     ],
+    "LastUpdate": 1793194143,
     "Categories": [
       "dev"
     ],
@@ -30561,6 +30709,7 @@
     "DownloadLinkInstall": "https://github.com/dodingdaga/DalamudPlugins/releases/download/7.5.5.4/latest_pp.zip",
     "DownloadLinkTesting": "https://github.com/dodingdaga/DalamudPlugins/releases/download/7.5.5.4/latest_pp.zip",
     "DownloadLinkUpdate": "https://github.com/dodingdaga/DalamudPlugins/releases/download/7.5.5.4/latest_pp.zip",
+    "LastUpdate": 1785507614,
     "Categories": [
       "social"
     ],
@@ -30610,7 +30759,7 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "DownloadCount": 20540,
-    "LastUpdate": "1795333901",
+    "LastUpdate": 1795333901,
     "TestingDalamudApiLevel": 15,
     "originRepository": "https://grindless.pages.dev/repo.json",
     "Categories": [
@@ -30729,7 +30878,7 @@
       ""
     ],
     "DownloadCount": 0,
-    "LastUpdate": "0",
+    "LastUpdate": 1794804373,
     "Categories": [
       "combat",
       "automation"
@@ -30875,7 +31024,7 @@
     "DownloadLinkUpdate": "https://github.com/MacaronDream/QSTCompanion/releases/download/v1.1.38/QSTCompanion.zip",
     "IconUrl": "https://raw.githubusercontent.com/MacaronDream/QSTCompanion/main/icon.png",
     "InternalName": "QSTCompanion",
-    "LastUpdate": "1797267621",
+    "LastUpdate": 1797267621,
     "Name": "Questionable Companion",
     "Punchline": "Automated character rotation and quest sequence execution",
     "RepoUrl": "https://github.com/MacaronDream/QSTCompanion",
@@ -31011,7 +31160,7 @@
     "DownloadLinkUpdate": "https://github.com/WigglyMuffin/QuestionableConverter/releases/download/v99.0.0/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/WigglyMuffin/DalamudPlugins/main/icons/Questionable.png",
     "InternalName": "Questionable",
-    "LastUpdate": "1789159905",
+    "LastUpdate": 1789159905,
     "Name": "Questionable (moved to WigglyQuest)",
     "Punchline": "Questionable has moved to WigglyQuest - this build installs it for you.",
     "RepoUrl": "https://github.com/WigglyMuffin/QuestionableConverter",
@@ -31089,6 +31238,7 @@
     ],
     "LastUpdated": 1778414842,
     "DownloadCount": 0,
+    "LastUpdate": 1778414842,
     "Categories": [
       "automation",
       "qol"
@@ -31145,6 +31295,7 @@
     "DownloadLinkInstall": "https://github.com/catumin/QuestTracker/releases/download/1.1.4.0/1.1.4.0.zip",
     "DownloadLinkTesting": "https://github.com/catumin/QuestTracker/releases/download/1.1.4.0/1.1.4.0.zip",
     "DownloadLinkUpdate": "https://github.com/catumin/QuestTracker/releases/download/1.1.4.0/1.1.4.0.zip",
+    "LastUpdate": 1777496517,
     "Categories": [
       "automation"
     ],
@@ -31178,7 +31329,7 @@
     ],
     "InternalName": "QuickTransfer",
     "RepoUrl": "https://github.com/Kagekazu/QuickTransfer",
-    "DownloadCount": 4576,
+    "DownloadCount": 4577,
     "LastUpdate": 1796734560,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/144/QuickTransfer/versions/2.1.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/144/QuickTransfer/versions/2.1.0.0/update/latest.zip",
@@ -31244,6 +31395,7 @@
     "DownloadLinkInstall": "https://github.com/AemiliusXIV/QuietTips/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/AemiliusXIV/QuietTips/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/AemiliusXIV/QuietTips/releases/latest/download/latest.zip",
+    "LastUpdate": 1797182016,
     "Categories": [
       "combat",
       "glamour",
@@ -31432,7 +31584,7 @@
     "DownloadLinkTesting": "https://github.com/KangasZ/DalamudPluginRepository/raw/main/plugins/RadarPlugin/latest.zip",
     "DownloadLinkUpdate": "https://github.com/KangasZ/DalamudPluginRepository/raw/main/plugins/RadarPlugin/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1786476252",
+    "LastUpdate": 1786476252,
     "Categories": [
       "combat"
     ],
@@ -31470,7 +31622,7 @@
     "IconUrl": "https://raw.githubusercontent.com/AiriTsukino/RaffleManager/main/RaffleManager/Resources/RMLogo.png",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/AiriTsukino/RaffleManager/main/RaffleManager.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/AiriTsukino/RaffleManager/main/RaffleManager.zip",
-    "LastUpdate": "1780711000",
+    "LastUpdate": 1780711000,
     "Categories": [
       "glamour",
       "qol",
@@ -31531,6 +31683,7 @@
       "physics",
       "death"
     ],
+    "LastUpdate": 1796245006,
     "Categories": [
       "combat",
       "glamour"
@@ -31572,7 +31725,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "DownloadCount": 0,
-    "LastUpdate": 0,
+    "LastUpdate": 1778121636,
     "LoadPriority": 0,
     "DownloadLinkInstall": "https://github.com/Adalyia/RaidNotes/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/Adalyia/RaidNotes/releases/latest/download/latest.zip",
@@ -31668,7 +31821,7 @@
     "DownloadLinkTesting": "https://github.com/Nukoooo/DalamudPlugins/raw/dev/plugins/RankSSpawnHelper/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Nukoooo/DalamudPlugins/raw/dev/plugins/RankSSpawnHelper/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1779875691",
+    "LastUpdate": 1779875691,
     "Categories": [
       "automation"
     ],
@@ -31718,7 +31871,7 @@
     "InternalName": "ReAction",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1777513055",
+    "LastUpdate": 1777513055,
     "Punchline": "QoL for the battle system.",
     "RepoUrl": "https://github.com/UnknownX7/ReAction",
     "Categories": [
@@ -31824,6 +31977,7 @@
       "Reborn"
     ],
     "TestingDalamudApiLevel": 0,
+    "LastUpdate": 1777633304,
     "Categories": [
       "combat"
     ],
@@ -32008,6 +32162,7 @@
     "DownloadLinkInstall": "https://github.com/TheHeadpatCat/ReeNamererer/releases/download/0.1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/TheHeadpatCat/ReeNamererer/releases/download/0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/TheHeadpatCat/ReeNamererer/releases/download/0.1.0.0/latest.zip",
+    "LastUpdate": 1795132700,
     "Categories": [
       "qol"
     ],
@@ -32184,7 +32339,7 @@
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://github.com/flawedBliss/relicbuddy/releases/download/v0.2.0.4/latest.zip",
     "DownloadLinkUpdate": "https://github.com/flawedBliss/relicbuddy/releases/download/v0.2.0.4/latest.zip",
-    "LastUpdate": "1779029902",
+    "LastUpdate": 1779029902,
     "Categories": [
       "automation",
       "qol"
@@ -32301,6 +32456,7 @@
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://github.com/QiongHHHZZZ/plugin/releases/download/v7.5.1.0/ReMakePlacePlugin.zip",
     "DownloadLinkUpdate": "https://github.com/QiongHHHZZZ/plugin/releases/download/v7.5.1.0/ReMakePlacePlugin.zip",
+    "LastUpdate": 1777815939,
     "Categories": [
       "automation",
       "housing"
@@ -32359,7 +32515,7 @@
     "InternalName": "RenderTrim",
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "LastUpdate": "1777749536",
+    "LastUpdate": 1777749536,
     "LoadPriority": 0,
     "LoadRequiredState": 0,
     "LoadSync": false,
@@ -32478,6 +32634,7 @@
     "Changelog": "0.1.0.0 — Initial release.",
     "IsHide": false,
     "IsTestingExclusive": false,
+    "LastUpdate": 1777973614,
     "Categories": [
       "qol"
     ],
@@ -32523,6 +32680,7 @@
     ],
     "DownloadCount": 0,
     "RepoUrl": "https://github.com/exatrines/ReplayLibrary",
+    "LastUpdate": 1796113642,
     "Categories": [
       "automation"
     ],
@@ -32568,6 +32726,7 @@
     "DownloadLinkInstall": "https://github.com/exatrines/ReplayLibrary/releases/download/v0.1.7/ReplayLibrary.zip",
     "DownloadLinkUpdate": "https://github.com/exatrines/ReplayLibrary/releases/download/v0.1.7/ReplayLibrary.zip",
     "DownloadCount": 185,
+    "LastUpdate": 1796111466,
     "Categories": [
       "automation"
     ],
@@ -32720,6 +32879,7 @@
     "Changelog": "0.1.0.0 — Initial release.",
     "IsHide": false,
     "IsTestingExclusive": false,
+    "LastUpdate": 1778073444,
     "Categories": [
       "glamour",
       "automation",
@@ -32848,7 +33008,7 @@
     "DownloadLinkInstall": "https://github.com/kako5555/5555-plugins/raw/main/plugins/RetainerPriceDrop/latest.zip",
     "DownloadLinkTesting": "https://github.com/kako5555/5555-plugins/raw/main/plugins/RetainerPriceDrop/latest.zip",
     "DownloadLinkUpdate": "https://github.com/kako5555/5555-plugins/raw/main/plugins/RetainerPriceDrop/latest.zip",
-    "LastUpdate": "1783624612",
+    "LastUpdate": 1783624612,
     "Categories": [
       "automation",
       "crafting"
@@ -32966,7 +33126,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "DownloadCount": 0,
-    "LastUpdate": 0,
+    "LastUpdate": 1786420169,
     "DownloadLinkInstall": "https://github.com/Sebane1/RoleplayingVoiceDalamud/releases/download/0.6.1.8/RoleplayingVoiceDalamud.zip",
     "DownloadLinkTesting": "https://github.com/Sebane1/RoleplayingVoiceDalamud/releases/download/0.6.1.8/RoleplayingVoiceDalamud.zip",
     "DownloadLinkUpdate": "https://github.com/Sebane1/RoleplayingVoiceDalamud/releases/download/0.6.1.8/RoleplayingVoiceDalamud.zip",
@@ -33078,7 +33238,7 @@
     "DownloadLinkTesting": "https://github.com/strawberry-cc/RolanberryCollection/releases/download/testing/latest.zip",
     "DownloadLinkUpdate": "https://github.com/strawberry-cc/RolanberryCollection/releases/latest/download/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/strawberry-cc/RolanberryCollection/master/Data/icon.png",
-    "LastUpdate": "1701231234",
+    "LastUpdate": 1701231234,
     "Categories": [
       "combat"
     ],
@@ -33200,7 +33360,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "DownloadCount": 0,
-    "LastUpdate": "1777777153",
+    "LastUpdate": 1777777153,
     "DownloadLinkInstall": "https://github.com/StarHeartHunt/RouletteRecorder.Dalamud/releases/download/v0.6.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/StarHeartHunt/RouletteRecorder.Dalamud/releases/download/v0.6.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/StarHeartHunt/RouletteRecorder.Dalamud/releases/download/v0.6.0.0/latest.zip",
@@ -33240,7 +33400,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "DownloadCount": 0,
-    "LastUpdate": 0,
+    "LastUpdate": 1778121705,
     "LoadPriority": 0,
     "DownloadLinkInstall": "https://github.com/Adalyia/RPLogger/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/Adalyia/RPLogger/releases/latest/download/latest.zip",
@@ -33331,7 +33491,7 @@
     ],
     "InternalName": "Saucy",
     "RepoUrl": "https://github.com/PunishXIV/Saucy",
-    "DownloadCount": 1344483,
+    "DownloadCount": 1344555,
     "LastUpdate": 1797268405,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/7/Saucy/versions/2.2.3.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/7/Saucy/versions/2.2.3.0/update/latest.zip",
@@ -33395,6 +33555,7 @@
       "social",
       "utility"
     ],
+    "LastUpdate": 1779037738,
     "Categories": [
       "qol",
       "social"
@@ -33576,6 +33737,7 @@
     "DownloadLinkUpdate": "https://github.com/Paparogue/SearchCommentUltimate/releases/download/v1.0.4/SCU_v1.0.4.zip",
     "DownloadLinkTesting": "https://github.com/Paparogue/SearchCommentUltimate/releases/download/v1.0.4/SCU_v1.0.4.zip",
     "IconUrl": "https://raw.github.com/Paparogue/SearchCommentUltimate/ef0a47920387ed29b2a599572156bbe9cfab4ea9/CommentSearch.png",
+    "LastUpdate": 1777602565,
     "Categories": [
       "glamour",
       "qol"
@@ -33629,7 +33791,7 @@
     "DownloadLinkTesting": "https://github.com/Catphinaud/SelectNextLootItem/releases/download/v0.0.0.4/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Catphinaud/SelectNextLootItem/releases/download/v0.0.0.4/latest.zip",
     "DownloadCount": 51,
-    "LastUpdate": "1777721323",
+    "LastUpdate": 1777721323,
     "Categories": [
       "automation"
     ],
@@ -33727,7 +33889,7 @@
     "DownloadLinkUpdate": "https://github.com/selken-ixx/SelkenDalamud/releases/download/SelkenBox-v0.1.2/SelkenBox.zip",
     "DownloadLinkTesting": "https://github.com/selken-ixx/SelkenDalamud/releases/download/SelkenBox-v0.1.2/SelkenBox.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1797308203",
+    "LastUpdate": 1797308203,
     "IsHide": false,
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
@@ -33896,7 +34058,7 @@
     "IconUrl": "https://raw.githubusercontent.com/AiriTsukino/ShiftKeeper/main/ShiftKeeper/Resources/SKLogo.png",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/AiriTsukino/ShiftKeeper/main/ShiftKeeper.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/AiriTsukino/ShiftKeeper/main/ShiftKeeper.zip",
-    "LastUpdate": "1784429466",
+    "LastUpdate": 1784429466,
     "Categories": [
       "social"
     ],
@@ -33939,7 +34101,7 @@
     "IconUrl": "https://raw.githubusercontent.com/AiriTsukino/ShopHelper/main/ShopHelper/Resources/SHLogo.png",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/AiriTsukino/ShopHelper/main/ShopHelper.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/AiriTsukino/ShopHelper/main/ShopHelper.zip",
-    "LastUpdate": "1781307189",
+    "LastUpdate": 1781307189,
     "Categories": [
       "automation"
     ],
@@ -34196,6 +34358,7 @@
     "DownloadLinkTesting": "https://github.com/juiposa/Simple-Character-Select/releases/download/0.1.8/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Juiposa/Simple-Character-Select/releases/download/0.1.8/latest.zip",
     "RepoUrl": "https://github.com/juiposa/Simple-Character-Select",
+    "LastUpdate": 1797303098,
     "Categories": [
       "glamour",
       "qol"
@@ -34303,6 +34466,7 @@
       "Sea Of Stars"
     ],
     "DownloadCount": 80371,
+    "LastUpdate": 1795955386,
     "Categories": [
       "glamour"
     ],
@@ -34414,7 +34578,7 @@
     "InternalName": "SkinTattoo",
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "LastUpdate": 0,
+    "LastUpdate": 1783181523,
     "Punchline": "Real-time skin decal compositor for FFXIV",
     "RepoUrl": "https://github.com/TheDeathDragon/SkinTattoo",
     "Tags": [
@@ -34478,7 +34642,7 @@
     "DownloadLinkTesting": "https://github.com/KangasZ/DalamudPluginRepository/raw/main/plugins/SkipCutscene/latest.zip",
     "DownloadLinkUpdate": "https://github.com/KangasZ/DalamudPluginRepository/raw/main/plugins/SkipCutscene/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1786476252",
+    "LastUpdate": 1786476252,
     "Categories": [
       "automation"
     ],
@@ -34525,7 +34689,7 @@
     ],
     "InternalName": "Skippy",
     "RepoUrl": "https://github.com/BoxuChan/Skippy",
-    "DownloadCount": 10676,
+    "DownloadCount": 10678,
     "LastUpdate": 1797171315,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/130/Skippy/versions/2.3.2.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/130/Skippy/versions/2.3.2.0/update/latest.zip",
@@ -34600,6 +34764,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdated": "1785785760",
+    "LastUpdate": 1785785760,
     "Categories": [
       "combat",
       "glamour",
@@ -34660,6 +34825,7 @@
     "DownloadLinkInstall": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.1273/SlappyGrabby-v0.1.1273.zip",
     "DownloadLinkTesting": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.1273/SlappyGrabby-v0.1.1273.zip",
     "DownloadLinkUpdate": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.1273/SlappyGrabby-v0.1.1273.zip",
+    "LastUpdate": 1797294668,
     "Categories": [
       "glamour",
       "qol",
@@ -34714,7 +34880,7 @@
     "DownloadLinkInstall": "https://github.com/OkuKatsu/DalamudRepo/raw/master/Plugins/SliceIsRight/latest.zip",
     "DownloadLinkUpdate": "https://github.com/OkuKatsu/DalamudRepo/raw/master/Plugins/SliceIsRight/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1778936058",
+    "LastUpdate": 1778936058,
     "RepoUrl": "https://github.com/OkuKatsu/DalamudRepo",
     "Categories": [
       "misc"
@@ -34770,6 +34936,7 @@
     ],
     "LastUpdated": 1778838960,
     "DownloadCount": 0,
+    "LastUpdate": 1778838960,
     "Categories": [
       "combat",
       "audio"
@@ -34969,7 +35136,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "DownloadCount": 0,
-    "LastUpdate": 0,
+    "LastUpdate": 1777551052,
     "LoadPriority": 69420,
     "DownloadLinkInstall": "https://github.com/lichie567/SmartStrafe/releases/download/0.1.0.1/SmartStrafe.zip",
     "DownloadLinkTesting": "https://github.com/lichie567/SmartStrafe/releases/download/0.1.0.1/SmartStrafe.zip",
@@ -35087,6 +35254,7 @@
     "DownloadLinkInstall": "https://github.com/Eauldane/SnowcloakClient/releases/download/6.0.4.1/latest.zip",
     "DownloadLinkTesting": "https://github.com/Eauldane/SnowcloakClient/releases/download/6.0.4.1/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Eauldane/SnowcloakClient/releases/download/6.0.4.1/latest.zip",
+    "LastUpdate": 1797245769,
     "Categories": [
       "glamour",
       "automation"
@@ -35128,7 +35296,7 @@
     "Tags": [],
     "InternalName": "SomethingNeedDoing",
     "RepoUrl": "https://github.com/Jaksuhn/SomethingNeedDoing",
-    "DownloadCount": 872122,
+    "DownloadCount": 872126,
     "LastUpdate": 1796336787,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/25/SomethingNeedDoing/versions/15.20/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/25/SomethingNeedDoing/versions/15.20/update/latest.zip",
@@ -35181,7 +35349,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/FFXIV-Sonar/SonarRepo/main/plugins/SonarDiagnostics/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/FFXIV-Sonar/SonarRepo/main/plugins/SonarDiagnostics/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1797142704",
+    "LastUpdate": 1797142704,
     "RepoUrl": "https://github.com/FFXIV-Sonar/SonarRepo",
     "Categories": [
       "dev"
@@ -35241,7 +35409,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/FFXIV-Sonar/SonarRepo/main/plugins/SonarPlugin-preview/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/FFXIV-Sonar/SonarRepo/main/plugins/SonarPlugin-preview/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1797142704",
+    "LastUpdate": 1797142704,
     "Categories": [
       "automation",
       "social"
@@ -35306,7 +35474,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/FFXIV-Sonar/SonarRepo/main/plugins/SonarPlugin-preview-kr/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/FFXIV-Sonar/SonarRepo/main/plugins/SonarPlugin-preview-kr/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1797142704",
+    "LastUpdate": 1797142704,
     "Categories": [
       "automation",
       "social"
@@ -35473,7 +35641,7 @@
     "InternalName": "SpamrollGiveaway",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 0,
+    "LastUpdate": 1778559306,
     "LoadPriority": 0,
     "LoadRequiredState": 0,
     "LoadSync": false,
@@ -35530,6 +35698,7 @@
     "TestingAssemblyVersion": "1.1.15.11",
     "TestingDalamudApiLevel": "15",
     "IsHide": "false",
+    "LastUpdate": 1781337032,
     "Categories": [
       "glamour"
     ],
@@ -35618,7 +35787,7 @@
     ],
     "InternalName": "Splatoon",
     "RepoUrl": "https://github.com/PunishXIV/Splatoon",
-    "DownloadCount": 2396983,
+    "DownloadCount": 2396984,
     "LastUpdate": 1793070912,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.33/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.33/update/latest.zip",
@@ -35805,7 +35974,7 @@
     ],
     "InternalName": "Squadronista",
     "RepoUrl": "https://github.com/yourusername/Squadronista",
-    "DownloadCount": 9869,
+    "DownloadCount": 9870,
     "LastUpdate": 1778554077,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/101/Squadronista/versions/7.5.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/101/Squadronista/versions/7.5.0.0/update/latest.zip",
@@ -35856,7 +36025,7 @@
     "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/SSMinionBoradcast/latest.zip",
     "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/SSMinionBoradcast/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1793885668",
+    "LastUpdate": 1793885668,
     "RepoUrl": "https://github.com/NiGuangOwO/DalamudPlugins",
     "Categories": [
       "automation"
@@ -36007,7 +36176,7 @@
     "DownloadLinkTesting": "https://github.com/Catphinaud/StatusLinker/releases/download/v1.0.0.7/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Catphinaud/StatusLinker/releases/download/v1.0.0.7/latest.zip",
     "DownloadCount": 49,
-    "LastUpdate": "1782163349",
+    "LastUpdate": 1782163349,
     "Categories": [
       "qol"
     ],
@@ -36253,6 +36422,7 @@
     "DownloadLinkInstall": "https://files.kinkporium.studio/releases/sundouleia/1.2.5.2.zip",
     "DownloadLinkTesting": "https://files.kinkporium.studio/releases/sundouleia/1.2.5.2.zip",
     "DownloadLinkUpdate": "https://files.kinkporium.studio/releases/sundouleia/1.2.5.2.zip",
+    "LastUpdate": 1793490234,
     "Categories": [
       "glamour"
     ],
@@ -36310,6 +36480,7 @@
     "Changelog": "## What's Changed\r\n* Upgrade to Dalamud API Level 15 and update project references by @NostraThomas99 in https://github.com/NostraThomas99/SupermarketSweep/pull/5\r\n\r\n\r\n**Full Changelog**: https://github.com/NostraThomas99/SupermarketSweep/compare/1.0.2.0...1.0.6.7",
     "DownloadCount": 2795,
     "RepoUrl": "https://github.com/Recursive-Entity-Matrix/SupermarketSweep",
+    "LastUpdate": 1778716423,
     "Categories": [
       "automation",
       "crafting"
@@ -36363,6 +36534,7 @@
     "DownloadLinkUpdate": "https://github.com/Paparogue/Tabnado/releases/download/v1.7.0/Tabnado_v1.7.0.zip",
     "DownloadLinkTesting": "https://github.com/Paparogue/Tabnado/releases/download/v1.7.0/Tabnado_v1.7.0.zip",
     "IconUrl": "https://raw.githubusercontent.com/Paparogue/Tabnado/2579f4200a6ba0e60bd12eb6acd31be341e08490/tabnado.png",
+    "LastUpdate": 1777602241,
     "Categories": [
       "qol"
     ],
@@ -36417,6 +36589,7 @@
     "DownloadLinkInstall": "https://github.com/paissaheavyindustries/Tallafell/releases/download/v1.0.0.6/Tallafell_1_0_0_6.zip",
     "DownloadLinkTesting": "https://github.com/paissaheavyindustries/Tallafell/releases/download/v1.0.0.6/Tallafell_1_0_0_6.zip",
     "DownloadLinkUpdate": "https://github.com/paissaheavyindustries/Tallafell/releases/download/v1.0.0.6/Tallafell_1_0_0_6.zip",
+    "LastUpdate": 1777539826,
     "Categories": [
       "combat"
     ],
@@ -36512,7 +36685,7 @@
     "DownloadLinkInstall": "https://github.com/uiharuayako/PantsPlugins/releases/download/XTeleport-7.0.0.17_XSkillSpeak-v0.1.0/Teleport.zip",
     "DownloadLinkUpdate": "https://github.com/uiharuayako/PantsPlugins/releases/download/XTeleport-7.0.0.17_XSkillSpeak-v0.1.0/Teleport.zip",
     "DownloadLinkTesting": "https://github.com/uiharuayako/PantsPlugins/releases/download/XTeleport-7.0.0.17_XSkillSpeak-v0.1.0/Teleport.zip",
-    "LastUpdate": "1782302344",
+    "LastUpdate": 1782302344,
     "Categories": [
       "automation",
       "qol"
@@ -36564,6 +36737,7 @@
     "DownloadLinkInstall": "https://github.com/paissaheavyindustries/Telesto/releases/download/v1.0.1.0/Telesto_1_0_1_0.zip",
     "DownloadLinkTesting": "https://github.com/paissaheavyindustries/Telesto/releases/download/v1.0.1.0/Telesto_1_0_1_0.zip",
     "DownloadLinkUpdate": "https://github.com/paissaheavyindustries/Telesto/releases/download/v1.0.1.0/Telesto_1_0_1_0.zip",
+    "LastUpdate": 1777539795,
     "Categories": [
       "combat"
     ],
@@ -36609,6 +36783,7 @@
     "Tags": [
       "eScape"
     ],
+    "LastUpdate": 1777491253,
     "Categories": [
       "automation"
     ],
@@ -36666,6 +36841,7 @@
       "Showcase",
       "Creator Platform"
     ],
+    "LastUpdate": 1783036828,
     "Categories": [
       "glamour"
     ],
@@ -36763,7 +36939,7 @@
     "DownloadLinkTesting": "https://github.com/altaint/MyDalamudPlugins/raw/main/plugins/ThresholdChecker/latest.zip",
     "DownloadLinkUpdate": "https://github.com/altaint/MyDalamudPlugins/raw/main/plugins/ThresholdChecker/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1784237696",
+    "LastUpdate": 1784237696,
     "Categories": [
       "combat",
       "qol"
@@ -36876,6 +37052,7 @@
     "LoadPriority": 0,
     "Punchline": "A keyframe animator for in-game animation.",
     "AcceptsFeedback": false,
+    "LastUpdate": 1783597704,
     "Categories": [
       "combat",
       "glamour"
@@ -36983,6 +37160,7 @@
     "DownloadLinkUpdate": "https://github.com/VariableVixen/MyDalamudPlugins/raw/master/plugins/TinyCmds/latest.zip",
     "DownloadCount": 0,
     "LastUpdated": "1788647228",
+    "LastUpdate": 1788647228,
     "Categories": [
       "qol"
     ],
@@ -37085,7 +37263,7 @@
     "DownloadLinkTesting": "https://github.com/Anomek/TomestoneViewer/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Anomek/TomestoneViewer/releases/latest/download/latest.zip",
     "DownloadCount": 3064,
-    "LastUpdate": "1796792123",
+    "LastUpdate": 1796792123,
     "Categories": [
       "combat",
       "social"
@@ -37130,7 +37308,7 @@
     "InternalName": "ToshiBox",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1792357363",
+    "LastUpdate": 1792357363,
     "LoadPriority": 0,
     "Punchline": "Hello there",
     "RepoUrl": "https://github.com/Tykku/ToshiBox",
@@ -37351,7 +37529,7 @@
     "DownloadLinkTesting": "https://github.com/altaint/MyDalamudPlugins/raw/main/plugins/TripleTriadTracker/latest.zip",
     "DownloadLinkUpdate": "https://github.com/altaint/MyDalamudPlugins/raw/main/plugins/TripleTriadTracker/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1784237696",
+    "LastUpdate": 1784237696,
     "RepoUrl": "https://github.com/altaint/MyDalamudPlugins",
     "Categories": [
       "social"
@@ -37525,6 +37703,7 @@
     "RepoTitle": "Dhog",
     "SourceRepoName": "TTSL",
     "SourceRepoUrl": "https://github.com/McVaxius/TTSL",
+    "LastUpdate": 1797084937,
     "Categories": [
       "combat",
       "qol",
@@ -37583,6 +37762,7 @@
     "DownloadLinkInstall": "https://github.com/Rodanco/TurboGCD/releases/download/Release/latest.zip",
     "DownloadLinkTesting": "https://github.com/Rodanco/TurboGCD/releases/download/Release/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Rodanco/TurboGCD/releases/download/Release/latest.zip",
+    "LastUpdate": 1789846840,
     "Categories": [
       "glamour"
     ],
@@ -37727,7 +37907,7 @@
     "DownloadLinkTesting": "https://github.com/UnknownX7/uDev/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/UnknownX7/uDev/releases/latest/download/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1679000000",
+    "LastUpdate": 1679000000,
     "Categories": [
       "dev"
     ],
@@ -37765,7 +37945,7 @@
     "DownloadLinkTesting": "https://github.com/KangasZ/DalamudPluginRepository/raw/main/plugins/UIAntiAfkKick/latest.zip",
     "DownloadLinkUpdate": "https://github.com/KangasZ/DalamudPluginRepository/raw/main/plugins/UIAntiAfkKick/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1786476252",
+    "LastUpdate": 1786476252,
     "Categories": [
       "qol"
     ],
@@ -37920,6 +38100,7 @@
     ],
     "LastUpdated": 1778418369,
     "DownloadCount": 0,
+    "LastUpdate": 1778418369,
     "Categories": [
       "crafting"
     ],
@@ -37978,6 +38159,7 @@
       "tracking"
     ],
     "TestingDalamudApiLevel": 15,
+    "LastUpdate": 1777827042,
     "Categories": [
       "combat"
     ],
@@ -38558,6 +38740,7 @@
     "RepoTitle": "Dhog",
     "SourceRepoName": "VERMAXION",
     "SourceRepoUrl": "https://github.com/McVaxius/VERMAXION",
+    "LastUpdate": 1797249110,
     "Categories": [
       "automation"
     ],
@@ -38765,6 +38948,7 @@
     "DownloadLinkTesting": "https://github.com/Milesnocte/VFXToggler/releases/download/0.0.0.9/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Milesnocte/VFXToggler/releases/download/0.0.0.9/latest.zip",
     "AcceptsFeedback": true,
+    "LastUpdate": 1777576644,
     "Categories": [
       "glamour"
     ],
@@ -38928,7 +39112,7 @@
       "utility"
     ],
     "IsTestingExclusive": false,
-    "LastUpdate": "1782337299",
+    "LastUpdate": 1782337299,
     "Categories": [
       "housing"
     ],
@@ -38964,7 +39148,7 @@
     "Tags": [],
     "InternalName": "visland",
     "RepoUrl": "https://github.com/awgil/ffxiv_visland",
-    "DownloadCount": 950368,
+    "DownloadCount": 950369,
     "LastUpdate": 1794757512,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/28/visland/versions/0.0.0.153/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/28/visland/versions/0.0.0.153/update/latest.zip",
@@ -39093,7 +39277,7 @@
     "Punchline": "A test plogon for VMC data.",
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "LastUpdate": "1795828193",
+    "LastUpdate": 1795828193,
     "DownloadLinkInstall": "https://github.com//GiR-Zippo/VMC-Plugin/releases/download/0.0.5.0/latest.zip",
     "DownloadLinkTesting": "https://github.com//GiR-Zippo/VMC-Plugin/releases/download/0.0.5.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com//GiR-Zippo/VMC-Plugin/releases/download/0.0.5.0/latest.zip",
@@ -39132,7 +39316,7 @@
     "Tags": [],
     "InternalName": "vnavmesh",
     "RepoUrl": null,
-    "DownloadCount": 1995276,
+    "DownloadCount": 1995281,
     "LastUpdate": 1793814366,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/48/vnavmesh/versions/1.2.3.15/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/48/vnavmesh/versions/1.2.3.15/update/latest.zip",
@@ -39461,7 +39645,7 @@
     ],
     "InternalName": "WahTools",
     "RepoUrl": "https://git.wahapp.com/wah/WahTools",
-    "DownloadCount": 25719,
+    "DownloadCount": 25741,
     "LastUpdate": 1797342870,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/180/WahTools/versions/20.0.0.95/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/180/WahTools/versions/20.0.0.95/update/latest.zip",
@@ -39511,7 +39695,7 @@
     "Tags": [],
     "InternalName": "wahventory",
     "RepoUrl": "https://git.wahapp.com/wah/wahventory",
-    "DownloadCount": 66493,
+    "DownloadCount": 66496,
     "LastUpdate": 1797297933,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/91/wahventory/versions/20.0.0.12/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/91/wahventory/versions/20.0.0.12/update/latest.zip",
@@ -39820,6 +40004,7 @@
     "DownloadLinkInstall": "https://github.com/Eauldane/Weave/releases/download/0.99.5/latest.zip",
     "DownloadLinkTesting": "https://github.com/Eauldane/Weave/releases/download/0.99.5/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Eauldane/Weave/releases/download/0.99.5/latest.zip",
+    "LastUpdate": 1797313643,
     "Categories": [
       "glamour",
       "automation"
@@ -39969,6 +40154,7 @@
     "DownloadLinkInstall": "https://github.com/paissaheavyindustries/WheresMouse/releases/download/v1.0.0.9/WheresMouse_1_0_0_9.zip",
     "DownloadLinkTesting": "https://github.com/paissaheavyindustries/WheresMouse/releases/download/v1.0.0.9/WheresMouse_1_0_0_9.zip",
     "DownloadLinkUpdate": "https://github.com/paissaheavyindustries/WheresMouse/releases/download/v1.0.0.9/WheresMouse_1_0_0_9.zip",
+    "LastUpdate": 1777539768,
     "Categories": [
       "qol"
     ],
@@ -40003,7 +40189,7 @@
     "InternalName": "WidescreenCutscenes",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1746825600",
+    "LastUpdate": 1746825600,
     "Punchline": "Remove letterboxing from cutscenes on ultrawide monitors.",
     "RepoUrl": "https://github.com/LosDrakakos/WidescreenCutscenes",
     "Categories": [
@@ -40045,7 +40231,7 @@
     "DownloadLinkUpdate": "https://github.com/WigglyCorp/WigglyQuest/releases/download/v7.5.35/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/WigglyMuffin/DalamudPlugins/main/icons/WigglyQuest.png",
     "InternalName": "WigglyQuest",
-    "LastUpdate": "1797262341",
+    "LastUpdate": 1797262341,
     "Name": "WigglyQuest",
     "Punchline": "Automated questing with smart navigation.",
     "RepoUrl": "https://github.com/WigglyCorp/WigglyQuest",
@@ -40112,6 +40298,7 @@
     "DownloadLinkInstall": "https://github.com/TheHeadPatCat/WoLightning/releases/download/0.7.9.7/latest.zip",
     "DownloadLinkTesting": "https://github.com/TheHeadPatCat/WoLightning/releases/download/0.7.9.7/latest.zip",
     "DownloadLinkUpdate": "https://github.com/TheHeadPatCat/WoLightning/releases/download/0.7.9.7/latest.zip",
+    "LastUpdate": 1797105779,
     "Categories": [
       "social"
     ],
@@ -40149,6 +40336,7 @@
     "DownloadLinkUpdate": "https://github.com/VariableVixen/MyDalamudPlugins/raw/master/plugins/WoLua/latest.zip",
     "DownloadCount": 0,
     "LastUpdated": "1788647228",
+    "LastUpdate": 1788647228,
     "Categories": [
       "qol"
     ],
@@ -40183,7 +40371,7 @@
     ],
     "InternalName": "WrathCombo",
     "RepoUrl": "https://github.com/PunishXIV/WrathCombo",
-    "DownloadCount": 1320749,
+    "DownloadCount": 1320756,
     "LastUpdate": 1796223532,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/update/latest.zip",
@@ -40621,7 +40809,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "DownloadCount": 0,
-    "LastUpdate": 0,
+    "LastUpdate": 1791310332,
     "LoadPriority": 69420,
     "LoadRequiredState": 2,
     "LoadSync": true,
@@ -40684,7 +40872,7 @@
     "DownloadLinkTesting": "https://github.com/daemitus/MyDalamudPlugins/raw/master/plugins/XIVComboExpanded/latest.zip",
     "DownloadLinkUpdate": "https://github.com/daemitus/MyDalamudPlugins/raw/master/plugins/XIVComboExpanded/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1789126739",
+    "LastUpdate": 1789126739,
     "Categories": [
       "misc"
     ],
@@ -40737,7 +40925,7 @@
     "DownloadLinkTesting": "https://github.com/grammernatzi/MyDalamudPlugins/raw/master/plugins/XIVComboExpandedest/latest.zip",
     "DownloadLinkUpdate": "https://github.com/grammernatzi/MyDalamudPlugins/raw/master/plugins/XIVComboExpandedest/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1777673938",
+    "LastUpdate": 1777673938,
     "Categories": [
       "misc"
     ],
@@ -40781,6 +40969,7 @@
     "DownloadLinkUpdate": "https://github.com/VariableVixen/MyDalamudPlugins/raw/master/plugins/XIVComboVX/latest.zip",
     "DownloadCount": 0,
     "LastUpdated": "1788647228",
+    "LastUpdate": 1788647228,
     "Categories": [
       "misc"
     ],
@@ -40830,6 +41019,7 @@
     "DownloadLinkUpdate": "https://github.com/VariableVixen/MyDalamudPlugins/raw/master/plugins/XivEsp/latest.zip",
     "DownloadCount": 0,
     "LastUpdated": "1788647228",
+    "LastUpdate": 1788647228,
     "Categories": [
       "automation",
       "qol"
@@ -40871,7 +41061,7 @@
     "DownloadLinkUpdate": "https://github.com/AliaXIV/XIVGearPlugin/releases/download/v0.0.0.1/latest.zip",
     "IconUrl": "",
     "InternalName": "XIVGearExporter",
-    "LastUpdate": 0,
+    "LastUpdate": 1778079921,
     "Punchline": "Export your gear to XIVGear directly from the game!",
     "RepoUrl": "https://github.com/AliaXIV/XIVGearPlugin",
     "Tags": [
@@ -40984,7 +41174,7 @@
     "DownloadLinkTesting": "https://github.com/yschuurmans/MyDalamudPlugins/raw/master/plugins/XIVMoneyTracker/latest.zip",
     "DownloadLinkUpdate": "https://github.com/yschuurmans/MyDalamudPlugins/raw/master/plugins/XIVMoneyTracker/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1793560647",
+    "LastUpdate": 1793560647,
     "Categories": [
       "qol"
     ],
@@ -41189,6 +41379,7 @@
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/44451516/XIVSlothCombo/CN/release/XIVSlothComboX/latest.zip",
     "DownloadCount": 0,
     "LastUpdated": "1724608643",
+    "LastUpdate": 1724608643,
     "Categories": [
       "misc"
     ],
@@ -41418,7 +41609,7 @@
     "DownloadLinkInstall": "https://github.com/uiharuayako/PantsPlugins/releases/download/XTeleport-7.0.0.17_XSkillSpeak-v0.1.0/XSkillSpeak.zip",
     "DownloadLinkUpdate": "https://github.com/uiharuayako/PantsPlugins/releases/download/XTeleport-7.0.0.17_XSkillSpeak-v0.1.0/XSkillSpeak.zip",
     "DownloadLinkTesting": "https://github.com/uiharuayako/PantsPlugins/releases/download/XTeleport-7.0.0.17_XSkillSpeak-v0.1.0/XSkillSpeak.zip",
-    "LastUpdate": "1796446966",
+    "LastUpdate": 1796446966,
     "Categories": [
       "combat",
       "glamour",
@@ -41466,7 +41657,7 @@
     "Tags": [],
     "InternalName": "YesAlready",
     "RepoUrl": "https://github.com/PunishXIV/YesAlready",
-    "DownloadCount": 1653735,
+    "DownloadCount": 1653739,
     "LastUpdate": 1795731283,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.8.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.8.0/update/latest.zip",
@@ -41633,6 +41824,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
+    "LastUpdate": 1781860894,
     "Categories": [
       "glamour",
       "crafting",
@@ -41696,6 +41888,7 @@
     "DownloadLinkUpdate": "https://github.com/maxunit/MyDalamudPlugins/raw/master/plugins/ZanarkandDoorbell/latest.zip",
     "DownloadCount": 0,
     "LastUpdated": "1781893996",
+    "LastUpdate": 1781893996,
     "Categories": [
       "housing"
     ],
@@ -41744,6 +41937,7 @@
       "performance",
       "profiling"
     ],
+    "LastUpdate": 1796880859,
     "Categories": [
       "dev"
     ],
@@ -41847,6 +42041,7 @@
     ],
     "TestingAssemblyVersion": "7.2.5.3",
     "TestingDalamudApiLevel": 15,
+    "LastUpdate": 1789887399,
     "Categories": [
       "combat",
       "glamour",
@@ -41922,6 +42117,7 @@
     "SourceRepoName": "ZodiacHelper",
     "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins",
     "RepoUrl": "https://github.com/Kyuuso/dalamud-plugins",
+    "LastUpdate": 1796852347,
     "Categories": [
       "combat",
       "glamour",
@@ -41994,6 +42190,7 @@
     "ImageUrls": [],
     "IsHide": "False",
     "IsTestingExclusive": "False",
+    "LastUpdate": 1777842823,
     "Categories": [
       "automation",
       "qol"
@@ -42040,7 +42237,7 @@
     "IconUrl": "https://i.imgur.com/rjtwhnY.png",
     "Changelog": "Seasonal animations (Christmas, New Year, Halloween and more; Settings > Interface). Main window view menu: Tracks, Ensemble, Song requests, Music controls, each can open in its own window. Ensemble config button shows the track assign source.",
     "DownloadCount": 0,
-    "LastUpdate": "1797207756",
+    "LastUpdate": 1797207756,
     "DownloadLinkInstall": "https://github.com/zunetrix/MidiBard2/releases/download/v1.15.0.193/ZuneBard-1.15.0.193.zip",
     "DownloadLinkUpdate": "https://github.com/zunetrix/MidiBard2/releases/download/v1.15.0.193/ZuneBard-1.15.0.193.zip",
     "originRepository": "https://raw.githubusercontent.com/zunetrix/DalamudPlugins/main/pluginmaster.json",
@@ -42103,7 +42300,7 @@
     "IconUrl": "https://i.imgur.com/Am5a7yS.png",
     "Changelog": "Seasonal animations (Christmas, New Year, Halloween and more; Settings > Interface). Main window view menu: Tracks, Ensemble, Song requests, Music controls, each can open in its own window. Ensemble config button shows the track assign source.",
     "DownloadCount": 0,
-    "LastUpdate": "1797207748",
+    "LastUpdate": 1797207748,
     "DownloadLinkInstall": "https://github.com/zunetrix/MidiBard2/releases/download/v1.15.0.193-alpha/ZuneBardAlpha-1.15.0.193.zip",
     "DownloadLinkUpdate": "https://github.com/zunetrix/MidiBard2/releases/download/v1.15.0.193-alpha/ZuneBardAlpha-1.15.0.193.zip",
     "originRepository": "https://raw.githubusercontent.com/zunetrix/DalamudPlugins/main/pluginmaster.json",

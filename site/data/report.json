@@ -1,5 +1,5 @@
 {
-  "GeneratedAt": "2026-12-15T16:11:14.9826497Z",
+  "GeneratedAt": "2026-12-15T16:29:27.1668146Z",
   "Sources": [
     {
       "Status": "OK",
@@ -13777,7 +13777,7 @@
     {
       "Plugin": "GatherChill",
       "Winner": {
-        "Version": "1.0.0.13",
+        "Version": "1.0.0.14",
         "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
         "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
@@ -13788,7 +13788,7 @@
       },
       "Candidates": [
         {
-          "Version": "1.0.0.13",
+          "Version": "1.0.0.14",
           "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
           "Status": "WINNER",
           "Reason": "HIGHEST_VERSION",
@@ -13799,7 +13799,7 @@
           "AuthorMatch": false
         },
         {
-          "Version": "1.0.0.12",
+          "Version": "1.0.0.13",
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "DROP",
           "Reason": "LOWER_VERSION",
@@ -38136,14 +38136,14 @@
     {
       "Plugin": "Archipendium",
       "SourceUrl": "https://raw.githubusercontent.com/andrewbabbittdev/archipendium/main/assets/repo.json",
-      "StableVersion": "3.0.4.0",
-      "TestingVersion": "3.0.4.0",
+      "StableVersion": "{version}.0",
+      "TestingVersion": null,
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
-      "TestingApi": 15,
-      "TestingSource": "zip (cached)",
-      "TestingZipStatus": "CACHE"
+      "TestingApi": null,
+      "TestingSource": "unresolved",
+      "TestingZipStatus": ""
     },
     {
       "Plugin": "ARControl",
@@ -42048,7 +42048,7 @@
     {
       "Plugin": "GatherChill",
       "SourceUrl": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
-      "StableVersion": "1.0.0.13",
+      "StableVersion": "1.0.0.14",
       "TestingVersion": null,
       "StableApi": "15",
       "StableSource": "repo",
@@ -52823,14 +52823,14 @@
       "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/andrewbabbittdev/archipendium/main/assets/repo.json",
-      "Status": "CACHE",
-      "Resolution": "CACHE",
-      "Api": 15,
+      "Status": "404NotFound",
+      "Resolution": "FRESH",
+      "Api": "-",
       "DedupStatus": "EINZELN",
       "DedupCandidates": 1,
       "WinnerVersion": "",
       "WinnerUrl": "",
-      "Url": "https://github.com/andrewbabbittdev/archipendium/releases/download/3.0.4/Archipendium.3.0.4.zip"
+      "Url": "https://github.com/andrewbabbittdev/archipendium/releases/download/{version}/Archipendium.{version}.zip"
     },
     {
       "Plugin": "ArmouryCleaner",
@@ -72846,9 +72846,9 @@
   "OfflineState": [
     {
       "Key": "external-repos|https://raw.githubusercontent.com/Seruthei/AetherPlugins/main/repo.json",
-      "Failures": 8,
+      "Failures": 9,
       "FirstFailure": "12/15/2026 13:38:01",
-      "LastFailure": "2026-12-15T16:08:38.0481287Z",
+      "LastFailure": "2026-12-15T16:25:32.3845055Z",
       "Disabled": false,
       "DisabledReason": ""
     },
@@ -72870,97 +72870,97 @@
     },
     {
       "Key": "external-repos-gen|https://karou.ca/xiv/repo.json",
-      "Failures": 23,
+      "Failures": 24,
       "FirstFailure": "12/06/2026 06:59:04",
-      "LastFailure": "2026-12-15T16:05:54.6847212Z",
+      "LastFailure": "2026-12-15T16:20:46.6203266Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/Groot0075/Ktisis/main/repo.json",
-      "Failures": 38,
+      "Failures": 39,
       "FirstFailure": "11/19/2026 06:57:32",
-      "LastFailure": "2026-12-15T16:05:54.8454948Z",
+      "LastFailure": "2026-12-15T16:20:46.8508804Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/Groot0075/XAT/main/repo.json",
-      "Failures": 38,
+      "Failures": 39,
       "FirstFailure": "11/19/2026 06:57:32",
-      "LastFailure": "2026-12-15T16:05:54.8770654Z",
+      "LastFailure": "2026-12-15T16:20:46.9393400Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/msew11/DalamudPlugins/master/pluginmaster.json",
-      "Failures": 43,
+      "Failures": 44,
       "FirstFailure": "11/15/2026 05:56:20",
-      "LastFailure": "2026-12-15T16:05:55.1594828Z",
+      "LastFailure": "2026-12-15T16:20:47.5665236Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/msew11/IINACT_CN/main/repo.json",
-      "Failures": 43,
+      "Failures": 44,
       "FirstFailure": "11/15/2026 05:56:20",
-      "LastFailure": "2026-12-15T16:05:55.1862086Z",
+      "LastFailure": "2026-12-15T16:20:47.6554786Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/keifufu/XivVoices/main/repo.json",
-      "Failures": 62,
+      "Failures": 63,
       "FirstFailure": "10/30/2026 05:22:18",
-      "LastFailure": "2026-12-15T16:05:55.1402419Z",
+      "LastFailure": "2026-12-15T16:20:47.4881444Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/hocng015/PFRemote-Repo/main/pluginmaster.json",
-      "Failures": 69,
+      "Failures": 70,
       "FirstFailure": "10/24/2026 04:11:05",
-      "LastFailure": "2026-12-15T16:05:54.9628318Z",
+      "LastFailure": "2026-12-15T16:20:47.1693272Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/hocng015/Tsunippy/main/pluginmaster.json",
-      "Failures": 69,
+      "Failures": 70,
       "FirstFailure": "10/24/2026 04:11:05",
-      "LastFailure": "2026-12-15T16:05:54.9885235Z",
+      "LastFailure": "2026-12-15T16:20:47.2579572Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/huntsffxiv/repo/main/repo.json",
-      "Failures": 74,
+      "Failures": 75,
       "FirstFailure": "10/19/2026 04:14:02",
-      "LastFailure": "2026-12-15T16:05:55.0149344Z",
+      "LastFailure": "2026-12-15T16:20:47.3448889Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/ArcaneAj/WachuMakeyMaking/master/repo.json",
-      "Failures": 94,
+      "Failures": 95,
       "FirstFailure": "10/07/2026 05:29:37",
-      "LastFailure": "2026-12-15T16:05:54.8150246Z",
+      "LastFailure": "2026-12-15T16:20:46.7467362Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/Yarukon/MakePlacePlugin/master/MakePlacePlugin.json",
-      "Failures": 94,
+      "Failures": 95,
       "FirstFailure": "10/07/2026 05:29:37",
-      "LastFailure": "2026-12-15T16:05:55.2142347Z",
+      "LastFailure": "2026-12-15T16:20:47.7355846Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/h1arc/plugin/main/repo.json",
-      "Failures": 101,
+      "Failures": 102,
       "FirstFailure": "10/06/2026 00:50:45",
-      "LastFailure": "2026-12-15T16:05:54.9251512Z",
+      "LastFailure": "2026-12-15T16:20:47.0629085Z",
       "Disabled": false,
       "DisabledReason": ""
     },
@@ -73143,8 +73143,8 @@
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/AtmoOmen/DalamudPlugins/main/pluginmaster.json",
       "Failures": 1,
-      "FirstFailure": "2026-12-15T16:08:37.4270993Z",
-      "LastFailure": "2026-12-15T16:08:37.4270993Z",
+      "FirstFailure": "2026-12-15T16:25:31.9480875Z",
+      "LastFailure": "2026-12-15T16:25:31.9480875Z",
       "Disabled": false,
       "DisabledReason": ""
     }
@@ -73306,8 +73306,8 @@
   "Summary": {
     "Filtered": 486,
     "ZipFallbackRescued": 104,
-    "SnapshotHits": 679,
-    "ZipDownloads": 261,
+    "SnapshotHits": 678,
+    "ZipDownloads": 262,
     "Sources": 659,
     "DeduplicationGroups": 624,
     "ApiResolutionEntries": 1238,
