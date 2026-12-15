@@ -113,8 +113,8 @@ including the auto-discovered entries from `external-repos-gen.yml`.
 
 ### Aetheryte source discovery and category feeds
 
-The build also reads Seruthei's Aetheryte `data/sources.json` as a runtime
-discovery catalog. URLs already present in this repository, URLs owned by the
+The build also reads the original `yourShika/AetheryteRepo` `data/sources.json`
+as a runtime discovery catalog. URLs already present in this repository, URLs owned by the
 `NexusFFXIV` GitHub organization, and Puni URLs are skipped to avoid recursive
 imports. Aetheryte sources have lower priority than curated and Puni sources.
 
