@@ -13,3 +13,38 @@ function Get-RepositoryUrlFromArtifactUrl {
     }
     return $null
 }
+
+function ConvertTo-PluginUnixTimestamp {
+    param($Value)
+    if ($null -eq $Value -or [string]::IsNullOrWhiteSpace([string]$Value)) { return 0L }
+    try {
+        $number = 0L
+        if ([long]::TryParse([string]$Value, [Globalization.NumberStyles]::Integer, [Globalization.CultureInfo]::InvariantCulture, [ref]$number)) {
+            if ($number -gt 100000000000L) { return [long]($number / 1000L) }
+            return $number
+        }
+        return [DateTimeOffset]::Parse([string]$Value, [Globalization.CultureInfo]::InvariantCulture).ToUnixTimeSeconds()
+    } catch { return 0L }
+}
+
+function Get-PluginLastUpdateTimestamp {
+    param($Entry)
+    foreach ($field in @('LastUpdate', 'LastUpdated', 'PublishedAt', 'ReleaseDate')) {
+        if ($null -eq $Entry.PSObject.Properties[$field]) { continue }
+        $timestamp = ConvertTo-PluginUnixTimestamp $Entry.$field
+        if ($timestamp -gt 0) { return $timestamp }
+    }
+    return 0L
+}
+
+function Get-ArtifactLastModifiedTimestamp {
+    param([string]$Url)
+    if ([string]::IsNullOrWhiteSpace($Url) -or $Url -notmatch '^https?://') { return 0L }
+    try {
+        $response = Invoke-WebRequest -Uri $Url -Method Head -MaximumRedirection 5 -TimeoutSec 5 -UseBasicParsing -SkipHttpErrorCheck
+        if ([int]$response.StatusCode -lt 200 -or [int]$response.StatusCode -ge 400) { return 0L }
+        $raw = [string]$response.Headers['Last-Modified']
+        if ([string]::IsNullOrWhiteSpace($raw)) { return 0L }
+        return ConvertTo-PluginUnixTimestamp $raw
+    } catch { return 0L }
+}
