@@ -59,19 +59,19 @@
   {
     "Author": "Airi Tsukino",
     "Name": "AutoGreet",
-    "InternalName": "AutoGreet",
-    "AssemblyVersion": "1.0.51.0",
-    "Description": "Housing venue visitor queue and greeting assistant.",
-    "Punchline": "Auto-greet and track visitors in FFXIV housing venues.",
-    "RepoUrl": "https://github.com/AiriTsukino/AutoGreet",
     "ApplicableVersion": "any",
+    "AssemblyVersion": "1.0.51.0",
     "DalamudApiLevel": 15,
-    "IsHide": false,
-    "IsTestingExclusive": false,
-    "IconUrl": "https://raw.githubusercontent.com/AiriTsukino/AutoGreet/main/AutoGreet/Resources/AGLogo.png",
+    "Description": "Housing venue visitor queue and greeting assistant.\nhttps://raw.githubusercontent.com/AiriTsukino/AiriPluginHub/main/pluginmaster.json",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/AiriTsukino/AutoGreet/main/AutoGreet.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/AiriTsukino/AutoGreet/main/AutoGreet.zip",
-    "LastUpdate": "1760000200"
+    "IconUrl": "https://raw.githubusercontent.com/AiriTsukino/AutoGreet/main/AutoGreet/Resources/AGLogo.png",
+    "InternalName": "AutoGreet",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": "1760000200",
+    "Punchline": "Auto-greet and track visitors in FFXIV housing venues.",
+    "RepoUrl": "https://github.com/AiriTsukino/AutoGreet"
   },
   {
     "Author": "XeldarAlz",
@@ -117,7 +117,7 @@
     ],
     "InternalName": "AutoMinion",
     "RepoUrl": "https://projects.gamba.pro/Asuna/AutoMinion",
-    "DownloadCount": 554,
+    "DownloadCount": 557,
     "LastUpdate": 1790717830,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/142/AutoMinion/versions/1.1.0.10/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/142/AutoMinion/versions/1.1.0.10/update/latest.zip",
@@ -129,7 +129,7 @@
   },
   {
     "Author": "LeonBlade",
-    "Name": "Burning Down the House [Bees]",
+    "Name": "Burning Down the House",
     "Description": "Move around housing items with coordinates and allows you to place anywhere.",
     "Punchline": "House decorating made easy!",
     "InternalName": "BDTHPlugin",
@@ -147,11 +147,13 @@
     ],
     "DalamudApiLevel": 15,
     "IconUrl": "https://github.com/LeonBlade/BDTHPlugin/raw/main/icon.png",
+    "IsHide": "False",
     "IsTestingExclusive": "False",
     "LastUpdated": 1791948307,
-    "DownloadCount": 69696969,
-    "DownloadLinkInstall": "https://github.com/bees-xiv/bees-repo/releases/latest/download/BDTHPlugin.zip",
-    "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/BDTHPlugin.zip"
+    "DownloadCount": 65282,
+    "DownloadLinkInstall": "https://github.com/LeonBlade/BDTHPlugin/releases/download/1.7.4.2/BDTHPlugin.zip",
+    "DownloadLinkTesting": "https://github.com/LeonBlade/BDTHPlugin/releases/download/1.7.4.2/BDTHPlugin.zip",
+    "DownloadLinkUpdate": "https://github.com/LeonBlade/BDTHPlugin/releases/download/1.7.4.2/BDTHPlugin.zip"
   },
   {
     "Author": "Abyeon",
@@ -166,7 +168,7 @@
     ],
     "InternalName": "Buildingway",
     "RepoUrl": "https://github.com/Abyeon/Buildingway",
-    "DownloadCount": 1443,
+    "DownloadCount": 1448,
     "LastUpdate": 1781761294,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/120/Buildingway/versions/1.0.1.6/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/120/Buildingway/versions/1.0.1.6/update/latest.zip",
@@ -182,31 +184,8 @@
     ]
   },
   {
-    "Author": "twelvehouse",
-    "Name": "ChatInputSoftWrap",
-    "Punchline": "Soft-wraps the chat input box.",
-    "Description": "Soft-wraps the chat input box, growing it to fit.",
-    "Tags": [
-      "chat",
-      "input",
-      "ui",
-      "wrap"
-    ],
-    "InternalName": "ChatInputSoftWrap",
-    "AssemblyVersion": "1.2.0.0",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": 15,
-    "ImageUrls": [
-      "https://raw.githubusercontent.com/twelvehouse/ChatInputSoftWrap/main/preview.png"
-    ],
-    "DownloadLinkInstall": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/ChatInputSoftWrap/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/ChatInputSoftWrap/latest.zip",
-    "DownloadCount": 0,
-    "LastUpdate": "1793684611"
-  },
-  {
     "Author": "Drakansoul",
-    "Name": "DisPlace Plugin [Bees]",
+    "Name": "DisPlace Plugin",
     "InternalName": "DisPlacePlugin",
     "AssemblyVersion": "7.5.1.0",
     "Punchline": "Automatically save & load furniture layouts in ANY house.",
@@ -224,23 +203,30 @@
     "DalamudApiLevel": 15,
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/Drakansoul/DisPlace/master/icon.png",
-    "DownloadCount": 69696969,
-    "DownloadLinkInstall": "https://github.com/bees-xiv/bees-repo/releases/latest/download/DisPlacePlugin.zip",
-    "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/DisPlacePlugin.zip",
+    "DownloadCount": 0,
+    "DownloadLinkInstall": "https://github.com/Drakansoul/DisPlace/releases/download/v7.5.1/DisPlacePlugin.zip",
+    "DownloadLinkTesting": "https://github.com/Drakansoul/DisPlace/releases/download/v7.5.1/DisPlacePlugin.zip",
+    "DownloadLinkUpdate": "https://github.com/Drakansoul/DisPlace/releases/download/v7.5.1/DisPlacePlugin.zip",
     "_isDip17Plugin": false,
     "_Dip17Channel": null
   },
   {
     "Author": "Akari",
     "Name": "FC Tracker",
-    "Punchline": "Track your characters' Free Companies: level, tag, credits, house, and workshop vessels.",
-    "Description": "Records, per character, the Free Company you belong to: name, tag, level, current master, member counts, FC credits, house ownership (district/ward/plot/world), and workshop airships & submersibles with build shorthand. Sortable table with click-to-expand details, a First Registered date, editable founder/house-winner notes, optional shared storage across all clients, and import from AutoRetainer and Submarine Tracker. Open with /fctracker (alias /fct).",
-    "InternalName": "FCTracker",
-    "AssemblyVersion": "1.10.0.0",
-    "TestingAssemblyVersion": "1.10.0.0",
-    "RepoUrl": "https://github.com/dexcss/FCTracker",
     "ApplicableVersion": "any",
+    "AssemblyVersion": "1.10.0.0",
+    "CategoryTags": [
+      "Utility"
+    ],
     "DalamudApiLevel": 15,
+    "Description": "Records, per character, the Free Company you belong to: name, tag, level, current master, member counts, FC credits, house ownership (district/ward/plot/world), and workshop airships & submersibles with build shorthand. Sortable table with click-to-expand details, a First Registered date, editable founder/house-winner notes, optional shared storage across all clients, and import from AutoRetainer and Submarine Tracker. Open with /fctracker (alias /fct).\nhttps://raw.githubusercontent.com/dexcss/DalamudPlugins/main/repo.json",
+    "DownloadLinkInstall": "https://github.com/dexcss/FCTracker/releases/latest/download/FCTracker.zip",
+    "DownloadLinkTesting": "https://github.com/dexcss/FCTracker/releases/latest/download/FCTracker.zip",
+    "DownloadLinkUpdate": "https://github.com/dexcss/FCTracker/releases/latest/download/FCTracker.zip",
+    "IconUrl": "https://raw.githubusercontent.com/dexcss/FCTracker/main/images/icon.png",
+    "InternalName": "FCTracker",
+    "Punchline": "Track your characters' Free Companies: level, tag, credits, house, and workshop vessels.",
+    "RepoUrl": "https://github.com/dexcss/FCTracker",
     "Tags": [
       "free company",
       "fc",
@@ -250,13 +236,7 @@
       "submersible",
       "credits"
     ],
-    "CategoryTags": [
-      "Utility"
-    ],
-    "IconUrl": "https://raw.githubusercontent.com/dexcss/FCTracker/main/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/dexcss/FCTracker/releases/latest/download/FCTracker.zip",
-    "DownloadLinkUpdate": "https://github.com/dexcss/FCTracker/releases/latest/download/FCTracker.zip",
-    "DownloadLinkTesting": "https://github.com/dexcss/FCTracker/releases/latest/download/FCTracker.zip"
+    "TestingAssemblyVersion": "1.10.0.0"
   },
   {
     "Author": "decorwdyun",
@@ -291,7 +271,7 @@
     "Punchline": "Reminds you when your garden beds need care, and tends a whole patch in one go.",
     "Description": "Keeps a journal of every outdoor garden bed you own, on personal, FC and shared estates, and reminds you wherever you are when a crop needs tending, fertilizing or harvesting. While you stand at the plot, it can tend, fertilize, harvest or plant the whole patch in one pass, and it plans crossbreed layouts from a bundled dataset. It never travels, mounts or pathfinds for you.\n\nThis automates gameplay, which breaks the FFXIV User Agreement and can get your account penalized or banned. Use it at your own risk.",
     "InternalName": "Gardener",
-    "AssemblyVersion": "0.14.15.0",
+    "AssemblyVersion": "0.15.0.0",
     "RepoUrl": "https://github.com/XivHub/Gardener",
     "IconUrl": "",
     "ApplicableVersion": "any",
@@ -301,11 +281,11 @@
       "automation"
     ],
     "DalamudApiLevel": 15,
-    "DownloadLinkInstall": "https://edgl.dev/share/zhyra/gardener/0.14.15.0.zip",
-    "DownloadLinkUpdate": "https://edgl.dev/share/zhyra/gardener/0.14.15.0.zip",
-    "DownloadLinkTesting": "https://edgl.dev/share/zhyra/gardener/0.14.15.0.zip",
-    "DownloadCount": 64,
-    "LastUpdate": 1795472167,
+    "DownloadLinkInstall": "https://edgl.dev/share/zhyra/gardener/0.15.0.0.zip",
+    "DownloadLinkUpdate": "https://edgl.dev/share/zhyra/gardener/0.15.0.0.zip",
+    "DownloadLinkTesting": "https://edgl.dev/share/zhyra/gardener/0.15.0.0.zip",
+    "DownloadCount": 66,
+    "LastUpdate": 1797161222,
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadRequiredState": 0,
@@ -334,20 +314,26 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Catphinaud/GlamHouse/releases/download/v1.0.5.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Catphinaud/GlamHouse/releases/download/v1.0.5.0/latest.zip",
-    "DownloadCount": 51,
+    "DownloadCount": 52,
     "LastUpdate": "1784228544"
   },
   {
     "Author": "Akari",
     "Name": "Housing Lotto Tracker",
-    "Punchline": "Track your housing lottery bids: plot, world, entry number, results date, win/loss.",
-    "Description": "Passively records every housing lottery bid you place, per character, by reading the placard when you interact with it. One row per bid: character/world, region, district, ward, plot, size, FC-vs-personal, entry date, results-available date with live countdown, and outcome (Pending/Won/Lost). Auto-captures placard data during entry and results periods; auto-detects wins via the results SelectYesno; entry number is grabbed when shown and editable otherwise. Sortable table with click-to-expand details, per-column toggles, editable notes, and optional shared storage across all clients. Open with /hlt (alias /lotto).",
-    "InternalName": "HousingLottoTracker",
-    "AssemblyVersion": "1.1.0.0",
-    "TestingAssemblyVersion": "1.1.0.0",
-    "RepoUrl": "https://github.com/dexcss/HousingLottoTracker",
     "ApplicableVersion": "any",
+    "AssemblyVersion": "1.1.0.0",
+    "CategoryTags": [
+      "Utility"
+    ],
     "DalamudApiLevel": 15,
+    "Description": "Passively records every housing lottery bid you place, per character, by reading the placard when you interact with it. One row per bid: character/world, region, district, ward, plot, size, FC-vs-personal, entry date, results-available date with live countdown, and outcome (Pending/Won/Lost). Auto-captures placard data during entry and results periods; auto-detects wins via the results SelectYesno; entry number is grabbed when shown and editable otherwise. Sortable table with click-to-expand details, per-column toggles, editable notes, and optional shared storage across all clients. Open with /hlt (alias /lotto).\nhttps://raw.githubusercontent.com/dexcss/DalamudPlugins/main/repo.json",
+    "DownloadLinkInstall": "https://github.com/dexcss/HousingLottoTracker/releases/latest/download/HousingLottoTracker.zip",
+    "DownloadLinkTesting": "https://github.com/dexcss/HousingLottoTracker/releases/latest/download/HousingLottoTracker.zip",
+    "DownloadLinkUpdate": "https://github.com/dexcss/HousingLottoTracker/releases/latest/download/HousingLottoTracker.zip",
+    "IconUrl": "https://raw.githubusercontent.com/dexcss/HousingLottoTracker/main/images/icon.png",
+    "InternalName": "HousingLottoTracker",
+    "Punchline": "Track your housing lottery bids: plot, world, entry number, results date, win/loss.",
+    "RepoUrl": "https://github.com/dexcss/HousingLottoTracker",
     "Tags": [
       "housing",
       "lottery",
@@ -357,13 +343,7 @@
       "plot",
       "tracker"
     ],
-    "CategoryTags": [
-      "Utility"
-    ],
-    "IconUrl": "https://raw.githubusercontent.com/dexcss/HousingLottoTracker/main/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/dexcss/HousingLottoTracker/releases/latest/download/HousingLottoTracker.zip",
-    "DownloadLinkUpdate": "https://github.com/dexcss/HousingLottoTracker/releases/latest/download/HousingLottoTracker.zip",
-    "DownloadLinkTesting": "https://github.com/dexcss/HousingLottoTracker/releases/latest/download/HousingLottoTracker.zip"
+    "TestingAssemblyVersion": "1.1.0.0"
   },
   {
     "Author": "Yodhrin13",
@@ -413,20 +393,26 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Catphinaud/HousingSweepy/releases/download/v1.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Catphinaud/HousingSweepy/releases/download/v1.1.0.0/latest.zip",
-    "DownloadCount": 76,
+    "DownloadCount": 78,
     "LastUpdate": "1778869498"
   },
   {
     "Author": "Akari",
     "Name": "Housing Unlocked",
-    "Punchline": "See every snap before it happens.",
-    "Description": "Housing placement toolkit for FFXIV. See the snap before you place: floor distance measured from the item's own collision data, item-to-item ranges from each item's SphereCastRange, wall attachment from the receiver's own snap walls (partitions, stage panels, house walls), and tabletop surfaces from TableTop collision. Full position/rotation control on top, inherited from BDTH by LeonBlade. Open with /hu. ⚠ Under active testing — not a fully working product yet; features may be incomplete or behave unexpectedly.",
-    "InternalName": "HousingUnlocked",
-    "AssemblyVersion": "1.17.5.0",
-    "TestingAssemblyVersion": "1.17.5.0",
-    "RepoUrl": "https://github.com/dexcss/HousingUnlocked",
     "ApplicableVersion": "any",
+    "AssemblyVersion": "1.17.5.0",
+    "CategoryTags": [
+      "Utility"
+    ],
     "DalamudApiLevel": 15,
+    "Description": "Housing placement toolkit for FFXIV. See the snap before you place: floor distance measured from the item's own collision data, item-to-item ranges from each item's SphereCastRange, wall attachment from the receiver's own snap walls (partitions, stage panels, house walls), and tabletop surfaces from TableTop collision. Full position/rotation control on top, inherited from BDTH by LeonBlade. Open with /hu. ⚠ Under active testing — not a fully working product yet; features may be incomplete or behave unexpectedly.\nhttps://raw.githubusercontent.com/dexcss/DalamudPlugins/main/repo.json",
+    "DownloadLinkInstall": "https://github.com/dexcss/HousingUnlocked/releases/latest/download/HousingUnlocked.zip",
+    "DownloadLinkTesting": "https://github.com/dexcss/HousingUnlocked/releases/latest/download/HousingUnlocked.zip",
+    "DownloadLinkUpdate": "https://github.com/dexcss/HousingUnlocked/releases/latest/download/HousingUnlocked.zip",
+    "IconUrl": "https://raw.githubusercontent.com/dexcss/HousingUnlocked/main/images/icon.png",
+    "InternalName": "HousingUnlocked",
+    "Punchline": "See every snap before it happens.",
+    "RepoUrl": "https://github.com/dexcss/HousingUnlocked",
     "Tags": [
       "housing",
       "furnishing",
@@ -436,50 +422,26 @@
       "table",
       "wall"
     ],
-    "CategoryTags": [
-      "Utility"
-    ],
-    "IconUrl": "https://raw.githubusercontent.com/dexcss/HousingUnlocked/main/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/dexcss/HousingUnlocked/releases/latest/download/HousingUnlocked.zip",
-    "DownloadLinkTesting": "https://github.com/dexcss/HousingUnlocked/releases/latest/download/HousingUnlocked.zip",
-    "DownloadLinkUpdate": "https://github.com/dexcss/HousingUnlocked/releases/latest/download/HousingUnlocked.zip"
-  },
-  {
-    "Author": "Ruby Blaire",
-    "Name": "MakePlace Assistant",
-    "InternalName": "MakePlaceAssistant",
-    "AssemblyVersion": "1.1.0.0",
-    "TestingAssemblyVersion": "1.1.0.0",
-    "Description": "A MakePlace shopping-list companion for market board runs, inventory tracking, and Patch 7.5 consolidated dye handling.",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": 15,
-    "TestingDalamudApiLevel": 15,
-    "Punchline": "A MakePlace shopping-list companion for market board runs.",
-    "RepoUrl": "https://github.com/rubyblaire/mpassist",
-    "DownloadLinkInstall": "https://github.com/rubyblaire/mpassist/releases/download/v1.1.0/MakePlaceAssistant.zip",
-    "DownloadLinkUpdate": "https://github.com/rubyblaire/mpassist/releases/download/v1.1.0/MakePlaceAssistant.zip",
-    "DownloadLinkTesting": "https://github.com/rubyblaire/mpassist/releases/download/v1.1.0/MakePlaceAssistant.zip",
-    "IconUrl": "https://raw.githubusercontent.com/rubyblaire/mpassist/main/images/icon.png",
-    "Tags": [
-      "MakePlace",
-      "Housing",
-      "Shopping",
-      "Inventory",
-      "Market Board",
-      "Dyes"
-    ],
-    "Changelog": "Updated for Dalamud API 15 and FFXIV Patch 7.5 dye consolidation.",
-    "TestingChangelog": "Testing build updated for Dalamud API 15 and FFXIV Patch 7.5 dye consolidation."
+    "TestingAssemblyVersion": "1.17.5.0"
   },
   {
     "Author": "Kyuuso",
     "Name": "Manderville Helper",
-    "InternalName": "MandervilleHelper",
-    "AssemblyVersion": "0.7.0.0",
     "ApplicableVersion": "any",
+    "AssemblyVersion": "0.7.0.0",
+    "Changelog": "0.7.0, changes since 0.6.42:\n- 0.7.0 is also the new release build, the first since 0.1.0: the release channel now gets the same plugin as testing, with every fix since 0.1.0. Testing builds keep coming first; to get them, see the plugin description.\n- Travel in cities: the trip now takes the aethernet when that saves a long walk, even when you are not standing at a crystal. It goes to the aetheryte or shard nearest you, attunes it if you have not, and hops to the shard nearest the NPC. A shard next to the NPC that you have not attuned is attuned on the way, so the next trip can hop. Before, the hop only happened right after a teleport and next to a crystal, and the city's own aetheryte never counted: in Radz-at-Han the trip from Jubrunnah to Gerolt ran 193 yalms with the aetheryte 27 yalms away. If something goes wrong at a shard, the trip walks on. Not tested in game yet.\n- Non-English clients: buttons, NPC menus, talk prompts, \"Skip cutscene?\", purchase and repair confirmations and shop lists are now read from the game data in the client language. The runs matched only the English text, so a German client never pressed \"Annehmen\" (Accept) and stopped at the first menu (reported by a German tester). When an errand buys an item, the menu also looks for the names of that NPC's shops that sell it. English clients behave as before. This covers the \"Adjust the attributes\" option and the attribute confirmation too. Not tested in game yet.\n- About 200 lines of unused code removed. No change in behaviour.\n- Poetics runs from the inn: the inn is now picked by the plugin: only a city whose aetheryte and inn aethernet shard are both attuned, the city the player is in first, and another such city on the second try. With no choice given, Lifestream took the cheapest teleport whether or not that shard was attuned: from Radz-at-Han, which has no inn, the trip ended in Limsa Lominsa with \"Destination could not be found\", and the next day it timed out by the aethernet (MandervilleHelper tester, 2026-12-09).\n- Gentlemen at Heart (stage 4 unlock): WigglyQuest stopped at \"Duty - The Gilded Araya\" and waited for the player, since AutoDuty has no path for that trial (tester, 0.6.42). When WigglyQuest stands still for 20 s at a Duty Finder duty of the quest that is open and not cleared yet, the plugin now stops it, runs the duty itself unsynced (Trial mode, through DAD or AutoDuty, as ZodiacHelper does for its trials) and starts the quest again after the clear. The Gilded Araya allows an undersized party, so it can be run unsynced.\nTested in game: the stat choice and its confirmation, the Poetics runs and the Jubrunnah purchase, The Gilded Araya run of 0.6.43 (cleared, but it took 22 minutes) and the second inn trip of 0.6.42. Not tested yet: the 0.6.42 Generational Bonding fixes and the inn pick.",
     "DalamudApiLevel": 15,
+    "Description": "Early beta. Takes your Manderville (Endwalker) weapons up to the stage you pick: farms Poetics with AutoDuty, buys the 3 upgrade items of each stage from Jubrunnah, and accepts and turns in the stage quest at the House Manderville Artisan, job after job. Needs AutoDuty for the farm and vnavmesh for walking to the NPCs.\n\nTesting builds come first: fixes and new features reach them several times a week, while the release build is updated only now and then. They can break more often, but they are the builds we recommend and work on. To get them: type /xlsettings, open the Experimental tab, tick \"Get plugin testing builds\" and save. Then in /xlplugins, under Installed Plugins, right click Manderville Helper, select \"Receive plugin testing versions\" and update it.\nhttps://aethertek.io/x.json",
+    "DownloadCount": 303,
+    "DownloadLinkInstall": "https://github.com/Kyuuso/dalamud-plugins/releases/download/MandervilleHelper-v0.7.0/MandervilleHelper-v0.7.0.zip",
+    "DownloadLinkTesting": "https://github.com/Kyuuso/dalamud-plugins/releases/download/MandervilleHelper-v0.7.1-preview/MandervilleHelper-v0.7.1-preview.zip",
+    "DownloadLinkUpdate": "https://github.com/Kyuuso/dalamud-plugins/releases/download/MandervilleHelper-v0.7.0/MandervilleHelper-v0.7.0.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Kyuuso/dalamud-plugins/main/plugins/MandervilleHelper/images/icon.png",
+    "InternalName": "MandervilleHelper",
     "Punchline": "Endwalker Manderville relic: farms Poetics, buys the upgrade items and turns in for you.",
-    "Description": "Early beta. Takes your Manderville (Endwalker) weapons up to the stage you pick: farms Poetics with AutoDuty, buys the 3 upgrade items of each stage from Jubrunnah, and accepts and turns in the stage quest at the House Manderville Artisan, job after job. Needs AutoDuty for the farm and vnavmesh for walking to the NPCs.\n\nTesting builds come first: fixes and new features reach them several times a week, while the release build is updated only now and then. They can break more often, but they are the builds we recommend and work on. To get them: type /xlsettings, open the Experimental tab, tick \"Get plugin testing builds\" and save. Then in /xlplugins, under Installed Plugins, right click Manderville Helper, select \"Receive plugin testing versions\" and update it.",
+    "RepoTitle": "Kyuuso",
+    "SourceRepoName": "MandervilleHelper",
+    "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins",
     "Tags": [
       "relic",
       "manderville",
@@ -488,30 +450,27 @@
       "automation",
       "aethertek"
     ],
-    "DownloadLinkInstall": "https://github.com/Kyuuso/dalamud-plugins/releases/download/MandervilleHelper-v0.7.0/MandervilleHelper-v0.7.0.zip",
-    "DownloadLinkUpdate": "https://github.com/Kyuuso/dalamud-plugins/releases/download/MandervilleHelper-v0.7.0/MandervilleHelper-v0.7.0.zip",
-    "TestingAssemblyVersion": "0.7.4.0",
-    "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://github.com/Kyuuso/dalamud-plugins/releases/download/MandervilleHelper-v0.7.4-preview/MandervilleHelper-v0.7.4-preview.zip",
-    "IconUrl": "https://raw.githubusercontent.com/Kyuuso/dalamud-plugins/main/plugins/MandervilleHelper/images/icon.png",
-    "TestingChangelog": "0.7.4, changes since 0.6.46:\n- Generational Bonding after its duty: the quest asks you to speak with Brandihild again, but with a different Brandihild (1044760) about 60 yalms from the first one. WigglyQuest kept looking for the first one (1044762), which is gone after the duty, and stopped after 4 minutes with \"RetryStep limit exceeded\" (TEST1). When WigglyQuest stops on a quest, the plugin now looks for an NPC of that quest in view with the quest marker over its head, talks to it, and starts the quest again. It tries twice per quest.\n- City aethernet: attuning the last shard of Radz-at-Han opens a message (\"You have attuned yourself to all the Aethernet shards in Radz-at-Han...\") that waits for a click. The trip to Gerolt waited behind it with \"Attuning to the aethernet shard...\" and never went on (TEST1, Make It a Manderville). The trip now clicks it through.\n- Underwater quest steps: in The Palace of Lost Souls, WigglyQuest stopped with \"Pathfinding failed\" between Tamamizu and Sui-no-Sato, because it asked vnavmesh for a path on the sea floor and its waypoints in open water have no floor (0.7.1 tester log). While the player is diving and WigglyQuest stops, the plugin now swims to the quest's spot for the current step with a vnavmesh flight path and starts the quest again once there, out of the water, or after 3 minutes. It tries 3 times per quest.\n- 0.7.1 stopped The Palace of Lost Souls itself with \"Flying is locked in The Ruby Sea ... Unlock flying there first: The Palace of Lost Souls\". A quest that gives the missing aether current and is already being done no longer counts as missing.\n- Standing still underwater for 8 s no longer counts as hovering on the mount: at the exit of Shisui of the Violet Tides it stopped WigglyQuest 3 times in 24 s.\n- Quests that need flying: WigglyQuest stopped with \"Pathfinding failed\" in Of Wolves and Gentlemen (The Ruby Sea) when flying there was still locked, because the aether current from the main scenario quest \"The Palace of Lost Souls\" was missing (tester, 0.7.0). When WigglyQuest stops on a quest whose zone has flying locked, the plugin now does the missing aether current quests first through WigglyQuest (with their duty, Shisui of the Violet Tides here), then starts the quest again. If field aether currents are missing too, the run stops with a message that names the zone, the quests and how many field currents are left. Not tested in game yet.\n- 0.7.0 is also the new release build, the first since 0.1.0: the release channel now gets the same plugin as testing, with every fix since 0.1.0. Testing builds keep coming first; to get them, see the plugin description.\n- Travel in cities: the trip now takes the aethernet when that saves a long walk, even when you are not standing at a crystal. It goes to the aetheryte or shard nearest you, attunes it if you have not, and hops to the shard nearest the NPC. A shard next to the NPC that you have not attuned is attuned on the way, so the next trip can hop. Before, the hop only happened right after a teleport and next to a crystal, and the city's own aetheryte never counted: in Radz-at-Han the trip from Jubrunnah to Gerolt ran 193 yalms with the aetheryte 27 yalms away. If something goes wrong at a shard, the trip walks on. Not tested in game yet.\nTested in game: the stat choice and its confirmation, the Poetics runs and the Jubrunnah purchase. Not tested yet: the underwater swim.",
-    "Changelog": "0.7.0, changes since 0.6.42:\n- 0.7.0 is also the new release build, the first since 0.1.0: the release channel now gets the same plugin as testing, with every fix since 0.1.0. Testing builds keep coming first; to get them, see the plugin description.\n- Travel in cities: the trip now takes the aethernet when that saves a long walk, even when you are not standing at a crystal. It goes to the aetheryte or shard nearest you, attunes it if you have not, and hops to the shard nearest the NPC. A shard next to the NPC that you have not attuned is attuned on the way, so the next trip can hop. Before, the hop only happened right after a teleport and next to a crystal, and the city's own aetheryte never counted: in Radz-at-Han the trip from Jubrunnah to Gerolt ran 193 yalms with the aetheryte 27 yalms away. If something goes wrong at a shard, the trip walks on. Not tested in game yet.\n- Non-English clients: buttons, NPC menus, talk prompts, \"Skip cutscene?\", purchase and repair confirmations and shop lists are now read from the game data in the client language. The runs matched only the English text, so a German client never pressed \"Annehmen\" (Accept) and stopped at the first menu (reported by a German tester). When an errand buys an item, the menu also looks for the names of that NPC's shops that sell it. English clients behave as before. This covers the \"Adjust the attributes\" option and the attribute confirmation too. Not tested in game yet.\n- About 200 lines of unused code removed. No change in behaviour.\n- Poetics runs from the inn: the inn is now picked by the plugin: only a city whose aetheryte and inn aethernet shard are both attuned, the city the player is in first, and another such city on the second try. With no choice given, Lifestream took the cheapest teleport whether or not that shard was attuned: from Radz-at-Han, which has no inn, the trip ended in Limsa Lominsa with \"Destination could not be found\", and the next day it timed out by the aethernet (MandervilleHelper tester, 2026-12-09).\n- Gentlemen at Heart (stage 4 unlock): WigglyQuest stopped at \"Duty - The Gilded Araya\" and waited for the player, since AutoDuty has no path for that trial (tester, 0.6.42). When WigglyQuest stands still for 20 s at a Duty Finder duty of the quest that is open and not cleared yet, the plugin now stops it, runs the duty itself unsynced (Trial mode, through DAD or AutoDuty, as ZodiacHelper does for its trials) and starts the quest again after the clear. The Gilded Araya allows an undersized party, so it can be run unsynced.\nTested in game: the stat choice and its confirmation, the Poetics runs and the Jubrunnah purchase, The Gilded Araya run of 0.6.43 (cleared, but it took 22 minutes) and the second inn trip of 0.6.42. Not tested yet: the 0.6.42 Generational Bonding fixes and the inn pick.",
-    "DownloadCount": 355,
-    "RepoTitle": "Kyuuso",
-    "SourceRepoName": "MandervilleHelper",
-    "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins"
+    "TestingAssemblyVersion": "0.7.1.0",
+    "TestingChangelog": "0.7.1, changes since 0.6.43:\n- Quests that need flying: WigglyQuest stopped with \"Pathfinding failed\" in Of Wolves and Gentlemen (The Ruby Sea) when flying there was still locked, because the aether current from the main scenario quest \"The Palace of Lost Souls\" was missing (tester, 0.7.0). When WigglyQuest stops on a quest whose zone has flying locked, the plugin now does the missing aether current quests first through WigglyQuest (with their duty, Shisui of the Violet Tides here), then starts the quest again. If field aether currents are missing too, the run stops with a message that names the zone, the quests and how many field currents are left. Not tested in game yet.\n- 0.7.0 is also the new release build, the first since 0.1.0: the release channel now gets the same plugin as testing, with every fix since 0.1.0. Testing builds keep coming first; to get them, see the plugin description.\n- Travel in cities: the trip now takes the aethernet when that saves a long walk, even when you are not standing at a crystal. It goes to the aetheryte or shard nearest you, attunes it if you have not, and hops to the shard nearest the NPC. A shard next to the NPC that you have not attuned is attuned on the way, so the next trip can hop. Before, the hop only happened right after a teleport and next to a crystal, and the city's own aetheryte never counted: in Radz-at-Han the trip from Jubrunnah to Gerolt ran 193 yalms with the aetheryte 27 yalms away. If something goes wrong at a shard, the trip walks on. Not tested in game yet.\n- Non-English clients: buttons, NPC menus, talk prompts, \"Skip cutscene?\", purchase and repair confirmations and shop lists are now read from the game data in the client language. The runs matched only the English text, so a German client never pressed \"Annehmen\" (Accept) and stopped at the first menu (reported by a German tester). When an errand buys an item, the menu also looks for the names of that NPC's shops that sell it. English clients behave as before. This covers the \"Adjust the attributes\" option and the attribute confirmation too. Not tested in game yet.\n- About 200 lines of unused code removed. No change in behaviour.\n- Poetics runs from the inn: the inn is now picked by the plugin: only a city whose aetheryte and inn aethernet shard are both attuned, the city the player is in first, and another such city on the second try. With no choice given, Lifestream took the cheapest teleport whether or not that shard was attuned: from Radz-at-Han, which has no inn, the trip ended in Limsa Lominsa with \"Destination could not be found\", and the next day it timed out by the aethernet (MandervilleHelper tester, 2026-12-09).\nTested in game: the stat choice and its confirmation, the Poetics runs and the Jubrunnah purchase. Not tested yet: the inn pick.",
+    "TestingDalamudApiLevel": 15
   },
   {
     "Author": "Akari",
     "Name": "Market Helper",
-    "Punchline": "Undercut, list, gather and buy — market board automation end to end.",
-    "Description": "Market Helper is an all-in-one market board tool with five tabs:\n\nUNDERCUT — Walk a summoning bell's retainers and undercut every listed item. HQ and NQ are handled separately, your own retainers are matched rather than undercut, per-item overrides and price memory are supported, an obvious troll price is skipped, and mannequin/display items are never touched (if a row can't be verified it is skipped rather than risk delisting it). Closes the bell when it finishes.\n\nLISTER — Build a list (hold CTRL and hover an item, or search) and press Go to list them all. Prices each item at the most common market price, ignoring lone troll listings, against your world, data center or whole region. Per-item stack sizes and list amounts, rolls extra items to the next retainer at the 20-slot cap, and includes a no-touch dry run.\n\nFLIPPER — Compare any marketable item across Japan, America, Europe and Materia via Universalis. Top 10 listings per region, best cross-region flip, and seller/buyer tax modelling.\n\nITEM GATHERER — Pull designated items off your retainers into your bags, optionally returning your market listings first. Manual withdraw/deposit actions included.\n\nBUYER — Build a shopping list by hand or import a MakePlace furniture list, then SCAN the market per world via Universalis and press SEND to travel with Lifestream and buy across worlds. Every purchase is verified against the game's own confirmation dialog before it is accepted. Listings are bought whole, so by default it never buys a bigger stack than you still need, and a hard sanity ceiling caps the price even with no cap set. If a planned listing has already been bought it chases the next cheapest, on other worlds if needed, until your order is filled. Dry run is on by default.\n\nOpen with /markethelp, /market, /mh, or /undercut.",
-    "InternalName": "MarketHelper",
-    "AssemblyVersion": "1.17.29.0",
-    "TestingAssemblyVersion": "1.17.29.0",
-    "RepoUrl": "https://github.com/dexcss/MarketHelper",
     "ApplicableVersion": "any",
+    "AssemblyVersion": "1.17.29.0",
+    "CategoryTags": [
+      "Utility"
+    ],
     "DalamudApiLevel": 15,
+    "Description": "Market Helper is an all-in-one market board tool with five tabs:\n\nUNDERCUT — Walk a summoning bell's retainers and undercut every listed item. HQ and NQ are handled separately, your own retainers are matched rather than undercut, per-item overrides and price memory are supported, an obvious troll price is skipped, and mannequin/display items are never touched (if a row can't be verified it is skipped rather than risk delisting it). Closes the bell when it finishes.\n\nLISTER — Build a list (hold CTRL and hover an item, or search) and press Go to list them all. Prices each item at the most common market price, ignoring lone troll listings, against your world, data center or whole region. Per-item stack sizes and list amounts, rolls extra items to the next retainer at the 20-slot cap, and includes a no-touch dry run.\n\nFLIPPER — Compare any marketable item across Japan, America, Europe and Materia via Universalis. Top 10 listings per region, best cross-region flip, and seller/buyer tax modelling.\n\nITEM GATHERER — Pull designated items off your retainers into your bags, optionally returning your market listings first. Manual withdraw/deposit actions included.\n\nBUYER — Build a shopping list by hand or import a MakePlace furniture list, then SCAN the market per world via Universalis and press SEND to travel with Lifestream and buy across worlds. Every purchase is verified against the game's own confirmation dialog before it is accepted. Listings are bought whole, so by default it never buys a bigger stack than you still need, and a hard sanity ceiling caps the price even with no cap set. If a planned listing has already been bought it chases the next cheapest, on other worlds if needed, until your order is filled. Dry run is on by default.\n\nOpen with /markethelp, /market, /mh, or /undercut.\nhttps://raw.githubusercontent.com/dexcss/DalamudPlugins/main/repo.json",
+    "DownloadLinkInstall": "https://github.com/dexcss/MarketHelper/releases/latest/download/MarketHelper.zip",
+    "DownloadLinkTesting": "https://github.com/dexcss/MarketHelper/releases/latest/download/MarketHelper.zip",
+    "DownloadLinkUpdate": "https://github.com/dexcss/MarketHelper/releases/latest/download/MarketHelper.zip",
+    "IconUrl": "https://raw.githubusercontent.com/dexcss/MarketHelper/main/images/icon.png",
+    "InternalName": "MarketHelper",
+    "Punchline": "Undercut, list, gather and buy — market board automation end to end.",
+    "RepoUrl": "https://github.com/dexcss/MarketHelper",
     "Tags": [
       "market",
       "retainer",
@@ -524,66 +483,7 @@
       "buyer",
       "gatherer"
     ],
-    "CategoryTags": [
-      "Utility"
-    ],
-    "IconUrl": "https://raw.githubusercontent.com/dexcss/MarketHelper/main/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/dexcss/MarketHelper/releases/latest/download/MarketHelper.zip",
-    "DownloadLinkUpdate": "https://github.com/dexcss/MarketHelper/releases/latest/download/MarketHelper.zip",
-    "DownloadLinkTesting": "https://github.com/dexcss/MarketHelper/releases/latest/download/MarketHelper.zip"
-  },
-  {
-    "Author": "twelvehouse",
-    "Name": "MixArmoireIntoDresser",
-    "Punchline": "Armoire items in the glamour dresser.",
-    "Description": "Lists your armoire items in the glamour dresser while editing glamour plates, so you can build plates without switching to the armoire.",
-    "Tags": [
-      "glamour",
-      "armoire",
-      "dresser",
-      "ui"
-    ],
-    "InternalName": "MixArmoireIntoDresser",
-    "AssemblyVersion": "0.1.0.0",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": 15,
-    "DownloadLinkInstall": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/MixArmoireIntoDresser/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/MixArmoireIntoDresser/latest.zip",
-    "DownloadCount": 0,
-    "LastUpdate": "1793684611"
-  },
-  {
-    "Author": "yocopk",
-    "Name": "MogHouse Companion",
-    "InternalName": "MogHouseCompanion",
-    "AssemblyVersion": "0.4.0.0",
-    "Description": "Companion plugin for MogHouse (mog-house.com).\n\nAn all-in-one home for quality-of-life tools that link FINAL FANTASY XIV to your MogHouse account. Tools are added over time; each one can be switched on or off individually, and nothing leaves the game unless you enable it.\n\nTimers: reads the timers you already see in the game's own Timers window (CTRL+U), including submarine and airship voyages, retainer ventures, map and leve allowances, custom deliveries and allied society dailies, and syncs them to your profile. MogHouse then pushes you a notification the moment one comes up, on web and mobile, even while the game and your PC are off. Voyages are timed to the last vessel back, so one notification means the whole fleet is home.\n\nDuty Finder: when the confirm window appears, MogHouse pushes the duty or roulette name to your phone, so you know whether it is worth the sprint back to the desk. By default it stays quiet while the game is the window you are looking at.\n\nThe plugin is read-only: it collects your own data and reports status. It never performs an in-game action — it will not commence a duty for you, and it does not skip, confirm or automate anything.\n\nOpen it with /moghouse. Requires a MogHouse account, and a free one is enough: it syncs one character and sends one timer alert of your choosing, plus duty pops. Mog+ lifts both limits and warns you before a timer lands rather than as it does.",
-    "ApplicableVersion": "any",
-    "RepoUrl": "https://github.com/yocopk/moghouse-dalamud",
-    "Tags": [
-      "moghouse",
-      "companion",
-      "quality of life",
-      "timers",
-      "notifications"
-    ],
-    "CategoryTags": [
-      "utility"
-    ],
-    "DalamudApiLevel": 15,
-    "LoadRequiredState": 0,
-    "LoadSync": false,
-    "CanUnloadAsync": false,
-    "LoadPriority": 0,
-    "IconUrl": "https://raw.githubusercontent.com/yocopk/moghouse-dalamud/main/images/icon.png",
-    "Punchline": "Quality-of-life tools that connect your game to MogHouse. Timers and duty pops, pushed to your phone.",
-    "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/yocopk/moghouse-dalamud/releases/download/v0.4.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/yocopk/moghouse-dalamud/releases/download/v0.4.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/yocopk/moghouse-dalamud/releases/download/v0.4.0/latest.zip",
-    "IsHide": false,
-    "IsTestingExclusive": false,
-    "LastUpdate": 1787437932
+    "TestingAssemblyVersion": "1.17.29.0"
   },
   {
     "Author": "Knightmore",
@@ -599,7 +499,7 @@
     ],
     "InternalName": "MogVault",
     "RepoUrl": "https://github.com/Knightmore/MogVault",
-    "DownloadCount": 3404,
+    "DownloadCount": 3772,
     "LastUpdate": 1796940240,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/186/MogVault/versions/1.0.0.5/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/186/MogVault/versions/1.0.0.5/update/latest.zip",
@@ -608,26 +508,6 @@
     "DalamudApiLevel": "15",
     "Changelog": "- Compact spacing and Use Dalamud theme options in the Appearance menu",
     "IconUrl": "https://puni.sh/api/plugins/icon/186"
-  },
-  {
-    "Author": "twelvehouse",
-    "Name": "Near Camera Visible",
-    "Punchline": "Stop your character and mount from vanishing when the camera is close while mounted.",
-    "Description": "While mounted, the game hides your character and mount when the camera gets too close. This plugin turns that off so they stay visible up close, which is handy for close-up screenshots. First-person view is left as is.",
-    "Tags": [
-      "camera",
-      "mount",
-      "screenshot",
-      "gpose"
-    ],
-    "InternalName": "NearCameraVisible",
-    "AssemblyVersion": "0.1.0.0",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": 15,
-    "DownloadLinkInstall": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/NearCameraVisible/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/NearCameraVisible/latest.zip",
-    "DownloadCount": 0,
-    "LastUpdate": "1793684611"
   },
   {
     "Author": "decorwdyun",
@@ -700,33 +580,33 @@
   {
     "Author": "Just-Chaldea",
     "Name": "VisitorsPass",
-    "InternalName": "VisitorsPass",
-    "AssemblyVersion": "0.1.3.0",
-    "Description": "Saves housing layouts to JSON files from anywhere you can stand: your own house or any home you visit.",
+    "AcceptsFeedback": true,
     "ApplicableVersion": "any",
+    "AssemblyVersion": "0.1.3.0",
+    "CanUnloadAsync": false,
+    "CategoryTags": [
+      "utility"
+    ],
+    "DalamudApiLevel": 15,
+    "Description": "Saves housing layouts to JSON files from anywhere you can stand: your own house or any home you visit.\nhttps://raw.githubusercontent.com/Just-Chaldea/DalamudPluginRepo/main/pluginmaster.json",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Just-Chaldea/DalamudPluginRepo/main/plugins/VisitorsPass/0.1.3.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Just-Chaldea/DalamudPluginRepo/main/plugins/VisitorsPass/0.1.3.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Just-Chaldea/DalamudPluginRepo/main/plugins/VisitorsPass/0.1.3.0.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Just-Chaldea/DalamudPluginRepo/main/icon.png",
+    "InternalName": "VisitorsPass",
+    "IsTestingExclusive": false,
+    "LastUpdate": "1782337299",
+    "LoadPriority": 0,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "Punchline": "Save any housing layout you can walk into - no permissions needed.",
     "RepoUrl": "https://github.com/Just-Chaldea/VisitorsPass",
     "Tags": [
       "housing",
       "makeplace",
       "layout"
     ],
-    "DalamudApiLevel": 15,
-    "LoadRequiredState": 0,
-    "LoadSync": false,
-    "CanUnloadAsync": false,
-    "LoadPriority": 0,
-    "IconUrl": "https://raw.githubusercontent.com/Just-Chaldea/DalamudPluginRepo/main/icon.png",
-    "Punchline": "Save any housing layout you can walk into - no permissions needed.",
-    "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Just-Chaldea/DalamudPluginRepo/main/plugins/VisitorsPass/0.1.3.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Just-Chaldea/DalamudPluginRepo/main/plugins/VisitorsPass/0.1.3.0.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Just-Chaldea/DalamudPluginRepo/main/plugins/VisitorsPass/0.1.3.0.zip",
-    "TestingAssemblyVersion": "0.1.3.0",
-    "CategoryTags": [
-      "utility"
-    ],
-    "IsTestingExclusive": false,
-    "LastUpdate": "1782337299"
+    "TestingAssemblyVersion": "0.1.3.0"
   },
   {
     "Author": "wah",
@@ -736,14 +616,14 @@
     "Tags": [],
     "InternalName": "WahJumps",
     "RepoUrl": "https://git.wahapp.com/wah/WahJumps",
-    "DownloadCount": 3685,
-    "LastUpdate": 1791139742,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/93/WahJumps/versions/20.0.0.2/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/93/WahJumps/versions/20.0.0.2/update/latest.zip",
-    "AssemblyVersion": "20.0.0.2",
+    "DownloadCount": 3807,
+    "LastUpdate": 1797297836,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/93/WahJumps/versions/20.0.0.3/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/93/WahJumps/versions/20.0.0.3/update/latest.zip",
+    "AssemblyVersion": "20.0.0.3",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "Updated source links to https://git.wahapp.com/wah/WahJumps",
+    "Changelog": "",
     "IconUrl": "https://puni.sh/api/plugins/icon/93"
   },
   {
