@@ -10,6 +10,9 @@ const state = {
   favorites: false,
   lang: localStorage.getItem("nexus-lang") || "en",
 };
+document.querySelector("#plugin-dialog")?.addEventListener("click", (event) => {
+  if (event.target === event.currentTarget) event.currentTarget.close();
+});
 const copy = {
   en: {
     eyebrow: "NexusFFXIV catalogue",
