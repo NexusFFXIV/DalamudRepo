@@ -99,7 +99,12 @@ foreach ($url in $addedUrls) {
     if ([int]$response.StatusCode -lt 200 -or [int]$response.StatusCode -ge 300) {
         throw "Repository feed returned HTTP $($response.StatusCode): $url"
     }
-    $document = Get-JsonDocument ([string]$response.Content) $url
+    $responseText = if ($response.Content -is [byte[]]) {
+        [Text.Encoding]::UTF8.GetString($response.Content)
+    } else {
+        [string]$response.Content
+    }
+    $document = Get-JsonDocument $responseText $url
     $entries = @(Get-PluginFeedEntries -Document $document)
     $feedEntries[(Get-CanonicalRepositoryUrl $url)] = $entries
     Write-Host ("  valid plugin entries: {0}" -f $entries.Count)
