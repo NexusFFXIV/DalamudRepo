@@ -394,7 +394,7 @@ function render() {
           )
           .join(
             "",
-          )}<span class="badge muted-badge">API ${esc(p.DalamudApiLevel || p.TestingDalamudApiLevel || "?")}</span></div><p class="card-meta">${esc(p.Author || "Unknown author")} · ${esc(p.AssemblyVersion || "")}</p><button class="details" data-plugin="${esc(favoriteKey(p))}">${l.details} <span aria-hidden="true">→</span></button></article>`;
+          )}<span class="badge muted-badge">API ${esc(p.DalamudApiLevel || p.TestingDalamudApiLevel || "?")}</span></div><div class="card-footer"><p class="card-meta">${esc(p.Author || "Unknown author")} · ${esc(p.AssemblyVersion || "")}</p><button class="details" data-plugin="${esc(favoriteKey(p))}">${l.details} <span aria-hidden="true">→</span></button></div></article>`;
       })
       .join("") ||
     `<div class="empty" role="status"><strong>${l.noResults}</strong><button id="empty-reset">${l.reset}</button></div>`;
@@ -412,7 +412,7 @@ function render() {
     const update = document.createElement("p");
     update.className = "card-updated";
     update.textContent = `${l.updated}: ${updated}`;
-    card.insertBefore(update, details);
+    card.querySelector(".card-footer")?.insertBefore(update, details);
   });
   document
     .querySelectorAll("[data-fav]")
