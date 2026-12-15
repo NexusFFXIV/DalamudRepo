@@ -1,6 +1,6 @@
 # NexusFFXIV DalamudRepo – Status
 
-Generated: `12/15/2026 15:02:50`
+Generated: `12/15/2026 16:11:14`
 
 - Sources: **659**
 - Plugins in full-repo: **769**
