@@ -12,7 +12,13 @@ permissions:
 
 jobs:
   validate:
-    if: github.event.pull_request.draft == false
+    # The strict add-only validator is intentionally for untrusted
+    # contributors. Repository owners and members may remove or edit sources;
+    # those PRs still require the normal maintainer review flow and are never
+    # auto-merged by this workflow.
+    if: >-
+      github.event.pull_request.draft == false &&
+      !contains(fromJSON('["OWNER","MEMBER"]'), github.event.pull_request.author_association)
     runs-on: ubuntu-latest
     steps:
       - name: Checkout the base revision
