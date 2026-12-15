@@ -30,6 +30,7 @@ externalRepos:
   - https://raw.githubusercontent.com/awgil/ffxiv_plugin_distribution/master/pluginmaster.json
   - https://raw.githubusercontent.com/BardToolbox/BardToolbox-Release/master/pluginmaster.json
   - https://raw.githubusercontent.com/Bluefissure/DalamudPlugins/Bluefissure/pluginmaster.json
+  - https://raw.githubusercontent.com/Bluefissure/DalamudPlugins/Bluefissure/pluginmaster_api10.json
   - https://raw.githubusercontent.com/Bluefissure/DalamudPlugins/master/pluginmaster.json
   - https://raw.githubusercontent.com/captainbinary/MyDalamudPlugins/master/pluginmaster.json
   - https://raw.githubusercontent.com/Chalkos/Marketbuddy/main/repo.json
@@ -43,14 +44,18 @@ externalRepos:
   - https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json
   - https://raw.githubusercontent.com/FFXIV-CombatReborn/RotationSolverReborn/main/manifest.json
   - https://raw.githubusercontent.com/ffxivita/DalamudPlugins/main/pluginmaster.json
+  - https://raw.githubusercontent.com/FlawedBliss/DalamudPlugins/main/plugins.json
   - https://raw.githubusercontent.com/FrankWan27/DalamudPlugins/main/pluginmaster.json
   - https://raw.githubusercontent.com/Frogworks-Interactive/PluginRepository/main/repo.json
+  - https://raw.githubusercontent.com/gamous/DalamudPluginsCN-Dev/main/PluginMaster.json
   - https://raw.githubusercontent.com/gamous/PostMeteion/main/PluginMaster.json
+  - https://raw.githubusercontent.com/GiR-Zippo/Hypnotoad-Plugin/master/Configs/pluginmaster.json
   - https://raw.githubusercontent.com/GiR-Zippo/Hypnotoad-Plugin/master/PluginDir/pluginmaster.json
   - https://raw.githubusercontent.com/GitPaulo/FFXIVRankings/master/repo.json
   - https://raw.githubusercontent.com/Grammernatzi/MyDalamudPlugins/master/pluginmaster.json
   - https://raw.githubusercontent.com/Haselnussbomber/DalamudPlugins/main/repo.json
   - https://raw.githubusercontent.com/Haselnussbomber/MyDalamudPlugins/main/repo.json
+  - https://raw.githubusercontent.com/hocng015/Expedition-xiv/main/repo.json
   - https://raw.githubusercontent.com/horoscope-dev/Dalamud.DivinationPluginRepo/master/dist/pluginmaster.json
   - https://raw.githubusercontent.com/ik2h/DalamudPluginRepo/master/pluginmaster.json
   - https://raw.githubusercontent.com/IKDprogram/pluginsJson/main/plugin.json
@@ -66,6 +71,7 @@ externalRepos:
   - https://raw.githubusercontent.com/juntalis/DalamudPlugins/main/pluginmaster.json
   - https://raw.githubusercontent.com/kaciexx/FFXIV_Vibe_Plugin/master/repo.json
   - https://raw.githubusercontent.com/karaipsum/ffxiv_materialui_accent/master/repo.json
+  - https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/pluginmaster_tw.json
   - https://raw.githubusercontent.com/katawajojo/DalamudPlugins/main/pluginmaster.json
   - https://raw.githubusercontent.com/kirin-xiv/KirinPlugins/main/pluginmaster.json
   - https://raw.githubusercontent.com/Korosys/MyDalamudPlugins/master/pluginmaster.json
@@ -73,15 +79,22 @@ externalRepos:
   - https://raw.githubusercontent.com/LaciSynchroni/repo/main/plogonmaster.json
   - https://raw.githubusercontent.com/laudrim6192/Marketbuddy/main/repo.json
   - https://raw.githubusercontent.com/LeonBlade/DalamudPlugins/main/repo.json
+  - https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/pluginmaster.json
   - https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/pluginmaster_gh.json
+  - https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/store/sevii/pluginmaster.json
+  - https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/store/veyn/pluginmaster.json
   - https://raw.githubusercontent.com/lichie567/LMeter/main/repo.json
   - https://raw.githubusercontent.com/lichie567/XIVAuras/main/repo.json
   - https://raw.githubusercontent.com/LockonS483/AutoJailMarker/master/AutoJailMarker/repo.json
   - https://raw.githubusercontent.com/marzent/IINACT/main/repo.json
   - https://raw.githubusercontent.com/Maxunit/MyDalamudPlugins/master/pluginmaster.json
   - https://raw.githubusercontent.com/Meisterlala/NekoFans/master/repo.json
+  - https://raw.githubusercontent.com/MeowZWR/DalamudPlugin/main/repo.json
+  - https://raw.githubusercontent.com/MeowZWR/Penumbra-CN/cn/repo.json
   - https://raw.githubusercontent.com/NightmareXIV/MyDalamudPlugins/main/pluginmaster.json
+  - https://raw.githubusercontent.com/NightmareXIV/MyDalamudPlugins/main/pluginmaster_api12.json
   - https://raw.githubusercontent.com/nullBroken/resonantapi7/main/repo/latest.json
+  - https://raw.githubusercontent.com/Ookura-Risona/DalamudPlugins/main/pluginmaster-cn.json
   - https://raw.githubusercontent.com/oorzkws/DalamudPlugins/master/pluginmaster.json
   # NOT NexusFFXIV/DalamudRepo — round-tripping our own pluginmaster.json back in
   # through the CDN buys nothing and actively hurts: the fetched copy is the last
@@ -91,11 +104,13 @@ externalRepos:
   - https://raw.githubusercontent.com/OpaqueReptile/daemitus_MyDalamudPlugins/master/pluginmaster.json
   - https://raw.githubusercontent.com/Ottermandias/AutoVisor/master/repo.json
   - https://raw.githubusercontent.com/Ottermandias/Glamourer/main/repo.json
+  - https://raw.githubusercontent.com/Ottermandias/Glamourer/testing/repo.json
   - https://raw.githubusercontent.com/Ottermandias/SeaOfStars/main/repo.json
   - https://raw.githubusercontent.com/paissaheavyindustries/Dalamud-Repo/main/repo.json
   - https://raw.githubusercontent.com/PassiveModding/Meddle/main/repo.json
   - https://raw.githubusercontent.com/Phenrei/DalamudPlugins/main/repo.json
   - https://raw.githubusercontent.com/Pistachio-dev/FlashOnReadyCheck/master/Repo.json
+  - https://raw.githubusercontent.com/Plumie/Dalamud.PraetoriumRoulette/main/repository.json
   - https://raw.githubusercontent.com/PrincessRTFM/MyDalamudPlugins/master/pluginmaster.json
   - https://raw.githubusercontent.com/PsychicNoodles/DalamudPluginRepo/master/pluginmaster.json
   - https://raw.githubusercontent.com/rail2025/AetherDraw/master/repo.json
@@ -123,6 +138,7 @@ externalRepos:
   - https://raw.githubusercontent.com/xSunshine06/ffxiv_materialui_accent/master/repo.json
   - https://raw.githubusercontent.com/yasatoma/MyDalamudPlugins/master/pluginmaster.json
   - https://raw.githubusercontent.com/yomishino/MyDalamudPlugins/main/plugins.json
+  - https://raw.githubusercontent.com/yschuurmans/MyDalamudPlugins/master/personalpluginmaster.json
   - https://raw.githubusercontent.com/yschuurmans/MyDalamudPlugins/master/pluginmaster.json
   - https://raw.githubusercontent.com/zhudotexe/FFXIV_DalamudPlugins/main/manifest.json
 
