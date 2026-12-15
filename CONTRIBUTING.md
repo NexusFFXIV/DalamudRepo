@@ -97,6 +97,9 @@ For each entry, the script fetches the latest stable + latest pre-release from G
 Each entry is a URL to another Dalamud repo's `pluginmaster.json` (or single-plugin manifest). The script fetches each, folds every entry into the pool, and writes them to `common-repo.json` (and `all-repo.json`).
 
 Unreachable repos (down, bad JSON, rate-limited) log a warning and are skipped; the rest of the rebuild keeps going.
+Sources that remain unavailable are moved to `sources/offline-repos.yml` with
+their original URL preserved. They are probed on later runs and can be restored
+automatically if the upstream repository returns.
 
 ### external-plugins.yml — disabled official-plugin import
 
