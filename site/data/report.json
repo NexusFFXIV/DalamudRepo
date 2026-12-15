@@ -1,5 +1,5 @@
 {
-  "GeneratedAt": "2026-12-15T14:12:13.1107011Z",
+  "GeneratedAt": "2026-12-15T14:21:43.4839156Z",
   "Sources": [
     {
       "Status": "OK",
@@ -52865,7 +52865,7 @@
     {
       "Plugin": "ArtisansMaterialBoard",
       "Channel": "Testing",
-      "Version": "1.0.0.1",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -52955,7 +52955,7 @@
     {
       "Plugin": "AutoEmotion",
       "Channel": "Stable",
-      "Version": "2.2.3.0",
+      "Version": "",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -53015,7 +53015,7 @@
     {
       "Plugin": "AutoMakeTimeline",
       "Channel": "Testing",
-      "Version": "1.0.0.3",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -53150,7 +53150,7 @@
     {
       "Plugin": "AutoStrategyBoardPagination",
       "Channel": "Testing",
-      "Version": "1.0.0.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -53315,7 +53315,7 @@
     {
       "Plugin": "Begone",
       "Channel": "Testing",
-      "Version": "0.3.0.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -53435,7 +53435,7 @@
     {
       "Plugin": "BodyFlux",
       "Channel": "Testing",
-      "Version": "0.8.3.2",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -53570,7 +53570,7 @@
     {
       "Plugin": "CalloutPlugin",
       "Channel": "Testing",
-      "Version": "1.0.0.0",
+      "Version": "",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -53585,7 +53585,7 @@
     {
       "Plugin": "Callouts",
       "Channel": "Testing",
-      "Version": "1.4.0.0",
+      "Version": "",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -54080,7 +54080,7 @@
     {
       "Plugin": "CrescentIsleUsefulTool",
       "Channel": "Testing",
-      "Version": "4.8.7.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -54125,7 +54125,7 @@
     {
       "Plugin": "CurrencyBoard",
       "Channel": "Testing",
-      "Version": "1.0.0.0",
+      "Version": "",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -54395,7 +54395,7 @@
     {
       "Plugin": "devLibra",
       "Channel": "Testing",
-      "Version": "1.0.1.3",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -55445,7 +55445,7 @@
     {
       "Plugin": "FullCopyHudLayout",
       "Channel": "Testing",
-      "Version": "1.0.0.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -55490,7 +55490,7 @@
     {
       "Plugin": "FyteClub",
       "Channel": "Testing",
-      "Version": "5.0.14",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -55715,7 +55715,7 @@
     {
       "Plugin": "GlamApply",
       "Channel": "Testing",
-      "Version": "0.1.0.3",
+      "Version": "",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -55775,7 +55775,7 @@
     {
       "Plugin": "GlamourerBackup",
       "Channel": "Testing",
-      "Version": "0.4.1.0",
+      "Version": "",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -55850,7 +55850,7 @@
     {
       "Plugin": "GlamShuffle",
       "Channel": "Testing",
-      "Version": "1.0.0.8",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -55925,7 +55925,7 @@
     {
       "Plugin": "GposeCameraSaver",
       "Channel": "Testing",
-      "Version": "1.0.1.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -55970,7 +55970,7 @@
     {
       "Plugin": "HappyTrigger",
       "Channel": "Testing",
-      "Version": "1.0.1.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -56000,7 +56000,7 @@
     {
       "Plugin": "HClawsweep",
       "Channel": "Testing",
-      "Version": "0.1.1.1",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -56015,7 +56015,7 @@
     {
       "Plugin": "HDM",
       "Channel": "Testing",
-      "Version": "1.0.10.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -56045,7 +56045,7 @@
     {
       "Plugin": "HMoniker",
       "Channel": "Testing",
-      "Version": "1.5.1.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -56060,7 +56060,7 @@
     {
       "Plugin": "HMSync",
       "Channel": "Testing",
-      "Version": "1.1.1.2",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -56240,7 +56240,7 @@
     {
       "Plugin": "HOutfits",
       "Channel": "Testing",
-      "Version": "1.4.0.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -56255,7 +56255,7 @@
     {
       "Plugin": "HrothgarMakeCoin",
       "Channel": "Testing",
-      "Version": "1.14.4.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -56270,7 +56270,7 @@
     {
       "Plugin": "HrothgarScent",
       "Channel": "Testing",
-      "Version": "1.2.0.1",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -56330,7 +56330,7 @@
     {
       "Plugin": "HuntVoidWatcher",
       "Channel": "Testing",
-      "Version": "0.7.1.10",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/main/pluginmaster.json",
       "Status": "CACHE",
@@ -56345,7 +56345,7 @@
     {
       "Plugin": "HyperboreaCN",
       "Channel": "Testing",
-      "Version": "1.0.0.34",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -56900,7 +56900,7 @@
     {
       "Plugin": "LootDistributionInfo",
       "Channel": "Testing",
-      "Version": "2.0.1.0",
+      "Version": "",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -57305,7 +57305,7 @@
     {
       "Plugin": "MingiSynchronos",
       "Channel": "Testing",
-      "Version": "1.0.4.1",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -57425,7 +57425,7 @@
     {
       "Plugin": "MogHouseCompanion",
       "Channel": "Testing",
-      "Version": "0.4.0.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -58040,7 +58040,7 @@
     {
       "Plugin": "P4Helper",
       "Channel": "Testing",
-      "Version": "0.0.0.3",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -58205,7 +58205,7 @@
     {
       "Plugin": "persona",
       "Channel": "Testing",
-      "Version": "0.0.0.4",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -58265,7 +58265,7 @@
     {
       "Plugin": "PhaseDpsChecker",
       "Channel": "Testing",
-      "Version": "0.11.3.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -58595,7 +58595,7 @@
     {
       "Plugin": "PullReady",
       "Channel": "Testing",
-      "Version": "1.0.0.0",
+      "Version": "",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -59375,7 +59375,7 @@
     {
       "Plugin": "SelkenBox",
       "Channel": "Testing",
-      "Version": "0.1.2.0",
+      "Version": "",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -59450,7 +59450,7 @@
     {
       "Plugin": "Silkstring",
       "Channel": "Testing",
-      "Version": "2.1.0.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -59480,7 +59480,7 @@
     {
       "Plugin": "SimpleCharacterSelectPlugin",
       "Channel": "Testing",
-      "Version": "0.1.8.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -59870,7 +59870,7 @@
     {
       "Plugin": "StratOverlay",
       "Channel": "Testing",
-      "Version": "1.0.0.0",
+      "Version": "",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -59900,7 +59900,7 @@
     {
       "Plugin": "Sundouleia",
       "Channel": "Testing",
-      "Version": "1.2.5.2",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -60050,7 +60050,7 @@
     {
       "Plugin": "ThresholdChecker",
       "Channel": "Testing",
-      "Version": "0.0.3.2",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -60245,7 +60245,7 @@
     {
       "Plugin": "TripleTriadTracker",
       "Channel": "Testing",
-      "Version": "0.0.0.2",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -60575,7 +60575,7 @@
     {
       "Plugin": "VoiceDirectorV2",
       "Channel": "Testing",
-      "Version": "1.7.0.0",
+      "Version": "",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -60620,7 +60620,7 @@
     {
       "Plugin": "WardrobePlugin",
       "Channel": "Testing",
-      "Version": "1.6.3.3",
+      "Version": "",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -60965,7 +60965,7 @@
     {
       "Plugin": "XIVRolladeck",
       "Channel": "Testing",
-      "Version": "1.6.0.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -61010,7 +61010,7 @@
     {
       "Plugin": "XIVSync",
       "Channel": "Testing",
-      "Version": "1.41.0.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -61040,7 +61040,7 @@
     {
       "Plugin": "Yourcraft",
       "Channel": "Testing",
-      "Version": "0.2.1.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "Status": "CACHE",
@@ -61865,7 +61865,7 @@
     {
       "Plugin": "AntiAfkKick",
       "Channel": "Testing",
-      "Version": "2.1.0.9",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/HoshinoCorp/DalamudPlugins/main/pluginmaster.json",
       "Status": "CACHE",
@@ -61955,7 +61955,7 @@
     {
       "Plugin": "Astro",
       "Channel": "Testing",
-      "Version": "0.0.1.28",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/stephenneale/DalamudRepoCollection/main/ffxiv_custom_repo.json",
       "Status": "CACHE",
@@ -62015,7 +62015,7 @@
     {
       "Plugin": "AutoBot",
       "Channel": "Testing",
-      "Version": "7.15.23",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/RaidenvBlack/Updated/main/repo.json",
       "Status": "CACHE",
@@ -62225,7 +62225,7 @@
     {
       "Plugin": "Better",
       "Channel": "Testing",
-      "Version": "0.0.12.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/RaidenvBlack/Updated/main/repo.json",
       "Status": "CACHE",
@@ -62795,7 +62795,7 @@
     {
       "Plugin": "DalamudFontReplacer",
       "Channel": "Testing",
-      "Version": "1.0.0.3",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/akira0245/DalamudPlugins/master/pluginmaster.json",
       "Status": "CACHE",
@@ -63095,7 +63095,7 @@
     {
       "Plugin": "EasyZoom",
       "Channel": "Testing",
-      "Version": "2.2.0.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/akira0245/DalamudPlugins/master/pluginmaster.json",
       "Status": "CACHE",
@@ -63110,7 +63110,7 @@
     {
       "Plugin": "EldenRingPlugin",
       "Channel": "Testing",
-      "Version": "0.0.2.4",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/stephenneale/DalamudRepoCollection/main/ffxiv_custom_repo.json",
       "Status": "CACHE",
@@ -63635,7 +63635,7 @@
     {
       "Plugin": "HidePadlock",
       "Channel": "Testing",
-      "Version": "1.4.0.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/Fr4nsson/MyDalamudPlugins/main/pluginmaster.json",
       "Status": "CACHE",
@@ -63935,7 +63935,7 @@
     {
       "Plugin": "InventoryTools2",
       "Channel": "Testing",
-      "Version": "1.2.0.9",
+      "Version": "",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/Critical-Impact/PluginRepo/main/plugins.json",
       "Status": "CACHE",
@@ -63965,7 +63965,7 @@
     {
       "Plugin": "ISeeYou",
       "Channel": "Testing",
-      "Version": "0.0.0.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/GitPaulo/DalamudRepo/main/pluginmaster.json",
       "Status": "CACHE",
@@ -64010,7 +64010,7 @@
     {
       "Plugin": "ItemSearch2",
       "Channel": "Testing",
-      "Version": "1.1.0.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/stephenneale/DalamudRepoCollection/main/ffxiv_custom_repo.json",
       "Status": "CACHE",
@@ -64370,7 +64370,7 @@
     {
       "Plugin": "Mayai",
       "Channel": "Testing",
-      "Version": "0.4.0.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://gitlab.com/monnef/dalamud-plugin-repo/-/raw/master/master.json",
       "Status": "CACHE",
@@ -64385,7 +64385,7 @@
     {
       "Plugin": "MidiBard",
       "Channel": "Testing",
-      "Version": "1.16.3.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/akira0245/DalamudPlugins/master/pluginmaster.json",
       "Status": "CACHE",
@@ -64520,7 +64520,7 @@
     {
       "Plugin": "Moneli.TestPlugin",
       "Channel": "Testing",
-      "Version": "0.0.0.1",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/stephenneale/DalamudRepoCollection/main/ffxiv_custom_repo.json",
       "Status": "CACHE",
@@ -64595,7 +64595,7 @@
     {
       "Plugin": "MultiboxPlugin",
       "Channel": "Testing",
-      "Version": "1.0.0.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/akira0245/DalamudPlugins/master/pluginmaster.json",
       "Status": "CACHE",
@@ -64625,7 +64625,7 @@
     {
       "Plugin": "NameplateColor",
       "Channel": "Testing",
-      "Version": "0.0.1.1",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/stephenneale/DalamudRepoCollection/main/ffxiv_custom_repo.json",
       "Status": "CACHE",
@@ -64760,7 +64760,7 @@
     {
       "Plugin": "OopsAllLalafells2",
       "Channel": "Testing",
-      "Version": "1.0.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/stephenneale/DalamudRepoCollection/main/ffxiv_custom_repo.json",
       "Status": "CACHE",
@@ -64805,7 +64805,7 @@
     {
       "Plugin": "OopsNoLalafells",
       "Channel": "Testing",
-      "Version": "1.3.0.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/Fr4nsson/MyDalamudPlugins/main/pluginmaster.json",
       "Status": "CACHE",
@@ -65225,7 +65225,7 @@
     {
       "Plugin": "ReloadPluginCommand",
       "Channel": "Testing",
-      "Version": "1.1.0.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/akira0245/DalamudPlugins/master/pluginmaster.json",
       "Status": "CACHE",
@@ -65255,7 +65255,7 @@
     {
       "Plugin": "RepairYou",
       "Channel": "Testing",
-      "Version": "1.0.1.17",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/RaidenvBlack/Updated/main/repo.json",
       "Status": "CACHE",
@@ -65330,7 +65330,7 @@
     {
       "Plugin": "RestartPlugin",
       "Channel": "Testing",
-      "Version": "1.0.1.1",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/stephenneale/DalamudRepoCollection/main/ffxiv_custom_repo.json",
       "Status": "CACHE",
@@ -65570,7 +65570,7 @@
     {
       "Plugin": "SmartCast",
       "Channel": "Testing",
-      "Version": "1.0.0.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/akira0245/DalamudPlugins/master/pluginmaster.json",
       "Status": "CACHE",
@@ -65585,7 +65585,7 @@
     {
       "Plugin": "SmartCast(Endwalker)",
       "Channel": "Testing",
-      "Version": "1.2.2.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/akira0245/DalamudPlugins/master/pluginmaster.json",
       "Status": "CACHE",
@@ -65630,7 +65630,7 @@
     {
       "Plugin": "StopTheClip",
       "Channel": "Testing",
-      "Version": "0.0.1.1",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/astrodoobs/plugins/main/Plugins.json",
       "Status": "CACHE",
@@ -65660,7 +65660,7 @@
     {
       "Plugin": "Subspeak",
       "Channel": "Testing",
-      "Version": "1.0.0.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/stephenneale/DalamudRepoCollection/main/ffxiv_custom_repo.json",
       "Status": "CACHE",
@@ -65750,7 +65750,7 @@
     {
       "Plugin": "TeidenPlugin",
       "Channel": "Testing",
-      "Version": "0.4.0.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://gitlab.com/monnef/dalamud-plugin-repo/-/raw/master/master.json",
       "Status": "CACHE",
@@ -65960,7 +65960,7 @@
     {
       "Plugin": "VentureMaster",
       "Channel": "Testing",
-      "Version": "0.1.4.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://gitlab.com/monnef/dalamud-plugin-repo/-/raw/master/master.json",
       "Status": "CACHE",
@@ -66140,7 +66140,7 @@
     {
       "Plugin": "WindowSizeUnlock",
       "Channel": "Testing",
-      "Version": "1.1.0.1",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/akira0245/DalamudPlugins/master/pluginmaster.json",
       "Status": "CACHE",
@@ -72846,9 +72846,9 @@
   "OfflineState": [
     {
       "Key": "external-repos|https://raw.githubusercontent.com/Seruthei/AetherPlugins/main/repo.json",
-      "Failures": 3,
+      "Failures": 4,
       "FirstFailure": "12/15/2026 13:38:01",
-      "LastFailure": "2026-12-15T14:11:22.0532700Z",
+      "LastFailure": "2026-12-15T14:20:49.1917185Z",
       "Disabled": false,
       "DisabledReason": ""
     },
@@ -72870,97 +72870,97 @@
     },
     {
       "Key": "external-repos-gen|https://karou.ca/xiv/repo.json",
-      "Failures": 18,
+      "Failures": 19,
       "FirstFailure": "12/06/2026 06:59:04",
-      "LastFailure": "2026-12-15T14:10:16.5230286Z",
+      "LastFailure": "2026-12-15T14:19:37.6697999Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/Groot0075/Ktisis/main/repo.json",
-      "Failures": 33,
+      "Failures": 34,
       "FirstFailure": "11/19/2026 06:57:32",
-      "LastFailure": "2026-12-15T14:10:16.6510441Z",
+      "LastFailure": "2026-12-15T14:19:37.7971442Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/Groot0075/XAT/main/repo.json",
-      "Failures": 33,
+      "Failures": 34,
       "FirstFailure": "11/19/2026 06:57:32",
-      "LastFailure": "2026-12-15T14:10:16.6792205Z",
+      "LastFailure": "2026-12-15T14:19:37.8343049Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/msew11/DalamudPlugins/master/pluginmaster.json",
-      "Failures": 38,
+      "Failures": 39,
       "FirstFailure": "11/15/2026 05:56:20",
-      "LastFailure": "2026-12-15T14:10:16.9034469Z",
+      "LastFailure": "2026-12-15T14:19:38.0987162Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/msew11/IINACT_CN/main/repo.json",
-      "Failures": 38,
+      "Failures": 39,
       "FirstFailure": "11/15/2026 05:56:20",
-      "LastFailure": "2026-12-15T14:10:16.9322386Z",
+      "LastFailure": "2026-12-15T14:19:38.1312950Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/keifufu/XivVoices/main/repo.json",
-      "Failures": 57,
+      "Failures": 58,
       "FirstFailure": "10/30/2026 05:22:18",
-      "LastFailure": "2026-12-15T14:10:16.8736021Z",
+      "LastFailure": "2026-12-15T14:19:38.0648669Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/hocng015/PFRemote-Repo/main/pluginmaster.json",
-      "Failures": 64,
+      "Failures": 65,
       "FirstFailure": "10/24/2026 04:11:05",
-      "LastFailure": "2026-12-15T14:10:16.7758788Z",
+      "LastFailure": "2026-12-15T14:19:37.9314546Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/hocng015/Tsunippy/main/pluginmaster.json",
-      "Failures": 64,
+      "Failures": 65,
       "FirstFailure": "10/24/2026 04:11:05",
-      "LastFailure": "2026-12-15T14:10:16.8075659Z",
+      "LastFailure": "2026-12-15T14:19:37.9738312Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/huntsffxiv/repo/main/repo.json",
-      "Failures": 69,
+      "Failures": 70,
       "FirstFailure": "10/19/2026 04:14:02",
-      "LastFailure": "2026-12-15T14:10:16.8323177Z",
+      "LastFailure": "2026-12-15T14:19:38.0112041Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/ArcaneAj/WachuMakeyMaking/master/repo.json",
-      "Failures": 89,
+      "Failures": 90,
       "FirstFailure": "10/07/2026 05:29:37",
-      "LastFailure": "2026-12-15T14:10:16.5988156Z",
+      "LastFailure": "2026-12-15T14:19:37.7588127Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/Yarukon/MakePlacePlugin/master/MakePlacePlugin.json",
-      "Failures": 89,
+      "Failures": 90,
       "FirstFailure": "10/07/2026 05:29:37",
-      "LastFailure": "2026-12-15T14:10:16.9591583Z",
+      "LastFailure": "2026-12-15T14:19:38.1681619Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/h1arc/plugin/main/repo.json",
-      "Failures": 96,
+      "Failures": 97,
       "FirstFailure": "10/06/2026 00:50:45",
-      "LastFailure": "2026-12-15T14:10:16.7305859Z",
+      "LastFailure": "2026-12-15T14:19:37.8816013Z",
       "Disabled": false,
       "DisabledReason": ""
     },
@@ -73143,8 +73143,8 @@
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/AtmoOmen/DalamudPlugins/main/pluginmaster.json",
       "Failures": 1,
-      "FirstFailure": "2026-12-15T14:11:21.4505402Z",
-      "LastFailure": "2026-12-15T14:11:21.4505402Z",
+      "FirstFailure": "2026-12-15T14:20:48.7445919Z",
+      "LastFailure": "2026-12-15T14:20:48.7445919Z",
       "Disabled": false,
       "DisabledReason": ""
     }
