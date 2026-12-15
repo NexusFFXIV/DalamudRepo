@@ -1,0 +1,134 @@
+[
+  {
+    "Author": "twelvehouse",
+    "Name": "ChatAnywhere",
+    "Punchline": "Chat in FFXIV from your browser anywhere.",
+    "Description": "Host your chat on a web server so you can talk from anywhere.",
+    "Tags": [
+      "chat",
+      "web",
+      "browser",
+      "relay"
+    ],
+    "InternalName": "ChatAnywhere",
+    "AssemblyVersion": "1.0.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "IconUrl": "https://raw.githubusercontent.com/twelvehouse/ChatAnywhere/main/images/icon.png",
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/twelvehouse/ChatAnywhere/main/images/image1.png",
+      "https://raw.githubusercontent.com/twelvehouse/ChatAnywhere/main/images/image2.png"
+    ],
+    "Notice": "This plugin is now available on the official Dalamud plugin repository. Distribution via this custom repository has ended. Please install it through the official repository instead.",
+    "DownloadLinkInstall": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/ChatAnywhere/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/ChatAnywhere/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": "1797327730"
+  },
+  {
+    "Author": "twelvehouse",
+    "Name": "ChatInputSoftWrap",
+    "Punchline": "Soft-wraps the chat input box.",
+    "Description": "Soft-wraps the chat input box, growing it to fit.",
+    "Tags": [
+      "chat",
+      "input",
+      "ui",
+      "wrap"
+    ],
+    "InternalName": "ChatInputSoftWrap",
+    "AssemblyVersion": "1.2.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/twelvehouse/ChatInputSoftWrap/main/preview.png"
+    ],
+    "DownloadLinkInstall": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/ChatInputSoftWrap/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/ChatInputSoftWrap/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": "1797327730"
+  },
+  {
+    "Author": "twelvehouse",
+    "Name": "FootIK",
+    "Punchline": "Foot IK for FFXIV — feet stay on the ground.",
+    "Description": "Real-time foot IK for FFXIV characters. Keeps feet planted naturally on terrain (stairs, slopes, uneven ground) during normal gameplay.",
+    "Tags": [
+      "animation",
+      "ik",
+      "foot",
+      "emote"
+    ],
+    "InternalName": "FootIK",
+    "AssemblyVersion": "1.1.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 14,
+    "Notice": "This plugin is no longer maintained and has been archived. Distribution has ended.",
+    "DownloadLinkInstall": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/FootIK/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/FootIK/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": "1797327730"
+  },
+  {
+    "Author": "twelvehouse",
+    "Name": "LeashPlugin",
+    "Punchline": "leash(ed by) anyone, anywhere",
+    "Description": "leash(ed by) anyone, anywhere\nNeeds Penumbra and a posable chain mod.",
+    "Tags": [
+      "leash",
+      "chain",
+      "rp",
+      "gpose",
+      "physics"
+    ],
+    "InternalName": "LeashPlugin",
+    "AssemblyVersion": "0.1.0.1",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "IconUrl": "https://raw.githubusercontent.com/twelvehouse/LeashPlugin/main/images/icon.png",
+    "DownloadLinkInstall": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/LeashPlugin/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/LeashPlugin/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": "1797327730"
+  },
+  {
+    "Author": "twelvehouse",
+    "Name": "MixArmoireIntoDresser",
+    "Punchline": "Armoire items in the glamour dresser.",
+    "Description": "Lists your armoire items in the glamour dresser while editing glamour plates, so you can build plates without switching to the armoire.",
+    "Tags": [
+      "glamour",
+      "armoire",
+      "dresser",
+      "ui"
+    ],
+    "InternalName": "MixArmoireIntoDresser",
+    "AssemblyVersion": "0.1.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "DownloadLinkInstall": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/MixArmoireIntoDresser/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/MixArmoireIntoDresser/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": "1797327730"
+  },
+  {
+    "Author": "twelvehouse",
+    "Name": "Near Camera Visible",
+    "Punchline": "Stop your character and mount from vanishing when the camera is close while mounted.",
+    "Description": "While mounted, the game hides your character and mount when the camera gets too close. This plugin turns that off so they stay visible up close, which is handy for close-up screenshots. First-person view is left as is.",
+    "Tags": [
+      "camera",
+      "mount",
+      "screenshot",
+      "gpose"
+    ],
+    "InternalName": "NearCameraVisible",
+    "AssemblyVersion": "0.1.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "DownloadLinkInstall": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/NearCameraVisible/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/NearCameraVisible/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": "1797327730"
+  }
+]

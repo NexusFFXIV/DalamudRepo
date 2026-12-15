@@ -102,28 +102,21 @@
   {
     "Author": "zbee, Liza Carvelli (upstream PR by dajoey)",
     "Name": "ARC (PR test 2 - IPC venture work)",
-    "ApplicableVersion": "any",
-    "AssemblyVersion": "0.0.0.0",
-    "CategoryTags": [
-      "utility"
-    ],
-    "Changelog": "v8.6.0 (2026-09-11)\n\nTest build of zbee/ARC PR#3 (github.com/zbee/ARC/pull/3, branch dajoey/ARC ipc-venture-work). Adds an IPC surface (ARC.AddItem, ARC.GetInProgress, ARC.GetListCount) for other plugins to hand off venture work - LazyCrafter's ArcDispatch uses it when present, falling back to reflection otherwise. Not for general use; installed alongside production ARControl to verify the PR in-game before replying to the maintainer.",
-    "DalamudApiLevel": 15,
-    "Description": "TEMPORARY test build of zbee/ARC PR #3 (ipc-venture-work): adds ARC.AddItem / ARC.GetInProgress / ARC.GetListCount IPC used by LazyCrafter's ArcDispatch. Installs alongside your normal production ARControl (different InternalName, no config or IPC collision at rest) for in-game verification only. Pre-seeded with a copy of your existing ARControl venture setup so no re-setup is needed. Not maintained; remove after testing is done.\nhttps://raw.githubusercontent.com/dajoey/lalalazy/main/pluginmaster.json",
-    "DownloadCount": 0,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/dajoey/lalalazy/main/plugins/ARControlPRTest2/testing/testing.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/dajoey/lalalazy/main/plugins/ARControlPRTest2/testing/testing.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/dajoey/lalalazy/main/plugins/ARControlPRTest2/testing/testing.zip",
-    "IconUrl": "https://raw.githubusercontent.com/zbee/ARC/master/ARControl.png",
-    "ImageUrls": [
-      ""
-    ],
+    "Punchline": "TEST BUILD ONLY - zbee/ARC PR#3 IPC surface (separate instance)",
+    "Description": "TEMPORARY test build of zbee/ARC PR #3 (ipc-venture-work): adds ARC.AddItem / ARC.GetInProgress / ARC.GetListCount IPC used by LazyCrafter's ArcDispatch. Installs alongside your normal production ARControl (different InternalName, no config or IPC collision at rest) for in-game verification only. Pre-seeded with a copy of your existing ARControl venture setup so no re-setup is needed. Not maintained; remove after testing is done.",
     "InternalName": "ARControlPRTest2",
+    "AssemblyVersion": "0.0.0.0",
+    "TestingAssemblyVersion": "8.6.0",
+    "TestingDalamudApiLevel": 15,
+    "Changelog": "v8.6.0 (2026-09-11)\n\nTest build of zbee/ARC PR#3 (github.com/zbee/ARC/pull/3, branch dajoey/ARC ipc-venture-work). Adds an IPC surface (ARC.AddItem, ARC.GetInProgress, ARC.GetListCount) for other plugins to hand off venture work - LazyCrafter's ArcDispatch uses it when present, falling back to reflection otherwise. Not for general use; installed alongside production ARControl to verify the PR in-game before replying to the maintainer.",
+    "RepoUrl": "https://github.com/dajoey/ARC/tree/ipc-venture-work",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": true,
-    "LastUpdate": "0",
-    "Punchline": "TEST BUILD ONLY - zbee/ARC PR#3 IPC surface (separate instance)",
-    "RepoUrl": "https://github.com/dajoey/ARC/tree/ipc-venture-work",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/dajoey/lalalazy/main/plugins/ARControlPRTest2/testing/testing.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/dajoey/lalalazy/main/plugins/ARControlPRTest2/testing/testing.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/dajoey/lalalazy/main/plugins/ARControlPRTest2/testing/testing.zip",
     "Tags": [
       "arc",
       "autoretainer",
@@ -131,8 +124,15 @@
       "ipc-test",
       "temporary"
     ],
-    "TestingAssemblyVersion": "8.6.0",
-    "TestingDalamudApiLevel": 15
+    "CategoryTags": [
+      "utility"
+    ],
+    "IconUrl": "https://raw.githubusercontent.com/zbee/ARC/master/ARControl.png",
+    "ImageUrls": [
+      ""
+    ],
+    "DownloadCount": 0,
+    "LastUpdate": "0"
   },
   {
     "Author": "Taurenkey, kawaii, NightmareXIV",
@@ -144,7 +144,7 @@
     ],
     "InternalName": "Artisan",
     "RepoUrl": "https://github.com/PunishXIV/Artisan",
-    "DownloadCount": 6496580,
+    "DownloadCount": 6496650,
     "LastUpdate": 1797081853,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.4.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.4.0/update/latest.zip",
@@ -184,6 +184,97 @@
     "TestingDalamudApiLevel": 15
   },
   {
+    "Author": "Artisan's Material Board",
+    "Name": "Artisan's Material Board",
+    "InternalName": "ArtisansMaterialBoard",
+    "AssemblyVersion": "1.0.0.1",
+    "Description": "製作アイテムの検索、製作リストの保存、素材合算、所持品とリテイナー記録の照合。",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Rowsai/ArtisansMaterialBoard",
+    "Tags": [
+      "crafting",
+      "inventory",
+      "lists"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "製作計画と素材を、ひとつのリストに。",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://github.com/Rowsai/ArtisansMaterialBoard/releases/download/v1.0.0.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Rowsai/ArtisansMaterialBoard/releases/download/v1.0.0.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Rowsai/ArtisansMaterialBoard/releases/download/v1.0.0.1/latest.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Rowsai/ArtisansMaterialBoard/main/icon-128.png"
+  },
+  {
+    "Author": "jkleinne",
+    "Name": "Ascended Dagobert",
+    "InternalName": "ascended-dagobert",
+    "Description": "Personal fork of Dagobert, the automatic market board undercut plugin. Adds bait listing protection so a 1-unit decoy at 5 gil can't drag your retainer prices to the floor while real stacks sit at 1.2k. If you don't need that, install upstream Dagobert instead.",
+    "Punchline": "Personal fork of Dagobert.",
+    "RepoUrl": "https://github.com/jkleinne/ascended-dagobert",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "Tags": [
+      "Utility"
+    ],
+    "CategoryTags": [
+      "other"
+    ],
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IsTestingExclusive": false,
+    "IconUrl": "",
+    "AcceptsFeedback": true,
+    "AssemblyVersion": "1.0.0.23",
+    "TestingAssemblyVersion": "1.0.0.23",
+    "DownloadLinkInstall": "https://github.com/jkleinne/ascended-dagobert/releases/download/1.0.0.23/latest.zip",
+    "DownloadLinkTesting": "https://github.com/jkleinne/ascended-dagobert/releases/download/1.0.0.23/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/jkleinne/ascended-dagobert/releases/download/1.0.0.23/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": 1783944698
+  },
+  {
+    "Author": "jkleinne",
+    "Name": "Ascended Ledger",
+    "InternalName": "ascended-ledger",
+    "Description": "Market and retainer-sales intelligence for FFXIV. Reads your own retainer listings and completed sales from the game client and pairs them with board-wide market context (listings, sales history, velocity) from the Universalis API.",
+    "Punchline": "Market and retainer-sales intelligence.",
+    "RepoUrl": "https://github.com/jkleinne/ascended-ledger",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "Tags": [
+      "market",
+      "marketboard",
+      "retainer",
+      "sales",
+      "universalis"
+    ],
+    "CategoryTags": [
+      "other"
+    ],
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IsTestingExclusive": false,
+    "IconUrl": "",
+    "AcceptsFeedback": true,
+    "AssemblyVersion": "0.5.0.0",
+    "TestingAssemblyVersion": "0.5.0.0",
+    "DownloadLinkInstall": "https://github.com/jkleinne/ascended-ledger/releases/download/0.5.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/jkleinne/ascended-ledger/releases/download/0.5.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/jkleinne/ascended-ledger/releases/download/0.5.0/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": 1781594435
+  },
+  {
     "Author": "Athavar",
     "Name": "Athavar's ToolBox",
     "Punchline": "Various tools for private use.",
@@ -211,28 +302,28 @@
   {
     "Author": "aniachan",
     "Name": "Aurum",
-    "ApplicableVersion": "any",
-    "AssemblyVersion": "0.0.16",
-    "DalamudApiLevel": 15,
-    "Description": "Smart crafting profit calculator with market demand analysis.\nhttps://raw.githubusercontent.com/aniachan/anisplugins/refs/heads/main/repo.json",
-    "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/aniachan/Aurum/releases/download/0.0.16/Aurum.zip",
-    "DownloadLinkTesting": "https://github.com/aniachan/Aurum/releases/download/0.0.16/Aurum.zip",
-    "DownloadLinkUpdate": "https://github.com/aniachan/Aurum/releases/download/0.0.16/Aurum.zip",
-    "IconUrl": "https://raw.githubusercontent.com/aniachan/Aurum/main/Data/logo.png",
+    "Description": "Smart crafting profit calculator with market demand analysis.",
     "InternalName": "Aurum",
+    "AssemblyVersion": "0.0.16",
+    "TestingAssemblyVersion": "0.0.16",
+    "RepoUrl": "https://github.com/aniachan/Aurum",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
+    "DownloadCount": 0,
     "LastUpdate": 0,
     "LoadPriority": 69420,
     "LoadRequiredState": 2,
     "LoadSync": true,
-    "RepoUrl": "https://github.com/aniachan/Aurum",
+    "DownloadLinkInstall": "https://github.com/aniachan/Aurum/releases/download/0.0.16/Aurum.zip",
+    "DownloadLinkTesting": "https://github.com/aniachan/Aurum/releases/download/0.0.16/Aurum.zip",
+    "DownloadLinkUpdate": "https://github.com/aniachan/Aurum/releases/download/0.0.16/Aurum.zip",
+    "IconUrl": "https://raw.githubusercontent.com/aniachan/Aurum/main/Data/logo.png",
     "Tags": [
       "Ani's Plugins"
-    ],
-    "TestingAssemblyVersion": "0.0.16",
-    "TestingDalamudApiLevel": 15
+    ]
   },
   {
     "Author": "XeldarAlz",
@@ -280,7 +371,7 @@
     ],
     "InternalName": "AutoHook",
     "RepoUrl": "https://github.com/PunishXIV/AutoHook",
-    "DownloadCount": 3181911,
+    "DownloadCount": 3182234,
     "LastUpdate": 1797330660,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/47/AutoHook/versions/6.1.1.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/47/AutoHook/versions/6.1.1.7/update/latest.zip",
@@ -524,44 +615,35 @@
   {
     "Author": "Tomok",
     "Name": "BartenderHelper",
-    "ApplicableVersion": "any",
+    "InternalName": "BartenderHelper",
     "AssemblyVersion": "0.0.1.0",
+    "Description": "Manage bar drink menus, execute timed RP macros with drag-and-drop step ordering, track drink sales counters, broadcast venue announcements, and share portable drink packages.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/KaraRemy/TomokPlugins",
     "DalamudApiLevel": 15,
-    "Description": "Manage bar drink menus, execute timed RP macros with drag-and-drop step ordering, track drink sales counters, broadcast venue announcements, and share portable drink packages.\nhttps://raw.githubusercontent.com/KaraRemy/TomokPlugins/main/pluginmaster.json",
     "DownloadCount": 0,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/KaraRemy/TomokPlugins/main/BartenderHelper/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/KaraRemy/TomokPlugins/main/BartenderHelper/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/KaraRemy/TomokPlugins/main/BartenderHelper/latest.zip",
-    "IconUrl": "https://raw.githubusercontent.com/KaraRemy/TomokPlugins/main/BartenderHelper/icon.png",
-    "InternalName": "BartenderHelper",
     "Punchline": "FFXIV Bartending, drink recipes, macros, and venue advertisement manager.",
-    "RepoUrl": "https://github.com/KaraRemy/TomokPlugins",
     "Tags": [
       "rp",
       "bar",
       "venue",
       "recipes",
       "macro"
-    ]
+    ],
+    "IconUrl": "https://raw.githubusercontent.com/KaraRemy/TomokPlugins/main/BartenderHelper/icon.png"
   },
   {
     "Author": "Kyuuso",
     "Name": "Bozja Suite",
-    "ApplicableVersion": "any",
-    "AssemblyVersion": "0.1.1.0",
-    "Changelog": "0.1.1, changes since 0.1.0:\n- Once per game session, a little after you log in, a chat line says how to switch to the testing builds. They get fixes and new features several times a week (testing is at 0.7.14 now), while this release build is updated only now and then. Nothing else changed in this build.",
-    "DalamudApiLevel": 15,
-    "Description": "Early beta. Quality-of-life suite for the Bozjan Southern Front and Zadnor. Tracks critical engagements and skirmishes with enlistment alerts, shows your Resistance rank and mettle, lists the forgotten fragments you carry and plans which fragments to farm or buy for the Lost Action you want, with Universalis prices. Field automation (skirmishes, critical engagements, Castrum Lacus Litore and the Dalriada through BossMod Reborn and Rotation Solver) is unlocked by a privately granted access package.\n\nTesting builds come first: fixes and new features reach them several times a week, while the release build is updated only now and then. They can break more often, but they are the builds we recommend and work on. To get them: type /xlsettings, open the Experimental tab, tick \"Get plugin testing builds\" and save. Then in /xlplugins, under Installed Plugins, right click Bozja Suite, select \"Receive plugin testing versions\" and update it.\nhttps://aethertek.io/x.json",
-    "DownloadCount": 325,
-    "DownloadLinkInstall": "https://github.com/Kyuuso/dalamud-plugins/releases/download/BozjaSuite-v0.1.1/BozjaSuite-v0.1.1.zip",
-    "DownloadLinkTesting": "https://github.com/Kyuuso/dalamud-plugins/releases/download/BozjaSuite-v0.7.14-preview/BozjaSuite-v0.7.14-preview.zip",
-    "DownloadLinkUpdate": "https://github.com/Kyuuso/dalamud-plugins/releases/download/BozjaSuite-v0.1.1/BozjaSuite-v0.1.1.zip",
-    "IconUrl": "https://raw.githubusercontent.com/Kyuuso/dalamud-plugins/main/plugins/BozjaSuite/images/icon.png",
     "InternalName": "BozjaSuite",
+    "AssemblyVersion": "0.1.1.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
     "Punchline": "Save the Queen field operations helper: critical engagement tracker, fragment planner with market prices.",
-    "RepoTitle": "Kyuuso",
-    "SourceRepoName": "BozjaSuite",
-    "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins",
+    "Description": "Early beta. Quality-of-life suite for the Bozjan Southern Front and Zadnor. Tracks critical engagements and skirmishes with enlistment alerts, shows your Resistance rank and mettle, lists the forgotten fragments you carry and plans which fragments to farm or buy for the Lost Action you want, with Universalis prices. Field automation (skirmishes, critical engagements, Castrum Lacus Litore and the Dalriada through BossMod Reborn and Rotation Solver) is unlocked by a privately granted access package.\n\nTesting builds come first: fixes and new features reach them several times a week, while the release build is updated only now and then. They can break more often, but they are the builds we recommend and work on. To get them: type /xlsettings, open the Experimental tab, tick \"Get plugin testing builds\" and save. Then in /xlplugins, under Installed Plugins, right click Bozja Suite, select \"Receive plugin testing versions\" and update it.",
     "Tags": [
       "bozja",
       "zadnor",
@@ -575,9 +657,18 @@
       "automation",
       "aethertek"
     ],
-    "TestingAssemblyVersion": "0.7.14.0",
-    "TestingChangelog": "0.7.14, changes since 0.7.9:\n- Relic tab, travel in cities: the trip now takes the aethernet when that saves a long walk, even when you are not standing at a crystal. It goes to the aetheryte or shard nearest you, attunes it if you have not, and hops to the shard nearest the NPC. A shard next to the NPC that you have not attuned is attuned on the way, so the next trip can hop. Before, the hop only happened right after a teleport and next to a crystal, and the city's own aetheryte never counted: in Radz-at-Han the trip from Jubrunnah to Gerolt ran 193 yalms with the aetheryte 27 yalms away. If something goes wrong at a shard, the trip walks on. Not tested in game yet.\n- Automation, Castrum Lacus Litore and the Dalriada: the chat messages that mark the prison, wall and ship phases are now also recognized in non-English clients, through their rows in the game data. Not tested in game yet.\n- Relic tab, non-English clients: buttons, NPC menus, talk prompts, \"Skip cutscene?\", purchase and repair confirmations and shop lists are now read from the game data in the client language. The runs matched only the English text, so a German client never pressed \"Annehmen\" (Accept) and stopped at the first menu (reported by a German tester). When an errand buys an item, the menu also looks for the names of that NPC's shops that sell it. English clients behave as before. Not tested in game yet.\n- Spanish client: a skirmish that is up showed \"Up\" in the mini window. The resource keys \"UP\" and \"Up\" collided (resource names ignore case), so the build dropped the Spanish \"Activa\". The mini window and the map label now show it.\n- About 640 lines of unused code removed, most of them relic engine helpers nothing called. No other change in behaviour.\n- Automation, the Dalriada: the engine now walks down the gangplank into the ship after the first stage, uses the Entrance to the Greater Hold after the 4th Legion Colossus Rubricatus and the Entrance to the Fallen Ring after Saunion, and after the Diablo Armament opens its coffer and leaves through the Exit. None of these steps was handled before. It never takes a Star Chaser and stays with the main force.\n- Automation, the Dalriada corridors after Cuchulainn: without a party the engine waits with the main force in the centre until 'Their security system has been disarmed!', and fights only what attacks within 15 yalms of that spot. With a party it goes to the corridor where most of its party members are.\n- Automation, Castrum Lacus Litore first stage: below the wall the engine kept waiting at its spot while the others fought the 4th Legion Helldiver, the boss of the ground group. Once the Helldiver is pulled, the engine now fights it. Brionac on the wall is still left alone.\n- Automation, prison: after its own branch the engine now waits for the other minibosses before the door, where the 4th Legion Scorpion spawns, instead of in the centre of the hall.\n- Automation, prison: without a party the engine always took the NW branch, because the branches are handed out by party order. A player without a party now takes the branch with the fewest players near its entrance, a random one among equals.",
-    "TestingDalamudApiLevel": 15
+    "DownloadLinkInstall": "https://github.com/Kyuuso/dalamud-plugins/releases/download/BozjaSuite-v0.1.1/BozjaSuite-v0.1.1.zip",
+    "DownloadLinkUpdate": "https://github.com/Kyuuso/dalamud-plugins/releases/download/BozjaSuite-v0.1.1/BozjaSuite-v0.1.1.zip",
+    "TestingAssemblyVersion": "0.7.18.0",
+    "TestingDalamudApiLevel": 15,
+    "DownloadLinkTesting": "https://github.com/Kyuuso/dalamud-plugins/releases/download/BozjaSuite-v0.7.18-preview/BozjaSuite-v0.7.18-preview.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Kyuuso/dalamud-plugins/main/plugins/BozjaSuite/images/icon.png",
+    "TestingChangelog": "0.7.18, changes since 0.7.13:\n- Automation, trials: the end date is now checked every 5 seconds instead of once a minute, so the automation stops within 5 seconds of the end; before, it could run up to a minute past it. At the end, chat says \"Automation has stopped\" only when a run was going. On another character, chat now says the package is for another character and that automation is not available there, instead of \"Automation has stopped\".\n- Automation, trials: a trial package is now issued for one character. The locked Automation tab shows that character's trial code with a Copy button; send it when you ask for a trial. On another character the package does not load, and if you switch characters while it runs, the automation stops and chat says why. Packages without an end date work as before. 0.7.16 bound trials to the game account instead, but since patch 7.2 the game shows each character a different account id, so that check could not work.\n- Automation, access: an access package can now carry an end date, for trials. The Automation tab shows when it ends, chat warns an hour and ten minutes before, and at the end the automation stops and the tab says the trial ended. The date is checked against the game server's clock, so changing the PC clock or skipping plugin updates does not move it. Packages without an end date work as before.\n- Relic tab, travel in Radz-at-Han: attuning the city's last aethernet shard opens a talk window (\"You have attuned yourself to all the Aethernet shards in Radz-at-Han\") that waits for a click, and the trip to Gerolt stopped there. The trip now clicks through it.\n- Relic tab, travel in cities: the trip now takes the aethernet when that saves a long walk, even when you are not standing at a crystal. It goes to the aetheryte or shard nearest you, attunes it if you have not, and hops to the shard nearest the NPC. A shard next to the NPC that you have not attuned is attuned on the way, so the next trip can hop. Before, the hop only happened right after a teleport and next to a crystal, and the city's own aetheryte never counted: in Radz-at-Han the trip from Jubrunnah to Gerolt ran 193 yalms with the aetheryte 27 yalms away. If something goes wrong at a shard, the trip walks on. Not tested in game yet.",
+    "Changelog": "0.1.1, changes since 0.1.0:\n- Once per game session, a little after you log in, a chat line says how to switch to the testing builds. They get fixes and new features several times a week (testing is at 0.7.14 now), while this release build is updated only now and then. Nothing else changed in this build.",
+    "DownloadCount": 417,
+    "RepoTitle": "Kyuuso",
+    "SourceRepoName": "BozjaSuite",
+    "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins"
   },
   {
     "Author": "John Wilson (jdw-ss)",
@@ -617,7 +708,7 @@
     ],
     "InternalName": "ChilledLeves",
     "RepoUrl": "https://github.com/LeontopodiumNivale14/LeveItAlone",
-    "DownloadCount": 162080,
+    "DownloadCount": 162083,
     "LastUpdate": 1796734927,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/68/ChilledLeves/versions/1.0.2.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/68/ChilledLeves/versions/1.0.2.7/update/latest.zip",
@@ -905,14 +996,14 @@
     ],
     "InternalName": "GatherChill",
     "RepoUrl": "https://github.com/LeontopodiumNivale14/Gather-Chill",
-    "DownloadCount": 9587,
-    "LastUpdate": 1796605006,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/138/GatherChill/versions/1.0.0.11/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/138/GatherChill/versions/1.0.0.11/update/latest.zip",
-    "AssemblyVersion": "1.0.0.11",
+    "DownloadCount": 9599,
+    "LastUpdate": 1797342796,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/138/GatherChill/versions/1.0.0.12/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/138/GatherChill/versions/1.0.0.12/update/latest.zip",
+    "AssemblyVersion": "1.0.0.12",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "- Added a Gather Assist mode\n\t- This exist as a standalone mode to allow for running and gathering items without the need for navmesh\n\t- For anyone who's used pandora, it's esentially like pandora's gathering mode\n\t- For anyone who hasn't, this will let you choose when to interact with specific nodes, allow when to use/not use buffs, and gather items on repeat without the need to worry about selecting the same item multiple times/trying to buff inbetween\n\t- You can choose to use your consumables with this as well between nodes (it will upkeep them). \n\t- Buffs will apply based on your ruleset, so if you have custom ones for different kinds of nodes, then it'll follow them.\n\t- There is also a crystal mode for specifically only using buffs designed for crystal gathering\n\t- Still working on some ui kinks, shifting things in the overlay, adding an auto-interact range (but don't want it to get stuck so...) things to come with this for users who want to have a bit more control over their things\n- Fixed omnicron to no longer try and mount ~~the robots~~ and get stuck in an infinite loop of doing nothing.\n- Cordials *-should-* be fixed? I can't remember if this was the patch for it... or the previous?... reguardless. All cordials should be respected and used properly. ",
+    "Changelog": "- Gather Assist Mode has been renamed to passive mode\n\t- This no longer requires a toggle on/off, you can either enable or disable it at your choosing. (Functioning the same as pandora now)\n\t- Auto Cordial/Food/Potions now also work off the same logic (either you have the mode enabled or don't). This way, it doesn't interfear with other plugins that want to manage item usage\n\t\t- There is dedicated mode that you can enable with each, if you want to have control whether they are included in your consumption of items per item. You can find these within the settings page\n\t- Added an auto interact feature/setting for gathering nodes\n\t\t- These shouldn't try and interact with btn while on min/and vica versa\n\t\t- It'll interact the time to gather at said node, and if you close out the gathering menu, it won't try and do so again until you enter the interact range of said node (so don't be edging nodes)\n\t- Gathering buffs can either follow the standard rule plans that you can set, or you can use a specific profile dedicated to it where it won't mess with others (the gathering buffs will apply to the node directly).\n- If you want to generally hide the passive overlay, there's a setting. I'm not a monster\n- Fixed an issue where trying to go to the omni-cron beast tribe area, it wouldn't try to fly and instead just... expect you to levitate (it now tries to fly to the base)\n- If it wasn't mentioned prior, cordials should *-all-* be working now. ",
     "IconUrl": "https://puni.sh/api/plugins/icon/138"
   },
   {
@@ -939,20 +1030,12 @@
   {
     "Author": "yagi2",
     "Name": "GilDelta",
-    "ApplicableVersion": "any",
-    "AssemblyVersion": "0.1.0.0",
-    "Changelog": "0.1.0.0 — Initial release.",
-    "DalamudApiLevel": 15,
-    "Description": "An always-on gil tracker for FFXIV. Watches your own gil, every retainer, and the FC chest, classifies each change (submarine return, retainer sale, NPC purchase, marketboard buy, repair, etc.), and surfaces the flow through a configurable widget (4 density modes) and a dashboard (timeline / chart / breakdown / heatmap). Read-only — never writes back to game state. Six-language UI (EN/JA/DE/FR/ZH/KO).\nhttps://raw.githubusercontent.com/yagi2/dalamud-plugins/main/repo.json",
-    "DownloadLinkInstall": "https://github.com/yagi2/GilDelta/releases/latest/download/latest.zip",
-    "DownloadLinkTesting": "https://github.com/yagi2/GilDelta/releases/latest/download/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/yagi2/GilDelta/releases/latest/download/latest.zip",
-    "IconUrl": "https://raw.githubusercontent.com/yagi2/GilDelta/main/images/icon.png",
     "InternalName": "GilDelta",
-    "IsHide": false,
-    "IsTestingExclusive": false,
     "Punchline": "Track gil flow across self, retainers, and FC chest.",
+    "Description": "An always-on gil tracker for FFXIV. Watches your own gil, every retainer, and the FC chest, classifies each change (submarine return, retainer sale, NPC purchase, marketboard buy, repair, etc.), and surfaces the flow through a configurable widget (4 density modes) and a dashboard (timeline / chart / breakdown / heatmap). Read-only — never writes back to game state. Six-language UI (EN/JA/DE/FR/ZH/KO).",
+    "AssemblyVersion": "0.1.0.0",
     "RepoUrl": "https://github.com/yagi2/GilDelta",
+    "ApplicableVersion": "any",
     "Tags": [
       "gil",
       "tracker",
@@ -960,11 +1043,19 @@
       "retainer",
       "fc",
       "submarine"
-    ]
+    ],
+    "DalamudApiLevel": 15,
+    "IconUrl": "https://raw.githubusercontent.com/yagi2/GilDelta/main/images/icon.png",
+    "DownloadLinkInstall": "https://github.com/yagi2/GilDelta/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/yagi2/GilDelta/releases/latest/download/latest.zip",
+    "DownloadLinkTesting": "https://github.com/yagi2/GilDelta/releases/latest/download/latest.zip",
+    "Changelog": "0.1.0.0 — Initial release.",
+    "IsHide": false,
+    "IsTestingExclusive": false
   },
   {
     "Author": "Haselnussbomber",
-    "Name": "HaselTweaks",
+    "Name": "HaselTweaks [Bees]",
     "InternalName": "HaselTweaks",
     "AssemblyVersion": "50.0.6.0",
     "Description": "There is a lot of tweaks with a bunch of options.\r\nFor a detailed description please visit the plugins repository or open /haseltweaks when installed.",
@@ -1071,10 +1162,10 @@
     "Punchline": "A collection of quality of life tweaks.",
     "AcceptsFeedback": true,
     "Changelog": "Update for Patch 7.58 HotFix 1.",
-    "DownloadCount": 10302,
+    "DownloadCount": 69696969,
     "LastUpdate": 1796126805,
-    "DownloadLinkInstall": "https://github.com/Haselnussbomber/HaselTweaks/releases/download/v50.0.6/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Haselnussbomber/HaselTweaks/releases/download/v50.0.6/latest.zip"
+    "DownloadLinkInstall": "https://github.com/bees-xiv/bees-repo/releases/latest/download/HaselTweaks.zip",
+    "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/HaselTweaks.zip"
   },
   {
     "Author": "Yodhrin13",
@@ -1102,6 +1193,35 @@
       "universalis"
     ],
     "TestingAssemblyVersion": "1.1.1.0"
+  },
+  {
+    "Author": "Bancho",
+    "Name": "Hrothgar Make Coin",
+    "Punchline": "Hrothgar make coin. Coin good.",
+    "Description": "Automatically undercuts your retainer market board listings, with optional AutoRetainer post-venture integration. A rebrand/fork of Dagobert by SHOEGAZEssb.",
+    "Changelog": "Auto-list now handles an item's NQ and HQ as separate entries, so you can whitelist both and each is priced against its own quality's market. Fixes a bug where typing a Max price could silently wipe an item's Min price floor. The market board price is now matched to the item it was requested for, so a slow reply can't be posted as the next item's price. Sliders take a double-click to type an exact value, and the price check wait now defaults to 2000ms (HQ needs the extra time to look past the NQ listings).",
+    "InternalName": "HrothgarMakeCoin",
+    "AssemblyVersion": "1.14.4.0",
+    "RepoUrl": "https://github.com/ArcanineLS/HrothgarMakeCoin",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "Utility",
+      "marketboard",
+      "retainer",
+      "autoretainer"
+    ],
+    "DalamudApiLevel": 15,
+    "IconUrl": "https://github.com/ArcanineLS/DalamudPluginRepo/raw/master/images/icon.png",
+    "ImageUrls": [
+      ""
+    ],
+    "DownloadLinkInstall": "https://github.com/ArcanineLS/HrothgarMakeCoin/releases/download/v1.14.4.0/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkTesting": "https://github.com/ArcanineLS/HrothgarMakeCoin/releases/download/v1.14.4.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/ArcanineLS/HrothgarMakeCoin/releases/download/v1.14.4.0/latest.zip",
+    "DownloadCount": 118,
+    "LastUpdate": "1784087398"
   },
   {
     "Author": "Ankhito",
@@ -1160,30 +1280,59 @@
     "DownloadLinkUpdate": "https://github.com/QiongHHHZZZ/Ices-Cosmic-Exploration/releases/download/v1.0.0.7000/ICE.zip"
   },
   {
-    "Author": "dajoey",
-    "Name": "LazyCrafter",
+    "Author": "InventoryPlus",
+    "Name": "InventoryPlus",
+    "InternalName": "InventoryPlus",
+    "AssemblyVersion": "0.3.6.0",
+    "Punchline": "Check Market Board values, sort bags and review marked stacks.",
+    "Description": "Type /invplus for sorting, transfers, NPC sales and discard. Preview is on by default. Open Market value or use /invplus market for home-world estimates via Universalis. This sends world and item IDs to Universalis.",
     "ApplicableVersion": "any",
-    "AssemblyVersion": "0.1.7.13",
-    "CategoryTags": [
-      "utility"
-    ],
-    "Changelog": "v0.1.7.18 (2026-12-09) [testing]\n- The GatherBuddyReborn gather hand-off no longer goes through GatherBuddyReborn's crafting IPC. That IPC creates the LazyCrafter gather list switched off and marks it as GatherBuddyReborn's own, and GatherBuddyReborn only gathers from enabled lists — so the hand-off could report success and then sit in the gather wait with nothing ever gathered: every character or install with no LazyCrafter list yet, on GatherBuddyReborn 7.5.8.14 or newer. The hand-off now always builds the list directly, the way it did before the IPC existed: create the list, switch it on, start auto-gather.\n- Testing channel only; the production channel is unchanged.\n\nv0.1.7.17 (2026-12-09) [testing]\n- Re-pinned the GatherBuddyReborn gather hand-off to the crafting IPC as it actually merged upstream. The IPC now manages only gather lists it created itself, so when it declines to replace an existing LazyCrafter list, the plugin falls back to its reflection hand-off — which rebuilds the list — instead of reporting the materials as un-gatherable. The reflection hand-off stays the permanent fallback and its pinned member list is unchanged by the upstream refactor.\n- Testing channel only; the production channel is unchanged.\n\nv0.1.7.16 (2026-11-30) [testing]\n- **Cross-zone travel can use the Mapping the Realm plugin.** When Mapping the Realm is loaded, a vendor stop routes to the vendor itself, the market-board trip routes to the nearest market board and opens it on arrival, and the summoning-bell trip routes to the nearest summoning bell, each by the shortest walk, flight, ferry or teleport route Mapping the Realm plans. Planning can pause for a few seconds; chat shows a planning line and then a travelling line, and the fetch and shopping holds wait for the trip like they wait for a Lifestream teleport.\n- A new setting, \"Use MappingTheRealm for cross-zone travel\", under Dispatch behavior (on by default).\n- With Mapping the Realm absent, switched off, busy with another plugin's route or failing mid-route, travel is exactly the Lifestream route that shipped before: the teleport to the aetheryte nearest the vendor, `/li mb` and `/li inn`. A failed Mapping the Realm route falls back once and says so in chat. Stop also cancels a running Mapping the Realm trip.\n- Testing channel only; the production channel is unchanged.\n\nv0.1.7.15 (2026-11-21) [testing]\n- Crafts that were waiting on a material WahTools handed back no longer run into a wall of failed-craft lines in the same pass. They are pulled out of the wave's craft queue the moment the hand-back happens, their rows on the Run tab show them waiting for the next pass, and the re-plan remakes them on the material's new route.\n- Crafts no longer start while WahTools Hunter is still driving the character after a hunt. The hand-off to Artisan now waits for WahTools to go idle, the same gate the other WahTools hand-offs use, and logs one line when it does.\n- The blocked report now lists the fish and monster-drop materials WahTools was handed, so the Run tab and /lcraft status show what a blocked run is waiting on.\n- WahTools' Hunter is now offered an item's monsters in a smarter order: the highest-level monster the character can already beat first, then monsters with no known level, then monsters above the character's combat level from the lowest up. The level data comes from the installed WahTools itself; when it cannot be read, a warning is logged once per session and the previous order is kept.\n- Testing channel only; the production channel is unchanged.\n\nv0.1.7.14 (2026-11-21) [testing]\n- **Monster-drop materials can be hunted with WahTools.** When WahTools is loaded, a material that a known monster drops is handed to WahTools' Hunter instead of going straight to the market-board list. Hunter counts kills, not drops, so the run hunts in batches, recounts the bags between batches, and stops as soon as enough have landed. It gives up after two batches in a row that drop nothing (or eight in total), and the rest goes back on the market-board or manual list on the next pass. Gil-vendor items, and currency-shop items the character can already pay for, are still bought, never hunted.\n- **Fish materials can be caught with WahTools.** When WahTools is loaded, a fish that no gathering node yields goes to WahTools' Feesh instead of GatherBuddyReborn. A fish WahTools will not take, such as an ocean fish, goes back to GatherBuddyReborn on the next pass. The caught fish stay protected from WahTools' own discard and desynth rules until the run ends, including while a blocked run waits for Resume.\n- Both run after GatherBuddyReborn and before Artisan, and crafts that need them wait for them. Each has its own setting under Dispatch behavior, both on by default; with WahTools absent or both settings off, routing is exactly as before. Stop ends a WahTools fish or hunt in progress.\n- The Integrations list shows whether WahTools is loaded.\n- Testing channel only; the production channel is unchanged.\n\nv0.1.7.13 (2026-11-15) [testing]\n- The window was polished for the real in-game font and scale: text no longer clips or sits against card borders.\n- The catalog table keeps its sortable, resizable and reorderable columns and its right-click menu for showing and hiding columns; columns that do not fit start hidden.\n- Numeric column headers line up with the figures beneath them in the catalog, cart, ledger and run tables, and no header is cut mid-word at larger UI scales.\n- Recipe details are organised into summary, ingredient and market cards, with source and unit price under each ingredient and the fulfil buttons beside them.\n- The Settings and Run pages no longer repeat the same warning or state word, and short windows get a compact page header that leaves more room for the table.",
     "DalamudApiLevel": 15,
-    "Description": "Catalogs every recipe you can craft, buckets them by how much effort the missing materials take, prices them with Universalis, and hands the missing-material work to Artisan / GBR / ARC / Lifestream.\nhttps://raw.githubusercontent.com/dajoey/lalalazy/main/pluginmaster.json",
-    "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/dajoey/lalalazy/releases/download/LazyCrafter-v0.1.7.13/LazyCrafter.zip",
-    "DownloadLinkTesting": "https://github.com/dajoey/lalalazy/releases/download/LazyCrafter-v0.1.7.18/LazyCrafter-testing.zip",
-    "DownloadLinkUpdate": "https://github.com/dajoey/lalalazy/releases/download/LazyCrafter-v0.1.7.13/LazyCrafter.zip",
-    "IconUrl": "https://raw.githubusercontent.com/dajoey/lalalazy/main/LalaImages/lazycrafter-icon.png",
-    "ImageUrls": [
-      ""
+    "Tags": [
+      "inventory",
+      "retainer",
+      "sorting",
+      "market",
+      "universalis"
     ],
-    "InternalName": "LazyCrafter",
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": false,
+    "RepoUrl": "https://github.com/finor-a/inventory-plus-ffxiv-dalamud",
+    "IconUrl": "https://github.com/finor-a/inventory-plus-ffxiv-dalamud/releases/download/v0.3.6/icon.png",
+    "ImageUrls": [
+      "https://github.com/finor-a/inventory-plus-ffxiv-dalamud/releases/download/v0.3.6/image1.png",
+      "https://github.com/finor-a/inventory-plus-ffxiv-dalamud/releases/download/v0.3.6/image2.png",
+      "https://github.com/finor-a/inventory-plus-ffxiv-dalamud/releases/download/v0.3.6/image3.png",
+      "https://github.com/finor-a/inventory-plus-ffxiv-dalamud/releases/download/v0.3.6/image4.png",
+      "https://github.com/finor-a/inventory-plus-ffxiv-dalamud/releases/download/v0.3.6/image5.png"
+    ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "0",
+    "DownloadLinkInstall": "https://github.com/finor-a/inventory-plus-ffxiv-dalamud/releases/download/v0.3.6/InventoryPlus.zip",
+    "DownloadLinkUpdate": "https://github.com/finor-a/inventory-plus-ffxiv-dalamud/releases/download/v0.3.6/InventoryPlus.zip",
+    "LastUpdate": "1797338496"
+  },
+  {
+    "Author": "dajoey",
+    "Name": "LazyCrafter",
     "Punchline": "What can I make right now, what's it worth, and what would it take to make the rest?",
+    "Description": "Catalogs every recipe you can craft, buckets them by how much effort the missing materials take, prices them with Universalis, and hands the missing-material work to Artisan / GBR / ARC / Lifestream.",
+    "InternalName": "LazyCrafter",
+    "AssemblyVersion": "0.1.7.13",
+    "TestingAssemblyVersion": "0.1.7.18",
+    "TestingDalamudApiLevel": 15,
+    "Changelog": "v0.1.7.18 (2026-12-09) [testing]\n- The GatherBuddyReborn gather hand-off no longer goes through GatherBuddyReborn's crafting IPC. That IPC creates the LazyCrafter gather list switched off and marks it as GatherBuddyReborn's own, and GatherBuddyReborn only gathers from enabled lists — so the hand-off could report success and then sit in the gather wait with nothing ever gathered: every character or install with no LazyCrafter list yet, on GatherBuddyReborn 7.5.8.14 or newer. The hand-off now always builds the list directly, the way it did before the IPC existed: create the list, switch it on, start auto-gather.\n- Testing channel only; the production channel is unchanged.\n\nv0.1.7.17 (2026-12-09) [testing]\n- Re-pinned the GatherBuddyReborn gather hand-off to the crafting IPC as it actually merged upstream. The IPC now manages only gather lists it created itself, so when it declines to replace an existing LazyCrafter list, the plugin falls back to its reflection hand-off — which rebuilds the list — instead of reporting the materials as un-gatherable. The reflection hand-off stays the permanent fallback and its pinned member list is unchanged by the upstream refactor.\n- Testing channel only; the production channel is unchanged.\n\nv0.1.7.16 (2026-11-30) [testing]\n- **Cross-zone travel can use the Mapping the Realm plugin.** When Mapping the Realm is loaded, a vendor stop routes to the vendor itself, the market-board trip routes to the nearest market board and opens it on arrival, and the summoning-bell trip routes to the nearest summoning bell, each by the shortest walk, flight, ferry or teleport route Mapping the Realm plans. Planning can pause for a few seconds; chat shows a planning line and then a travelling line, and the fetch and shopping holds wait for the trip like they wait for a Lifestream teleport.\n- A new setting, \"Use MappingTheRealm for cross-zone travel\", under Dispatch behavior (on by default).\n- With Mapping the Realm absent, switched off, busy with another plugin's route or failing mid-route, travel is exactly the Lifestream route that shipped before: the teleport to the aetheryte nearest the vendor, `/li mb` and `/li inn`. A failed Mapping the Realm route falls back once and says so in chat. Stop also cancels a running Mapping the Realm trip.\n- Testing channel only; the production channel is unchanged.\n\nv0.1.7.15 (2026-11-21) [testing]\n- Crafts that were waiting on a material WahTools handed back no longer run into a wall of failed-craft lines in the same pass. They are pulled out of the wave's craft queue the moment the hand-back happens, their rows on the Run tab show them waiting for the next pass, and the re-plan remakes them on the material's new route.\n- Crafts no longer start while WahTools Hunter is still driving the character after a hunt. The hand-off to Artisan now waits for WahTools to go idle, the same gate the other WahTools hand-offs use, and logs one line when it does.\n- The blocked report now lists the fish and monster-drop materials WahTools was handed, so the Run tab and /lcraft status show what a blocked run is waiting on.\n- WahTools' Hunter is now offered an item's monsters in a smarter order: the highest-level monster the character can already beat first, then monsters with no known level, then monsters above the character's combat level from the lowest up. The level data comes from the installed WahTools itself; when it cannot be read, a warning is logged once per session and the previous order is kept.\n- Testing channel only; the production channel is unchanged.\n\nv0.1.7.14 (2026-11-21) [testing]\n- **Monster-drop materials can be hunted with WahTools.** When WahTools is loaded, a material that a known monster drops is handed to WahTools' Hunter instead of going straight to the market-board list. Hunter counts kills, not drops, so the run hunts in batches, recounts the bags between batches, and stops as soon as enough have landed. It gives up after two batches in a row that drop nothing (or eight in total), and the rest goes back on the market-board or manual list on the next pass. Gil-vendor items, and currency-shop items the character can already pay for, are still bought, never hunted.\n- **Fish materials can be caught with WahTools.** When WahTools is loaded, a fish that no gathering node yields goes to WahTools' Feesh instead of GatherBuddyReborn. A fish WahTools will not take, such as an ocean fish, goes back to GatherBuddyReborn on the next pass. The caught fish stay protected from WahTools' own discard and desynth rules until the run ends, including while a blocked run waits for Resume.\n- Both run after GatherBuddyReborn and before Artisan, and crafts that need them wait for them. Each has its own setting under Dispatch behavior, both on by default; with WahTools absent or both settings off, routing is exactly as before. Stop ends a WahTools fish or hunt in progress.\n- The Integrations list shows whether WahTools is loaded.\n- Testing channel only; the production channel is unchanged.\n\nv0.1.7.13 (2026-11-15) [testing]\n- The window was polished for the real in-game font and scale: text no longer clips or sits against card borders.\n- The catalog table keeps its sortable, resizable and reorderable columns and its right-click menu for showing and hiding columns; columns that do not fit start hidden.\n- Numeric column headers line up with the figures beneath them in the catalog, cart, ledger and run tables, and no header is cut mid-word at larger UI scales.\n- Recipe details are organised into summary, ingredient and market cards, with source and unit price under each ingredient and the fulfil buttons beside them.\n- The Settings and Run pages no longer repeat the same warning or state word, and short windows get a compact page header that leaves more room for the table.",
     "RepoUrl": "https://github.com/dajoey/lalalazy/tree/main/src/LazyCrafter",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/dajoey/lalalazy/releases/download/LazyCrafter-v0.1.7.13/LazyCrafter.zip",
+    "DownloadLinkUpdate": "https://github.com/dajoey/lalalazy/releases/download/LazyCrafter-v0.1.7.13/LazyCrafter.zip",
+    "DownloadLinkTesting": "https://github.com/dajoey/lalalazy/releases/download/LazyCrafter-v0.1.7.18/LazyCrafter-testing.zip",
     "Tags": [
       "crafting",
       "recipe",
@@ -1193,34 +1342,34 @@
       "gatherbuddy",
       "lazy"
     ],
-    "TestingAssemblyVersion": "0.1.7.18",
-    "TestingDalamudApiLevel": 15
+    "CategoryTags": [
+      "utility"
+    ],
+    "IconUrl": "https://raw.githubusercontent.com/dajoey/lalalazy/main/LalaImages/lazycrafter-icon.png",
+    "ImageUrls": [
+      ""
+    ],
+    "DownloadCount": 0,
+    "LastUpdate": "0"
   },
   {
     "Author": "dajoey",
     "Name": "Lazy Market Companion",
-    "ApplicableVersion": "any",
-    "AssemblyVersion": "0.2.8.26",
-    "CategoryTags": [
-      "utility"
-    ],
-    "Changelog": "v0.2.8.29 (2026-11-30) [testing]\n- Auto-Market page, \"Auto-Market entries\" list: a search box now sits at the top of the card (\"filter the list: type part of an item name\"). Typing narrows the list as it is typed to the entries whose item name contains the text, ignoring capital letters; an X button beside the box empties it. Next to it are three quick filters: On / Off (entries switched on or off), HQ / NQ, and a market-board category picked from the categories that are on the list. Every filter starts on \"any\", and while one is active the card's count reads \"showing N of M\" instead of the plain entry count. The wide table and the narrow card layout are both filtered, and every control on a shown row (the On toggle, stack, keep, max, source, fixed price, skip routing, Remove) edits that entry exactly as before. Removing an entry while filtered removes only that entry, and a toggle or removal takes effect from the next frame, so the rows never shift under the cursor mid-frame (AutoMarket/AutoMarketEntriesFilter.cs; Windows/ConfigWindow.cs, DrawEntriesTable and DrawEntriesFilterBar).\n- Each change to the search or the quick filters writes one line to the Dalamud log (`[LMC] entries filter -> text=\"...\" on=.. hq=.. cat=.. showing=N of M`), so a log read shows what the filter matched.\n- The entries list now draws only the rows in view and keeps its sorted order between frames, instead of resolving the name of every entry and re-sorting the whole list on every frame. The narrow layout skips the cards scrolled out of view the same way. Both are lighter with over a thousand entries (Windows/ConfigWindow.cs, DrawEntriesTable and DrawEntryCards).\n- The search text and the quick filters are not saved: they reset when the window closes.\n- Untried build: tested offline, not yet in the game.\n- Testing channel only; the production channel is unchanged.\n\nv0.2.8.28 (2026-11-30) [testing]\n- The docked Auto-Market panel's title line now carries the status filter as three pills with counts: \"All\", \"Not on list\" and \"On list\". One click narrows the panel to the marketable stacks the Auto-Market list is missing, to the ones already on it, or back to everything, with no trip to the main window. The pills set the same remembered setting as the Status dropdown in the main window's \"Inventory panel\" card, so a choice made in either place shows in both (Windows/AutoMarketPanelWindow.cs, DrawFrame; AutoMarket/AutoMarketPanelModel.cs, StatusPills and StatusFromPill).\n- When a filter hides every stack, the panel now says which side of the list is empty (\"everything marketable in your bags is already on the list\", \"nothing in your bags is on the Auto-Market list right now\") instead of a generic no-match notice (AutoMarket/AutoMarketPanelModel.cs, EmptyStateText).\n- Untried build: tested offline, not yet in the game.\n- Testing channel only; the production channel is unchanged.\n\nv0.2.8.27 (2026-11-28) [testing]\n- A market pull the server accepted but whose market slot still read occupied right after the pull (the game's market data updating a moment late) now logs at debug level instead of warning. The pull itself succeeded and is treated as done; the next board pass corrects any stale slot state exactly as before, so only the log line changed (AutoMarket/AutoMarketService.cs, ApplyPullResult).\n- Untried build: tested offline, not yet in the game.\n- Testing channel only; the production channel is unchanged.\n\nv0.2.8.26 (2026-11-16) [testing]\n- The buttons drawn on the retainer list and the retainer sale list (Auto Pinch, Auto Market, Sweep to Bags, and Running with Stop while a run goes) no longer cover the window's close button or the venture count beside it (issue #12). They are now laid out from the right and kept clear of the window's close, help and settings buttons and of the game's own text and icons in that corner, so wider buttons extend left over empty header space instead (MarketAutomation.cs, ImGuiSetup and KeepClear; AutoMarket/OverlayPlacement.cs).\n- Untried build: tested offline, not yet in the game.\n- Testing channel only; the production channel is unchanged.\n\nv0.2.8.25 (2026-11-15) [testing]\n- The Auto-Market panel docked beside the inventory window now lists only the marketable bag stacks, each with its existing per-row controls (list switch, Add/Remove, Stack, Keep, Skip category routing), under a title line with a close button. The statistics cards, the placement card, the filter and search card, the bulk buttons, the Auto-Market settings card and the state footer are gone from the panel (Windows/AutoMarketPanelWindow.cs, DrawFrame).\n- The main window's Auto-Market page has a new \"Inventory panel\" card with \"Dock to inventory\", \"Stay open when the inventory closes\", the Status and Category filters that narrow the panel's list, the On list / Not listed / Excluded counts, and the \"Add all marketable stacks in bags\" and \"Remove all\" actions, each still confirming first (Windows/ConfigWindow.cs, DrawInventoryPanelCard). The saved settings keep their names, so existing choices carry over.\n- While a status or category filter is set, the bulk actions read \"Add all shown\" and \"Remove all shown\" and only touch the stacks the panel lists (AutoMarket/AutoMarketPanelModel.cs, PanelRows and PlanSettingsBulk).\n- The panel's search box, its \"Show unmarketable\" switch (unmarketable stacks are no longer listed), its docked or floating status line, its Stop button and its \"Turn Auto-Market on?\" confirmation. Every Auto-Market setting the panel repeated is on the main window's Auto-Market page, whose footer Stop and the /lmc cancel command still stop a running action. \"Enable Auto-Market\" switches on from the main window without a confirmation, as it already did there.\n- Untried build: tested offline, not yet in the game.\n- Testing channel only; the production channel is unchanged.\n\nv0.2.8.24 (2026-11-15) [testing]\n- The window was polished for the real in-game font and scale: text no longer clips or sits against card borders.\n- The window has a new look with a header showing the plugin name, a status pill and a close button, sub-pages as pill tabs, and a status footer that shows the current state and a Stop button while an action runs.\n- Settings are grouped into cards, and the Auto-Market panel and the entries list show each item as its own card with its full name, switch, stack and keep fields. Long item names are shortened in the middle so the \"(HQ)\" marker always stays visible, and hovering shows the full name.\n- Narrow windows stack the controls and wrap captions and notices instead of cutting them, and long tables keep their column headers visible while scrolling.\n- The shared What's new window and Report a problem popup were restyled and now use the same custom window style as the plugin windows.",
-    "DalamudApiLevel": 15,
-    "Description": "Keep an Auto-Market list of items you always sell. The companion lists them through your retainers in the stack size you choose (keeping a reserve in your bags if you want), prices every listing by matching the lowest board price instead of undercutting, and can do all of it inside AutoRetainer's venture cycle. Also re-prices existing listings (Auto Pinch). Successor to Dagobert Price Matcher; your old settings are imported automatically.\nhttps://raw.githubusercontent.com/dajoey/lalalazy/main/pluginmaster.json",
-    "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/dajoey/lalalazy/releases/download/LazyMarketCompanion-v0.2.8.26/LazyMarketCompanion.zip",
-    "DownloadLinkTesting": "https://github.com/dajoey/lalalazy/releases/download/LazyMarketCompanion-v0.2.8.29/LazyMarketCompanion-testing.zip",
-    "DownloadLinkUpdate": "https://github.com/dajoey/lalalazy/releases/download/LazyMarketCompanion-v0.2.8.26/LazyMarketCompanion.zip",
-    "IconUrl": "https://raw.githubusercontent.com/dajoey/lalalazy/main/LalaImages/lazymarketcompanion-icon.png",
-    "ImageUrls": [
-      ""
-    ],
+    "Punchline": "Auto-lists your always-sell items and matches market board prices",
+    "Description": "Keep an Auto-Market list of items you always sell. The companion lists them through your retainers in the stack size you choose (keeping a reserve in your bags if you want), prices every listing by matching the lowest board price instead of undercutting, and can do all of it inside AutoRetainer's venture cycle. Also re-prices existing listings (Auto Pinch). Successor to Dagobert Price Matcher; your old settings are imported automatically.",
     "InternalName": "LazyMarketCompanion",
+    "AssemblyVersion": "0.2.8.26",
+    "TestingAssemblyVersion": "0.2.8.29",
+    "TestingDalamudApiLevel": 15,
+    "Changelog": "v0.2.8.29 (2026-11-30) [testing]\n- Auto-Market page, \"Auto-Market entries\" list: a search box now sits at the top of the card (\"filter the list: type part of an item name\"). Typing narrows the list as it is typed to the entries whose item name contains the text, ignoring capital letters; an X button beside the box empties it. Next to it are three quick filters: On / Off (entries switched on or off), HQ / NQ, and a market-board category picked from the categories that are on the list. Every filter starts on \"any\", and while one is active the card's count reads \"showing N of M\" instead of the plain entry count. The wide table and the narrow card layout are both filtered, and every control on a shown row (the On toggle, stack, keep, max, source, fixed price, skip routing, Remove) edits that entry exactly as before. Removing an entry while filtered removes only that entry, and a toggle or removal takes effect from the next frame, so the rows never shift under the cursor mid-frame (AutoMarket/AutoMarketEntriesFilter.cs; Windows/ConfigWindow.cs, DrawEntriesTable and DrawEntriesFilterBar).\n- Each change to the search or the quick filters writes one line to the Dalamud log (`[LMC] entries filter -> text=\"...\" on=.. hq=.. cat=.. showing=N of M`), so a log read shows what the filter matched.\n- The entries list now draws only the rows in view and keeps its sorted order between frames, instead of resolving the name of every entry and re-sorting the whole list on every frame. The narrow layout skips the cards scrolled out of view the same way. Both are lighter with over a thousand entries (Windows/ConfigWindow.cs, DrawEntriesTable and DrawEntryCards).\n- The search text and the quick filters are not saved: they reset when the window closes.\n- Untried build: tested offline, not yet in the game.\n- Testing channel only; the production channel is unchanged.\n\nv0.2.8.28 (2026-11-30) [testing]\n- The docked Auto-Market panel's title line now carries the status filter as three pills with counts: \"All\", \"Not on list\" and \"On list\". One click narrows the panel to the marketable stacks the Auto-Market list is missing, to the ones already on it, or back to everything, with no trip to the main window. The pills set the same remembered setting as the Status dropdown in the main window's \"Inventory panel\" card, so a choice made in either place shows in both (Windows/AutoMarketPanelWindow.cs, DrawFrame; AutoMarket/AutoMarketPanelModel.cs, StatusPills and StatusFromPill).\n- When a filter hides every stack, the panel now says which side of the list is empty (\"everything marketable in your bags is already on the list\", \"nothing in your bags is on the Auto-Market list right now\") instead of a generic no-match notice (AutoMarket/AutoMarketPanelModel.cs, EmptyStateText).\n- Untried build: tested offline, not yet in the game.\n- Testing channel only; the production channel is unchanged.\n\nv0.2.8.27 (2026-11-28) [testing]\n- A market pull the server accepted but whose market slot still read occupied right after the pull (the game's market data updating a moment late) now logs at debug level instead of warning. The pull itself succeeded and is treated as done; the next board pass corrects any stale slot state exactly as before, so only the log line changed (AutoMarket/AutoMarketService.cs, ApplyPullResult).\n- Untried build: tested offline, not yet in the game.\n- Testing channel only; the production channel is unchanged.\n\nv0.2.8.26 (2026-11-16) [testing]\n- The buttons drawn on the retainer list and the retainer sale list (Auto Pinch, Auto Market, Sweep to Bags, and Running with Stop while a run goes) no longer cover the window's close button or the venture count beside it (issue #12). They are now laid out from the right and kept clear of the window's close, help and settings buttons and of the game's own text and icons in that corner, so wider buttons extend left over empty header space instead (MarketAutomation.cs, ImGuiSetup and KeepClear; AutoMarket/OverlayPlacement.cs).\n- Untried build: tested offline, not yet in the game.\n- Testing channel only; the production channel is unchanged.\n\nv0.2.8.25 (2026-11-15) [testing]\n- The Auto-Market panel docked beside the inventory window now lists only the marketable bag stacks, each with its existing per-row controls (list switch, Add/Remove, Stack, Keep, Skip category routing), under a title line with a close button. The statistics cards, the placement card, the filter and search card, the bulk buttons, the Auto-Market settings card and the state footer are gone from the panel (Windows/AutoMarketPanelWindow.cs, DrawFrame).\n- The main window's Auto-Market page has a new \"Inventory panel\" card with \"Dock to inventory\", \"Stay open when the inventory closes\", the Status and Category filters that narrow the panel's list, the On list / Not listed / Excluded counts, and the \"Add all marketable stacks in bags\" and \"Remove all\" actions, each still confirming first (Windows/ConfigWindow.cs, DrawInventoryPanelCard). The saved settings keep their names, so existing choices carry over.\n- While a status or category filter is set, the bulk actions read \"Add all shown\" and \"Remove all shown\" and only touch the stacks the panel lists (AutoMarket/AutoMarketPanelModel.cs, PanelRows and PlanSettingsBulk).\n- The panel's search box, its \"Show unmarketable\" switch (unmarketable stacks are no longer listed), its docked or floating status line, its Stop button and its \"Turn Auto-Market on?\" confirmation. Every Auto-Market setting the panel repeated is on the main window's Auto-Market page, whose footer Stop and the /lmc cancel command still stop a running action. \"Enable Auto-Market\" switches on from the main window without a confirmation, as it already did there.\n- Untried build: tested offline, not yet in the game.\n- Testing channel only; the production channel is unchanged.\n\nv0.2.8.24 (2026-11-15) [testing]\n- The window was polished for the real in-game font and scale: text no longer clips or sits against card borders.\n- The window has a new look with a header showing the plugin name, a status pill and a close button, sub-pages as pill tabs, and a status footer that shows the current state and a Stop button while an action runs.\n- Settings are grouped into cards, and the Auto-Market panel and the entries list show each item as its own card with its full name, switch, stack and keep fields. Long item names are shortened in the middle so the \"(HQ)\" marker always stays visible, and hovering shows the full name.\n- Narrow windows stack the controls and wrap captions and notices instead of cutting them, and long tables keep their column headers visible while scrolling.\n- The shared What's new window and Report a problem popup were restyled and now use the same custom window style as the plugin windows.",
+    "RepoUrl": "https://github.com/dajoey/lalalazy/tree/main/src/LazyMarketCompanion",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "0",
-    "Punchline": "Auto-lists your always-sell items and matches market board prices",
-    "RepoUrl": "https://github.com/dajoey/lalalazy/tree/main/src/LazyMarketCompanion",
+    "DownloadLinkInstall": "https://github.com/dajoey/lalalazy/releases/download/LazyMarketCompanion-v0.2.8.26/LazyMarketCompanion.zip",
+    "DownloadLinkUpdate": "https://github.com/dajoey/lalalazy/releases/download/LazyMarketCompanion-v0.2.8.26/LazyMarketCompanion.zip",
+    "DownloadLinkTesting": "https://github.com/dajoey/lalalazy/releases/download/LazyMarketCompanion-v0.2.8.29/LazyMarketCompanion-testing.zip",
     "Tags": [
       "marketboard",
       "retainer",
@@ -1229,27 +1378,52 @@
       "match",
       "autoretainer"
     ],
-    "TestingAssemblyVersion": "0.2.8.29",
-    "TestingDalamudApiLevel": 15
+    "CategoryTags": [
+      "utility"
+    ],
+    "IconUrl": "https://raw.githubusercontent.com/dajoey/lalalazy/main/LalaImages/lazymarketcompanion-icon.png",
+    "ImageUrls": [
+      ""
+    ],
+    "DownloadCount": 0,
+    "LastUpdate": "0"
+  },
+  {
+    "Author": "Ruby Blaire",
+    "Name": "MakePlace Assistant",
+    "InternalName": "MakePlaceAssistant",
+    "AssemblyVersion": "1.1.0.0",
+    "TestingAssemblyVersion": "1.1.0.0",
+    "Description": "A MakePlace shopping-list companion for market board runs, inventory tracking, and Patch 7.5 consolidated dye handling.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "Punchline": "A MakePlace shopping-list companion for market board runs.",
+    "RepoUrl": "https://github.com/rubyblaire/mpassist",
+    "DownloadLinkInstall": "https://github.com/rubyblaire/mpassist/releases/download/v1.1.0/MakePlaceAssistant.zip",
+    "DownloadLinkUpdate": "https://github.com/rubyblaire/mpassist/releases/download/v1.1.0/MakePlaceAssistant.zip",
+    "DownloadLinkTesting": "https://github.com/rubyblaire/mpassist/releases/download/v1.1.0/MakePlaceAssistant.zip",
+    "IconUrl": "https://raw.githubusercontent.com/rubyblaire/mpassist/main/images/icon.png",
+    "Tags": [
+      "MakePlace",
+      "Housing",
+      "Shopping",
+      "Inventory",
+      "Market Board",
+      "Dyes"
+    ],
+    "Changelog": "Updated for Dalamud API 15 and FFXIV Patch 7.5 dye consolidation.",
+    "TestingChangelog": "Testing build updated for Dalamud API 15 and FFXIV Patch 7.5 dye consolidation."
   },
   {
     "Author": "Kyuuso",
     "Name": "Manderville Helper",
-    "ApplicableVersion": "any",
-    "AssemblyVersion": "0.7.0.0",
-    "Changelog": "0.7.0, changes since 0.6.42:\n- 0.7.0 is also the new release build, the first since 0.1.0: the release channel now gets the same plugin as testing, with every fix since 0.1.0. Testing builds keep coming first; to get them, see the plugin description.\n- Travel in cities: the trip now takes the aethernet when that saves a long walk, even when you are not standing at a crystal. It goes to the aetheryte or shard nearest you, attunes it if you have not, and hops to the shard nearest the NPC. A shard next to the NPC that you have not attuned is attuned on the way, so the next trip can hop. Before, the hop only happened right after a teleport and next to a crystal, and the city's own aetheryte never counted: in Radz-at-Han the trip from Jubrunnah to Gerolt ran 193 yalms with the aetheryte 27 yalms away. If something goes wrong at a shard, the trip walks on. Not tested in game yet.\n- Non-English clients: buttons, NPC menus, talk prompts, \"Skip cutscene?\", purchase and repair confirmations and shop lists are now read from the game data in the client language. The runs matched only the English text, so a German client never pressed \"Annehmen\" (Accept) and stopped at the first menu (reported by a German tester). When an errand buys an item, the menu also looks for the names of that NPC's shops that sell it. English clients behave as before. This covers the \"Adjust the attributes\" option and the attribute confirmation too. Not tested in game yet.\n- About 200 lines of unused code removed. No change in behaviour.\n- Poetics runs from the inn: the inn is now picked by the plugin: only a city whose aetheryte and inn aethernet shard are both attuned, the city the player is in first, and another such city on the second try. With no choice given, Lifestream took the cheapest teleport whether or not that shard was attuned: from Radz-at-Han, which has no inn, the trip ended in Limsa Lominsa with \"Destination could not be found\", and the next day it timed out by the aethernet (MandervilleHelper tester, 2026-12-09).\n- Gentlemen at Heart (stage 4 unlock): WigglyQuest stopped at \"Duty - The Gilded Araya\" and waited for the player, since AutoDuty has no path for that trial (tester, 0.6.42). When WigglyQuest stands still for 20 s at a Duty Finder duty of the quest that is open and not cleared yet, the plugin now stops it, runs the duty itself unsynced (Trial mode, through DAD or AutoDuty, as ZodiacHelper does for its trials) and starts the quest again after the clear. The Gilded Araya allows an undersized party, so it can be run unsynced.\nTested in game: the stat choice and its confirmation, the Poetics runs and the Jubrunnah purchase, The Gilded Araya run of 0.6.43 (cleared, but it took 22 minutes) and the second inn trip of 0.6.42. Not tested yet: the 0.6.42 Generational Bonding fixes and the inn pick.",
-    "DalamudApiLevel": 15,
-    "Description": "Early beta. Takes your Manderville (Endwalker) weapons up to the stage you pick: farms Poetics with AutoDuty, buys the 3 upgrade items of each stage from Jubrunnah, and accepts and turns in the stage quest at the House Manderville Artisan, job after job. Needs AutoDuty for the farm and vnavmesh for walking to the NPCs.\n\nTesting builds come first: fixes and new features reach them several times a week, while the release build is updated only now and then. They can break more often, but they are the builds we recommend and work on. To get them: type /xlsettings, open the Experimental tab, tick \"Get plugin testing builds\" and save. Then in /xlplugins, under Installed Plugins, right click Manderville Helper, select \"Receive plugin testing versions\" and update it.\nhttps://aethertek.io/x.json",
-    "DownloadCount": 303,
-    "DownloadLinkInstall": "https://github.com/Kyuuso/dalamud-plugins/releases/download/MandervilleHelper-v0.7.0/MandervilleHelper-v0.7.0.zip",
-    "DownloadLinkTesting": "https://github.com/Kyuuso/dalamud-plugins/releases/download/MandervilleHelper-v0.7.1-preview/MandervilleHelper-v0.7.1-preview.zip",
-    "DownloadLinkUpdate": "https://github.com/Kyuuso/dalamud-plugins/releases/download/MandervilleHelper-v0.7.0/MandervilleHelper-v0.7.0.zip",
-    "IconUrl": "https://raw.githubusercontent.com/Kyuuso/dalamud-plugins/main/plugins/MandervilleHelper/images/icon.png",
     "InternalName": "MandervilleHelper",
+    "AssemblyVersion": "0.7.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
     "Punchline": "Endwalker Manderville relic: farms Poetics, buys the upgrade items and turns in for you.",
-    "RepoTitle": "Kyuuso",
-    "SourceRepoName": "MandervilleHelper",
-    "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins",
+    "Description": "Early beta. Takes your Manderville (Endwalker) weapons up to the stage you pick: farms Poetics with AutoDuty, buys the 3 upgrade items of each stage from Jubrunnah, and accepts and turns in the stage quest at the House Manderville Artisan, job after job. Needs AutoDuty for the farm and vnavmesh for walking to the NPCs.\n\nTesting builds come first: fixes and new features reach them several times a week, while the release build is updated only now and then. They can break more often, but they are the builds we recommend and work on. To get them: type /xlsettings, open the Experimental tab, tick \"Get plugin testing builds\" and save. Then in /xlplugins, under Installed Plugins, right click Manderville Helper, select \"Receive plugin testing versions\" and update it.",
     "Tags": [
       "relic",
       "manderville",
@@ -1258,9 +1432,18 @@
       "automation",
       "aethertek"
     ],
-    "TestingAssemblyVersion": "0.7.1.0",
-    "TestingChangelog": "0.7.1, changes since 0.6.43:\n- Quests that need flying: WigglyQuest stopped with \"Pathfinding failed\" in Of Wolves and Gentlemen (The Ruby Sea) when flying there was still locked, because the aether current from the main scenario quest \"The Palace of Lost Souls\" was missing (tester, 0.7.0). When WigglyQuest stops on a quest whose zone has flying locked, the plugin now does the missing aether current quests first through WigglyQuest (with their duty, Shisui of the Violet Tides here), then starts the quest again. If field aether currents are missing too, the run stops with a message that names the zone, the quests and how many field currents are left. Not tested in game yet.\n- 0.7.0 is also the new release build, the first since 0.1.0: the release channel now gets the same plugin as testing, with every fix since 0.1.0. Testing builds keep coming first; to get them, see the plugin description.\n- Travel in cities: the trip now takes the aethernet when that saves a long walk, even when you are not standing at a crystal. It goes to the aetheryte or shard nearest you, attunes it if you have not, and hops to the shard nearest the NPC. A shard next to the NPC that you have not attuned is attuned on the way, so the next trip can hop. Before, the hop only happened right after a teleport and next to a crystal, and the city's own aetheryte never counted: in Radz-at-Han the trip from Jubrunnah to Gerolt ran 193 yalms with the aetheryte 27 yalms away. If something goes wrong at a shard, the trip walks on. Not tested in game yet.\n- Non-English clients: buttons, NPC menus, talk prompts, \"Skip cutscene?\", purchase and repair confirmations and shop lists are now read from the game data in the client language. The runs matched only the English text, so a German client never pressed \"Annehmen\" (Accept) and stopped at the first menu (reported by a German tester). When an errand buys an item, the menu also looks for the names of that NPC's shops that sell it. English clients behave as before. This covers the \"Adjust the attributes\" option and the attribute confirmation too. Not tested in game yet.\n- About 200 lines of unused code removed. No change in behaviour.\n- Poetics runs from the inn: the inn is now picked by the plugin: only a city whose aetheryte and inn aethernet shard are both attuned, the city the player is in first, and another such city on the second try. With no choice given, Lifestream took the cheapest teleport whether or not that shard was attuned: from Radz-at-Han, which has no inn, the trip ended in Limsa Lominsa with \"Destination could not be found\", and the next day it timed out by the aethernet (MandervilleHelper tester, 2026-12-09).\nTested in game: the stat choice and its confirmation, the Poetics runs and the Jubrunnah purchase. Not tested yet: the inn pick.",
-    "TestingDalamudApiLevel": 15
+    "DownloadLinkInstall": "https://github.com/Kyuuso/dalamud-plugins/releases/download/MandervilleHelper-v0.7.0/MandervilleHelper-v0.7.0.zip",
+    "DownloadLinkUpdate": "https://github.com/Kyuuso/dalamud-plugins/releases/download/MandervilleHelper-v0.7.0/MandervilleHelper-v0.7.0.zip",
+    "TestingAssemblyVersion": "0.7.4.0",
+    "TestingDalamudApiLevel": 15,
+    "DownloadLinkTesting": "https://github.com/Kyuuso/dalamud-plugins/releases/download/MandervilleHelper-v0.7.4-preview/MandervilleHelper-v0.7.4-preview.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Kyuuso/dalamud-plugins/main/plugins/MandervilleHelper/images/icon.png",
+    "TestingChangelog": "0.7.4, changes since 0.6.46:\n- Generational Bonding after its duty: the quest asks you to speak with Brandihild again, but with a different Brandihild (1044760) about 60 yalms from the first one. WigglyQuest kept looking for the first one (1044762), which is gone after the duty, and stopped after 4 minutes with \"RetryStep limit exceeded\" (TEST1). When WigglyQuest stops on a quest, the plugin now looks for an NPC of that quest in view with the quest marker over its head, talks to it, and starts the quest again. It tries twice per quest.\n- City aethernet: attuning the last shard of Radz-at-Han opens a message (\"You have attuned yourself to all the Aethernet shards in Radz-at-Han...\") that waits for a click. The trip to Gerolt waited behind it with \"Attuning to the aethernet shard...\" and never went on (TEST1, Make It a Manderville). The trip now clicks it through.\n- Underwater quest steps: in The Palace of Lost Souls, WigglyQuest stopped with \"Pathfinding failed\" between Tamamizu and Sui-no-Sato, because it asked vnavmesh for a path on the sea floor and its waypoints in open water have no floor (0.7.1 tester log). While the player is diving and WigglyQuest stops, the plugin now swims to the quest's spot for the current step with a vnavmesh flight path and starts the quest again once there, out of the water, or after 3 minutes. It tries 3 times per quest.\n- 0.7.1 stopped The Palace of Lost Souls itself with \"Flying is locked in The Ruby Sea ... Unlock flying there first: The Palace of Lost Souls\". A quest that gives the missing aether current and is already being done no longer counts as missing.\n- Standing still underwater for 8 s no longer counts as hovering on the mount: at the exit of Shisui of the Violet Tides it stopped WigglyQuest 3 times in 24 s.\n- Quests that need flying: WigglyQuest stopped with \"Pathfinding failed\" in Of Wolves and Gentlemen (The Ruby Sea) when flying there was still locked, because the aether current from the main scenario quest \"The Palace of Lost Souls\" was missing (tester, 0.7.0). When WigglyQuest stops on a quest whose zone has flying locked, the plugin now does the missing aether current quests first through WigglyQuest (with their duty, Shisui of the Violet Tides here), then starts the quest again. If field aether currents are missing too, the run stops with a message that names the zone, the quests and how many field currents are left. Not tested in game yet.\n- 0.7.0 is also the new release build, the first since 0.1.0: the release channel now gets the same plugin as testing, with every fix since 0.1.0. Testing builds keep coming first; to get them, see the plugin description.\n- Travel in cities: the trip now takes the aethernet when that saves a long walk, even when you are not standing at a crystal. It goes to the aetheryte or shard nearest you, attunes it if you have not, and hops to the shard nearest the NPC. A shard next to the NPC that you have not attuned is attuned on the way, so the next trip can hop. Before, the hop only happened right after a teleport and next to a crystal, and the city's own aetheryte never counted: in Radz-at-Han the trip from Jubrunnah to Gerolt ran 193 yalms with the aetheryte 27 yalms away. If something goes wrong at a shard, the trip walks on. Not tested in game yet.\nTested in game: the stat choice and its confirmation, the Poetics runs and the Jubrunnah purchase. Not tested yet: the underwater swim.",
+    "Changelog": "0.7.0, changes since 0.6.42:\n- 0.7.0 is also the new release build, the first since 0.1.0: the release channel now gets the same plugin as testing, with every fix since 0.1.0. Testing builds keep coming first; to get them, see the plugin description.\n- Travel in cities: the trip now takes the aethernet when that saves a long walk, even when you are not standing at a crystal. It goes to the aetheryte or shard nearest you, attunes it if you have not, and hops to the shard nearest the NPC. A shard next to the NPC that you have not attuned is attuned on the way, so the next trip can hop. Before, the hop only happened right after a teleport and next to a crystal, and the city's own aetheryte never counted: in Radz-at-Han the trip from Jubrunnah to Gerolt ran 193 yalms with the aetheryte 27 yalms away. If something goes wrong at a shard, the trip walks on. Not tested in game yet.\n- Non-English clients: buttons, NPC menus, talk prompts, \"Skip cutscene?\", purchase and repair confirmations and shop lists are now read from the game data in the client language. The runs matched only the English text, so a German client never pressed \"Annehmen\" (Accept) and stopped at the first menu (reported by a German tester). When an errand buys an item, the menu also looks for the names of that NPC's shops that sell it. English clients behave as before. This covers the \"Adjust the attributes\" option and the attribute confirmation too. Not tested in game yet.\n- About 200 lines of unused code removed. No change in behaviour.\n- Poetics runs from the inn: the inn is now picked by the plugin: only a city whose aetheryte and inn aethernet shard are both attuned, the city the player is in first, and another such city on the second try. With no choice given, Lifestream took the cheapest teleport whether or not that shard was attuned: from Radz-at-Han, which has no inn, the trip ended in Limsa Lominsa with \"Destination could not be found\", and the next day it timed out by the aethernet (MandervilleHelper tester, 2026-12-09).\n- Gentlemen at Heart (stage 4 unlock): WigglyQuest stopped at \"Duty - The Gilded Araya\" and waited for the player, since AutoDuty has no path for that trial (tester, 0.6.42). When WigglyQuest stands still for 20 s at a Duty Finder duty of the quest that is open and not cleared yet, the plugin now stops it, runs the duty itself unsynced (Trial mode, through DAD or AutoDuty, as ZodiacHelper does for its trials) and starts the quest again after the clear. The Gilded Araya allows an undersized party, so it can be run unsynced.\nTested in game: the stat choice and its confirmation, the Poetics runs and the Jubrunnah purchase, The Gilded Araya run of 0.6.43 (cleared, but it took 22 minutes) and the second inn trip of 0.6.42. Not tested yet: the 0.6.42 Generational Bonding fixes and the inn pick.",
+    "DownloadCount": 383,
+    "RepoTitle": "Kyuuso",
+    "SourceRepoName": "MandervilleHelper",
+    "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins"
   },
   {
     "Author": "Chalkos, NightmareXIV",
@@ -1272,7 +1455,7 @@
     ],
     "InternalName": "Marketbuddy",
     "RepoUrl": null,
-    "DownloadCount": 26952,
+    "DownloadCount": 26954,
     "LastUpdate": 1777575334,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/131/Marketbuddy/versions/0.2.4.2/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/131/Marketbuddy/versions/0.2.4.2/update/latest.zip",
@@ -1285,20 +1468,14 @@
   {
     "Author": "Akari",
     "Name": "Market Helper",
-    "ApplicableVersion": "any",
-    "AssemblyVersion": "1.17.29.0",
-    "CategoryTags": [
-      "Utility"
-    ],
-    "DalamudApiLevel": 15,
-    "Description": "Market Helper is an all-in-one market board tool with five tabs:\n\nUNDERCUT — Walk a summoning bell's retainers and undercut every listed item. HQ and NQ are handled separately, your own retainers are matched rather than undercut, per-item overrides and price memory are supported, an obvious troll price is skipped, and mannequin/display items are never touched (if a row can't be verified it is skipped rather than risk delisting it). Closes the bell when it finishes.\n\nLISTER — Build a list (hold CTRL and hover an item, or search) and press Go to list them all. Prices each item at the most common market price, ignoring lone troll listings, against your world, data center or whole region. Per-item stack sizes and list amounts, rolls extra items to the next retainer at the 20-slot cap, and includes a no-touch dry run.\n\nFLIPPER — Compare any marketable item across Japan, America, Europe and Materia via Universalis. Top 10 listings per region, best cross-region flip, and seller/buyer tax modelling.\n\nITEM GATHERER — Pull designated items off your retainers into your bags, optionally returning your market listings first. Manual withdraw/deposit actions included.\n\nBUYER — Build a shopping list by hand or import a MakePlace furniture list, then SCAN the market per world via Universalis and press SEND to travel with Lifestream and buy across worlds. Every purchase is verified against the game's own confirmation dialog before it is accepted. Listings are bought whole, so by default it never buys a bigger stack than you still need, and a hard sanity ceiling caps the price even with no cap set. If a planned listing has already been bought it chases the next cheapest, on other worlds if needed, until your order is filled. Dry run is on by default.\n\nOpen with /markethelp, /market, /mh, or /undercut.\nhttps://raw.githubusercontent.com/dexcss/DalamudPlugins/main/repo.json",
-    "DownloadLinkInstall": "https://github.com/dexcss/MarketHelper/releases/latest/download/MarketHelper.zip",
-    "DownloadLinkTesting": "https://github.com/dexcss/MarketHelper/releases/latest/download/MarketHelper.zip",
-    "DownloadLinkUpdate": "https://github.com/dexcss/MarketHelper/releases/latest/download/MarketHelper.zip",
-    "IconUrl": "https://raw.githubusercontent.com/dexcss/MarketHelper/main/images/icon.png",
-    "InternalName": "MarketHelper",
     "Punchline": "Undercut, list, gather and buy — market board automation end to end.",
+    "Description": "Market Helper is an all-in-one market board tool with five tabs:\n\nUNDERCUT — Walk a summoning bell's retainers and undercut every listed item. HQ and NQ are handled separately, your own retainers are matched rather than undercut, per-item overrides and price memory are supported, an obvious troll price is skipped, and mannequin/display items are never touched (if a row can't be verified it is skipped rather than risk delisting it). Closes the bell when it finishes.\n\nLISTER — Build a list (hold CTRL and hover an item, or search) and press Go to list them all. Prices each item at the most common market price, ignoring lone troll listings, against your world, data center or whole region. Per-item stack sizes and list amounts, rolls extra items to the next retainer at the 20-slot cap, and includes a no-touch dry run.\n\nFLIPPER — Compare any marketable item across Japan, America, Europe and Materia via Universalis. Top 10 listings per region, best cross-region flip, and seller/buyer tax modelling.\n\nITEM GATHERER — Pull designated items off your retainers into your bags, optionally returning your market listings first. Manual withdraw/deposit actions included.\n\nBUYER — Build a shopping list by hand or import a MakePlace furniture list, then SCAN the market per world via Universalis and press SEND to travel with Lifestream and buy across worlds. Every purchase is verified against the game's own confirmation dialog before it is accepted. Listings are bought whole, so by default it never buys a bigger stack than you still need, and a hard sanity ceiling caps the price even with no cap set. If a planned listing has already been bought it chases the next cheapest, on other worlds if needed, until your order is filled. Dry run is on by default.\n\nOpen with /markethelp, /market, /mh, or /undercut.",
+    "InternalName": "MarketHelper",
+    "AssemblyVersion": "1.17.29.0",
+    "TestingAssemblyVersion": "1.17.29.0",
     "RepoUrl": "https://github.com/dexcss/MarketHelper",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
     "Tags": [
       "market",
       "retainer",
@@ -1311,7 +1488,13 @@
       "buyer",
       "gatherer"
     ],
-    "TestingAssemblyVersion": "1.17.29.0"
+    "CategoryTags": [
+      "Utility"
+    ],
+    "IconUrl": "https://raw.githubusercontent.com/dexcss/MarketHelper/main/images/icon.png",
+    "DownloadLinkInstall": "https://github.com/dexcss/MarketHelper/releases/latest/download/MarketHelper.zip",
+    "DownloadLinkUpdate": "https://github.com/dexcss/MarketHelper/releases/latest/download/MarketHelper.zip",
+    "DownloadLinkTesting": "https://github.com/dexcss/MarketHelper/releases/latest/download/MarketHelper.zip"
   },
   {
     "Author": "Marconsou",
@@ -1445,20 +1628,12 @@
   {
     "Author": "yagi2",
     "Name": "Restocker",
-    "ApplicableVersion": "any",
-    "AssemblyVersion": "0.1.0.0",
-    "Changelog": "0.1.0.0 — Initial release.",
-    "DalamudApiLevel": 15,
-    "Description": "Cross-retainer market workbench with a plan-then-apply flow. Reprice tab: per-retainer 'lowest -N g' / 'lowest exact' buttons walk each listing, fetch live market data via Dalamud's IMarketBoard.OfferingsReceived (skipping your own retainers, deduplicated per item/HQ), stage every change in a queue, then commit them all via a single Apply that calls SetRetainerMarketPrice directly. New listing tab: per-row qty x slots, target retainer combo, auto stack-splitting (e.g. 990 / 99 → ten listings of 99), and direct listing from character bag / Chocobo Saddlebag with no entrust step (saddle items are bulk-staged to the bag in one phase, then listed). Live progress dialog shows the current step (selecting retainer, fetching market data, listing, …) so long runs don't look frozen. Six-language UI (EN/JA/DE/FR/ZH/KO). Warns once at startup if AutoRetainer is also loaded since both drive retainer summoning.\nhttps://raw.githubusercontent.com/yagi2/dalamud-plugins/main/repo.json",
-    "DownloadLinkInstall": "https://github.com/yagi2/Restocker/releases/latest/download/latest.zip",
-    "DownloadLinkTesting": "https://github.com/yagi2/Restocker/releases/latest/download/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/yagi2/Restocker/releases/latest/download/latest.zip",
-    "IconUrl": "https://raw.githubusercontent.com/yagi2/Restocker/main/images/icon.png",
     "InternalName": "Restocker",
-    "IsHide": false,
-    "IsTestingExclusive": false,
     "Punchline": "Bulk reprice and split-list retainer market listings across all retainers.",
+    "Description": "Cross-retainer market workbench with a plan-then-apply flow. Reprice tab: per-retainer 'lowest -N g' / 'lowest exact' buttons walk each listing, fetch live market data via Dalamud's IMarketBoard.OfferingsReceived (skipping your own retainers, deduplicated per item/HQ), stage every change in a queue, then commit them all via a single Apply that calls SetRetainerMarketPrice directly. New listing tab: per-row qty x slots, target retainer combo, auto stack-splitting (e.g. 990 / 99 → ten listings of 99), and direct listing from character bag / Chocobo Saddlebag with no entrust step (saddle items are bulk-staged to the bag in one phase, then listed). Live progress dialog shows the current step (selecting retainer, fetching market data, listing, …) so long runs don't look frozen. Six-language UI (EN/JA/DE/FR/ZH/KO). Warns once at startup if AutoRetainer is also loaded since both drive retainer summoning.",
+    "AssemblyVersion": "0.1.0.0",
     "RepoUrl": "https://github.com/yagi2/Restocker",
+    "ApplicableVersion": "any",
     "Tags": [
       "retainer",
       "market",
@@ -1466,7 +1641,15 @@
       "bulk",
       "reprice",
       "list"
-    ]
+    ],
+    "DalamudApiLevel": 15,
+    "IconUrl": "https://raw.githubusercontent.com/yagi2/Restocker/main/images/icon.png",
+    "DownloadLinkInstall": "https://github.com/yagi2/Restocker/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/yagi2/Restocker/releases/latest/download/latest.zip",
+    "DownloadLinkTesting": "https://github.com/yagi2/Restocker/releases/latest/download/latest.zip",
+    "Changelog": "0.1.0.0 — Initial release.",
+    "IsHide": false,
+    "IsTestingExclusive": false
   },
   {
     "Author": "Vali",
@@ -1592,18 +1775,17 @@
   {
     "Author": "Tomok",
     "Name": "Stingy Shopper",
-    "ApplicableVersion": "any",
+    "InternalName": "StingyShopper",
     "AssemblyVersion": "0.0.0.0",
+    "Description": "Helps you organize shopping lists by fetching live prices from Universalis, grouping items by cheapest server based on customizable stinginess profiles, navigating via Lifestream IPC, and tracking purchases.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/winstonkoh87/StingyShopper",
     "DalamudApiLevel": 15,
-    "Description": "Helps you organize shopping lists by fetching live prices from Universalis, grouping items by cheapest server based on customizable stinginess profiles, navigating via Lifestream IPC, and tracking purchases.\nhttps://raw.githubusercontent.com/KaraRemy/TomokPlugins/main/pluginmaster.json",
     "DownloadCount": 0,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/KaraRemy/TomokPlugins/main/StingyShopper/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/KaraRemy/TomokPlugins/main/StingyShopper/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/KaraRemy/TomokPlugins/main/StingyShopper/latest.zip",
-    "InternalName": "StingyShopper",
-    "IsTestingExclusive": true,
     "Punchline": "Optimize multi-item marketboard shopping with Universalis pricing and Lifestream navigation.",
-    "RepoUrl": "https://github.com/winstonkoh87/StingyShopper",
     "Tags": [
       "marketboard",
       "shopping",
@@ -1612,7 +1794,8 @@
       "crafting"
     ],
     "TestingAssemblyVersion": "1.0.1.0",
-    "TestingDalamudApiLevel": 15
+    "TestingDalamudApiLevel": 15,
+    "IsTestingExclusive": true
   },
   {
     "Author": "NostraThomas",
@@ -1670,28 +1853,27 @@
   {
     "Author": "Aschy",
     "Name": "Market Master Pro",
-    "AcceptsFeedback": true,
-    "ApplicableVersion": "any",
-    "AssemblyVersion": "1.1.57.0",
-    "CanUnloadAsync": false,
+    "Punchline": "Manual market intelligence and arbitrage scanner for FFXIV.",
+    "Description": "Analyzes market opportunities with Universalis data, watchlists, velocity filters, and manual undercut helpers. All actions are manual. Now includes real-time undercut notifications.",
     "Changelog": "v1.1.36: Installer reliability hotfix - release asset now uses a versioned filename to avoid stale CDN cache and ensure distributed package version matches feed version.\nv1.1.35: Reissued release package on a fresh tag to bypass stale CDN artifact and restore install/update reliability for latest opportunities persistence update.\nv1.1.34: Scanner now persists the most recent opportunities and keeps them visible until a new scan completes; latest opportunity snapshot is restored on startup.\nv1.1.33: Stability pass: opportunities table now supports row caps, compact mode, and optional detailed tooltips; exclusion inspector now uses TTL caching with refresh debounce; added pluginmaster feed validation script for safer releases.",
-    "DalamudApiLevel": 15,
-    "Description": "Analyzes market opportunities with Universalis data, watchlists, velocity filters, and manual undercut helpers. All actions are manual. Now includes real-time undercut notifications.\nhttps://raw.githubusercontent.com/Aschmies/AschyQOL/main/pluginmaster.json",
-    "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/Aschmies/AschyQOL/releases/download/v1.1.57/UndercutterFFXIV-v1.1.57.zip",
-    "DownloadLinkTesting": "https://github.com/Aschmies/AschyQOL/releases/download/v1.1.57/UndercutterFFXIV-v1.1.57.zip",
-    "DownloadLinkUpdate": "https://github.com/Aschmies/AschyQOL/releases/download/v1.1.57/UndercutterFFXIV-v1.1.57.zip",
-    "IconUrl": "https://raw.githubusercontent.com/Aschmies/AschyQOL/main/assets/icon-market-master-pro.png",
     "InternalName": "UndercutterFFXIV",
+    "AssemblyVersion": "1.1.57.0",
+    "TestingAssemblyVersion": "1.1.57.0",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdated": 1778418369,
-    "LoadPriority": 0,
+    "RepoUrl": "https://github.com/Aschmies/AschyQOL",
+    "IconUrl": "https://raw.githubusercontent.com/Aschmies/AschyQOL/main/assets/icon-market-master-pro.png",
+    "DownloadLinkInstall": "https://github.com/Aschmies/AschyQOL/releases/download/v1.1.57/UndercutterFFXIV-v1.1.57.zip",
+    "DownloadLinkUpdate": "https://github.com/Aschmies/AschyQOL/releases/download/v1.1.57/UndercutterFFXIV-v1.1.57.zip",
+    "DownloadLinkTesting": "https://github.com/Aschmies/AschyQOL/releases/download/v1.1.57/UndercutterFFXIV-v1.1.57.zip",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
     "LoadRequiredState": 0,
     "LoadSync": false,
-    "Punchline": "Manual market intelligence and arbitrage scanner for FFXIV.",
-    "RepoUrl": "https://github.com/Aschmies/AschyQOL",
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
     "SupportsProfiles": false,
+    "AcceptsFeedback": true,
     "Tags": [
       "market",
       "arbitrage",
@@ -1699,7 +1881,8 @@
       "gil",
       "universalis"
     ],
-    "TestingAssemblyVersion": "1.1.57.0"
+    "LastUpdated": 1778418369,
+    "DownloadCount": 0
   },
   {
     "Author": "veyn, croizat",
@@ -1709,7 +1892,7 @@
     "Tags": [],
     "InternalName": "visland",
     "RepoUrl": "https://github.com/awgil/ffxiv_visland",
-    "DownloadCount": 950348,
+    "DownloadCount": 950351,
     "LastUpdate": 1794757512,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/28/visland/versions/0.0.0.153/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/28/visland/versions/0.0.0.153/update/latest.zip",
@@ -1727,7 +1910,7 @@
     "Tags": [],
     "InternalName": "YesAlready",
     "RepoUrl": "https://github.com/PunishXIV/YesAlready",
-    "DownloadCount": 1653690,
+    "DownloadCount": 1653696,
     "LastUpdate": 1795731283,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.8.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.8.0/update/latest.zip",
@@ -1741,23 +1924,40 @@
     "IconUrl": "https://puni.sh/api/plugins/icon/26"
   },
   {
+    "Author": "Eunox",
+    "Name": "Yourcraft",
+    "InternalName": "Yourcraft",
+    "AssemblyVersion": "0.2.1.0",
+    "Description": "地图编辑器-你的世界。支持创建持久化角色/编辑本地物件等。Yourcraft creates and restores persistent actors, applies saved appearances, and edits local scene objects with GPose-aware rebuild support.",
+    "Punchline": "地图编辑器 Map Editor",
+    "RepoUrl": "https://github.com/Laboon2501/Yourcraft",
+    "DownloadLink": "https://github.com/Laboon2501/Yourcraft/releases/download/v0.2.1.0/latest.zip",
+    "DownloadLinkInstall": "https://github.com/Laboon2501/Yourcraft/releases/download/v0.2.1.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Laboon2501/Yourcraft/releases/download/v0.2.1.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Laboon2501/Yourcraft/releases/download/v0.2.1.0/latest.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Laboon2501/DalamudPlugins/main/icons/Yourcraft.png",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "gpose",
+      "actor",
+      "scene",
+      "local"
+    ],
+    "ImageUrls": [],
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "AcceptsFeedback": true
+  },
+  {
     "Author": "Kyuuso",
     "Name": "Zodiac Helper",
-    "ApplicableVersion": "any",
-    "AssemblyVersion": "0.9.1.0",
-    "Changelog": "0.9.1, changes since 0.9.0:\n- Once per game session, a little after you log in, a chat line says how to switch to the testing builds. They get fixes and new features several times a week (testing is at 0.9.26 now), while this release build is updated only now and then. Nothing else changed in this build.",
-    "DalamudApiLevel": 15,
-    "Description": "Takes the A Realm Reborn relic of the job you pick up to the stage you pick, from one Start button: the stage quests, the Atma FATEs, the Trials of the Braves books, Sphere Scroll infusion, the Light and Mahatma farms, the Zodiac Braves quests, Jalzahn's upgrades and, optionally, Kettle to the Mettle. Each stage can also be run by hand from the Manual tab. Needs WigglyQuest 7.5+, vnavmesh, AutoDuty, ADS, LootGoblin and one combat plugin (Rotation Solver Reborn, BossMod Reborn or Wrath Combo). DAD with FrenRider can run the dungeons instead of AutoDuty; Lifestream is needed for market board purchases. The Settings tab lists every plugin with a button that copies its repository link.\n\nTesting builds come first: fixes and new features reach them several times a week, while the release build is updated only now and then. They can break more often, but they are the builds we recommend and work on. To get them: type /xlsettings, open the Experimental tab, tick \"Get plugin testing builds\" and save. Then in /xlplugins, under Installed Plugins, right click Zodiac Helper, select \"Receive plugin testing versions\" and update it.\nhttps://aethertek.io/x.json",
-    "DownloadCount": 1369,
-    "DownloadLinkInstall": "https://github.com/Kyuuso/dalamud-plugins/releases/download/ZodiacHelper-v0.9.1/ZodiacHelper-v0.9.1.zip",
-    "DownloadLinkTesting": "https://github.com/Kyuuso/dalamud-plugins/releases/download/ZodiacHelper-v0.9.26-preview/ZodiacHelper-v0.9.26-preview.zip",
-    "DownloadLinkUpdate": "https://github.com/Kyuuso/dalamud-plugins/releases/download/ZodiacHelper-v0.9.1/ZodiacHelper-v0.9.1.zip",
-    "IconUrl": "https://raw.githubusercontent.com/Kyuuso/dalamud-plugins/main/plugins/ZodiacHelper/images/icon.png",
     "InternalName": "ZodiacHelper",
+    "AssemblyVersion": "0.9.1.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
     "Punchline": "ARR Zodiac relics from A Relic Reborn to Zeta and the Kettle: quests, farms, purchases and Jalzahn's upgrades, with one Start button.",
-    "RepoTitle": "Kyuuso",
-    "SourceRepoName": "ZodiacHelper",
-    "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins",
+    "Description": "Takes the A Realm Reborn relic of the job you pick up to the stage you pick, from one Start button: the stage quests, the Atma FATEs, the Trials of the Braves books, Sphere Scroll infusion, the Light and Mahatma farms, the Zodiac Braves quests, Jalzahn's upgrades and, optionally, Kettle to the Mettle. Each stage can also be run by hand from the Manual tab. Needs WigglyQuest 7.5+, vnavmesh, AutoDuty, ADS, LootGoblin and one combat plugin (Rotation Solver Reborn, BossMod Reborn or Wrath Combo). DAD with FrenRider can run the dungeons instead of AutoDuty; Lifestream is needed for market board purchases. The Settings tab lists every plugin with a button that copies its repository link.\n\nTesting builds come first: fixes and new features reach them several times a week, while the release build is updated only now and then. They can break more often, but they are the builds we recommend and work on. To get them: type /xlsettings, open the Experimental tab, tick \"Get plugin testing builds\" and save. Then in /xlplugins, under Installed Plugins, right click Zodiac Helper, select \"Receive plugin testing versions\" and update it.",
     "Tags": [
       "zodiac",
       "relic",
@@ -1767,8 +1967,17 @@
       "automation",
       "aethertek"
     ],
+    "DownloadLinkInstall": "https://github.com/Kyuuso/dalamud-plugins/releases/download/ZodiacHelper-v0.9.1/ZodiacHelper-v0.9.1.zip",
+    "DownloadLinkUpdate": "https://github.com/Kyuuso/dalamud-plugins/releases/download/ZodiacHelper-v0.9.1/ZodiacHelper-v0.9.1.zip",
     "TestingAssemblyVersion": "0.9.26.0",
+    "TestingDalamudApiLevel": 15,
+    "DownloadLinkTesting": "https://github.com/Kyuuso/dalamud-plugins/releases/download/ZodiacHelper-v0.9.26-preview/ZodiacHelper-v0.9.26-preview.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Kyuuso/dalamud-plugins/main/plugins/ZodiacHelper/images/icon.png",
     "TestingChangelog": "0.9.26, changes since 0.9.21:\n- Travel in cities: the trip now takes the aethernet when that saves a long walk, even when you are not standing at a crystal. It goes to the aetheryte or shard nearest you, attunes it if you have not, and hops to the shard nearest the NPC. A shard next to the NPC that you have not attuned is attuned on the way, so the next trip can hop. Before, the hop only happened right after a teleport and next to a crystal, and the city's own aetheryte never counted: in Radz-at-Han the trip from Jubrunnah to Gerolt ran 193 yalms with the aetheryte 27 yalms away. If something goes wrong at a shard, the trip walks on. Not tested in game yet.\n- Non-English clients: the menus 0.9.24 left in English now work too. G'jusana's book menu (the exchange entry, the four sets with their count, which reads \"[2/3]\" in German, and the paladin's swords and shields), the levemete menu (battlecraft and the three Grand Company entries) and the Zenith list at Jalzahn's furnace are read from the game data in the client language. Checked against the German menus recorded in game; the runs themselves are not tested yet.\n- Non-English clients: purchase confirmations, the menus of Jalzahn and Remon, Hubairtin and the sphere scrolls, the materia melder, the book discard confirmation, gil vendor purchases, repairs and the \"Battlecraft\" entry of the leve menu are now read from the game data in the client language. They matched only the English text, so a German client stopped at them (reported by a German tester). Still English only: the Trials of the Braves exchange menu, the Grand Company leve menu and the leve check by description, and the \" Zenith\" item list of Jalzahn; in another language those stop with the menu dumped to /xllog. Not tested in game yet.\n- Mini window: Stop now also stops the Grand Company exchange, repairs and the market board buyer. They kept running after Stop.\n- Status table: the [ach] legend is gone. The Zodiac weapons have no per-weapon achievements, so that mark never showed.\n- About 380 lines of unused code removed. No other change in behaviour.\n- Light farm from the inn: the inn is now picked by the plugin: only a city whose aetheryte and inn aethernet shard are both attuned, the city the player is in first, and another such city on the second try. With no choice given, Lifestream took the cheapest teleport whether or not that shard was attuned: from Radz-at-Han, which has no inn, the trip ended in Limsa Lominsa with \"Destination could not be found\", and the next day it timed out by the aethernet (MandervilleHelper tester, 2026-12-09).\nNot tested in game yet.",
-    "TestingDalamudApiLevel": 15
+    "Changelog": "0.9.1, changes since 0.9.0:\n- Once per game session, a little after you log in, a chat line says how to switch to the testing builds. They get fixes and new features several times a week (testing is at 0.9.26 now), while this release build is updated only now and then. Nothing else changed in this build.",
+    "DownloadCount": 1551,
+    "RepoTitle": "Kyuuso",
+    "SourceRepoName": "ZodiacHelper",
+    "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins"
   }
 ]

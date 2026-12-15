@@ -1,0 +1,111 @@
+[
+  {
+    "Author": "Lucille",
+    "Name": "HotKeyIt",
+    "InternalName": "HotKeyIt",
+    "AssemblyVersion": "1.1.0.2",
+    "Description": "Use hotkey on your keyboard to execute macro instead of using hotbar.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/tigurand/HotKeyIt",
+    "Tags": [
+      "hotkey",
+      "macro"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/tigurand/HotKeyIt/refs/heads/main/image/icon.png",
+    "Punchline": "Hotkey your macro.",
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "DownloadLinkInstall": "https://github.com/tigurand/HotKeyIt/releases/latest/download/latest.zip",
+    "DownloadLinkTesting": "https://github.com/tigurand/HotKeyIt/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/tigurand/HotKeyIt/releases/latest/download/latest.zip"
+  },
+  {
+    "Author": "Lucille",
+    "Name": "MapFocus",
+    "InternalName": "MapFocus",
+    "AssemblyVersion": "1.0.1.0",
+    "Description": "Map QoL for FFXIV.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/tigurand/MapFocus",
+    "Tags": [
+      "qol",
+      "map"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/tigurand/MapFocus/refs/heads/main/image/icon.png",
+    "Punchline": "Make map less annoying.",
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "DownloadLinkInstall": "https://github.com/tigurand/MapFocus/releases/latest/download/latest.zip",
+    "DownloadLinkTesting": "https://github.com/tigurand/MapFocus/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/tigurand/MapFocus/releases/latest/download/latest.zip"
+  },
+  {
+    "Author": "Avaflow, Ars Magna, Kelvin, A Fox, Lucille",
+    "Name": "OopsAllNudist",
+    "InternalName": "OopsAllNudist",
+    "AssemblyVersion": "2.3.4.0",
+    "Description": "Turn everyone around you into a nudist.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/tigurand/OopsAllNudist",
+    "Tags": [
+      "nudism"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/tigurand/OopsAllNudist/refs/heads/main/image/icon.png",
+    "Punchline": "Turn everyone around you into a nudist.",
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "DownloadLinkInstall": "https://github.com/tigurand/OopsAllNudist/releases/latest/download/latest.zip",
+    "DownloadLinkTesting": "https://github.com/tigurand/OopsAllNudist/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/tigurand/OopsAllNudist/releases/latest/download/latest.zip"
+  },
+  {
+    "Author": "Lucille",
+    "Name": "XIV AI Companion",
+    "InternalName": "XIVAICompanion",
+    "AssemblyVersion": "2.3.0.0",
+    "Description": "An AI companion for FFXIV, accessible through the in-game chat. Configuration requires an API key.\nWarning: Avoid sharing sensitive, confidential, or personal info with this AI.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/tigurand/XIVAICompanion",
+    "Tags": [
+      "chat",
+      "ai"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/tigurand/XIVAICompanion/refs/heads/main/image/icon.png",
+    "Punchline": "If you're a loner like me, you probably want a personal AI companion.",
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "DownloadLinkInstall": "https://github.com/tigurand/XIVAICompanion/releases/latest/download/latest.zip",
+    "DownloadLinkTesting": "https://github.com/tigurand/XIVAICompanion/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/tigurand/XIVAICompanion/releases/latest/download/latest.zip"
+  },
+  {
+    "Author": "msew11, keifufu, Lucille",
+    "Name": "Fake Name",
+    "InternalName": "FakeName",
+    "AssemblyVersion": "0.3.1.2",
+    "Description": "Change your and other peoples names in various UI elements!",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/tigurand/FakeName",
+    "Tags": [
+      "name",
+      "ui"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadPriority": 128,
+    "IconUrl": "https://raw.githubusercontent.com/tigurand/FakeName/refs/heads/main/icon.png",
+    "Punchline": "Show a fake name on your game ui.",
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "DownloadLinkInstall": "https://github.com/tigurand/FakeName/releases/latest/download/latest.zip",
+    "DownloadLinkTesting": "https://github.com/tigurand/FakeName/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/tigurand/FakeName/releases/latest/download/latest.zip"
+  }
+]

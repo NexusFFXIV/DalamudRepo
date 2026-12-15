@@ -1,0 +1,31 @@
+{
+  "Author": "Selken",
+  "Name": "SelkenBox",
+  "InternalName": "SelkenBox",
+  "AssemblyVersion": "0.1.2.0",
+  "TestingAssemblyVersion": "0.1.2.0",
+  "Punchline": "通过 /seb 管理五个实用模块。",
+  "Description": "包含衣柜管家、时尚品鉴、房屋空地、拍照助手和资源查找器，支持按需启用。",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": true,
+  "LoadPriority": 0,
+  "IconUrl": "https://raw.githubusercontent.com/selken-ixx/SelkenDalamud/main/assets/FashionCheckHelper/icon.png",
+  "RepoUrl": "https://github.com/selken-ixx/SelkenDalamud",
+  "DownloadLinkInstall": "https://github.com/selken-ixx/SelkenDalamud/releases/download/SelkenBox-v0.1.2/SelkenBox.zip",
+  "DownloadLinkUpdate": "https://github.com/selken-ixx/SelkenDalamud/releases/download/SelkenBox-v0.1.2/SelkenBox.zip",
+  "DownloadLinkTesting": "https://github.com/selken-ixx/SelkenDalamud/releases/download/SelkenBox-v0.1.2/SelkenBox.zip",
+  "DownloadCount": 0,
+  "LastUpdate": "1797308203",
+  "IsHide": false,
+  "IsTestingExclusive": false,
+  "AcceptsFeedback": true,
+  "Tags": [
+    "glamour",
+    "fashion-report",
+    "housing",
+    "photo"
+  ]
+}

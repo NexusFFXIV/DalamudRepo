@@ -1,0 +1,33 @@
+{
+  "Author": "Legends of the Game",
+  "Name": "Tales of Milestones",
+  "InternalName": "TimeMemoriaV3",
+  "AssemblyVersion": "3.17.1.15",
+  "Description": "Quest progression and pacing — a reflective notebook for your story journey, not a scoreboard.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/LegendsOfTheGame/TimeMemoriaV3",
+  "Tags": [
+    "quest",
+    "quests",
+    "progression",
+    "pacing"
+  ],
+  "CategoryTags": [
+    "utility"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "Remember every step, Warriors of Light.",
+  "AcceptsFeedback": true,
+  "IsHide": false,
+  "IsTestingExclusive": false,
+  "DownloadLinkInstall": "https://github.com/LegendsOfTheGame/TimeMemoriaV3/releases/latest/download/latest.zip",
+  "DownloadLinkUpdate": "https://github.com/LegendsOfTheGame/TimeMemoriaV3/releases/latest/download/latest.zip",
+  "DownloadLinkTesting": "https://github.com/LegendsOfTheGame/TimeMemoriaV3/releases/latest/download/latest.zip",
+  "IconUrl": "https://raw.githubusercontent.com/LegendsOfTheGame/TimeMemoriaV3/main/assets/icon.png",
+  "DownloadCount": 0,
+  "Changelog": "Tales of Milestones:\n- Faster quest recount. Every 5 seconds the plugin counts your quests again. One count now uses about 4% of the memory that it used before (187 KB in place of 5 MB), so the game must clean up memory less often. A count also takes less time.\n- Faster start after login. After you log in, the plugin waits for your quest total to stop changing. It then sets the start point for this session. While it waited, it counted all quests on every frame, about 117 times. It now counts once per second, about 5 times. The start point is the same.\n- Fix: category totals after login. A seasonal quest from an event that has not started yet stopped the count for the rest of its category. Some totals could be too low for a short time after login.\n- Fix: quests that only one choice can complete. Some quests have a choice, and only one of the quests can be done. When you had done a different quest of the group, the count could include the other quest once.\n- Fix: tree percentages. In the native window, the quest tree rounded its percentages. It could show 78% where the Overview showed 77%, and 100% with quests still left. It now cuts the percentage down, as the Overview does."
+}

@@ -1,0 +1,36 @@
+{
+  "Author": "InventoryPlus",
+  "Name": "InventoryPlus",
+  "InternalName": "InventoryPlus",
+  "AssemblyVersion": "0.3.6.0",
+  "Punchline": "Check Market Board values, sort bags and review marked stacks.",
+  "Description": "Type /invplus for sorting, transfers, NPC sales and discard. Preview is on by default. Open Market value or use /invplus market for home-world estimates via Universalis. This sends world and item IDs to Universalis.",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "Tags": [
+    "inventory",
+    "retainer",
+    "sorting",
+    "market",
+    "universalis"
+  ],
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "AcceptsFeedback": false,
+  "RepoUrl": "https://github.com/finor-a/inventory-plus-ffxiv-dalamud",
+  "IconUrl": "https://github.com/finor-a/inventory-plus-ffxiv-dalamud/releases/download/v0.3.6/icon.png",
+  "ImageUrls": [
+    "https://github.com/finor-a/inventory-plus-ffxiv-dalamud/releases/download/v0.3.6/image1.png",
+    "https://github.com/finor-a/inventory-plus-ffxiv-dalamud/releases/download/v0.3.6/image2.png",
+    "https://github.com/finor-a/inventory-plus-ffxiv-dalamud/releases/download/v0.3.6/image3.png",
+    "https://github.com/finor-a/inventory-plus-ffxiv-dalamud/releases/download/v0.3.6/image4.png",
+    "https://github.com/finor-a/inventory-plus-ffxiv-dalamud/releases/download/v0.3.6/image5.png"
+  ],
+  "IsHide": false,
+  "IsTestingExclusive": false,
+  "DownloadLinkInstall": "https://github.com/finor-a/inventory-plus-ffxiv-dalamud/releases/download/v0.3.6/InventoryPlus.zip",
+  "DownloadLinkUpdate": "https://github.com/finor-a/inventory-plus-ffxiv-dalamud/releases/download/v0.3.6/InventoryPlus.zip",
+  "LastUpdate": "1797338496"
+}
