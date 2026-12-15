@@ -5,9 +5,7 @@ on:
     branches: [main]
     paths:
       - 'site/**'
-  workflow_run:
-    workflows: ["Update pluginmaster"]
-    types: [completed]
+  workflow_dispatch:
 
 permissions:
   actions: read
@@ -21,7 +19,6 @@ concurrency:
 
 jobs:
   deploy:
-    if: ${{ github.event_name == 'push' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
