@@ -10,8 +10,8 @@ Generated: `12/12/2026 17:23:55`
 | `gen-repo.json` | 688 | OK |
 | `common-repo.json` | 106 | OK |
 | `pluginmaster.json` | 1 | OK |
-| `` | 91 | OK |
-| `` | 325 | OK |
+| `puni-repos-runtime.yml (runtime source)` | 91 | OK |
+| `aetheryte-repos-runtime.yml (runtime source)` | 325 | OK |
 | `all-repo.json` | 448 | OK |
 | `full-repo.json` | 773 | OK |
 | `category-repos/combat.json` | 142 | OK |

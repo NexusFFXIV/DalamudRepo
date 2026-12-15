@@ -379,7 +379,8 @@ Write-Host "=== Stage 4: Summary ==="
 $outputs = @()
 foreach ($p in $processed) {
     if ($p.enabled) {
-        $outputs += @{ name = $p.out; count = @($p.deduped).Count; enabled = $true; frozen = $p.frozen }
+        $outputName = if (-not [string]::IsNullOrWhiteSpace([string]$p.out)) { [string]$p.out } else { "$($p.basename) (runtime source)" }
+        $outputs += @{ name = $outputName; count = @($p.deduped).Count; enabled = $true; frozen = $p.frozen }
     } else {
         $outputs += @{ name = $p.basename; count = 0; enabled = $false }
     }
