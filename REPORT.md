@@ -1,46 +1,46 @@
 # NexusFFXIV DalamudRepo – Build Report
 
-Generated: `12/15/2026 13:59:44`
+Generated: `12/15/2026 14:12:13`
 
 ## Outputs
 
 | File | Entries | Status |
 |---|---:|---|
 | `external-repo.json` | 0 | OK |
-| `gen-repo.json` | 684 | OK |
+| `gen-repo.json` | 766 | OK |
 | `common-repo.json` | 104 | OK |
 | `pluginmaster.json` | 1 | OK |
 | `puni-repos-runtime.yml (runtime source)` | 93 | OK |
 | `aetheryte-repos-runtime.yml (runtime source)` | 314 | OK |
 | `all-repo.json` | 447 | OK |
 | `full-repo.json` | 769 | OK |
-| `category-repos/combat.json` | 142 | OK |
-| `category-repos/glamour.json` | 209 | OK |
-| `category-repos/automation.json` | 276 | OK |
+| `category-repos/combat.json` | 154 | OK |
+| `category-repos/glamour.json` | 215 | OK |
+| `category-repos/automation.json` | 288 | OK |
 | `category-repos/crafting.json` | 69 | OK |
-| `category-repos/qol.json` | 348 | OK |
-| `category-repos/social.json` | 118 | OK |
+| `category-repos/qol.json` | 372 | OK |
+| `category-repos/social.json` | 133 | OK |
 | `category-repos/housing.json` | 32 | OK |
-| `category-repos/audio.json` | 32 | OK |
-| `category-repos/dev.json` | 142 | OK |
+| `category-repos/audio.json` | 33 | OK |
+| `category-repos/dev.json` | 150 | OK |
 | `category-repos/nsfw.json` | 6 | OK |
-| `category-repos/misc.json` | 101 | OK |
+| `category-repos/misc.json` | 24 | OK |
 
 ## Category feeds
 
 | Category | Entries | File |
 |---|---:|---|
-| combat | 142 | `category-repos/combat.json` |
-| glamour | 209 | `category-repos/glamour.json` |
-| automation | 276 | `category-repos/automation.json` |
+| combat | 154 | `category-repos/combat.json` |
+| glamour | 215 | `category-repos/glamour.json` |
+| automation | 288 | `category-repos/automation.json` |
 | crafting | 69 | `category-repos/crafting.json` |
-| qol | 348 | `category-repos/qol.json` |
-| social | 118 | `category-repos/social.json` |
+| qol | 372 | `category-repos/qol.json` |
+| social | 133 | `category-repos/social.json` |
 | housing | 32 | `category-repos/housing.json` |
-| audio | 32 | `category-repos/audio.json` |
-| dev | 142 | `category-repos/dev.json` |
+| audio | 33 | `category-repos/audio.json` |
+| dev | 150 | `category-repos/dev.json` |
 | nsfw | 6 | `category-repos/nsfw.json` |
-| misc | 101 | `category-repos/misc.json` |
+| misc | 24 | `category-repos/misc.json` |
 
 ## Source health
 
@@ -669,7 +669,7 @@ Generated: `12/15/2026 13:59:44`
 | https://raw.githubusercontent.com/WesleyLuk90/ffxiv-vr/master/PluginRepo/pluginmaster.json | OK | 1 |
 | https://raw.githubusercontent.com/WigglyCorp/DalamudPlugins/main/pluginmaster.json | OK | 4 |
 | https://raw.githubusercontent.com/WigglyMuffin/DalamudPlugins/main/pluginmaster.json | OK | 4 |
-| https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json | OK | 229 |
+| https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json | OK | 482 |
 | https://raw.githubusercontent.com/WINDOWCOLLAPSIBLE/404notfound/master/pluginmaster.json | OK | 1 |
 | https://raw.githubusercontent.com/WINDOWCOLLAPSIBLE/someutils/master/pluginmaster.json | OK | 3 |
 | https://raw.githubusercontent.com/wolfcomp/IllegalPluginsDetected/main/repo.json | OK | 1 |
@@ -708,7 +708,7 @@ Generated: `12/15/2026 13:59:44`
 
 ## Deduplication
 
-Deduplication groups: **499**. The winner order remains version, Puni/author provenance, upstream provenance, source priority, then deterministic input order.
+Deduplication groups: **624**. The winner order remains version, Puni/author provenance, upstream provenance, source priority, then deterministic input order.
 
 | Plugin | Winner version | Winner source priority | Winner reason |
 |---|---|---:|---|
@@ -717,30 +717,42 @@ Deduplication groups: **499**. The winner order remains version, Puni/author pro
 | ActionEffectRange | 2.0.1.6 | 0 | AUTHOR_MATCH |
 | ActionTimelineEx | 1.4.15 | 0 | HIGHEST_VERSION |
 | ActionTimelineReborn | 7.5.8.4 | 0 | FIRST_INPUT |
+| ActionWheel | 0.1.2.0 | 0 | FIRST_INPUT |
 | ActiveVenueFinder | 2.2.0.1 | 0 | FIRST_INPUT |
 | AdRunner | 1.2.0.0 | 0 | FIRST_INPUT |
+| ADS | 2.1.0.8 | 0 | HIGHEST_VERSION |
 | AdventurerInNeed2 | 1.0.8.2 | 0 | FIRST_INPUT |
 | AetherCompassPreview | 1.6.4.0 | 0 | AUTHOR_MATCH |
 | AetherGotchi | 0.1.0.8 | 0 | HIGHEST_VERSION |
 | AetherLovePlugin | 2.8.0.0 | 0 | FIRST_INPUT |
 | Aetherment | 0.8.10.0 | 0 | FIRST_INPUT |
 | AetherRemoteClient | 2.10.3.3 | 0 | FIRST_INPUT |
+| AethertekPluginManager | 0.0.0.8 | 0 | FIRST_INPUT |
 | AetherVoice | 2.7.0.0 | 0 | AUTHOR_MATCH |
 | AetheryteLinkInChat | 7.5.2.0 | 0 | AUTHOR_MATCH |
+| AirTablet | 1.1.0.15 | 0 | FIRST_INPUT |
+| AnimaHelper | 0.7.63.0 | 0 | HIGHEST_VERSION |
+| AnimSwapper | 1.0.1.0 | 0 | FIRST_INPUT |
 | AnoMech | 0.5.3.0 | 0 | AUTHOR_MATCH |
-| AntiAfkKick-Dalamud | 2.1.0.12 | 0 | HIGHEST_VERSION |
+| AntiAfkKick-Dalamud | 2.1.0.12 | 0 | FIRST_INPUT |
+| Anumbra | 0.0.0.3 | 0 | FIRST_INPUT |
 | AQuestReborn | 0.3.0.4 | 0 | HIGHEST_VERSION |
 | ARControl | 14.2 | 0 | AUTHOR_MATCH |
 | ARControlPRTest2 | 8.6.0 | 0 | FIRST_INPUT |
 | ARDiscard | 8.5 | 0 | FIRST_INPUT |
 | ArmoireAutoFill | 0.5.7.6 | 0 | FIRST_INPUT |
+| ArmouryCleaner | 1.0.18.0 | 0 | FIRST_INPUT |
 | Artisan | 5.0.4.0 | 0 | FIRST_INPUT |
 | Athavar.FFXIV.Plugin | 2.5.1.0 | 0 | AUTHOR_MATCH |
+| Auracite | 1.8.1.3 | 0 | FIRST_INPUT |
+| Aurum | 0.0.16 | 0 | FIRST_INPUT |
 | AutoDailyTribes | 2.15.0.0 | 0 | FIRST_INPUT |
 | AutoDuty | 0.0.0.403 | 0 | FIRST_INPUT |
 | AutoFateGrind | 2.25.0.0 | 0 | FIRST_INPUT |
+| AutoFrontline | 1.6.0.0 | 0 | FIRST_INPUT |
 | Autogardener | 0.3.9.2 | 0 | FIRST_INPUT |
 | AutoGcSupply | 1.8.1.0 | 0 | FIRST_INPUT |
+| AutoGreet | 1.0.51.0 | 0 | FIRST_INPUT |
 | AutoHook | 6.1.1.7 | 0 | FIRST_INPUT |
 | AutoHouseLottery | 1.5.0.0 | 0 | FIRST_INPUT |
 | AutoHuntGrinder | 1.14.0.0 | 0 | FIRST_INPUT |
@@ -750,17 +762,5 @@ Deduplication groups: **499**. The winner order remains version, Puni/author pro
 | AutoLogin | 1.3.1.6 | 0 | AUTHOR_MATCH |
 | AutomarketPro | 1.0.0.39 | 0 | HIGHEST_VERSION |
 | Automaton | 69.240 | 0 | FIRST_INPUT |
-| AutoMinion | 1.1.0.10 | 0 | FIRST_INPUT |
-| AutoPillion | 1.0.0.6 | 0 | AUTHOR_MATCH |
-| AutoPotion | 0.2.5.10 | 0 | FIRST_INPUT |
-| AutoPvpSeriesGrind | 2.18.1.0 | 0 | FIRST_INPUT |
-| AutoRetainer | 4.6.2.37 | 0 | FIRST_INPUT |
-| AutoRetainerSellList | 1.2.6.0 | 0 | AUTHOR_MATCH |
-| AutoSeller | 1.8.1.0 | 0 | FIRST_INPUT |
-| AutoShopper | 1.10.1.0 | 0 | FIRST_INPUT |
-| AutoSightseeingLog | 1.12.1.0 | 0 | FIRST_INPUT |
-| AutoSummon | 1.2.3.1 | 0 | FIRST_INPUT |
-| AutoTravel | 0.0.8.1 | 0 | AUTHOR_MATCH |
-| AutoTreasureMaps | 1.7.1.0 | 0 | FIRST_INPUT |
 
 Full machine-readable details remain in ``build-report.json`` and the HTML report.

@@ -899,6 +899,29 @@
     "TestingDalamudApiLevel": 15
   },
   {
+    "Author": "Sebby",
+    "Name": "XivMediaPlayer",
+    "Description": "在游戏内与好友一起播放几乎任意公开的视频、图片或音乐链接！",
+    "Tags": [
+      "Drag And Drop",
+      "Texturing"
+    ],
+    "InternalName": "XivMediaPlayer",
+    "AssemblyVersion": "0.1.7.6",
+    "TestingAssemblyVersion": "0.1.7.6",
+    "RepoUrl": "https://github.com/MeowZWR/XivMediaPlayer",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "DownloadCount": 1788,
+    "LastUpdate": 0,
+    "DownloadLinkInstall": "https://github.com/MeowZWR/XivMediaPlayer/releases/download/0.1.7.6-cn/XivMediaPlayer.zip",
+    "DownloadLinkTesting": "https://github.com/MeowZWR/XivMediaPlayer/releases/download/0.1.7.6-cn/XivMediaPlayer.zip",
+    "DownloadLinkUpdate": "https://github.com/MeowZWR/XivMediaPlayer/releases/download/0.1.7.6-cn/XivMediaPlayer.zip",
+    "IconUrl": ""
+  },
+  {
     "Author": "XIV Rolladeck Team",
     "Name": "XIV Rolladeck",
     "Punchline": "Live FFXIV DJ and venue tracker",
