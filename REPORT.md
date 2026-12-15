@@ -1,6 +1,6 @@
 # NexusFFXIV DalamudRepo – Build Report
 
-Generated: `12/15/2026 14:21:43`
+Generated: `12/15/2026 14:43:17`
 
 ## Outputs
 
@@ -14,33 +14,33 @@ Generated: `12/15/2026 14:21:43`
 | `aetheryte-repos-runtime.yml (runtime source)` | 314 | OK |
 | `all-repo.json` | 447 | OK |
 | `full-repo.json` | 769 | OK |
-| `category-repos/combat.json` | 154 | OK |
-| `category-repos/glamour.json` | 215 | OK |
-| `category-repos/automation.json` | 288 | OK |
+| `category-repos/combat.json` | 153 | OK |
+| `category-repos/glamour.json` | 212 | OK |
+| `category-repos/automation.json` | 286 | OK |
 | `category-repos/crafting.json` | 69 | OK |
-| `category-repos/qol.json` | 372 | OK |
-| `category-repos/social.json` | 133 | OK |
+| `category-repos/qol.json` | 371 | OK |
+| `category-repos/social.json` | 137 | OK |
 | `category-repos/housing.json` | 32 | OK |
 | `category-repos/audio.json` | 33 | OK |
-| `category-repos/dev.json` | 150 | OK |
+| `category-repos/dev.json` | 22 | OK |
 | `category-repos/nsfw.json` | 6 | OK |
-| `category-repos/misc.json` | 24 | OK |
+| `category-repos/misc.json` | 35 | OK |
 
 ## Category feeds
 
 | Category | Entries | File |
 |---|---:|---|
-| combat | 154 | `category-repos/combat.json` |
-| glamour | 215 | `category-repos/glamour.json` |
-| automation | 288 | `category-repos/automation.json` |
+| combat | 153 | `category-repos/combat.json` |
+| glamour | 212 | `category-repos/glamour.json` |
+| automation | 286 | `category-repos/automation.json` |
 | crafting | 69 | `category-repos/crafting.json` |
-| qol | 372 | `category-repos/qol.json` |
-| social | 133 | `category-repos/social.json` |
+| qol | 371 | `category-repos/qol.json` |
+| social | 137 | `category-repos/social.json` |
 | housing | 32 | `category-repos/housing.json` |
 | audio | 33 | `category-repos/audio.json` |
-| dev | 150 | `category-repos/dev.json` |
+| dev | 22 | `category-repos/dev.json` |
 | nsfw | 6 | `category-repos/nsfw.json` |
-| misc | 24 | `category-repos/misc.json` |
+| misc | 35 | `category-repos/misc.json` |
 
 ## Source health
 
