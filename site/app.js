@@ -34,6 +34,34 @@ const copy = {
     sortName: "Name",
     sortUpdated: "Recently updated",
     details: "Details",
+    description: "Description",
+    detailsSection: "Details",
+    sourceRepo: "Source repo",
+    category: "Category",
+    internalName: "Internal name",
+    testingVersion: "Testing version",
+    testingApi: "Testing API level",
+    gameVersion: "Game version",
+    downloads: "Downloads",
+    tags: "Tags",
+    links: "Links",
+    changelog: "Changelog",
+    projectPage: "Project page",
+    directDownload: "Direct download",
+    originalFeed: "Original feed",
+    containedFeeds: "Contained in these feeds",
+    defaultFeed: "Default feed",
+    completeFeed: "Complete catalogue",
+    nexusFeed: "NexusFFXIV plugins",
+    commonFeed: "Common plugins",
+    externalFeed: "External plugins",
+    discoveredFeed: "Auto-discovered plugins",
+    beta: "BETA",
+    unknownAuthor: "Unknown author",
+    noFeedInfo: "No feed information available",
+    copy: "Copy",
+    copied: "Copied ✓",
+    dataUnavailable: "Plugin data unavailable.",
     plugins: "plugins",
     summaryHint: "Select a card for details",
     lastUpdated: "Last updated",
@@ -51,17 +79,17 @@ const copy = {
     unfavorite: "Remove favorite",
     language: "Deutsch",
     categories: {
-      audio: "Audio",
+      audio: "Audio & Voice",
       automation: "Automation",
-      combat: "Combat",
-      crafting: "Crafting",
-      dev: "Development",
-      glamour: "Glamour",
-      housing: "Housing",
+      combat: "Combat & Raids",
+      crafting: "Crafting & Gathering",
+      dev: "Developer & Diagnostics",
+      glamour: "Glamour & Character",
+      housing: "Housing & Decoration",
       misc: "Miscellaneous",
       nsfw: "NSFW",
-      qol: "Quality of life",
-      social: "Social",
+      qol: "Quality of Life & UI",
+      social: "Social & Roleplay",
     },
   },
   de: {
@@ -87,6 +115,34 @@ const copy = {
     sortName: "Name",
     sortUpdated: "Zuletzt aktualisiert",
     details: "Details",
+    description: "Beschreibung",
+    detailsSection: "Details",
+    sourceRepo: "Quell-Repository",
+    category: "Kategorie",
+    internalName: "Interner Name",
+    testingVersion: "Testing-Version",
+    testingApi: "Testing-API-Stufe",
+    gameVersion: "Spielversion",
+    downloads: "Downloads",
+    tags: "Tags",
+    links: "Links",
+    changelog: "Änderungen",
+    projectPage: "Projektseite",
+    directDownload: "Direkter Download",
+    originalFeed: "Original-Feed",
+    containedFeeds: "Enthalten in diesen Feeds",
+    defaultFeed: "Standard-Feed",
+    completeFeed: "Vollständiger Katalog",
+    nexusFeed: "NexusFFXIV-Plugins",
+    commonFeed: "Gemeinsame Plugins",
+    externalFeed: "Externe Plugins",
+    discoveredFeed: "Automatisch entdeckte Plugins",
+    beta: "BETA",
+    unknownAuthor: "Unbekannter Autor",
+    noFeedInfo: "Keine Feed-Informationen verfügbar",
+    copy: "Kopieren",
+    copied: "Kopiert ✓",
+    dataUnavailable: "Plugin-Daten nicht verfügbar.",
     plugins: "Plugins",
     summaryHint: "Karte für Details auswählen",
     lastUpdated: "Letztes Update",
@@ -104,23 +160,37 @@ const copy = {
     unfavorite: "Favorit entfernen",
     language: "English",
     categories: {
-      audio: "Audio",
+      audio: "Audio & Sprache",
       automation: "Automatisierung",
-      combat: "Kampf",
-      crafting: "Handwerk",
-      dev: "Entwicklung",
-      glamour: "Glamour",
-      housing: "Unterkunft",
+      combat: "Kampf & Raids",
+      crafting: "Handwerk & Sammeln",
+      dev: "Entwicklung & Diagnose",
+      glamour: "Glamour & Charakter",
+      housing: "Housing & Einrichtung",
       misc: "Sonstiges",
       nsfw: "NSFW",
-      qol: "Lebensqualität",
-      social: "Soziales",
+      qol: "Komfort & UI",
+      social: "Soziales & Rollenspiel",
     },
   },
 };
-copy.de.categories.qol = "Komfort";
+copy.de.categories.qol = "Komfort & UI";
+const categoryIcons = {
+  combat: "⚔️",
+  glamour: "👗",
+  automation: "🤖",
+  crafting: "⚒️",
+  qol: "✨",
+  social: "🎭",
+  housing: "🏡",
+  audio: "🔊",
+  dev: "🛠️",
+  nsfw: "🔞",
+  misc: "📦",
+};
 const t = () => copy[state.lang];
 const categoryLabel = (c) => t().categories[c] || c;
+const categoryIcon = (c) => categoryIcons[c] || "📦";
 const esc = (s) =>
   String(s ?? "").replace(
     /[&<>"']/g,
@@ -294,7 +364,7 @@ function render() {
   document.querySelector("#chips").innerHTML = ["all", ...cats]
     .map(
       (c) =>
-        `<button class="chip ${state.category === c ? "active" : ""}" data-cat="${esc(c)}">${esc(c === "all" ? l.all : categoryLabel(c))}</button>`,
+        `<button class="chip ${state.category === c ? "active" : ""}" data-cat="${esc(c)}">${c === "all" ? "" : `${categoryIcon(c)} `}${esc(c === "all" ? l.all : categoryLabel(c))}</button>`,
     )
     .join("");
   document.querySelectorAll("[data-cat]").forEach(
@@ -318,7 +388,10 @@ function render() {
           p.Categories || []
         )
           .slice(0, 3)
-          .map((c) => `<span class="badge">${esc(categoryLabel(c))}</span>`)
+          .map(
+            (c) =>
+              `<span class="badge">${categoryIcon(c)} ${esc(categoryLabel(c))}</span>`,
+          )
           .join(
             "",
           )}<span class="badge muted-badge">API ${esc(p.DalamudApiLevel || p.TestingDalamudApiLevel || "?")}</span></div><p class="card-meta">${esc(p.Author || "Unknown author")} · ${esc(p.AssemblyVersion || "")}</p><button class="details" data-plugin="${esc(favoriteKey(p))}">${l.details} <span aria-hidden="true">→</span></button></article>`;
@@ -331,6 +404,10 @@ function render() {
       (p) => favoriteKey(p) === details?.dataset.plugin,
     );
     const updated = plugin && formatPluginUpdated(plugin.LastUpdate);
+    const meta = card.querySelector(".card-meta");
+    if (meta && plugin && !plugin.Author) {
+      meta.textContent = `${l.unknownAuthor} · ${plugin.AssemblyVersion || ""}`;
+    }
     if (!details || !updated) return;
     const update = document.createElement("p");
     update.className = "card-updated";
@@ -359,19 +436,140 @@ function render() {
 }
 function openPlugin(p) {
   if (!p) return;
-  const l = t(),
-    icon = url(p.IconUrl || p.ImageUrls?.[0]),
-    source = url(p.RepoUrl || p.SourceRepoUrl),
-    updated = formatPluginUpdated(p.LastUpdate);
-  const d = document.querySelector("dialog");
-  d.innerHTML = `<form method="dialog" class="detail"><button class="dialog-close" aria-label="${l.close}">×</button><div class="detail-top">${icon ? `<img class="detail-icon" src="${esc(icon)}" alt="">` : ""}<div><p class="eyebrow">${esc(p.InternalName || "")}</p><h2>${esc(p.Name || p.InternalName)}</h2><p class="muted">${esc(p.Punchline || "")}</p></div></div><div class="detail-grid"><div><span>${l.author}</span><strong>${esc(p.Author || "—")}</strong></div><div><span>${l.version}</span><strong>${esc(p.AssemblyVersion || "—")}</strong></div><div><span>${l.api}</span><strong>${esc(p.DalamudApiLevel || p.TestingDalamudApiLevel || "—")}</strong></div><div><span>${l.sourceLabel}</span><strong>${source ? `<a href="${esc(source)}" target="_blank" rel="noopener noreferrer">${esc(source)}</a>` : l.sourceUnavailable}</strong></div></div><p class="description">${esc(p.Description || "")}</p><div class="detail-actions">${url(p.DownloadLinkInstall) ? `<a class="primary" href="${esc(p.DownloadLinkInstall)}">${l.install}</a>` : ""}${url(p.DownloadLinkTesting) ? `<a class="secondary" href="${esc(p.DownloadLinkTesting)}">${l.testingLink}</a>` : ""}<button type="button" class="secondary" id="dialog-favorite">${isFavorite(p) ? l.unfavorite : l.favorite}</button></div></form>`;
-  if (updated) {
-    const update = document.createElement("div");
-    update.innerHTML = `<span>${l.updated}</span><strong>${esc(updated)}</strong>`;
-    d.querySelector(".detail-grid")?.append(update);
+  const l = t();
+  const icon = url(p.IconUrl || p.ImageUrls?.[0]);
+  const project = url(p.RepoUrl || p.SourceRepoUrl);
+  const updated = formatPluginUpdated(p.LastUpdate);
+  const categories = (p.Categories || []).filter(Boolean);
+  const tags = Array.isArray(p.Tags) ? p.Tags.join(", ") : String(p.Tags || "");
+  const testing = p.TestingAssemblyVersion || p.IsTestingExclusive;
+  const sourceRepoLabel = (value) => {
+    try {
+      const parsed = new URL(value);
+      return parsed.pathname
+        .replace(/^\//, "")
+        .replace(/\.git$/, "")
+        .split("/")
+        .filter(Boolean)
+        .join(" / ");
+    } catch {
+      return value;
+    }
+  };
+  const detailRow = (label, value) =>
+    value === undefined || value === null || value === ""
+      ? ""
+      : `<div><span>${esc(label)}</span><strong>${value}</strong></div>`;
+  const feedLabel = (feed) => {
+    if (feed.Id === "all") return `⭐ ${l.defaultFeed}`;
+    if (feed.Id === "full") return `🌐 ${l.completeFeed}`;
+    if (feed.Id === "pluginmaster") return l.nexusFeed;
+    if (feed.Id === "common") return l.commonFeed;
+    if (feed.Id === "external") return l.externalFeed;
+    if (feed.Id === "gen") return l.discoveredFeed;
+    return `${categoryIcon(feed.Id)} ${categoryLabel(feed.Id)}`;
+  };
+  const feeds = (
+    Array.isArray(p.FeedMembership)
+      ? p.FeedMembership
+      : p.FeedMembership
+        ? [p.FeedMembership]
+        : []
+  ).filter((feed) => feed && url(feed.Url));
+  const categoryMarkup = categories.length
+    ? `<div class="detail-categories">${categories.map((c) => `<span class="badge">${categoryIcon(c)} ${esc(categoryLabel(c))}</span>`).join("")}</div>`
+    : "";
+  const links = [];
+  if (project) {
+    links.push(
+      `<a class="secondary" href="${esc(project)}" target="_blank" rel="noopener noreferrer">${l.projectPage}</a>`,
+    );
   }
+  if (url(p.DownloadLinkInstall)) {
+    links.push(
+      `<a class="primary" href="${esc(p.DownloadLinkInstall)}" target="_blank" rel="noopener noreferrer">${l.directDownload}</a>`,
+    );
+  }
+  if (url(p.DownloadLinkTesting)) {
+    links.push(
+      `<a class="secondary" href="${esc(p.DownloadLinkTesting)}" target="_blank" rel="noopener noreferrer">${l.testingLink}</a>`,
+    );
+  }
+  if (url(p.SourceFeedUrl)) {
+    links.push(
+      `<a class="secondary" href="${esc(p.SourceFeedUrl)}" target="_blank" rel="noopener noreferrer">${l.originalFeed}</a>`,
+    );
+  }
+  const details = [
+    detailRow(
+      l.sourceRepo,
+      project
+        ? `<a href="${esc(project)}" target="_blank" rel="noopener noreferrer">${esc(sourceRepoLabel(project))}</a>`
+        : "",
+    ),
+    detailRow(l.author, esc(p.Author || "")),
+    detailRow(
+      l.category,
+      categories
+        .map((c) => `${categoryIcon(c)} ${esc(categoryLabel(c))}`)
+        .join(", "),
+    ),
+    detailRow(l.internalName, `<code>${esc(p.InternalName || "")}</code>`),
+    detailRow(
+      l.version,
+      `<code>${esc(p.AssemblyVersion || "")}</code>${testing ? ` · ${esc(l.testingLink)}` : ""}`,
+    ),
+    detailRow(
+      l.testingVersion,
+      p.TestingAssemblyVersion
+        ? `<code>${esc(p.TestingAssemblyVersion)}</code>`
+        : "",
+    ),
+    detailRow(l.api, esc(p.DalamudApiLevel)),
+    detailRow(l.testingApi, esc(p.TestingDalamudApiLevel)),
+    detailRow(l.gameVersion, esc(p.ApplicableVersion)),
+    detailRow(l.downloads, esc(p.DownloadCount)),
+    detailRow(l.updated, esc(updated)),
+    detailRow(l.tags, esc(tags)),
+  ].join("");
+  const feedMarkup = feeds.length
+    ? `<details class="feed-details"><summary>${esc(l.containedFeeds)} <span class="feed-count">${feeds.length}</span></summary><div class="feed-list">${feeds.map((feed) => `<div class="feed-row"><div><span>${esc(feedLabel(feed))}</span><code title="${esc(feed.Url)}">${esc(feed.Url)}</code></div><button type="button" class="copy-button" data-copy-url="${esc(feed.Url)}">${l.copy}</button></div>`).join("")}</div></details>`
+    : `<p class="muted feed-empty">${esc(l.noFeedInfo)}</p>`;
+  const d = document.querySelector("dialog");
+  d.innerHTML = `<form method="dialog" class="detail"><button class="dialog-close" aria-label="${l.close}">×</button><div class="detail-top">${icon ? `<img class="detail-icon" src="${esc(icon)}" alt="">` : '<span class="icon-fallback detail-icon-fallback" aria-hidden="true">✦</span>'}<div><div class="detail-title-line">${testing ? `<span class="testing-badge">${l.beta}</span>` : ""}<h2>${esc(p.Name || p.InternalName)}</h2></div><p class="muted">${esc(p.Author || l.unknownAuthor)}</p>${categoryMarkup}</div></div><section class="detail-section"><h3>${l.description}</h3><p class="description">${esc(p.Description || p.Punchline || "")}</p></section><section class="detail-section"><h3>${l.detailsSection}</h3><div class="detail-grid">${details}</div></section>${p.Changelog || p.TestingChangelog ? `<section class="detail-section"><h3>${l.changelog}</h3><p class="description muted">${esc(p.TestingChangelog || p.Changelog)}</p></section>` : ""}${links.length ? `<section class="detail-section"><h3>${l.links}</h3><div class="detail-actions">${links.join("")}</div></section>` : ""}<section class="detail-section feeds-section"><h3>${l.containedFeeds}</h3>${feedMarkup}</section><div class="detail-actions"><button type="button" class="secondary" id="dialog-favorite">${isFavorite(p) ? l.unfavorite : l.favorite}</button></div></form>`;
+  const fallbackCopy = (value) => {
+    const textarea = document.createElement("textarea");
+    textarea.value = value;
+    textarea.setAttribute("readonly", "");
+    textarea.style.position = "fixed";
+    textarea.style.opacity = "0";
+    document.body.appendChild(textarea);
+    textarea.select();
+    const copied = document.execCommand("copy");
+    textarea.remove();
+    return copied;
+  };
+  d.querySelectorAll("[data-copy-url]").forEach((button) => {
+    button.addEventListener("click", async () => {
+      const value = button.dataset.copyUrl;
+      let copied = false;
+      try {
+        if (navigator.clipboard?.writeText) {
+          await navigator.clipboard.writeText(value);
+          copied = true;
+        }
+      } catch {
+        copied = false;
+      }
+      if (!copied) copied = fallbackCopy(value);
+      if (copied) {
+        button.textContent = l.copied;
+        window.setTimeout(() => (button.textContent = l.copy), 1600);
+      }
+    });
+  });
   d.showModal();
-  document.querySelector("#dialog-favorite").onclick = () => {
+  d.querySelector("#dialog-favorite").onclick = () => {
     toggleFavorite(p);
     d.close();
   };
@@ -433,6 +631,6 @@ document.querySelector("#search")?.addEventListener(
 );
 init().catch((e) => {
   document.querySelector("#plugins").innerHTML =
-    '<div class="empty" role="alert">Plugin data unavailable.</div>';
+    `<div class="empty" role="alert">${esc(t().dataUnavailable)}</div>`;
   console.error(e);
 });

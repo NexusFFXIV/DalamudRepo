@@ -72,21 +72,27 @@ entries in the root feeds, and categories may overlap.
 
 | Category | Feed | Entries |
 |---|---|---:|
-| Combat | [`category-repos/combat.json`](category-repos/combat.json) | [![combat](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/combat.json&query=$.length&label=plugins&color=red)](category-repos/combat.json) |
-| Glamour | [`category-repos/glamour.json`](category-repos/glamour.json) | [![glamour](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/glamour.json&query=$.length&label=plugins&color=purple)](category-repos/glamour.json) |
-| Automation | [`category-repos/automation.json`](category-repos/automation.json) | [![automation](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/automation.json&query=$.length&label=plugins&color=orange)](category-repos/automation.json) |
-| Crafting | [`category-repos/crafting.json`](category-repos/crafting.json) | [![crafting](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/crafting.json&query=$.length&label=plugins&color=green)](category-repos/crafting.json) |
-| QoL | [`category-repos/qol.json`](category-repos/qol.json) | [![qol](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/qol.json&query=$.length&label=plugins&color=blue)](category-repos/qol.json) |
-| Social | [`category-repos/social.json`](category-repos/social.json) | [![social](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/social.json&query=$.length&label=plugins&color=teal)](category-repos/social.json) |
-| Housing | [`category-repos/housing.json`](category-repos/housing.json) | [![housing](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/housing.json&query=$.length&label=plugins&color=brown)](category-repos/housing.json) |
-| Audio | [`category-repos/audio.json`](category-repos/audio.json) | [![audio](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/audio.json&query=$.length&label=plugins&color=yellow)](category-repos/audio.json) |
-| Developer | [`category-repos/dev.json`](category-repos/dev.json) | [![dev](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/dev.json&query=$.length&label=plugins&color=grey)](category-repos/dev.json) |
-| NSFW | [`category-repos/nsfw.json`](category-repos/nsfw.json) | [![nsfw](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/nsfw.json&query=$.length&label=plugins&color=black)](category-repos/nsfw.json) |
-| Misc | [`category-repos/misc.json`](category-repos/misc.json) | [![misc](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/misc.json&query=$.length&label=plugins&color=lightgrey)](category-repos/misc.json) |
+| ⚔️ Combat & Raids | [`category-repos/combat.json`](category-repos/combat.json) | [![combat](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/combat.json&query=$.length&label=plugins&color=red)](category-repos/combat.json) |
+| 👗 Glamour & Character | [`category-repos/glamour.json`](category-repos/glamour.json) | [![glamour](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/glamour.json&query=$.length&label=plugins&color=purple)](category-repos/glamour.json) |
+| 🤖 Automation | [`category-repos/automation.json`](category-repos/automation.json) | [![automation](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/automation.json&query=$.length&label=plugins&color=orange)](category-repos/automation.json) |
+| ⚒️ Crafting & Gathering | [`category-repos/crafting.json`](category-repos/crafting.json) | [![crafting](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/crafting.json&query=$.length&label=plugins&color=green)](category-repos/crafting.json) |
+| ✨ Quality of Life & UI | [`category-repos/qol.json`](category-repos/qol.json) | [![qol](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/qol.json&query=$.length&label=plugins&color=blue)](category-repos/qol.json) |
+| 🎭 Social & Roleplay | [`category-repos/social.json`](category-repos/social.json) | [![social](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/social.json&query=$.length&label=plugins&color=teal)](category-repos/social.json) |
+| 🏡 Housing & Decoration | [`category-repos/housing.json`](category-repos/housing.json) | [![housing](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/housing.json&query=$.length&label=plugins&color=brown)](category-repos/housing.json) |
+| 🔊 Audio & Voice | [`category-repos/audio.json`](category-repos/audio.json) | [![audio](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/audio.json&query=$.length&label=plugins&color=yellow)](category-repos/audio.json) |
+| 🛠️ Developer & Diagnostics | [`category-repos/dev.json`](category-repos/dev.json) | [![dev](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/dev.json&query=$.length&label=plugins&color=grey)](category-repos/dev.json) |
+| 🔞 NSFW | [`category-repos/nsfw.json`](category-repos/nsfw.json) | [![nsfw](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/nsfw.json&query=$.length&label=plugins&color=black)](category-repos/nsfw.json) |
+| 📦 Miscellaneous | [`category-repos/misc.json`](category-repos/misc.json) | [![misc](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/category-repos/misc.json&query=$.length&label=plugins&color=lightgrey)](category-repos/misc.json) |
 
 The generated [status summary](STATUS.md), [detailed report](REPORT.md), and
 [interactive plugin explorer](https://nexusffxiv.github.io/DalamudRepo/) are
 updated with the daily build.
+
+The plugin explorer's detail view shows the manifest metadata, the original
+source feed, and the generated Dalamud feeds that actually contain the plugin.
+Feed URLs can be copied directly from the detail view. Category names and icons
+are shared between this table and the website; the icons are Unicode characters
+and are not redistributed image assets.
 
 ## Install (as a player)
 
