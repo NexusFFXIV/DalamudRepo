@@ -1,25 +1,25 @@
 # NexusFFXIV DalamudRepo – Build Report
 
-Generated: `12/15/2026 19:17:29`
+Generated: `12/16/2026 11:36:26`
 
 ## Outputs
 
 | File | Entries | Status |
 |---|---:|---|
 | `external-repo.json` | 0 | OK |
-| `gen-repo.json` | 764 | OK |
+| `gen-repo.json` | 766 | OK |
 | `common-repo.json` | 104 | OK |
 | `pluginmaster.json` | 1 | OK |
 | `puni-repos-runtime.yml (runtime source)` | 93 | OK |
 | `aetheryte-repos-runtime.yml (runtime source)` | 307 | OK |
 | `all-repo.json` | 442 | OK |
-| `full-repo.json` | 767 | OK |
+| `full-repo.json` | 769 | OK |
 | `category-repos/combat.json` | 153 | OK |
-| `category-repos/glamour.json` | 212 | OK |
+| `category-repos/glamour.json` | 213 | OK |
 | `category-repos/automation.json` | 285 | OK |
 | `category-repos/crafting.json` | 69 | OK |
-| `category-repos/qol.json` | 370 | OK |
-| `category-repos/social.json` | 137 | OK |
+| `category-repos/qol.json` | 372 | OK |
+| `category-repos/social.json` | 138 | OK |
 | `category-repos/housing.json` | 32 | OK |
 | `category-repos/audio.json` | 33 | OK |
 | `category-repos/dev.json` | 22 | OK |
@@ -31,11 +31,11 @@ Generated: `12/15/2026 19:17:29`
 | Category | Entries | File |
 |---|---:|---|
 | combat | 153 | `category-repos/combat.json` |
-| glamour | 212 | `category-repos/glamour.json` |
+| glamour | 213 | `category-repos/glamour.json` |
 | automation | 285 | `category-repos/automation.json` |
 | crafting | 69 | `category-repos/crafting.json` |
-| qol | 370 | `category-repos/qol.json` |
-| social | 137 | `category-repos/social.json` |
+| qol | 372 | `category-repos/qol.json` |
+| social | 138 | `category-repos/social.json` |
 | housing | 32 | `category-repos/housing.json` |
 | audio | 33 | `category-repos/audio.json` |
 | dev | 22 | `category-repos/dev.json` |
@@ -668,7 +668,7 @@ Generated: `12/15/2026 19:17:29`
 | https://raw.githubusercontent.com/UnlostWorld/StudioFourteen/Live/repo.json | OK | 1 |
 | https://raw.githubusercontent.com/UrsaBear/MyDalamudPlugins/master/pluginmaster.json | OK | 4 |
 | https://raw.githubusercontent.com/Valentine-Tools/Brio/main/repo.json | OK | 1 |
-| https://raw.githubusercontent.com/Valiice/DalamudPluginRepo/master/repo.json | OK | 17 |
+| https://raw.githubusercontent.com/Valiice/DalamudPluginRepo/master/repo.json | OK | 18 |
 | https://raw.githubusercontent.com/VariableVixen/MyDalamudPlugins/master/pluginmaster.json | OK | 5 |
 | https://raw.githubusercontent.com/Viktoria-9999/Icarus/main/repo.json | OK | 1 |
 | https://raw.githubusercontent.com/VimaFFXIV/DalamudPlugins/master/repo.json | OK | 3 |
@@ -776,6 +776,6 @@ Deduplication groups: **629**. The winner order remains version, Puni/author pro
 | AutoKeyboundBrawler | 1.7.0.0 | 0 | FIRST_INPUT |
 | AutoLogin | 1.3.1.6 | 0 | AUTHOR_MATCH |
 | AutomarketPro | 1.0.0.39 | 0 | HIGHEST_VERSION |
-| Automaton | 69.240 | 0 | FIRST_INPUT |
+| Automaton | 69.241 | 0 | FIRST_INPUT |
 
 Full machine-readable details remain in ``build-report.json`` and the HTML report.
