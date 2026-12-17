@@ -1,31 +1,6 @@
 [
   {
     "Author": "Valenth Siveria",
-    "Name": "AetherGotchi",
-    "Punchline": "BLEEP - I AM HUNGRY!",
-    "Description": "The AetherGotchi - Now it annoys you everywhere.",
-    "Tags": [
-      "pet",
-      "simulation"
-    ],
-    "InternalName": "AetherGotchi",
-    "RepoUrl": "github.com/NeoGriever/AetherGotchi",
-    "DownloadCount": 40,
-    "LastUpdate": 1797149144,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/191/AetherGotchi/versions/0.1.0.8/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/191/AetherGotchi/versions/0.1.0.8/update/latest.zip",
-    "AssemblyVersion": "0.1.0.8",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "v0.1.0.8\n\nNew Features\n\n- Raise multiple independent Gotchis simultaneously.\n- New setup wizard with design selection, scaling and live preview.\n- Rename individual Gotchis and customize their settings.\n- Configurable quiet hours and sleep schedules.\n- Added sound effects with individual sound controls and FFXIV volume integration.\n- Added automatic startup visibility settings.\n- New commands: /gotchi new, /gotchi start and /gotchi revive.\n\nGameplay & Balancing\n\n- Introduced an extended lifecycle with 20-hour eggs, 3–6-day baby stages and lifespans of several weeks or months.\n- Added Real Tamagotchi Behave to retain the original gameplay timing.\n- Rebalanced hunger, happiness, illness, aging and care requirements.\n- Improved offline progression and sleep transitions.\n- Added a new cleaning animation.\n\nImprovements & Fixes\n\n- Redesigned settings with global and individual configuration tabs.\n- Improved window positioning and overlapping device handling.\n- Added automatic migration of existing saves.\n- Optimized simulation performance and reduced unnecessary memory allocations.\n- Centralized gameplay rules for easier future balancing.\n- Added English and German update announcements.",
-    "IconUrl": "https://puni.sh/api/plugins/icon/191",
-    "ImageUrls": [
-      "https://s3.puni.sh/media/plugin/191/image-iozjuf3ui4g.png",
-      "https://s3.puni.sh/media/plugin/191/image-upd4bzifj5d.png"
-    ]
-  },
-  {
-    "Author": "Valenth Siveria",
     "Name": "BlackJack Buttler",
     "Punchline": "Good evening. I'm your BlackJack Buttler - quietly tracking the table and offering the right hint at the right time.",
     "Description": "/bjb - opens the blackjack buttler tool",
@@ -51,6 +26,31 @@
   },
   {
     "Author": "Valenth Siveria",
+    "Name": "AetherGotchi",
+    "Punchline": "BLEEP - I AM HUNGRY!",
+    "Description": "The AetherGotchi - Now it annoys you everywhere.",
+    "Tags": [
+      "pet",
+      "simulation"
+    ],
+    "InternalName": "AetherGotchi",
+    "RepoUrl": "github.com/NeoGriever/AetherGotchi",
+    "DownloadCount": 41,
+    "LastUpdate": 1797149144,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/191/AetherGotchi/versions/0.1.0.8/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/191/AetherGotchi/versions/0.1.0.8/update/latest.zip",
+    "AssemblyVersion": "0.1.0.8",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "v0.1.0.8\n\nNew Features\n\n- Raise multiple independent Gotchis simultaneously.\n- New setup wizard with design selection, scaling and live preview.\n- Rename individual Gotchis and customize their settings.\n- Configurable quiet hours and sleep schedules.\n- Added sound effects with individual sound controls and FFXIV volume integration.\n- Added automatic startup visibility settings.\n- New commands: /gotchi new, /gotchi start and /gotchi revive.\n\nGameplay & Balancing\n\n- Introduced an extended lifecycle with 20-hour eggs, 3–6-day baby stages and lifespans of several weeks or months.\n- Added Real Tamagotchi Behave to retain the original gameplay timing.\n- Rebalanced hunger, happiness, illness, aging and care requirements.\n- Improved offline progression and sleep transitions.\n- Added a new cleaning animation.\n\nImprovements & Fixes\n\n- Redesigned settings with global and individual configuration tabs.\n- Improved window positioning and overlapping device handling.\n- Added automatic migration of existing saves.\n- Optimized simulation performance and reduced unnecessary memory allocations.\n- Centralized gameplay rules for easier future balancing.\n- Added English and German update announcements.",
+    "IconUrl": "https://puni.sh/api/plugins/icon/191",
+    "ImageUrls": [
+      "https://s3.puni.sh/media/plugin/191/image-iozjuf3ui4g.png",
+      "https://s3.puni.sh/media/plugin/191/image-upd4bzifj5d.png"
+    ]
+  },
+  {
+    "Author": "Valenth Siveria",
     "Name": "Shout Runner 2",
     "Punchline": "Plan and run world-wide routes with visible progress.",
     "Description": "/sr opens the node editor for physical DC, logical DC, world and city travel with speech, waiting, navigation and command actions.",
@@ -62,7 +62,7 @@
     ],
     "InternalName": "ShoutRunner",
     "RepoUrl": "https://github.com/NeoGriever/Shoutrunner",
-    "DownloadCount": 9,
+    "DownloadCount": 11,
     "LastUpdate": 1797355918,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/195/ShoutRunner/versions/3.1.0.2/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/195/ShoutRunner/versions/3.1.0.2/update/latest.zip",
@@ -88,7 +88,7 @@
     ],
     "InternalName": "GreetyGreeter",
     "RepoUrl": "https://github.com/NeoGriever/GreetyGreeter",
-    "DownloadCount": 5,
+    "DownloadCount": 6,
     "LastUpdate": 1797185819,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/194/GreetyGreeter/versions/1.0.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/194/GreetyGreeter/versions/1.0.0.0/update/latest.zip",
@@ -154,7 +154,7 @@
     ],
     "InternalName": "ActiveVenueFinder",
     "RepoUrl": "https://github.com/NeoGriever/ActiveVenueFinder",
-    "DownloadCount": 1196,
+    "DownloadCount": 1202,
     "LastUpdate": 1791940244,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/129/ActiveVenueFinder/versions/2.2.0.1/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/129/ActiveVenueFinder/versions/2.2.0.1/update/latest.zip",
@@ -181,7 +181,7 @@
     ],
     "InternalName": "ThrowCrapOut",
     "RepoUrl": "https://github.com/NeoGriever/ThrowCrapOut/",
-    "DownloadCount": 374,
+    "DownloadCount": 379,
     "LastUpdate": 1796818610,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/182/ThrowCrapOut/versions/0.6.0.5/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/182/ThrowCrapOut/versions/0.6.0.5/update/latest.zip",

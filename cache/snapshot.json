@@ -241,6 +241,17 @@
     "TestingDownloadUrl": "https://github.com/Sebane1/AQuestReborn/releases/download/0.3.0.4/AQuestReborn.zip",
     "TestingAssemblyVersionFromZip": null
   },
+  "Archipendium": {
+    "InternalName": "Archipendium",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "3.0.4.0",
+    "TestingDalamudApiLevel": 15,
+    "TestingDownloadUrl": "https://github.com/andrewbabbittdev/archipendium/releases/download/3.0.4/Archipendium.3.0.4.zip",
+    "TestingAssemblyVersionFromZip": "3.0.4.0"
+  },
   "ArmouryCleaner": {
     "InternalName": "ArmouryCleaner",
     "AssemblyVersion": null,
@@ -1856,7 +1867,7 @@
     "TestingAssemblyVersion": "1.4.3.0",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/Valiice/FoxyJumpscare/releases/download/v1.4.3/FoxyJumpscare.zip",
-    "TestingAssemblyVersionFromZip": "1.4.3.0"
+    "TestingAssemblyVersionFromZip": null
   },
   "fpslimiter": {
     "InternalName": "fpslimiter",
@@ -2513,10 +2524,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.7.1.10",
+    "TestingAssemblyVersion": "0.7.1.11",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/v0.7.1.10/latest.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/v0.7.1.11/latest.zip",
+    "TestingAssemblyVersionFromZip": "0.7.1.11"
   },
   "HyperboreaCN": {
     "InternalName": "HyperboreaCN",
@@ -2700,10 +2711,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "1.0.2.6",
+    "TestingAssemblyVersion": "1.0.2.7",
     "TestingDalamudApiLevel": 13,
-    "TestingDownloadUrl": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.6/KodakkuAssist-TW-1.0.2.6.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.7/KodakkuAssist-TW-1.0.2.7.zip",
+    "TestingAssemblyVersionFromZip": "1.0.2.7"
   },
   "Komos": {
     "InternalName": "Komos",
@@ -3107,10 +3118,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "1.15.0.286",
+    "TestingAssemblyVersion": "1.15.0.287",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/pffxivtools/ffxiv-bard-plugins-linux/releases/download/MasterOfPuppets-1.15.0.286/MasterOfPuppets-1.15.0.286.zip",
-    "TestingAssemblyVersionFromZip": "1.15.0.286"
+    "TestingDownloadUrl": "https://github.com/pffxivtools/ffxiv-bard-plugins-linux/releases/download/MasterOfPuppets-1.15.0.287/MasterOfPuppets-1.15.0.287.zip",
+    "TestingAssemblyVersionFromZip": "1.15.0.287"
   },
   "MaterialUI": {
     "InternalName": "MaterialUI",
@@ -4636,10 +4647,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.1.1273.0",
+    "TestingAssemblyVersion": "0.1.1423.0",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.1273/SlappyGrabby-v0.1.1273.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.1423/SlappyGrabby-v0.1.1423.zip",
+    "TestingAssemblyVersionFromZip": "0.1.1423.0"
   },
   "Slidecaster": {
     "InternalName": "Slidecaster",
@@ -5123,7 +5134,7 @@
     "TestingAssemblyVersion": "1.0.0.0",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/Valiice/TomFoolery/releases/download/v1.0.0/TomFoolery.zip",
-    "TestingAssemblyVersionFromZip": "1.0.0.0"
+    "TestingAssemblyVersionFromZip": null
   },
   "ToshiBox": {
     "InternalName": "ToshiBox",
