@@ -3,7 +3,7 @@
     "Author": "Vali",
     "Name": "SpotifyHonorific",
     "InternalName": "SpotifyHonorific",
-    "AssemblyVersion": "1.21.1.0",
+    "AssemblyVersion": "1.22.1.0",
     "Description": "Updates your honorific title based on your currently playing Spotify track.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Valiice/SpotifyHonorific",
@@ -18,7 +18,7 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "Punchline": "Your Spotify song as an honorific.",
-    "Changelog": "- Fixed: Spotify login now works on Linux setups where the browser does not open or the page after login does not load. While the login is waiting you can copy the login link, then paste the address your browser ended on to finish.\n- Improved: The login now waits up to 5 minutes instead of 1, and can be cancelled.",
+    "Changelog": "Your title follows every song again.\n- Fixed: If your title only shows the song, like the \"Spotify Simple\" profile, it now changes when the next song starts. Before, it could stay on the first song until you switched modes or changed zones. This happened in every mode, not only in Offline mode.\n- Fixed: Offline mode no longer jumps back and forth when two Spotify apps are playing at the same time.\n- Fixed: A template change you had not saved yet is no longer lost when the game closes.\n- Improved: A slow or broken template can no longer freeze the game.\n- Improved: The Spotify login is safer. It only accepts the answer to the login you started.\n- Improved: Less work in the background. On Linux, Offline mode and Any player check less often while nothing is playing, and without a Spotify login nearby players are only scanned while the Nearby list is open.",
     "IconUrl": "https://raw.githubusercontent.com/Valiice/SpotifyHonorific/master/images/icon.png",
     "ImageUrls": [
       "https://raw.githubusercontent.com/Valiice/SpotifyHonorific/master/images/image1.png",
@@ -26,13 +26,13 @@
       "https://raw.githubusercontent.com/Valiice/SpotifyHonorific/master/images/image3.png"
     ],
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/Valiice/SpotifyHonorific/releases/download/v1.21.1/SpotifyHonorific.zip",
+    "DownloadLinkInstall": "https://github.com/Valiice/SpotifyHonorific/releases/download/v1.22.1/SpotifyHonorific.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkTesting": "https://github.com/Valiice/SpotifyHonorific/releases/download/v1.21.1/SpotifyHonorific.zip",
-    "DownloadLinkUpdate": "https://github.com/Valiice/SpotifyHonorific/releases/download/v1.21.1/SpotifyHonorific.zip",
-    "DownloadCount": 23086,
-    "LastUpdate": 1797299313
+    "DownloadLinkTesting": "https://github.com/Valiice/SpotifyHonorific/releases/download/v1.22.1/SpotifyHonorific.zip",
+    "DownloadLinkUpdate": "https://github.com/Valiice/SpotifyHonorific/releases/download/v1.22.1/SpotifyHonorific.zip",
+    "DownloadCount": 23513,
+    "LastUpdate": 1797524319
   },
   {
     "Author": "Vali",
@@ -92,7 +92,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/DiscordChatWebhook/releases/download/v1.4.0/DiscordChatWebhook.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/DiscordChatWebhook/releases/download/v1.4.0/DiscordChatWebhook.zip",
-    "DownloadCount": 284,
+    "DownloadCount": 289,
     "LastUpdate": 1797285071
   },
   {
@@ -124,7 +124,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/JobAutoSwitcher/releases/download/v1.3.2/JobAutoSwitcher.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/JobAutoSwitcher/releases/download/v1.3.2/JobAutoSwitcher.zip",
-    "DownloadCount": 12852,
+    "DownloadCount": 12872,
     "LastUpdate": 1797379080
   },
   {
@@ -191,7 +191,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/FoxyJumpscare/releases/download/v1.4.3/FoxyJumpscare.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/FoxyJumpscare/releases/download/v1.4.3/FoxyJumpscare.zip",
-    "DownloadCount": 210,
+    "DownloadCount": 214,
     "LastUpdate": 1797379048
   },
   {
@@ -254,7 +254,7 @@
     "AcceptsFeedback": false,
     "LastUpdate": 1783144150,
     "ImageUrls": [],
-    "DownloadCount": 252
+    "DownloadCount": 254
   },
   {
     "Author": "Vali",
@@ -314,7 +314,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/PlatePeek/releases/download/v1.4.0/PlatePeek.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/PlatePeek/releases/download/v1.4.0/PlatePeek.zip",
-    "DownloadCount": 444,
+    "DownloadCount": 459,
     "LastUpdate": 1797285048
   },
   {
@@ -345,7 +345,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/Culprit/releases/download/v1.2.0/Culprit.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/Culprit/releases/download/v1.2.0/Culprit.zip",
-    "DownloadCount": 350,
+    "DownloadCount": 357,
     "LastUpdate": 1797285039
   },
   {
@@ -375,14 +375,14 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/Chaperone/releases/download/v1.0.0/Chaperone.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/Chaperone/releases/download/v1.0.0/Chaperone.zip",
-    "DownloadCount": 58,
+    "DownloadCount": 59,
     "LastUpdate": 1791587923
   },
   {
     "Author": "Vali",
     "Name": "Mit Recap",
     "InternalName": "MitRecap",
-    "AssemblyVersion": "1.1.0.0",
+    "AssemblyVersion": "1.2.0.0",
     "Description": "Records every mitigation and heal your party uses during a duty. Right-click a party member in a duty and pick Mit Recap, or type /mitrecap, to see what they pressed and when, pull by pull. Looks and reads like Death Recap, but covers the whole duty and not only deaths.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Valiice/MitRecap",
@@ -399,16 +399,16 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "Punchline": "See when your tanks and healers pressed their mitigations and heals.",
-    "Changelog": "- Add a website that shows a shared duty in the browser, without the game: https://valiice.github.io/MitRecap/\n- Add an Open in browser button that shows the current duty on that site in one click\n- Share codes now carry ability names, icons and cooldown lists. Codes from older versions still import in the plugin\n- Death rows name the hit that killed, not one that landed afterwards\n- Wipe mechanics that kill outright, such as Ancient Flare, are now recorded as the killing hit\n- \"nothing pressed\" is no longer shown for pulls under 15 seconds\n- The Player column is hidden when the duty has one player",
+    "Changelog": "- New: Share copies a short link. The duty is stored encrypted for 90 days.\n- New: Your last 30 duties are saved and stay after the game closes.\n- New: Tank stances and invulns always show in the recap.\n- New: A new look. Settings open from the cog, and double-clicking the header collapses the window.",
     "ImageUrls": [],
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/Valiice/MitRecap/releases/download/v1.1.0/MitRecap.zip",
+    "DownloadLinkInstall": "https://github.com/Valiice/MitRecap/releases/download/v1.2.0/MitRecap.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkTesting": "https://github.com/Valiice/MitRecap/releases/download/v1.1.0/MitRecap.zip",
-    "DownloadLinkUpdate": "https://github.com/Valiice/MitRecap/releases/download/v1.1.0/MitRecap.zip",
-    "DownloadCount": 60,
-    "LastUpdate": 1795134803
+    "DownloadLinkTesting": "https://github.com/Valiice/MitRecap/releases/download/v1.2.0/MitRecap.zip",
+    "DownloadLinkUpdate": "https://github.com/Valiice/MitRecap/releases/download/v1.2.0/MitRecap.zip",
+    "DownloadCount": 68,
+    "LastUpdate": 1797501694
   },
   {
     "Author": "Vali",
@@ -438,7 +438,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/ReportHelper/releases/download/v1.0.0/ReportHelper.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/ReportHelper/releases/download/v1.0.0/ReportHelper.zip",
-    "DownloadCount": 44,
+    "DownloadCount": 45,
     "LastUpdate": 1795106430
   },
   {
@@ -469,7 +469,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/SmartExpertDelivery/releases/download/v1.5.0/SmartExpertDelivery.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/SmartExpertDelivery/releases/download/v1.5.0/SmartExpertDelivery.zip",
-    "DownloadCount": 115,
+    "DownloadCount": 116,
     "LastUpdate": 1797285061
   },
   {
@@ -500,7 +500,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/DupeFinder/releases/download/v1.1.0/DupeFinder.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/DupeFinder/releases/download/v1.1.0/DupeFinder.zip",
-    "DownloadCount": 66,
+    "DownloadCount": 70,
     "LastUpdate": 1797285048
   },
   {
@@ -531,7 +531,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/RollCall/releases/download/v1.2.0/RollCall.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/RollCall/releases/download/v1.2.0/RollCall.zip",
-    "DownloadCount": 26,
+    "DownloadCount": 27,
     "LastUpdate": 1797285046
   },
   {
@@ -561,7 +561,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/TomFoolery/releases/download/v1.0.0/TomFoolery.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/TomFoolery/releases/download/v1.0.0/TomFoolery.zip",
-    "DownloadCount": 6,
+    "DownloadCount": 8,
     "LastUpdate": 1797372367
   }
 ]

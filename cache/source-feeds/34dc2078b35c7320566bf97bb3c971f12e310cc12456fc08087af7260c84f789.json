@@ -1,27 +1,28 @@
 [
   {
     "Author": "Valenth Siveria",
-    "Name": "BlackJack Buttler",
-    "Punchline": "Good evening. I'm your BlackJack Buttler - quietly tracking the table and offering the right hint at the right time.",
-    "Description": "/bjb - opens the blackjack buttler tool",
+    "Name": "Shout Runner 2",
+    "Punchline": "Plan and run world-wide routes with visible progress.",
+    "Description": "/sr opens the node editor for physical DC, logical DC, world and city travel with speech, waiting, navigation and command actions.",
     "Tags": [
-      "BlackJack",
-      "Helper",
-      "Chat"
+      "Automation",
+      "Macro",
+      "Teleport",
+      "Travel"
     ],
-    "InternalName": "BlackJackButtler",
-    "RepoUrl": "https://github.com/NeoGriever/BlackJackButtler",
-    "DownloadCount": 3551,
-    "LastUpdate": 1793650826,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/118/BlackJackButtler/versions/2.0.0.6/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/118/BlackJackButtler/versions/2.0.0.6/update/latest.zip",
-    "AssemblyVersion": "2.0.0.6",
+    "InternalName": "ShoutRunner",
+    "RepoUrl": "https://github.com/NeoGriever/Shoutrunner",
+    "DownloadCount": 13,
+    "LastUpdate": 1797355918,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/195/ShoutRunner/versions/3.1.0.2/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/195/ShoutRunner/versions/3.1.0.2/update/latest.zip",
+    "AssemblyVersion": "3.1.0.2",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "Version 2.0.0.6\n\n- Fix: Wrong defined active switch text color in themes resulted in transparent text for active switch elements.",
-    "IconUrl": "https://puni.sh/api/plugins/icon/118",
+    "Changelog": "- Added a global Finish routine shared across all presets.\n- Added a dedicated Finish tab with the same node editor as Route.\n- Added a default Finish routine with a five-second pause followed by Home World travel.\n- Added Lifestream destinations for inns, Grand Companies, market boards, housing, workshops and Island Sanctuary.\n- Added AutoRetainer character selection and relogging.\n- Added AutoRetainer Auto Mode and Multimode integration.\n- Added logout to the title screen, restart and configurable pause actions.\n- Added automatic /echo protection for commands without a leading slash.\n- Added a confirmation dialog when disabling /echo protection.\n- Redesigned the preset management toolbar.\n- Added support for duplicate preset names using unique internal IDs.\n- Added quick preset creation with the default name “Empty Preset”.\n- Changed startup behavior to leave no preset selected.\n- Added /sr run <preset name> support, including names with spaces.\n- Redesigned the node toolbar with a toggleable Add menu.\n- Added individual node controls for deletion, duplication and reordering.\n- Improved bulk selection controls and node indentation.",
+    "IconUrl": "https://puni.sh/api/plugins/icon/195",
     "ImageUrls": [
-      "https://s3.puni.sh/media/plugin/118/image-ydfv2p5hx9s.png"
+      "https://s3.puni.sh/media/plugin/195/image-rr19efqt9j.png"
     ]
   },
   {
@@ -35,7 +36,7 @@
     ],
     "InternalName": "AetherGotchi",
     "RepoUrl": "github.com/NeoGriever/AetherGotchi",
-    "DownloadCount": 41,
+    "DownloadCount": 48,
     "LastUpdate": 1797149144,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/191/AetherGotchi/versions/0.1.0.8/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/191/AetherGotchi/versions/0.1.0.8/update/latest.zip",
@@ -51,28 +52,27 @@
   },
   {
     "Author": "Valenth Siveria",
-    "Name": "Shout Runner 2",
-    "Punchline": "Plan and run world-wide routes with visible progress.",
-    "Description": "/sr opens the node editor for physical DC, logical DC, world and city travel with speech, waiting, navigation and command actions.",
+    "Name": "BlackJack Buttler",
+    "Punchline": "Good evening. I'm your BlackJack Buttler - quietly tracking the table and offering the right hint at the right time.",
+    "Description": "/bjb - opens the blackjack buttler tool",
     "Tags": [
-      "Automation",
-      "Macro",
-      "Teleport",
-      "Travel"
+      "BlackJack",
+      "Helper",
+      "Chat"
     ],
-    "InternalName": "ShoutRunner",
-    "RepoUrl": "https://github.com/NeoGriever/Shoutrunner",
-    "DownloadCount": 11,
-    "LastUpdate": 1797355918,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/195/ShoutRunner/versions/3.1.0.2/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/195/ShoutRunner/versions/3.1.0.2/update/latest.zip",
-    "AssemblyVersion": "3.1.0.2",
+    "InternalName": "BlackJackButtler",
+    "RepoUrl": "https://github.com/NeoGriever/BlackJackButtler",
+    "DownloadCount": 3553,
+    "LastUpdate": 1793650826,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/118/BlackJackButtler/versions/2.0.0.6/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/118/BlackJackButtler/versions/2.0.0.6/update/latest.zip",
+    "AssemblyVersion": "2.0.0.6",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "- Added a global Finish routine shared across all presets.\n- Added a dedicated Finish tab with the same node editor as Route.\n- Added a default Finish routine with a five-second pause followed by Home World travel.\n- Added Lifestream destinations for inns, Grand Companies, market boards, housing, workshops and Island Sanctuary.\n- Added AutoRetainer character selection and relogging.\n- Added AutoRetainer Auto Mode and Multimode integration.\n- Added logout to the title screen, restart and configurable pause actions.\n- Added automatic /echo protection for commands without a leading slash.\n- Added a confirmation dialog when disabling /echo protection.\n- Redesigned the preset management toolbar.\n- Added support for duplicate preset names using unique internal IDs.\n- Added quick preset creation with the default name “Empty Preset”.\n- Changed startup behavior to leave no preset selected.\n- Added /sr run <preset name> support, including names with spaces.\n- Redesigned the node toolbar with a toggleable Add menu.\n- Added individual node controls for deletion, duplication and reordering.\n- Improved bulk selection controls and node indentation.",
-    "IconUrl": "https://puni.sh/api/plugins/icon/195",
+    "Changelog": "Version 2.0.0.6\n\n- Fix: Wrong defined active switch text color in themes resulted in transparent text for active switch elements.",
+    "IconUrl": "https://puni.sh/api/plugins/icon/118",
     "ImageUrls": [
-      "https://s3.puni.sh/media/plugin/195/image-rr19efqt9j.png"
+      "https://s3.puni.sh/media/plugin/118/image-ydfv2p5hx9s.png"
     ]
   },
   {
@@ -88,7 +88,7 @@
     ],
     "InternalName": "GreetyGreeter",
     "RepoUrl": "https://github.com/NeoGriever/GreetyGreeter",
-    "DownloadCount": 6,
+    "DownloadCount": 7,
     "LastUpdate": 1797185819,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/194/GreetyGreeter/versions/1.0.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/194/GreetyGreeter/versions/1.0.0.0/update/latest.zip",
@@ -131,7 +131,7 @@
     ],
     "InternalName": "Burnout",
     "RepoUrl": "https://github.com/NeoGriever/Burnout",
-    "DownloadCount": 450,
+    "DownloadCount": 451,
     "LastUpdate": 1780417356,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/123/Burnout/versions/1.0.0.1/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/123/Burnout/versions/1.0.0.1/update/latest.zip",
@@ -154,7 +154,7 @@
     ],
     "InternalName": "ActiveVenueFinder",
     "RepoUrl": "https://github.com/NeoGriever/ActiveVenueFinder",
-    "DownloadCount": 1202,
+    "DownloadCount": 1204,
     "LastUpdate": 1791940244,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/129/ActiveVenueFinder/versions/2.2.0.1/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/129/ActiveVenueFinder/versions/2.2.0.1/update/latest.zip",
@@ -165,35 +165,6 @@
     "IconUrl": "https://puni.sh/api/plugins/icon/129",
     "ImageUrls": [
       "https://s3.puni.sh/media/plugin/129/image-f40fot6m5jm.png"
-    ]
-  },
-  {
-    "Author": "Valenth Siveria",
-    "Name": "Throw Crap Out",
-    "Punchline": "Don't carry your old stuff around",
-    "Description": "Wiht ThrowCrapOut (/tco) you can sort, clear out and free your Space in your Armoury. It allows you to sort your Armoury and pull out Gear not assigned to a Gearset.\n\n\nFeatures:\n- Sort = Just sorts your Gear in your Armoury by Item Level descending.\n- Split = Basically like Sort, but moving Non-Gearset Gear to the end Slots of each Category.\n- Clear = Pulls out your Non-Gearset Gear out of your Armoury to your Inventory.\n\nAllows to clear out one category by another (default) or just taking the highest Item Level of Non-Gearset Gear one after another across the Categories to your Inventory.\n\n\nDefine a limit of free Inventory Space to keep, if you have way too much old gear stuff in your Armoury.\n\n\nDefine, which Categories should be handled, and which not.\n\n\nVisual feedback for the sorting. Never guess anymore, how unsorted and chaotic your Armoury maybe looks like. TCO will take care of it.\n\n\nCommands:\n\n\n- /tco\n- /tco settings\n- /tco sort\n- /tco split\n- /tco clear\n\n\nLanguage support for the 4 main Languages.",
-    "Tags": [
-      "armoury",
-      "cleanup",
-      "inventory",
-      "sorting",
-      "gear"
-    ],
-    "InternalName": "ThrowCrapOut",
-    "RepoUrl": "https://github.com/NeoGriever/ThrowCrapOut/",
-    "DownloadCount": 379,
-    "LastUpdate": 1796818610,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/182/ThrowCrapOut/versions/0.6.0.5/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/182/ThrowCrapOut/versions/0.6.0.5/update/latest.zip",
-    "AssemblyVersion": "0.6.0.5",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "v0.6.0.5\n\n- way faster sorting actions\n- rearranges in the config window\n- chat log (/echo) for all actions",
-    "IconUrl": "https://puni.sh/api/plugins/icon/182",
-    "ImageUrls": [
-      "https://s3.puni.sh/media/plugin/182/image-rm6a1mjx2dn.png",
-      "https://s3.puni.sh/media/plugin/182/image-53qrvt3xkis.png",
-      "https://s3.puni.sh/media/plugin/182/image-biyxigl53tm.png"
     ]
   },
   {
@@ -220,5 +191,34 @@
     "DownloadLinkTesting": "https://puni.sh/api/plugins/download/179/Saru/versions/1.0.3.8/install/testing.zip",
     "TestingDalamudApiLevel": "15",
     "IconUrl": "https://puni.sh/api/plugins/icon/179"
+  },
+  {
+    "Author": "Valenth Siveria",
+    "Name": "Throw Crap Out",
+    "Punchline": "Don't carry your old stuff around",
+    "Description": "Wiht ThrowCrapOut (/tco) you can sort, clear out and free your Space in your Armoury. It allows you to sort your Armoury and pull out Gear not assigned to a Gearset.\n\n\nFeatures:\n- Sort = Just sorts your Gear in your Armoury by Item Level descending.\n- Split = Basically like Sort, but moving Non-Gearset Gear to the end Slots of each Category.\n- Clear = Pulls out your Non-Gearset Gear out of your Armoury to your Inventory.\n\nAllows to clear out one category by another (default) or just taking the highest Item Level of Non-Gearset Gear one after another across the Categories to your Inventory.\n\n\nDefine a limit of free Inventory Space to keep, if you have way too much old gear stuff in your Armoury.\n\n\nDefine, which Categories should be handled, and which not.\n\n\nVisual feedback for the sorting. Never guess anymore, how unsorted and chaotic your Armoury maybe looks like. TCO will take care of it.\n\n\nCommands:\n\n\n- /tco\n- /tco settings\n- /tco sort\n- /tco split\n- /tco clear\n\n\nLanguage support for the 4 main Languages.",
+    "Tags": [
+      "armoury",
+      "cleanup",
+      "inventory",
+      "sorting",
+      "gear"
+    ],
+    "InternalName": "ThrowCrapOut",
+    "RepoUrl": "https://github.com/NeoGriever/ThrowCrapOut/",
+    "DownloadCount": 439,
+    "LastUpdate": 1797522769,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/182/ThrowCrapOut/versions/0.6.0.7/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/182/ThrowCrapOut/versions/0.6.0.7/update/latest.zip",
+    "AssemblyVersion": "0.6.0.7",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "0.6.0.7: Log copy implementation and possible sort stuck fix",
+    "IconUrl": "https://puni.sh/api/plugins/icon/182",
+    "ImageUrls": [
+      "https://s3.puni.sh/media/plugin/182/image-rm6a1mjx2dn.png",
+      "https://s3.puni.sh/media/plugin/182/image-53qrvt3xkis.png",
+      "https://s3.puni.sh/media/plugin/182/image-biyxigl53tm.png"
+    ]
   }
 ]
