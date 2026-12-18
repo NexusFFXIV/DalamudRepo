@@ -250,7 +250,7 @@
     "TestingAssemblyVersion": "3.0.4.0",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/andrewbabbittdev/archipendium/releases/download/3.0.4/Archipendium.3.0.4.zip",
-    "TestingAssemblyVersionFromZip": "3.0.4.0"
+    "TestingAssemblyVersionFromZip": null
   },
   "ArmouryCleaner": {
     "InternalName": "ArmouryCleaner",
@@ -1831,10 +1831,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.0.85.0",
+    "TestingAssemblyVersion": "0.0.86.0",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/WesleyLuk90/ffxiv-vr/releases/download/v0.0.85/FfxivVR.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://github.com/WesleyLuk90/ffxiv-vr/releases/download/v0.0.86/FfxivVR.zip",
+    "TestingAssemblyVersionFromZip": "0.0.86.0"
   },
   "findingfantasy": {
     "InternalName": "findingfantasy",
@@ -2527,7 +2527,7 @@
     "TestingAssemblyVersion": "0.7.1.11",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/v0.7.1.11/latest.zip",
-    "TestingAssemblyVersionFromZip": "0.7.1.11"
+    "TestingAssemblyVersionFromZip": null
   },
   "HyperboreaCN": {
     "InternalName": "HyperboreaCN",
@@ -2714,7 +2714,7 @@
     "TestingAssemblyVersion": "1.0.2.7",
     "TestingDalamudApiLevel": 13,
     "TestingDownloadUrl": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.7/KodakkuAssist-TW-1.0.2.7.zip",
-    "TestingAssemblyVersionFromZip": "1.0.2.7"
+    "TestingAssemblyVersionFromZip": null
   },
   "Komos": {
     "InternalName": "Komos",
@@ -3228,10 +3228,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "1.1.0.0",
+    "TestingAssemblyVersion": "1.2.0.0",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/Valiice/MitRecap/releases/download/v1.1.0/MitRecap.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://github.com/Valiice/MitRecap/releases/download/v1.2.0/MitRecap.zip",
+    "TestingAssemblyVersionFromZip": "1.2.0.0"
   },
   "Mnemosyne": {
     "InternalName": "Mnemosyne",
@@ -4020,10 +4020,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.3.0.2",
+    "TestingAssemblyVersion": "0.3.0.3",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/H3ATS1NK/PrimeChat/releases/download/v0.3.0.2/latest.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://github.com/H3ATS1NK/PrimeChat/releases/download/v0.3.0.3/latest.zip",
+    "TestingAssemblyVersionFromZip": "0.3.0.3"
   },
   "ProjectGagSpeak": {
     "InternalName": "ProjectGagSpeak",
@@ -4647,10 +4647,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.1.1423.0",
+    "TestingAssemblyVersion": "0.1.1464.0",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.1423/SlappyGrabby-v0.1.1423.zip",
-    "TestingAssemblyVersionFromZip": "0.1.1423.0"
+    "TestingDownloadUrl": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.1464/SlappyGrabby-v0.1.1464.zip",
+    "TestingAssemblyVersionFromZip": "0.1.1464.0"
   },
   "Slidecaster": {
     "InternalName": "Slidecaster",
@@ -4856,10 +4856,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "1.21.1.0",
+    "TestingAssemblyVersion": "1.22.1.0",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/Valiice/SpotifyHonorific/releases/download/v1.21.1/SpotifyHonorific.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://github.com/Valiice/SpotifyHonorific/releases/download/v1.22.1/SpotifyHonorific.zip",
+    "TestingAssemblyVersionFromZip": "1.22.1.0"
   },
   "SproutPlus": {
     "InternalName": "SproutPlus",

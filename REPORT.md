@@ -1,6 +1,6 @@
 # NexusFFXIV DalamudRepo – Build Report
 
-Generated: `12/17/2026 05:30:04`
+Generated: `12/18/2026 04:55:17`
 
 ## Outputs
 
@@ -762,7 +762,7 @@ Deduplication groups: **629**. The winner order remains version, Puni/author pro
 | Auracite | 1.8.1.3 | 0 | FIRST_INPUT |
 | Aurum | 0.0.16 | 0 | FIRST_INPUT |
 | AutoDailyTribes | 2.15.0.0 | 0 | FIRST_INPUT |
-| AutoDuty | 0.0.0.404 | 0 | FIRST_INPUT |
+| AutoDuty | 0.0.0.405 | 0 | FIRST_INPUT |
 | AutoFateGrind | 2.25.0.0 | 0 | FIRST_INPUT |
 | AutoFrontline | 1.6.0.0 | 0 | FIRST_INPUT |
 | Autogardener | 0.3.9.2 | 0 | FIRST_INPUT |
