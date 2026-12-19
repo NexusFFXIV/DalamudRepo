@@ -1,24 +1,24 @@
 # NexusFFXIV DalamudRepo – Build Report
 
-Generated: `12/18/2026 04:55:17`
+Generated: `12/19/2026 04:46:34`
 
 ## Outputs
 
 | File | Entries | Status |
 |---|---:|---|
 | `external-repo.json` | 0 | OK |
-| `gen-repo.json` | 765 | OK |
+| `gen-repo.json` | 766 | OK |
 | `common-repo.json` | 104 | OK |
 | `pluginmaster.json` | 1 | OK |
 | `puni-repos-runtime.yml (runtime source)` | 93 | OK |
 | `aetheryte-repos-runtime.yml (runtime source)` | 307 | OK |
 | `all-repo.json` | 442 | OK |
-| `full-repo.json` | 767 | OK |
+| `full-repo.json` | 768 | OK |
 | `category-repos/combat.json` | 152 | OK |
 | `category-repos/glamour.json` | 212 | OK |
 | `category-repos/automation.json` | 283 | OK |
-| `category-repos/crafting.json` | 67 | OK |
-| `category-repos/qol.json` | 371 | OK |
+| `category-repos/crafting.json` | 68 | OK |
+| `category-repos/qol.json` | 370 | OK |
 | `category-repos/social.json` | 138 | OK |
 | `category-repos/housing.json` | 32 | OK |
 | `category-repos/audio.json` | 33 | OK |
@@ -33,8 +33,8 @@ Generated: `12/18/2026 04:55:17`
 | combat | 152 | `category-repos/combat.json` |
 | glamour | 212 | `category-repos/glamour.json` |
 | automation | 283 | `category-repos/automation.json` |
-| crafting | 67 | `category-repos/crafting.json` |
-| qol | 371 | `category-repos/qol.json` |
+| crafting | 68 | `category-repos/crafting.json` |
+| qol | 370 | `category-repos/qol.json` |
 | social | 138 | `category-repos/social.json` |
 | housing | 32 | `category-repos/housing.json` |
 | audio | 33 | `category-repos/audio.json` |
@@ -513,7 +513,7 @@ Generated: `12/18/2026 04:55:17`
 | https://raw.githubusercontent.com/pffxivtools/ffxiv-bard-plugins-linux/main/pluginmaster.json | OK | 3 |
 | https://raw.githubusercontent.com/Phenrei/DalamudPlugins/main/repo.json | OK | 2 |
 | https://raw.githubusercontent.com/Pistachio-dev/CardsAgainsHyurmanity/master/Repo.json | OK | 1 |
-| https://raw.githubusercontent.com/Pistachio-dev/DalamudPluginRepository/main/repo.json | OK | 11 |
+| https://raw.githubusercontent.com/Pistachio-dev/DalamudPluginRepository/main/repo.json | OK | 12 |
 | https://raw.githubusercontent.com/Pistachio-dev/EnergySavingAltTab/master/Repo.json | OK | 1 |
 | https://raw.githubusercontent.com/Pistachio-dev/FFXIV_Autogardener/master/Repo.json | OK | 1 |
 | https://raw.githubusercontent.com/Pistachio-dev/FlashOnReadyCheck/master/Repo.json | OK | 1 |
@@ -739,7 +739,7 @@ Deduplication groups: **629**. The winner order remains version, Puni/author pro
 | AdventurerInNeed2 | 1.0.8.2 | 0 | FIRST_INPUT |
 | AetherCompassPreview | 1.6.4.0 | 0 | AUTHOR_MATCH |
 | AetherGotchi | 0.1.0.8 | 0 | HIGHEST_VERSION |
-| AetherLovePlugin | 2.8.0.0 | 0 | FIRST_INPUT |
+| AetherLovePlugin | 2.9.0.0 | 0 | HIGHEST_VERSION |
 | Aetherment | 0.8.10.0 | 0 | FIRST_INPUT |
 | AetherRemoteClient | 2.10.3.3 | 0 | FIRST_INPUT |
 | AethertekPluginManager | 0.0.0.8 | 0 | FIRST_INPUT |
@@ -762,7 +762,7 @@ Deduplication groups: **629**. The winner order remains version, Puni/author pro
 | Auracite | 1.8.1.3 | 0 | FIRST_INPUT |
 | Aurum | 0.0.16 | 0 | FIRST_INPUT |
 | AutoDailyTribes | 2.15.0.0 | 0 | FIRST_INPUT |
-| AutoDuty | 0.0.0.405 | 0 | FIRST_INPUT |
+| AutoDuty | 0.0.0.407 | 0 | FIRST_INPUT |
 | AutoFateGrind | 2.25.0.0 | 0 | FIRST_INPUT |
 | AutoFrontline | 1.6.0.0 | 0 | FIRST_INPUT |
 | Autogardener | 0.3.9.2 | 0 | FIRST_INPUT |

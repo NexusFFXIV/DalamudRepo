@@ -12,7 +12,7 @@
     ],
     "InternalName": "Chocoholic",
     "RepoUrl": "https://github.com/kawaii/Chocoholic",
-    "DownloadCount": 7535,
+    "DownloadCount": 7541,
     "LastUpdate": 1778089832,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/116/Chocoholic/versions/0.0.0.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/116/Chocoholic/versions/0.0.0.3/update/latest.zip",
@@ -30,7 +30,7 @@
     "Tags": [],
     "InternalName": "Dropbox",
     "RepoUrl": "https://github.com/kawaii/Dropbox",
-    "DownloadCount": 51652,
+    "DownloadCount": 51679,
     "LastUpdate": 1783980806,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/27/Dropbox/versions/1.0.2.15/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/27/Dropbox/versions/1.0.2.15/update/latest.zip",
@@ -43,6 +43,29 @@
     "TestingDalamudApiLevel": "15"
   },
   {
+    "Author": "kawaii",
+    "Name": "MeowNET",
+    "Punchline": "Multiboxing and IPC passthru, powered by cats.",
+    "Description": "MeowNET operates as a virtual party/lobby system to orchestrate many Dalamud plugins together and provide a platform for multiboxers.",
+    "Tags": [
+      "multibox",
+      "network",
+      "automation"
+    ],
+    "InternalName": "MeowNET",
+    "RepoUrl": "https://github.com/PunishXIV/MeowNET",
+    "DownloadCount": 68,
+    "LastUpdate": 1792858864,
+    "TestingAssemblyVersion": "0.0.0.2",
+    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/183/MeowNET/versions/0.0.0.2/install/testing.zip",
+    "TestingDalamudApiLevel": "15",
+    "IsTestingExclusive": true,
+    "AssemblyVersion": "0.0.0.2",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": ""
+  },
+  {
     "Author": "kawaii, NightmareXIV",
     "Name": "Hyperborea",
     "Punchline": "What if we GPosed in the Mordion Gaol?",
@@ -52,7 +75,7 @@
     ],
     "InternalName": "Hyperborea",
     "RepoUrl": "https://github.com/kawaii/Hyperborea",
-    "DownloadCount": 55073,
+    "DownloadCount": 55131,
     "LastUpdate": 1795988719,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/45/Hyperborea/versions/1.0.1.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/45/Hyperborea/versions/1.0.1.3/update/latest.zip",
@@ -67,28 +90,5 @@
     "ImageUrls": [
       "https://s3.puni.sh/media/plugin/45/image-qh8re4eb0f.png"
     ]
-  },
-  {
-    "Author": "kawaii",
-    "Name": "MeowNET",
-    "Punchline": "Multiboxing and IPC passthru, powered by cats.",
-    "Description": "MeowNET operates as a virtual party/lobby system to orchestrate many Dalamud plugins together and provide a platform for multiboxers.",
-    "Tags": [
-      "multibox",
-      "network",
-      "automation"
-    ],
-    "InternalName": "MeowNET",
-    "RepoUrl": "https://github.com/PunishXIV/MeowNET",
-    "DownloadCount": 67,
-    "LastUpdate": 1792858864,
-    "TestingAssemblyVersion": "0.0.0.2",
-    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/183/MeowNET/versions/0.0.0.2/install/testing.zip",
-    "TestingDalamudApiLevel": "15",
-    "IsTestingExclusive": true,
-    "AssemblyVersion": "0.0.0.2",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": ""
   }
 ]
