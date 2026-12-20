@@ -5,7 +5,7 @@
   "Description": "My own playground for plugin dev",
   "Changelog": "https://github.com/Tykku/ToshiBox/releases",
   "InternalName": "ToshiBox",
-  "AssemblyVersion": "7.5.7.1",
+  "AssemblyVersion": "7.5.8.2",
   "RepoUrl": "https://github.com/Tykku/ToshiBox",
   "ApplicableVersion": "any",
   "Tags": [
@@ -20,5 +20,5 @@
   "DownloadLinkTesting": "https://raw.githubusercontent.com/Tykku/ToshiBox/main/release/ToshiBox.zip",
   "DownloadLinkUpdate": "https://raw.githubusercontent.com/Tykku/ToshiBox/main/release/ToshiBox.zip",
   "DownloadCount": 0,
-  "LastUpdate": "1792357363"
+  "LastUpdate": "1797737569"
 }

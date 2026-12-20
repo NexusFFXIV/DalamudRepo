@@ -1,6 +1,6 @@
 # NexusFFXIV DalamudRepo – Build Report
 
-Generated: `12/19/2026 04:46:34`
+Generated: `12/20/2026 04:37:53`
 
 ## Outputs
 
@@ -513,7 +513,7 @@ Generated: `12/19/2026 04:46:34`
 | https://raw.githubusercontent.com/pffxivtools/ffxiv-bard-plugins-linux/main/pluginmaster.json | OK | 3 |
 | https://raw.githubusercontent.com/Phenrei/DalamudPlugins/main/repo.json | OK | 2 |
 | https://raw.githubusercontent.com/Pistachio-dev/CardsAgainsHyurmanity/master/Repo.json | OK | 1 |
-| https://raw.githubusercontent.com/Pistachio-dev/DalamudPluginRepository/main/repo.json | OK | 12 |
+| https://raw.githubusercontent.com/Pistachio-dev/DalamudPluginRepository/main/repo.json | OK | 10 |
 | https://raw.githubusercontent.com/Pistachio-dev/EnergySavingAltTab/master/Repo.json | OK | 1 |
 | https://raw.githubusercontent.com/Pistachio-dev/FFXIV_Autogardener/master/Repo.json | OK | 1 |
 | https://raw.githubusercontent.com/Pistachio-dev/FlashOnReadyCheck/master/Repo.json | OK | 1 |
@@ -723,7 +723,7 @@ Generated: `12/19/2026 04:46:34`
 
 ## Deduplication
 
-Deduplication groups: **629**. The winner order remains version, Puni/author provenance, upstream provenance, source priority, then deterministic input order.
+Deduplication groups: **628**. The winner order remains version, Puni/author provenance, upstream provenance, source priority, then deterministic input order.
 
 | Plugin | Winner version | Winner source priority | Winner reason |
 |---|---|---:|---|
@@ -735,7 +735,7 @@ Deduplication groups: **629**. The winner order remains version, Puni/author pro
 | ActionWheel | 0.1.2.0 | 0 | FIRST_INPUT |
 | ActiveVenueFinder | 2.2.0.1 | 0 | FIRST_INPUT |
 | AdRunner | 1.2.0.0 | 0 | FIRST_INPUT |
-| ADS | 2.1.0.9 | 0 | HIGHEST_VERSION |
+| ADS | 2.1.0.10 | 0 | HIGHEST_VERSION |
 | AdventurerInNeed2 | 1.0.8.2 | 0 | FIRST_INPUT |
 | AetherCompassPreview | 1.6.4.0 | 0 | AUTHOR_MATCH |
 | AetherGotchi | 0.1.0.8 | 0 | HIGHEST_VERSION |
