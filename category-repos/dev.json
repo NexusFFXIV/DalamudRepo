@@ -19,7 +19,7 @@
     "DownloadLinkUpdate": "https://github.com/xa-io/Aethertek-Plugin-Manager/releases/download/v0.0.0.8/latest.zip",
     "LastUpdate": 1794358196,
     "Changelog": "Aethertek Plugin Manager for Dalamud.",
-    "DownloadCount": 531,
+    "DownloadCount": 533,
     "RepoTitle": "XA",
     "SourceRepoName": "Aethertek-Plugin-Manager",
     "SourceRepoUrl": "https://github.com/xa-io/Aethertek-Plugin-Manager"
@@ -72,7 +72,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/Culprit/releases/download/v1.2.0/Culprit.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/Culprit/releases/download/v1.2.0/Culprit.zip",
-    "DownloadCount": 366,
+    "DownloadCount": 371,
     "LastUpdate": 1797285039
   },
   {
@@ -93,13 +93,13 @@
     ],
     "InternalName": "DalamudMCP",
     "RepoUrl": "https://github.com/NiGuangOwO/DalamudMCP",
-    "AssemblyVersion": "1.0.0.68",
+    "AssemblyVersion": "1.0.0.72",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "IconUrl": "https://raw.githubusercontent.com/NiGuangOwO/DalamudMCP/main/src/DalamudMCP/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudMCP/releases/download/v1.0.0.68/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudMCP/releases/download/v1.0.0.68/latest.zip",
-    "LastUpdate": "1796990758",
+    "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudMCP/releases/download/v1.0.0.72/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudMCP/releases/download/v1.0.0.72/latest.zip",
+    "LastUpdate": "1797683381",
     "DownloadCount": 0
   },
   {
@@ -125,7 +125,7 @@
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/dduck-public/master/icon.png",
     "DownloadLinkInstall": "https://github.com/McVaxius/dduck-public/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/dduck-public/releases/latest/download/latest.zip",
-    "DownloadCount": 1586,
+    "DownloadCount": 1603,
     "RepoTitle": "Dhog",
     "SourceRepoName": "dduck-public",
     "SourceRepoUrl": "https://github.com/McVaxius/dduck-public"
@@ -222,7 +222,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 31,
+    "DownloadCount": 33,
     "LastUpdate": 1796740700,
     "DownloadLinkInstall": "https://github.com/extrant/FFXIVNetworkPacketAnalysisTool/releases/latest/download/FFXIVNetworkPacketAnalysisTool.zip",
     "DownloadLinkUpdate": "https://github.com/extrant/FFXIVNetworkPacketAnalysisTool/releases/latest/download/FFXIVNetworkPacketAnalysisTool.zip",
@@ -313,7 +313,7 @@
     "DownloadLinkInstall": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
     "DownloadLinkTesting": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
     "DownloadLinkUpdate": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
-    "DownloadCount": 11746
+    "DownloadCount": 11779
   },
   {
     "Author": "Ankhito",
@@ -495,7 +495,7 @@
     "Name": "XA Zod",
     "InternalName": "XAZod",
     "RepoUrl": "https://github.com/xa-io/XA-Zod",
-    "AssemblyVersion": "0.0.0.13",
+    "AssemblyVersion": "0.0.0.14",
     "Punchline": "Aethertek's private early beta testing environment.",
     "Description": "XA Zod is Aethertek's private early beta testing environment for experimental features. Participation is arranged through the Aethertek community. Downloading the plugin does not grant private access, and features may remain private indefinitely.",
     "ApplicableVersion": "any",
@@ -503,17 +503,13 @@
     "AcceptsFeedback": false,
     "Tags": [
       "XA",
-      "beta",
-      "aethertek"
+      "beta"
     ],
-    "DownloadLinkInstall": "https://github.com/xa-io/XA-Zod/releases/download/v0.0.0.13/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/xa-io/XA-Zod/releases/download/v0.0.0.13/latest.zip",
-    "LastUpdate": 1797083441,
+    "DownloadLinkInstall": "https://github.com/xa-io/XA-Zod/releases/download/v0.0.0.14/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/xa-io/XA-Zod/releases/download/v0.0.0.14/latest.zip",
+    "LastUpdate": 1797705139,
     "Changelog": "XA Zod early beta access information.",
-    "DownloadCount": 348,
-    "RepoTitle": "XA",
-    "SourceRepoName": "XA-Zod",
-    "SourceRepoUrl": "https://github.com/xa-io/XA-Zod"
+    "DownloadCount": 348
   },
   {
     "Author": "Zeffuro",

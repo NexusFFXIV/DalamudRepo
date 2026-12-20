@@ -1,27 +1,28 @@
 [
   {
     "Author": "Valenth Siveria",
-    "Name": "AetherGotchi",
-    "Punchline": "BLEEP - I AM HUNGRY!",
-    "Description": "The AetherGotchi - Now it annoys you everywhere.",
+    "Name": "Shout Runner 2",
+    "Punchline": "Plan and run world-wide routes with visible progress.",
+    "Description": "/sr opens the node editor for physical DC, logical DC, world and city travel with speech, waiting, navigation and command actions.",
     "Tags": [
-      "pet",
-      "simulation"
+      "Automation",
+      "Macro",
+      "Teleport",
+      "Travel"
     ],
-    "InternalName": "AetherGotchi",
-    "RepoUrl": "github.com/NeoGriever/AetherGotchi",
-    "DownloadCount": 51,
-    "LastUpdate": 1797149144,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/191/AetherGotchi/versions/0.1.0.8/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/191/AetherGotchi/versions/0.1.0.8/update/latest.zip",
-    "AssemblyVersion": "0.1.0.8",
+    "InternalName": "ShoutRunner",
+    "RepoUrl": "https://github.com/NeoGriever/Shoutrunner",
+    "DownloadCount": 18,
+    "LastUpdate": 1797355918,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/195/ShoutRunner/versions/3.1.0.2/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/195/ShoutRunner/versions/3.1.0.2/update/latest.zip",
+    "AssemblyVersion": "3.1.0.2",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "v0.1.0.8\n\nNew Features\n\n- Raise multiple independent Gotchis simultaneously.\n- New setup wizard with design selection, scaling and live preview.\n- Rename individual Gotchis and customize their settings.\n- Configurable quiet hours and sleep schedules.\n- Added sound effects with individual sound controls and FFXIV volume integration.\n- Added automatic startup visibility settings.\n- New commands: /gotchi new, /gotchi start and /gotchi revive.\n\nGameplay & Balancing\n\n- Introduced an extended lifecycle with 20-hour eggs, 3–6-day baby stages and lifespans of several weeks or months.\n- Added Real Tamagotchi Behave to retain the original gameplay timing.\n- Rebalanced hunger, happiness, illness, aging and care requirements.\n- Improved offline progression and sleep transitions.\n- Added a new cleaning animation.\n\nImprovements & Fixes\n\n- Redesigned settings with global and individual configuration tabs.\n- Improved window positioning and overlapping device handling.\n- Added automatic migration of existing saves.\n- Optimized simulation performance and reduced unnecessary memory allocations.\n- Centralized gameplay rules for easier future balancing.\n- Added English and German update announcements.",
-    "IconUrl": "https://puni.sh/api/plugins/icon/191",
+    "Changelog": "- Added a global Finish routine shared across all presets.\n- Added a dedicated Finish tab with the same node editor as Route.\n- Added a default Finish routine with a five-second pause followed by Home World travel.\n- Added Lifestream destinations for inns, Grand Companies, market boards, housing, workshops and Island Sanctuary.\n- Added AutoRetainer character selection and relogging.\n- Added AutoRetainer Auto Mode and Multimode integration.\n- Added logout to the title screen, restart and configurable pause actions.\n- Added automatic /echo protection for commands without a leading slash.\n- Added a confirmation dialog when disabling /echo protection.\n- Redesigned the preset management toolbar.\n- Added support for duplicate preset names using unique internal IDs.\n- Added quick preset creation with the default name “Empty Preset”.\n- Changed startup behavior to leave no preset selected.\n- Added /sr run <preset name> support, including names with spaces.\n- Redesigned the node toolbar with a toggleable Add menu.\n- Added individual node controls for deletion, duplication and reordering.\n- Improved bulk selection controls and node indentation.",
+    "IconUrl": "https://puni.sh/api/plugins/icon/195",
     "ImageUrls": [
-      "https://s3.puni.sh/media/plugin/191/image-iozjuf3ui4g.png",
-      "https://s3.puni.sh/media/plugin/191/image-upd4bzifj5d.png"
+      "https://s3.puni.sh/media/plugin/195/image-rr19efqt9j.png"
     ]
   },
   {
@@ -36,7 +37,7 @@
     ],
     "InternalName": "BlackJackButtler",
     "RepoUrl": "https://github.com/NeoGriever/BlackJackButtler",
-    "DownloadCount": 3562,
+    "DownloadCount": 3570,
     "LastUpdate": 1793650826,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/118/BlackJackButtler/versions/2.0.0.6/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/118/BlackJackButtler/versions/2.0.0.6/update/latest.zip",
@@ -59,57 +60,27 @@
   },
   {
     "Author": "Valenth Siveria",
-    "Name": "Shout Runner 2",
-    "Punchline": "Plan and run world-wide routes with visible progress.",
-    "Description": "/sr opens the node editor for physical DC, logical DC, world and city travel with speech, waiting, navigation and command actions.",
+    "Name": "AetherGotchi",
+    "Punchline": "BLEEP - I AM HUNGRY!",
+    "Description": "The AetherGotchi - Now it annoys you everywhere.",
     "Tags": [
-      "Automation",
-      "Macro",
-      "Teleport",
-      "Travel"
+      "pet",
+      "simulation"
     ],
-    "InternalName": "ShoutRunner",
-    "RepoUrl": "https://github.com/NeoGriever/Shoutrunner",
-    "DownloadCount": 14,
-    "LastUpdate": 1797355918,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/195/ShoutRunner/versions/3.1.0.2/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/195/ShoutRunner/versions/3.1.0.2/update/latest.zip",
-    "AssemblyVersion": "3.1.0.2",
+    "InternalName": "AetherGotchi",
+    "RepoUrl": "github.com/NeoGriever/AetherGotchi",
+    "DownloadCount": 52,
+    "LastUpdate": 1797149144,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/191/AetherGotchi/versions/0.1.0.8/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/191/AetherGotchi/versions/0.1.0.8/update/latest.zip",
+    "AssemblyVersion": "0.1.0.8",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "- Added a global Finish routine shared across all presets.\n- Added a dedicated Finish tab with the same node editor as Route.\n- Added a default Finish routine with a five-second pause followed by Home World travel.\n- Added Lifestream destinations for inns, Grand Companies, market boards, housing, workshops and Island Sanctuary.\n- Added AutoRetainer character selection and relogging.\n- Added AutoRetainer Auto Mode and Multimode integration.\n- Added logout to the title screen, restart and configurable pause actions.\n- Added automatic /echo protection for commands without a leading slash.\n- Added a confirmation dialog when disabling /echo protection.\n- Redesigned the preset management toolbar.\n- Added support for duplicate preset names using unique internal IDs.\n- Added quick preset creation with the default name “Empty Preset”.\n- Changed startup behavior to leave no preset selected.\n- Added /sr run <preset name> support, including names with spaces.\n- Redesigned the node toolbar with a toggleable Add menu.\n- Added individual node controls for deletion, duplication and reordering.\n- Improved bulk selection controls and node indentation.",
-    "IconUrl": "https://puni.sh/api/plugins/icon/195",
+    "Changelog": "v0.1.0.8\n\nNew Features\n\n- Raise multiple independent Gotchis simultaneously.\n- New setup wizard with design selection, scaling and live preview.\n- Rename individual Gotchis and customize their settings.\n- Configurable quiet hours and sleep schedules.\n- Added sound effects with individual sound controls and FFXIV volume integration.\n- Added automatic startup visibility settings.\n- New commands: /gotchi new, /gotchi start and /gotchi revive.\n\nGameplay & Balancing\n\n- Introduced an extended lifecycle with 20-hour eggs, 3–6-day baby stages and lifespans of several weeks or months.\n- Added Real Tamagotchi Behave to retain the original gameplay timing.\n- Rebalanced hunger, happiness, illness, aging and care requirements.\n- Improved offline progression and sleep transitions.\n- Added a new cleaning animation.\n\nImprovements & Fixes\n\n- Redesigned settings with global and individual configuration tabs.\n- Improved window positioning and overlapping device handling.\n- Added automatic migration of existing saves.\n- Optimized simulation performance and reduced unnecessary memory allocations.\n- Centralized gameplay rules for easier future balancing.\n- Added English and German update announcements.",
+    "IconUrl": "https://puni.sh/api/plugins/icon/191",
     "ImageUrls": [
-      "https://s3.puni.sh/media/plugin/195/image-rr19efqt9j.png"
-    ]
-  },
-  {
-    "Author": "Valenth Siveria",
-    "Name": "Throw Crap Out",
-    "Punchline": "Don't carry your old stuff around",
-    "Description": "Wiht ThrowCrapOut (/tco) you can sort, clear out and free your Space in your Armoury. It allows you to sort your Armoury and pull out Gear not assigned to a Gearset.\n\n\nFeatures:\n- Sort = Just sorts your Gear in your Armoury by Item Level descending.\n- Split = Basically like Sort, but moving Non-Gearset Gear to the end Slots of each Category.\n- Clear = Pulls out your Non-Gearset Gear out of your Armoury to your Inventory.\n\nAllows to clear out one category by another (default) or just taking the highest Item Level of Non-Gearset Gear one after another across the Categories to your Inventory.\n\n\nDefine a limit of free Inventory Space to keep, if you have way too much old gear stuff in your Armoury.\n\n\nDefine, which Categories should be handled, and which not.\n\n\nVisual feedback for the sorting. Never guess anymore, how unsorted and chaotic your Armoury maybe looks like. TCO will take care of it.\n\n\nCommands:\n\n\n- /tco\n- /tco settings\n- /tco sort\n- /tco split\n- /tco clear\n\n\nLanguage support for the 4 main Languages.",
-    "Tags": [
-      "armoury",
-      "cleanup",
-      "inventory",
-      "sorting",
-      "gear"
-    ],
-    "InternalName": "ThrowCrapOut",
-    "RepoUrl": "https://github.com/NeoGriever/ThrowCrapOut/",
-    "DownloadCount": 464,
-    "LastUpdate": 1797522769,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/182/ThrowCrapOut/versions/0.6.0.7/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/182/ThrowCrapOut/versions/0.6.0.7/update/latest.zip",
-    "AssemblyVersion": "0.6.0.7",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "0.6.0.7: Log copy implementation and possible sort stuck fix",
-    "IconUrl": "https://puni.sh/api/plugins/icon/182",
-    "ImageUrls": [
-      "https://s3.puni.sh/media/plugin/182/image-rm6a1mjx2dn.png",
-      "https://s3.puni.sh/media/plugin/182/image-53qrvt3xkis.png",
-      "https://s3.puni.sh/media/plugin/182/image-biyxigl53tm.png"
+      "https://s3.puni.sh/media/plugin/191/image-iozjuf3ui4g.png",
+      "https://s3.puni.sh/media/plugin/191/image-upd4bzifj5d.png"
     ]
   },
   {
@@ -125,7 +96,7 @@
     ],
     "InternalName": "GreetyGreeter",
     "RepoUrl": "https://github.com/NeoGriever/GreetyGreeter",
-    "DownloadCount": 9,
+    "DownloadCount": 10,
     "LastUpdate": 1797185819,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/194/GreetyGreeter/versions/1.0.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/194/GreetyGreeter/versions/1.0.0.0/update/latest.zip",
@@ -216,7 +187,7 @@
     ],
     "InternalName": "Saru",
     "RepoUrl": "https://github.com/NeoGriever/Saru",
-    "DownloadCount": 293,
+    "DownloadCount": 294,
     "LastUpdate": 1790295491,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/179/Saru/versions/1.0.3.5/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/179/Saru/versions/1.0.3.5/update/latest.zip",
@@ -228,5 +199,34 @@
     "DownloadLinkTesting": "https://puni.sh/api/plugins/download/179/Saru/versions/1.0.3.8/install/testing.zip",
     "TestingDalamudApiLevel": "15",
     "IconUrl": "https://puni.sh/api/plugins/icon/179"
+  },
+  {
+    "Author": "Valenth Siveria",
+    "Name": "Throw Crap Out",
+    "Punchline": "Don't carry your old stuff around",
+    "Description": "Wiht ThrowCrapOut (/tco) you can sort, clear out and free your Space in your Armoury. It allows you to sort your Armoury and pull out Gear not assigned to a Gearset.\n\n\nFeatures:\n- Sort = Just sorts your Gear in your Armoury by Item Level descending.\n- Split = Basically like Sort, but moving Non-Gearset Gear to the end Slots of each Category.\n- Clear = Pulls out your Non-Gearset Gear out of your Armoury to your Inventory.\n\nAllows to clear out one category by another (default) or just taking the highest Item Level of Non-Gearset Gear one after another across the Categories to your Inventory.\n\n\nDefine a limit of free Inventory Space to keep, if you have way too much old gear stuff in your Armoury.\n\n\nDefine, which Categories should be handled, and which not.\n\n\nVisual feedback for the sorting. Never guess anymore, how unsorted and chaotic your Armoury maybe looks like. TCO will take care of it.\n\n\nCommands:\n\n\n- /tco\n- /tco settings\n- /tco sort\n- /tco split\n- /tco clear\n\n\nLanguage support for the 4 main Languages.",
+    "Tags": [
+      "armoury",
+      "cleanup",
+      "inventory",
+      "sorting",
+      "gear"
+    ],
+    "InternalName": "ThrowCrapOut",
+    "RepoUrl": "https://github.com/NeoGriever/ThrowCrapOut/",
+    "DownloadCount": 474,
+    "LastUpdate": 1797522769,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/182/ThrowCrapOut/versions/0.6.0.7/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/182/ThrowCrapOut/versions/0.6.0.7/update/latest.zip",
+    "AssemblyVersion": "0.6.0.7",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "0.6.0.7: Log copy implementation and possible sort stuck fix",
+    "IconUrl": "https://puni.sh/api/plugins/icon/182",
+    "ImageUrls": [
+      "https://s3.puni.sh/media/plugin/182/image-rm6a1mjx2dn.png",
+      "https://s3.puni.sh/media/plugin/182/image-53qrvt3xkis.png",
+      "https://s3.puni.sh/media/plugin/182/image-biyxigl53tm.png"
+    ]
   }
 ]
