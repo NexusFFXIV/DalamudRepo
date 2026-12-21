@@ -3,6 +3,7 @@
   "Name": "PlayerSync",
   "InternalName": "MareSempiterne",
   "AssemblyVersion": "1.15.6.4",
+  "TestingAssemblyVersion": "1.15.6.12",
   "Description": "This plugin will synchronize your Penumbra mods and current Glamourer state with other paired clients automatically.",
   "ApplicableVersion": "any",
   "RepoUrl": "",
@@ -10,6 +11,7 @@
     "customization"
   ],
   "DalamudApiLevel": 15,
+  "TestingDalamudApiLevel": 15,
   "LoadRequiredState": 0,
   "LoadSync": false,
   "CanUnloadAsync": false,

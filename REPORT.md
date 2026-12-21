@@ -1,25 +1,25 @@
 # NexusFFXIV DalamudRepo – Build Report
 
-Generated: `12/20/2026 04:37:53`
+Generated: `12/21/2026 05:02:58`
 
 ## Outputs
 
 | File | Entries | Status |
 |---|---:|---|
 | `external-repo.json` | 0 | OK |
-| `gen-repo.json` | 766 | OK |
+| `gen-repo.json` | 767 | OK |
 | `common-repo.json` | 104 | OK |
 | `pluginmaster.json` | 1 | OK |
 | `puni-repos-runtime.yml (runtime source)` | 93 | OK |
 | `aetheryte-repos-runtime.yml (runtime source)` | 307 | OK |
 | `all-repo.json` | 442 | OK |
-| `full-repo.json` | 768 | OK |
+| `full-repo.json` | 769 | OK |
 | `category-repos/combat.json` | 152 | OK |
 | `category-repos/glamour.json` | 212 | OK |
 | `category-repos/automation.json` | 283 | OK |
 | `category-repos/crafting.json` | 68 | OK |
 | `category-repos/qol.json` | 370 | OK |
-| `category-repos/social.json` | 138 | OK |
+| `category-repos/social.json` | 139 | OK |
 | `category-repos/housing.json` | 32 | OK |
 | `category-repos/audio.json` | 33 | OK |
 | `category-repos/dev.json` | 22 | OK |
@@ -35,7 +35,7 @@ Generated: `12/20/2026 04:37:53`
 | automation | 283 | `category-repos/automation.json` |
 | crafting | 68 | `category-repos/crafting.json` |
 | qol | 370 | `category-repos/qol.json` |
-| social | 138 | `category-repos/social.json` |
+| social | 139 | `category-repos/social.json` |
 | housing | 32 | `category-repos/housing.json` |
 | audio | 33 | `category-repos/audio.json` |
 | dev | 22 | `category-repos/dev.json` |
@@ -735,7 +735,7 @@ Deduplication groups: **628**. The winner order remains version, Puni/author pro
 | ActionWheel | 0.1.2.0 | 0 | FIRST_INPUT |
 | ActiveVenueFinder | 2.2.0.1 | 0 | FIRST_INPUT |
 | AdRunner | 1.2.0.0 | 0 | FIRST_INPUT |
-| ADS | 2.1.0.10 | 0 | HIGHEST_VERSION |
+| ADS | 2.1.0.11 | 0 | HIGHEST_VERSION |
 | AdventurerInNeed2 | 1.0.8.2 | 0 | FIRST_INPUT |
 | AetherCompassPreview | 1.6.4.0 | 0 | AUTHOR_MATCH |
 | AetherGotchi | 0.1.0.8 | 0 | HIGHEST_VERSION |
