@@ -1,28 +1,27 @@
 [
   {
     "Author": "Valenth Siveria",
-    "Name": "Shout Runner 2",
-    "Punchline": "Plan and run world-wide routes with visible progress.",
-    "Description": "/sr opens the node editor for physical DC, logical DC, world and city travel with speech, waiting, navigation and command actions.",
+    "Name": "AetherGotchi",
+    "Punchline": "BLEEP - I AM HUNGRY!",
+    "Description": "The AetherGotchi - Now it annoys you everywhere.",
     "Tags": [
-      "Automation",
-      "Macro",
-      "Teleport",
-      "Travel"
+      "pet",
+      "simulation"
     ],
-    "InternalName": "ShoutRunner",
-    "RepoUrl": "https://github.com/NeoGriever/Shoutrunner",
-    "DownloadCount": 21,
-    "LastUpdate": 1797355918,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/195/ShoutRunner/versions/3.1.0.2/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/195/ShoutRunner/versions/3.1.0.2/update/latest.zip",
-    "AssemblyVersion": "3.1.0.2",
+    "InternalName": "AetherGotchi",
+    "RepoUrl": "github.com/NeoGriever/AetherGotchi",
+    "DownloadCount": 59,
+    "LastUpdate": 1797149144,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/191/AetherGotchi/versions/0.1.0.8/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/191/AetherGotchi/versions/0.1.0.8/update/latest.zip",
+    "AssemblyVersion": "0.1.0.8",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "- Added a global Finish routine shared across all presets.\n- Added a dedicated Finish tab with the same node editor as Route.\n- Added a default Finish routine with a five-second pause followed by Home World travel.\n- Added Lifestream destinations for inns, Grand Companies, market boards, housing, workshops and Island Sanctuary.\n- Added AutoRetainer character selection and relogging.\n- Added AutoRetainer Auto Mode and Multimode integration.\n- Added logout to the title screen, restart and configurable pause actions.\n- Added automatic /echo protection for commands without a leading slash.\n- Added a confirmation dialog when disabling /echo protection.\n- Redesigned the preset management toolbar.\n- Added support for duplicate preset names using unique internal IDs.\n- Added quick preset creation with the default name “Empty Preset”.\n- Changed startup behavior to leave no preset selected.\n- Added /sr run <preset name> support, including names with spaces.\n- Redesigned the node toolbar with a toggleable Add menu.\n- Added individual node controls for deletion, duplication and reordering.\n- Improved bulk selection controls and node indentation.",
-    "IconUrl": "https://puni.sh/api/plugins/icon/195",
+    "Changelog": "v0.1.0.8\n\nNew Features\n\n- Raise multiple independent Gotchis simultaneously.\n- New setup wizard with design selection, scaling and live preview.\n- Rename individual Gotchis and customize their settings.\n- Configurable quiet hours and sleep schedules.\n- Added sound effects with individual sound controls and FFXIV volume integration.\n- Added automatic startup visibility settings.\n- New commands: /gotchi new, /gotchi start and /gotchi revive.\n\nGameplay & Balancing\n\n- Introduced an extended lifecycle with 20-hour eggs, 3–6-day baby stages and lifespans of several weeks or months.\n- Added Real Tamagotchi Behave to retain the original gameplay timing.\n- Rebalanced hunger, happiness, illness, aging and care requirements.\n- Improved offline progression and sleep transitions.\n- Added a new cleaning animation.\n\nImprovements & Fixes\n\n- Redesigned settings with global and individual configuration tabs.\n- Improved window positioning and overlapping device handling.\n- Added automatic migration of existing saves.\n- Optimized simulation performance and reduced unnecessary memory allocations.\n- Centralized gameplay rules for easier future balancing.\n- Added English and German update announcements.",
+    "IconUrl": "https://puni.sh/api/plugins/icon/191",
     "ImageUrls": [
-      "https://s3.puni.sh/media/plugin/195/image-rr19efqt9j.png"
+      "https://s3.puni.sh/media/plugin/191/image-iozjuf3ui4g.png",
+      "https://s3.puni.sh/media/plugin/191/image-upd4bzifj5d.png"
     ]
   },
   {
@@ -37,7 +36,7 @@
     ],
     "InternalName": "BlackJackButtler",
     "RepoUrl": "https://github.com/NeoGriever/BlackJackButtler",
-    "DownloadCount": 3571,
+    "DownloadCount": 3575,
     "LastUpdate": 1793650826,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/118/BlackJackButtler/versions/2.0.0.6/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/118/BlackJackButtler/versions/2.0.0.6/update/latest.zip",
@@ -60,27 +59,28 @@
   },
   {
     "Author": "Valenth Siveria",
-    "Name": "AetherGotchi",
-    "Punchline": "BLEEP - I AM HUNGRY!",
-    "Description": "The AetherGotchi - Now it annoys you everywhere.",
+    "Name": "Shout Runner 2",
+    "Punchline": "Plan and run world-wide routes with visible progress.",
+    "Description": "/sr opens the node editor for physical DC, logical DC, world and city travel with speech, waiting, navigation and command actions.",
     "Tags": [
-      "pet",
-      "simulation"
+      "Automation",
+      "Macro",
+      "Teleport",
+      "Travel"
     ],
-    "InternalName": "AetherGotchi",
-    "RepoUrl": "github.com/NeoGriever/AetherGotchi",
-    "DownloadCount": 53,
-    "LastUpdate": 1797149144,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/191/AetherGotchi/versions/0.1.0.8/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/191/AetherGotchi/versions/0.1.0.8/update/latest.zip",
-    "AssemblyVersion": "0.1.0.8",
+    "InternalName": "ShoutRunner",
+    "RepoUrl": "https://github.com/NeoGriever/Shoutrunner",
+    "DownloadCount": 25,
+    "LastUpdate": 1797355918,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/195/ShoutRunner/versions/3.1.0.2/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/195/ShoutRunner/versions/3.1.0.2/update/latest.zip",
+    "AssemblyVersion": "3.1.0.2",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "v0.1.0.8\n\nNew Features\n\n- Raise multiple independent Gotchis simultaneously.\n- New setup wizard with design selection, scaling and live preview.\n- Rename individual Gotchis and customize their settings.\n- Configurable quiet hours and sleep schedules.\n- Added sound effects with individual sound controls and FFXIV volume integration.\n- Added automatic startup visibility settings.\n- New commands: /gotchi new, /gotchi start and /gotchi revive.\n\nGameplay & Balancing\n\n- Introduced an extended lifecycle with 20-hour eggs, 3–6-day baby stages and lifespans of several weeks or months.\n- Added Real Tamagotchi Behave to retain the original gameplay timing.\n- Rebalanced hunger, happiness, illness, aging and care requirements.\n- Improved offline progression and sleep transitions.\n- Added a new cleaning animation.\n\nImprovements & Fixes\n\n- Redesigned settings with global and individual configuration tabs.\n- Improved window positioning and overlapping device handling.\n- Added automatic migration of existing saves.\n- Optimized simulation performance and reduced unnecessary memory allocations.\n- Centralized gameplay rules for easier future balancing.\n- Added English and German update announcements.",
-    "IconUrl": "https://puni.sh/api/plugins/icon/191",
+    "Changelog": "- Added a global Finish routine shared across all presets.\n- Added a dedicated Finish tab with the same node editor as Route.\n- Added a default Finish routine with a five-second pause followed by Home World travel.\n- Added Lifestream destinations for inns, Grand Companies, market boards, housing, workshops and Island Sanctuary.\n- Added AutoRetainer character selection and relogging.\n- Added AutoRetainer Auto Mode and Multimode integration.\n- Added logout to the title screen, restart and configurable pause actions.\n- Added automatic /echo protection for commands without a leading slash.\n- Added a confirmation dialog when disabling /echo protection.\n- Redesigned the preset management toolbar.\n- Added support for duplicate preset names using unique internal IDs.\n- Added quick preset creation with the default name “Empty Preset”.\n- Changed startup behavior to leave no preset selected.\n- Added /sr run <preset name> support, including names with spaces.\n- Redesigned the node toolbar with a toggleable Add menu.\n- Added individual node controls for deletion, duplication and reordering.\n- Improved bulk selection controls and node indentation.",
+    "IconUrl": "https://puni.sh/api/plugins/icon/195",
     "ImageUrls": [
-      "https://s3.puni.sh/media/plugin/191/image-iozjuf3ui4g.png",
-      "https://s3.puni.sh/media/plugin/191/image-upd4bzifj5d.png"
+      "https://s3.puni.sh/media/plugin/195/image-rr19efqt9j.png"
     ]
   },
   {
@@ -96,7 +96,7 @@
     ],
     "InternalName": "GreetyGreeter",
     "RepoUrl": "https://github.com/NeoGriever/GreetyGreeter",
-    "DownloadCount": 11,
+    "DownloadCount": 14,
     "LastUpdate": 1797185819,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/194/GreetyGreeter/versions/1.0.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/194/GreetyGreeter/versions/1.0.0.0/update/latest.zip",
@@ -117,7 +117,7 @@
     ],
     "InternalName": "Burnout",
     "RepoUrl": "https://github.com/NeoGriever/Burnout",
-    "DownloadCount": 453,
+    "DownloadCount": 457,
     "LastUpdate": 1780417356,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/123/Burnout/versions/1.0.0.1/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/123/Burnout/versions/1.0.0.1/update/latest.zip",
@@ -140,7 +140,7 @@
     ],
     "InternalName": "ActiveVenueFinder",
     "RepoUrl": "https://github.com/NeoGriever/ActiveVenueFinder",
-    "DownloadCount": 1209,
+    "DownloadCount": 1211,
     "LastUpdate": 1791940244,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/129/ActiveVenueFinder/versions/2.2.0.1/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/129/ActiveVenueFinder/versions/2.2.0.1/update/latest.zip",
@@ -165,7 +165,7 @@
     ],
     "InternalName": "IAmReady",
     "RepoUrl": "https://github.com/NeoGriever/IAmReady",
-    "DownloadCount": 391,
+    "DownloadCount": 396,
     "LastUpdate": 1778900353,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/121/IAmReady/versions/1.1.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/121/IAmReady/versions/1.1.0.0/update/latest.zip",
@@ -174,31 +174,6 @@
     "DalamudApiLevel": "15",
     "Changelog": "API15 finally",
     "IconUrl": "https://puni.sh/api/plugins/icon/121"
-  },
-  {
-    "Author": "Valenth Siveria",
-    "Name": "Saru",
-    "Punchline": "JavaScript automation scripts and collected object information.",
-    "Description": "/saru opens the Saru workspace. /saru start <scriptname> starts a script and /saru stop stops all running scripts.",
-    "Tags": [
-      "Scripts",
-      "JavaScript",
-      "Automation"
-    ],
-    "InternalName": "Saru",
-    "RepoUrl": "https://github.com/NeoGriever/Saru",
-    "DownloadCount": 294,
-    "LastUpdate": 1790295491,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/179/Saru/versions/1.0.3.5/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/179/Saru/versions/1.0.3.5/update/latest.zip",
-    "AssemblyVersion": "1.0.3.5",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "Fix some Plugin-reload-related issues of accessing Saucy and Chocoholic at runtime.",
-    "TestingAssemblyVersion": "1.0.3.8",
-    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/179/Saru/versions/1.0.3.8/install/testing.zip",
-    "TestingDalamudApiLevel": "15",
-    "IconUrl": "https://puni.sh/api/plugins/icon/179"
   },
   {
     "Author": "Valenth Siveria",
@@ -214,7 +189,7 @@
     ],
     "InternalName": "ThrowCrapOut",
     "RepoUrl": "https://github.com/NeoGriever/ThrowCrapOut/",
-    "DownloadCount": 488,
+    "DownloadCount": 503,
     "LastUpdate": 1797522769,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/182/ThrowCrapOut/versions/0.6.0.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/182/ThrowCrapOut/versions/0.6.0.7/update/latest.zip",
@@ -228,5 +203,30 @@
       "https://s3.puni.sh/media/plugin/182/image-53qrvt3xkis.png",
       "https://s3.puni.sh/media/plugin/182/image-biyxigl53tm.png"
     ]
+  },
+  {
+    "Author": "Valenth Siveria",
+    "Name": "Saru",
+    "Punchline": "JavaScript automation scripts and collected object information.",
+    "Description": "/saru opens the Saru workspace. /saru start <scriptname> starts a script and /saru stop stops all running scripts.",
+    "Tags": [
+      "Scripts",
+      "JavaScript",
+      "Automation"
+    ],
+    "InternalName": "Saru",
+    "RepoUrl": "https://github.com/NeoGriever/Saru",
+    "DownloadCount": 296,
+    "LastUpdate": 1790295491,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/179/Saru/versions/1.0.3.5/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/179/Saru/versions/1.0.3.5/update/latest.zip",
+    "AssemblyVersion": "1.0.3.5",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "Fix some Plugin-reload-related issues of accessing Saucy and Chocoholic at runtime.",
+    "TestingAssemblyVersion": "1.0.3.8",
+    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/179/Saru/versions/1.0.3.8/install/testing.zip",
+    "TestingDalamudApiLevel": "15",
+    "IconUrl": "https://puni.sh/api/plugins/icon/179"
   }
 ]

@@ -45,7 +45,7 @@
     "Name": "Aetherfit",
     "InternalName": "Aetherfit",
     "TestingAssemblyVersion": "1.5.2610.453",
-    "AssemblyVersion": "1.6.2611.500",
+    "AssemblyVersion": "1.6.2612.504",
     "Description": "A custom simple frontend for applying designs from Glamourer. Lets you browse and apply designs, and optionally upload your own images to more easily be able to decide on which design to wear.",
     "IconUrl": "https://raw.githubusercontent.com/Kussie/Aetherfit/master/Data/icon-square.png",
     "RepoUrl": "https://github.com/Kussie/Aetherfit",
@@ -72,8 +72,8 @@
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://github.com/Kussie/Aetherfit/releases/latest/download/latest-stable.zip",
     "DownloadLinkTesting": "https://github.com/Kussie/Aetherfit/releases/download/testing-1.5.2610.453/latest-testing.zip",
-    "DownloadCount": 4711,
-    "LastUpdate": 1795746567,
+    "DownloadCount": 5081,
+    "LastUpdate": 1797904629,
     "Punchline": "An alternative simple frontend for Glamourer, because glamour is the real endgame.",
     "AcceptsFeedback": true,
     "LoadRequiredState": 0,
@@ -88,7 +88,7 @@
     "Author": "Sevii",
     "DalamudApiLevel": 15,
     "Description": "Auto updates mods and allows for more customization such as color and compositing onto other files",
-    "DownloadCount": 275318,
+    "DownloadCount": 275359,
     "DownloadLinkInstall": "https://aetherment.sevii.dev/plugin/install",
     "DownloadLinkTesting": "https://aetherment.sevii.dev/plugin/install",
     "DownloadLinkUpdate": "https://aetherment.sevii.dev/plugin/update",
@@ -377,7 +377,7 @@
     ],
     "InternalName": "ARControl",
     "RepoUrl": "https://github.com/zbee/ARC",
-    "DownloadCount": 4706,
+    "DownloadCount": 4713,
     "LastUpdate": 1787594633,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/99/ARControl/versions/8.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/99/ARControl/versions/8.7/update/latest.zip",
@@ -530,14 +530,14 @@
     ],
     "InternalName": "AutoDuty",
     "RepoUrl": "https://github.com/erdelf/AutoDuty",
-    "DownloadCount": 2569110,
-    "LastUpdate": 1797609150,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.407/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.407/update/latest.zip",
-    "AssemblyVersion": "0.0.0.407",
+    "DownloadCount": 2581051,
+    "LastUpdate": 1797845216,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.408/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.408/update/latest.zip",
+    "AssemblyVersion": "0.0.0.408",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "## What's Changed\r\n* fix rotation plugin check by @erdelf in https://github.com/erdelf/AutoDuty/pull/674\r\n\r\n\r\n**Full Changelog**: https://github.com/erdelf/AutoDuty/compare/0.0.0.406...0.0.0.407",
+    "Changelog": "## What's Changed\r\n* fix queueing for duties with special chars by @erdelf in https://github.com/erdelf/AutoDuty/pull/675\r\n\r\n\r\n**Full Changelog**: https://github.com/erdelf/AutoDuty/compare/0.0.0.407...0.0.0.408",
     "TestingAssemblyVersion": "0.0.0.393",
     "DownloadLinkTesting": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.393/install/testing.zip",
     "TestingDalamudApiLevel": "15",
@@ -682,7 +682,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadCount": 266,
+    "DownloadCount": 267,
     "LoadPriority": 0,
     "DownloadLinkInstall": "https://github.com/NeXzRo/BetterTargetingSystemPvP/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/NeXzRo/BetterTargetingSystemPvP/releases/latest/download/latest.zip",
@@ -703,7 +703,7 @@
     "Author": "McVaxius",
     "Name": "God Mod Companion",
     "InternalName": "BMRVariantLoader",
-    "AssemblyVersion": "3.4.0.0",
+    "AssemblyVersion": "3.4.0.1",
     "Description": "Encounter additions, Praetorium timelines, bundled cooldown plans and GMC's own AethertekUI encounter browser. Enable either GodMod or BossModReborn; GMC selects the active backend and its matching bundled module pack, preferring GodMod if both are active. Enable only one backend because they share native IPC names. Each backend retains its native settings, autorotation and AI windows; GMC does not inject their UI. Includes RotationSolverReborn-derived PvP rotations (LGPL-3.0-or-later); component licenses are in Notices.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -720,10 +720,10 @@
     "Punchline": "Experimental encounters, plans and tools for GodMod or BossModReborn",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/McVaxius/BMRVariantLoader-Public",
-    "DownloadLinkInstall": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v3.4.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v3.4.0.0/latest.zip",
+    "DownloadLinkInstall": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v3.4.0.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v3.4.0.1/latest.zip",
     "DownloadCountBasis": "bmr-package-v1",
-    "DownloadCount": 7166,
+    "DownloadCount": 7324,
     "RepoTitle": "Dhog",
     "SourceRepoName": "BMRVariantLoader-Public",
     "SourceRepoUrl": "https://github.com/McVaxius/BMRVariantLoader-Public"
@@ -808,7 +808,7 @@
     "Tags": [],
     "InternalName": "BossMod",
     "RepoUrl": "https://github.com/awgil/ffxiv_bossmod",
-    "DownloadCount": 3080602,
+    "DownloadCount": 3083315,
     "LastUpdate": 1797618925,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.29/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.29/update/latest.zip",
@@ -856,7 +856,7 @@
     "IconUrl": "https://raw.githubusercontent.com/Kyuuso/dalamud-plugins/main/plugins/BozjaSuite/images/icon.png",
     "TestingChangelog": "0.7.18, changes since 0.7.13:\n- Automation, trials: the end date is now checked every 5 seconds instead of once a minute, so the automation stops within 5 seconds of the end; before, it could run up to a minute past it. At the end, chat says \"Automation has stopped\" only when a run was going. On another character, chat now says the package is for another character and that automation is not available there, instead of \"Automation has stopped\".\n- Automation, trials: a trial package is now issued for one character. The locked Automation tab shows that character's trial code with a Copy button; send it when you ask for a trial. On another character the package does not load, and if you switch characters while it runs, the automation stops and chat says why. Packages without an end date work as before. 0.7.16 bound trials to the game account instead, but since patch 7.2 the game shows each character a different account id, so that check could not work.\n- Automation, access: an access package can now carry an end date, for trials. The Automation tab shows when it ends, chat warns an hour and ten minutes before, and at the end the automation stops and the tab says the trial ended. The date is checked against the game server's clock, so changing the PC clock or skipping plugin updates does not move it. Packages without an end date work as before.\n- Relic tab, travel in Radz-at-Han: attuning the city's last aethernet shard opens a talk window (\"You have attuned yourself to all the Aethernet shards in Radz-at-Han\") that waits for a click, and the trip to Gerolt stopped there. The trip now clicks through it.\n- Relic tab, travel in cities: the trip now takes the aethernet when that saves a long walk, even when you are not standing at a crystal. It goes to the aetheryte or shard nearest you, attunes it if you have not, and hops to the shard nearest the NPC. A shard next to the NPC that you have not attuned is attuned on the way, so the next trip can hop. Before, the hop only happened right after a teleport and next to a crystal, and the city's own aetheryte never counted: in Radz-at-Han the trip from Jubrunnah to Gerolt ran 193 yalms with the aetheryte 27 yalms away. If something goes wrong at a shard, the trip walks on. Not tested in game yet.",
     "Changelog": "0.1.1, changes since 0.1.0:\n- Once per game session, a little after you log in, a chat line says how to switch to the testing builds. They get fixes and new features several times a week (testing is at 0.7.14 now), while this release build is updated only now and then. Nothing else changed in this build.",
-    "DownloadCount": 512,
+    "DownloadCount": 522,
     "RepoTitle": "Kyuuso",
     "SourceRepoName": "BozjaSuite",
     "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins"
@@ -894,7 +894,7 @@
       "tools",
       "Sea Of Stars"
     ],
-    "DownloadCount": 192714
+    "DownloadCount": 192894
   },
   {
     "Author": "Abyeon",
@@ -909,7 +909,7 @@
     ],
     "InternalName": "Buildingway",
     "RepoUrl": "https://github.com/Abyeon/Buildingway",
-    "DownloadCount": 1452,
+    "DownloadCount": 1457,
     "LastUpdate": 1781761294,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/120/Buildingway/versions/1.0.1.6/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/120/Buildingway/versions/1.0.1.6/update/latest.zip",
@@ -962,7 +962,7 @@
     ],
     "InternalName": "CCAnonymizer",
     "RepoUrl": "https://github.com/spide-r/CCAnonymizer",
-    "DownloadCount": 547,
+    "DownloadCount": 550,
     "LastUpdate": 1777571150,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/72/CCAnonymizer/versions/0.4.1.1/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/72/CCAnonymizer/versions/0.4.1.1/update/latest.zip",
@@ -1147,7 +1147,7 @@
     "Punchline": "Plan and coordinate duty runs across your FFXIV characters.",
     "Description": "DAD is a duty planner and multibox coordinator for FFXIV. Create reusable character presets, wake or relog the right clients, prepare jobs, assemble and verify parties, queue supported duties and roulettes, and chain presets into manual or daily schedules. Live readiness checks, clear blockers, reconnect status, cancellation, and Stop All keep every run visible and recoverable.",
     "InternalName": "dad",
-    "AssemblyVersion": "2.1.0.38",
+    "AssemblyVersion": "2.1.0.39",
     "RepoUrl": "https://github.com/McVaxius/dad",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -1163,42 +1163,15 @@
       "utility"
     ],
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/dad/main/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/McVaxius/dad/releases/download/v2.1.0.38/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/McVaxius/dad/releases/download/v2.1.0.38/latest.zip",
+    "DownloadLinkInstall": "https://github.com/McVaxius/dad/releases/download/v2.1.0.39/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/McVaxius/dad/releases/download/v2.1.0.39/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadPriority": 0,
-    "DownloadCount": 2745,
+    "DownloadCount": 2790,
     "RepoTitle": "Dhog",
     "SourceRepoName": "dad",
     "SourceRepoUrl": "https://github.com/McVaxius/dad"
-  },
-  {
-    "Author": "NiGuangOwO",
-    "Name": "DalamudMCP",
-    "Punchline": "连接 AI 助手，辅助插件开发与调试 | AI-assisted plugin development & debugging.",
-    "Description": "通过 MCP（模型上下文协议）连接 AI 助手与 FINAL FANTASY XIV，为 Dalamud 插件开发、运行时分析和游戏内验证提供工具。\n\n读取角色、物品栏、游戏数据、界面文本与运行日志，检查插件和 IPC，并在授权后执行界面交互等操作。\n\n安装后输入 /dalamudmcp 打开设置，并配置支持 MCP 的 AI 客户端。默认仅开放只读工具；修改游戏状态的工具需手动启用。仅支持 stdio 的客户端可使用配套桥接程序。\n\nConnect AI agents to FINAL FANTASY XIV through the Model Context Protocol (MCP) for Dalamud plugin development, runtime analysis, and in-game validation.\n\nRead character, inventory, game data, UI text, and runtime logs; inspect plugins and IPC; and perform UI interactions with explicit permission.\n\nAfter installation, open settings with /dalamudmcp and configure an MCP-compatible AI client. Only read-only tools are enabled by default; tools that change game state must be enabled manually. A companion bridge is available for stdio-only clients.",
-    "Tags": [
-      "mcp",
-      "ai",
-      "agent",
-      "development",
-      "debugging",
-      "memory",
-      "api",
-      "开发",
-      "调试"
-    ],
-    "InternalName": "DalamudMCP",
-    "RepoUrl": "https://github.com/NiGuangOwO/DalamudMCP",
-    "AssemblyVersion": "1.0.0.72",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": 15,
-    "IconUrl": "https://raw.githubusercontent.com/NiGuangOwO/DalamudMCP/main/src/DalamudMCP/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudMCP/releases/download/v1.0.0.72/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudMCP/releases/download/v1.0.0.72/latest.zip",
-    "LastUpdate": "1797683381",
-    "DownloadCount": 0
   },
   {
     "Author": "kcuY",
@@ -1259,7 +1232,7 @@
     "Punchline": "Deep Ducking public host and authenticated module access.",
     "Description": "The Deep Ducking public host provides the introduction, community links and authenticated loading of separately supplied DDuck modules. /deepducking and /dduck open the introduction when no module is loaded.\n\nFull module required for all commands below except opening the host window.\n\nCommands (use /deepducking; /dduck is an alias):\n/deepducking [toggle main window]\n/dduck [alias for /deepducking; accepts all commands below]\n/deepducking mini [toggle Mini]\n/deepducking settings [open Settings]\n/deepducking config [open Settings]\n/deepducking debug [reveal and open Advanced for this plugin load]\n/deepducking help [open command help]\n/deepducking start [floor] [start or continue selected save; optional fresh-run floor]\n/deepducking party-start [floor] [alias for start]\n/deepducking party [select fixed-party POTD while idle]\n/deepducking adopt [bind eligible already-entered party dungeon]\n/deepducking hold [pause local output; retain run for Resume]\n/deepducking resume [resume retained local run after readiness checks]\n/deepducking nextstop [exit after next boss]\n/deepducking ns [exit after next boss]\n/deepducking stop [FULL STOP; persist local lock across reloads; stay in duty]\n/deepducking reset-stop [clear eligible FULL STOP after cleanup; do not start]\n/deepducking status [print local status]\n/deepducking inspect [record read-only client and native observations]\n/deepducking saves [open Saves]\n/deepducking saves info <dungeon> [inspect native saves]\n/deepducking saves delete <dungeon> <1|2> [delete selected save after native checks; no extra confirmation]\n/deepducking saves dof <dungeon> <1|2> <on|off> [set future-failure deletion preference; no deletion now]\n/deepducking saves cancel [cancel pending save or Start preparation; completed actions remain]\n\nDungeon arguments: potd, hoh, eo, pt. [floor] is optional; <...> is required. Choose one value for 1|2 or on|off; omit brackets when typing. Start can replace stopped state; Resume can release an eligible retained in-dungeon run. nextstop and ns retain the save and keep Mini open until return is observed; repeat to confirm the same request. Use the existing boss-break button to cancel.\n\nIf DailyDuty is installed, /dd is unavailable for Deep Ducking; use /deepducking. An alias owned by another plugin is preserved.",
     "InternalName": "DDuck",
-    "AssemblyVersion": "2.1.0.5",
+    "AssemblyVersion": "2.1.0.6",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -1276,7 +1249,7 @@
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/dduck-public/master/icon.png",
     "DownloadLinkInstall": "https://github.com/McVaxius/dduck-public/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/dduck-public/releases/latest/download/latest.zip",
-    "DownloadCount": 1636,
+    "DownloadCount": 1707,
     "RepoTitle": "Dhog",
     "SourceRepoName": "dduck-public",
     "SourceRepoUrl": "https://github.com/McVaxius/dduck-public"
@@ -1307,7 +1280,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anya-hichu/DeterministicPose/releases/download/0.0.5.0/DeterministicPose.zip",
     "DownloadLinkUpdate": "https://github.com/anya-hichu/DeterministicPose/releases/download/0.0.5.0/DeterministicPose.zip",
-    "DownloadCount": 6085,
+    "DownloadCount": 6114,
     "LastUpdate": 1777755172
   },
   {
@@ -1333,7 +1306,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/DhogGPT/releases/download/v2.0.0.21/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/DhogGPT/releases/download/v2.0.0.21/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/DhogGPT/master/DhogGPT/images/icon.png",
-    "DownloadCount": 1634,
+    "DownloadCount": 1636,
     "RepoTitle": "Dhog",
     "SourceRepoName": "DhogGPT",
     "SourceRepoUrl": "https://github.com/McVaxius/DhogGPT"
@@ -1359,7 +1332,7 @@
     "CategoryTags": [
       "utility"
     ],
-    "DownloadCount": 468,
+    "DownloadCount": 472,
     "RepoTitle": "Dhog",
     "SourceRepoName": "dhognav-public",
     "SourceRepoUrl": "https://github.com/McVaxius/dhognav-public"
@@ -1387,7 +1360,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/DPS/releases/download/v4.0.0.4/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/DPS/releases/download/v4.0.0.4/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/DPS/master/DPS/images/icon.png",
-    "DownloadCount": 3220,
+    "DownloadCount": 3257,
     "RepoTitle": "Dhog",
     "SourceRepoName": "DPS",
     "SourceRepoUrl": "https://github.com/McVaxius/DPS"
@@ -1409,7 +1382,7 @@
     "DalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 235,
+    "DownloadCount": 239,
     "LastUpdate": 0,
     "DownloadLinkInstall": "https://meowrs.com/https://github.com/MeowZWR/DragAndDropTexturing/releases/download/0.1.1.0-cn/DragAndDropTexturing.zip",
     "DownloadLinkTesting": "https://meowrs.com/https://github.com/MeowZWR/DragAndDropTexturing/releases/download/0.1.1.0-cn/DragAndDropTexturing.zip",
@@ -1618,7 +1591,7 @@
     ],
     "InternalName": "Eidos",
     "RepoUrl": "https://github.com/Nainaiowo/Eidos",
-    "DownloadCount": 368,
+    "DownloadCount": 369,
     "LastUpdate": 1785334785,
     "TestingAssemblyVersion": "0.1.0.94",
     "DownloadLinkTesting": "https://puni.sh/api/plugins/download/168/Eidos/versions/0.1.0.94/install/testing.zip",
@@ -1813,7 +1786,7 @@
     "ImageUrls": [
       "https://github.com/McVaxius/footballer/releases/download/v2.0.0.26/preview-1.png"
     ],
-    "DownloadCount": 1110,
+    "DownloadCount": 1118,
     "RepoTitle": "Dhog",
     "SourceRepoName": "footballer",
     "SourceRepoUrl": "https://github.com/McVaxius/footballer"
@@ -1849,7 +1822,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/FoxyJumpscare/releases/download/v1.4.3/FoxyJumpscare.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/FoxyJumpscare/releases/download/v1.4.3/FoxyJumpscare.zip",
-    "DownloadCount": 219,
+    "DownloadCount": 222,
     "LastUpdate": 1797379048
   },
   {
@@ -1876,7 +1849,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadPriority": 0,
-    "DownloadCount": 13714,
+    "DownloadCount": 13806,
     "RepoTitle": "Dhog",
     "SourceRepoName": "FrenRider",
     "SourceRepoUrl": "https://github.com/McVaxius/FrenRider"
@@ -1997,7 +1970,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Catphinaud/GlamHouse/releases/download/v1.0.5.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Catphinaud/GlamHouse/releases/download/v1.0.5.0/latest.zip",
-    "DownloadCount": 54,
+    "DownloadCount": 56,
     "LastUpdate": "1784228544"
   },
   {
@@ -2050,7 +2023,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 165251,
+    "DownloadCount": 165673,
     "LastUpdate": 1618608322,
     "DownloadLinkInstall": "https://github.com/MeowZWR/Glamourer-CN/releases/download/1.7.1.7-cn/Glamourer.zip",
     "DownloadLinkUpdate": "https://github.com/MeowZWR/Glamourer-CN/releases/download/1.7.1.7-cn/Glamourer.zip",
@@ -2150,7 +2123,7 @@
     ],
     "InternalName": "GlamourLog",
     "RepoUrl": "https://github.com/Jaksuhn/ffxiv_glamourlog",
-    "DownloadCount": 69914,
+    "DownloadCount": 69996,
     "LastUpdate": 1795285442,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/136/GlamourLog/versions/15.81/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/136/GlamourLog/versions/15.81/update/latest.zip",
@@ -2595,7 +2568,7 @@
     "Tags": [],
     "InternalName": "Henchman",
     "RepoUrl": "https://github.com/Knightmore/Henchman",
-    "DownloadCount": 290206,
+    "DownloadCount": 290461,
     "LastUpdate": 1797442703,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.12/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.12/update/latest.zip",
@@ -2798,7 +2771,7 @@
     ],
     "InternalName": "Hyperborea",
     "RepoUrl": "https://github.com/kawaii/Hyperborea",
-    "DownloadCount": 55212,
+    "DownloadCount": 55264,
     "LastUpdate": 1795988719,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/45/Hyperborea/versions/1.0.1.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/45/Hyperborea/versions/1.0.1.3/update/latest.zip",
@@ -2903,7 +2876,7 @@
     "Punchline": "Kill feed in any content.",
     "Changelog": "API 14 update",
     "AcceptsFeedback": true,
-    "DownloadCount": 47,
+    "DownloadCount": 49,
     "LastUpdate": 1788464664,
     "DownloadLinkInstall": "https://github.com/wolfcomp/KillFeed/releases/download/v1.2.3/latest.zip",
     "DownloadLinkUpdate": "https://github.com/wolfcomp/KillFeed/releases/download/v1.2.3/latest.zip"
@@ -2953,7 +2926,7 @@
     "DownloadLinkUpdate": "https://github.com/McVaxius/Krangler/releases/download/v2.0.0.22/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/Krangler/master/Krangler/images/icon.png",
     "ImageUrls": [],
-    "DownloadCount": 1707,
+    "DownloadCount": 1710,
     "RepoTitle": "Dhog",
     "SourceRepoName": "Krangler",
     "SourceRepoUrl": "https://github.com/McVaxius/Krangler"
@@ -3157,7 +3130,7 @@
     "Description": "Adds row probabilities to the Wondrous Tails display along with the average probability of what would happen if you shuffled. Upgraded for modern FFXIV.",
     "InternalName": "LazyWTMath",
     "AssemblyVersion": "3.2.3.8",
-    "Changelog": "v3.2.3.35 (2026-12-20) [testing]\n- Refreshed the bundled native-window toolkit (KamiToolKit) to the upstream update: a dropdown can no longer run an action right before it opens (the different-label-for-the-selected-entry option from the previous update stays), and the toolkit's node base gains a helper that asks the parent window to refresh its click areas; nothing in the toolkit calls that helper yet.\n- The Wondrous Tails overlay builds no dropdown and defines no node class of its own, and holds none of the changed interfaces, so none of the changed lines are on its path and no setting or probability-window behavior changes. No other behavior changes.\n\nv3.2.3.34 (2026-12-19) [testing]\n- Refreshed the bundled native-window toolkit (KamiToolKit) to the upstream update: a dropdown no longer toggles itself when it is clicked to open, an open dropdown now closes when you click anywhere outside it, the open list is centered under the dropdown and kept inside the screen even when a custom popup width is set, a dropdown can show a different label for the selected entry than the list entries and can run an action right before it opens, and list nodes can draw thin separators between their entries.\n- The Wondrous Tails overlay builds no dropdown or list node and holds none of the changed node interfaces, so no setting or probability-window behavior changes. No other behavior changes.\n\nv3.2.3.33 (2026-12-17) [testing]\n- Refreshed the bundled native-window toolkit (KamiToolKit) to the upstream update: every node interface now declares the shared node interface as its base, so code holding one of those interface types can reach the common node members (the ratio-split interface is now built on the layout-node interface and no longer declares its own add-node method); the color-display nodes (color square, color image, color edit and the color preview with input) expose the color they show as DisplayedColor and DisplayedColorHsva, and the inherited Color and ColorHsva on those nodes now forward to them instead of being hidden by same-named members; and setting a list node's entries now also refreshes the window's collision node list.\n- The Wondrous Tails overlay builds no color, list or ratio-split node and holds none of the changed node interfaces, so no setting or probability-window behavior changes.\n\nv3.2.3.32 (2026-12-16) [testing]\n- Refreshed the bundled native-window toolkit (KamiToolKit) to the upstream update: a list node gains an option-confirmed callback (the confirm input on a highlighted entry now selects it only when it is not selected yet and then calls the callback) and plays a sound effect when up or down input scrolls it, once per press; the window-list entry shows Visible or Hidden as text on its right edge instead of dimming an icon, and is 36 high instead of 48; switching tabs in a tabbed content area refreshes the window's draw and collision node lists; the UI-layout part loader checks the part-set and part-id bounds in two steps with the same result; and the node visibility setter now does its collision and clickable-cursor handling itself, with the same behavior as the previous release (the helper method is gone).\n- The Wondrous Tails overlay builds no list, tabbed-content or window-list node and its one text node is created already visible and the plugin never calls the visibility setter, so no setting or probability-window behavior changes.\n\nv3.2.3.31 (2026-12-15) [testing]\n- Refreshed the bundled native-window toolkit (KamiToolKit) to the upstream update: a node's collision area and clickable cursor now follow its visibility (hiding a node switches both off, showing it puts them back as they were set, and the node's flag properties keep reporting the set values instead of the hidden state); the old visibility-toggle callback is gone; and a node given a text tooltip now gets its collision area when the tooltip is registered (component nodes excepted, as before) instead of on each visibility change.\n- The Wondrous Tails overlay only sets the enabled and visible flags on its probability text node and never hides it or gives it a tooltip, so no setting or probability-window behavior changes.\n\nv3.2.3.30 (2026-12-14) [testing]\n- Refreshed the bundled native-window toolkit (KamiToolKit) to the upstream update: a texture part now counts as ready only when its texture and the texture file handle behind it both exist, so cleanup and size queries skip a part whose texture is missing; a texture loaded by game path keeps the path exactly as given (the lower-casing step was reverted); opening a context menu now needs the node it is opened from, assigns that node's window as the menu owner, and does nothing when there is no such node or window; and a hotbar slot node ignores its keybind while it is not visible.\n- The Wondrous Tails overlay does not use the changed parts, so no setting or probability-window behavior changes.",
+    "Changelog": "v3.2.3.36 (2026-12-21) [testing]\n- Refreshed the bundled native-window toolkit (KamiToolKit) to the upstream update: a native window now sets the game's keep-open-on-loading-screen flag when it opens (a new CloseOnZoneTransition option turns the old setting back on), and a hide request from the game now only closes the window when the game asks for a real close (Escape, the close button) - a plain hide keeps the window alive so it can be shown again; numeric input nodes position their parts with vectors and expose focus input, a focus border and a cursor node for controller navigation; and component nodes can hand keyboard or controller focus to another node.\n- The Wondrous Tails overlay attaches its text nodes to the game's Wondrous Tails window and opens no native window, builds no numeric input node and never hands focus to a node, so none of the changed lines are on its path and no setting or probability-window behavior changes.\n\nv3.2.3.35 (2026-12-20) [testing]\n- Refreshed the bundled native-window toolkit (KamiToolKit) to the upstream update: a dropdown can no longer run an action right before it opens (the different-label-for-the-selected-entry option from the previous update stays), and the toolkit's node base gains a helper that asks the parent window to refresh its click areas; nothing in the toolkit calls that helper yet.\n- The Wondrous Tails overlay builds no dropdown and defines no node class of its own, and holds none of the changed interfaces, so none of the changed lines are on its path and no setting or probability-window behavior changes. No other behavior changes.\n\nv3.2.3.34 (2026-12-19) [testing]\n- Refreshed the bundled native-window toolkit (KamiToolKit) to the upstream update: a dropdown no longer toggles itself when it is clicked to open, an open dropdown now closes when you click anywhere outside it, the open list is centered under the dropdown and kept inside the screen even when a custom popup width is set, a dropdown can show a different label for the selected entry than the list entries and can run an action right before it opens, and list nodes can draw thin separators between their entries.\n- The Wondrous Tails overlay builds no dropdown or list node and holds none of the changed node interfaces, so no setting or probability-window behavior changes. No other behavior changes.\n\nv3.2.3.33 (2026-12-17) [testing]\n- Refreshed the bundled native-window toolkit (KamiToolKit) to the upstream update: every node interface now declares the shared node interface as its base, so code holding one of those interface types can reach the common node members (the ratio-split interface is now built on the layout-node interface and no longer declares its own add-node method); the color-display nodes (color square, color image, color edit and the color preview with input) expose the color they show as DisplayedColor and DisplayedColorHsva, and the inherited Color and ColorHsva on those nodes now forward to them instead of being hidden by same-named members; and setting a list node's entries now also refreshes the window's collision node list.\n- The Wondrous Tails overlay builds no color, list or ratio-split node and holds none of the changed node interfaces, so no setting or probability-window behavior changes.\n\nv3.2.3.32 (2026-12-16) [testing]\n- Refreshed the bundled native-window toolkit (KamiToolKit) to the upstream update: a list node gains an option-confirmed callback (the confirm input on a highlighted entry now selects it only when it is not selected yet and then calls the callback) and plays a sound effect when up or down input scrolls it, once per press; the window-list entry shows Visible or Hidden as text on its right edge instead of dimming an icon, and is 36 high instead of 48; switching tabs in a tabbed content area refreshes the window's draw and collision node lists; the UI-layout part loader checks the part-set and part-id bounds in two steps with the same result; and the node visibility setter now does its collision and clickable-cursor handling itself, with the same behavior as the previous release (the helper method is gone).\n- The Wondrous Tails overlay builds no list, tabbed-content or window-list node and its one text node is created already visible and the plugin never calls the visibility setter, so no setting or probability-window behavior changes.\n\nv3.2.3.31 (2026-12-15) [testing]\n- Refreshed the bundled native-window toolkit (KamiToolKit) to the upstream update: a node's collision area and clickable cursor now follow its visibility (hiding a node switches both off, showing it puts them back as they were set, and the node's flag properties keep reporting the set values instead of the hidden state); the old visibility-toggle callback is gone; and a node given a text tooltip now gets its collision area when the tooltip is registered (component nodes excepted, as before) instead of on each visibility change.\n- The Wondrous Tails overlay only sets the enabled and visible flags on its probability text node and never hides it or gives it a tooltip, so no setting or probability-window behavior changes.",
     "RepoUrl": "https://github.com/dajoey/lalalazy/tree/main/src/LazyWTMath",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -3165,7 +3138,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://github.com/dajoey/lalalazy/releases/download/LazyWTMath-v3.2.3.8/LazyWTMath.zip",
     "DownloadLinkUpdate": "https://github.com/dajoey/lalalazy/releases/download/LazyWTMath-v3.2.3.8/LazyWTMath.zip",
-    "DownloadLinkTesting": "https://github.com/dajoey/lalalazy/releases/download/LazyWTMath-v3.2.3.35/LazyWTMath-testing.zip",
+    "DownloadLinkTesting": "https://github.com/dajoey/lalalazy/releases/download/LazyWTMath-v3.2.3.36/LazyWTMath-testing.zip",
     "Tags": [
       "wondrous tails",
       "math",
@@ -3181,7 +3154,7 @@
     ],
     "DownloadCount": 0,
     "LastUpdate": "0",
-    "TestingAssemblyVersion": "3.2.3.35",
+    "TestingAssemblyVersion": "3.2.3.36",
     "TestingDalamudApiLevel": 15
   },
   {
@@ -3201,10 +3174,10 @@
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "IconUrl": "https://raw.githubusercontent.com/twelvehouse/LeashPlugin/main/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/LeashPlugin/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/LeashPlugin/latest.zip",
-    "DownloadCount": 0,
-    "LastUpdate": "1797327730"
+    "DownloadLinkInstall": "https://github.com/twelvehouse/LeashPlugin/releases/download/v0.1.0.1/LeashPlugin.zip",
+    "LastUpdate": 1797831844,
+    "DownloadLinkUpdate": "https://github.com/twelvehouse/LeashPlugin/releases/download/v0.1.0.1/LeashPlugin.zip",
+    "DownloadCount": 0
   },
   {
     "Author": "Lightless Team",
@@ -3431,7 +3404,7 @@
     "AssemblyVersion": "0.2.0.0",
     "DalamudApiLevel": 15,
     "LastUpdate": 1781309607,
-    "DownloadCount": 718,
+    "DownloadCount": 729,
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://github.com/doomzao/mask-of-kefka/releases/latest/download/latest.zip",
@@ -3562,10 +3535,10 @@
     "AssemblyVersion": "0.1.0.0",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
-    "DownloadLinkInstall": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/MixArmoireIntoDresser/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/MixArmoireIntoDresser/latest.zip",
-    "DownloadCount": 0,
-    "LastUpdate": "1797327730"
+    "DownloadLinkInstall": "https://github.com/twelvehouse/MixArmoireIntoDresser/releases/download/v0.1.0/MixArmoireIntoDresser.zip",
+    "LastUpdate": 1797831853,
+    "DownloadLinkUpdate": "https://github.com/twelvehouse/MixArmoireIntoDresser/releases/download/v0.1.0/MixArmoireIntoDresser.zip",
+    "DownloadCount": 0
   },
   {
     "Author": "RoseOfficial",
@@ -3619,7 +3592,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anya-hichu/ModSettingCommands/releases/download/0.0.6.0/ModSettingCommands.zip",
     "DownloadLinkUpdate": "https://github.com/anya-hichu/ModSettingCommands/releases/download/0.0.6.0/ModSettingCommands.zip",
-    "DownloadCount": 793,
+    "DownloadCount": 796,
     "LastUpdate": 1777757337
   },
   {
@@ -3669,14 +3642,14 @@
     ],
     "InternalName": "MogVault",
     "RepoUrl": "https://github.com/Knightmore/MogVault",
-    "DownloadCount": 5433,
-    "LastUpdate": 1797759164,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/186/MogVault/versions/1.0.0.7/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/186/MogVault/versions/1.0.0.7/update/latest.zip",
-    "AssemblyVersion": "1.0.0.7",
+    "DownloadCount": 5967,
+    "LastUpdate": 1797893989,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/186/MogVault/versions/1.0.0.8/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/186/MogVault/versions/1.0.0.8/update/latest.zip",
+    "AssemblyVersion": "1.0.0.8",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "- **Tables**\n  - Drag column headers to reorder them\n  - Right click a table to show or hide columns\n\n- **Currencies**\n  - Added scrips, Centurio Seals, Sacks of Nuts, Bicolor Gemstones, tribal currencies and more. Log in once with each character to save them\n\n- **Tooltips**\n  - Added Show market listings\n  - Shortened the header to \"Owned: x\"\n\n- **Fixes**\n  - The armoire updates right away when you store or retrieve items",
+    "Changelog": "**Fixes**\n- Armoire and glamour dresser no longer lose items after switching characters",
     "IconUrl": "https://puni.sh/api/plugins/icon/186"
   },
   {
@@ -3698,7 +3671,7 @@
     "Tags": [
       "Sea Of Stars"
     ],
-    "DownloadCount": 42792
+    "DownloadCount": 42811
   },
   {
     "Author": "twelvehouse",
@@ -3715,10 +3688,10 @@
     "AssemblyVersion": "0.1.0.0",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
-    "DownloadLinkInstall": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/NearCameraVisible/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/NearCameraVisible/latest.zip",
-    "DownloadCount": 0,
-    "LastUpdate": "1797327730"
+    "DownloadLinkInstall": "https://github.com/twelvehouse/dalamud-near-camera-visible/releases/download/v0.1.0/NearCameraVisible.zip",
+    "LastUpdate": 1797831872,
+    "DownloadLinkUpdate": "https://github.com/twelvehouse/dalamud-near-camera-visible/releases/download/v0.1.0/NearCameraVisible.zip",
+    "DownloadCount": 0
   },
   {
     "Author": "NaughtyNeko",
@@ -4091,7 +4064,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/PlatePeek/releases/download/v1.4.0/PlatePeek.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/PlatePeek/releases/download/v1.4.0/PlatePeek.zip",
-    "DownloadCount": 478,
+    "DownloadCount": 482,
     "LastUpdate": 1797285048
   },
   {
@@ -4109,7 +4082,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 16490,
+    "DownloadCount": 16838,
     "LastUpdate": 1797693069,
     "DownloadLinkInstall": "https://github.com/extrant/Posegraph/releases/latest/download/Posegraph.zip",
     "DownloadLinkUpdate": "https://github.com/extrant/Posegraph/releases/latest/download/Posegraph.zip"
@@ -4196,7 +4169,7 @@
     "Author": "MacaronDream, DhogGPT, XA",
     "DalamudApiLevel": 15,
     "Description": "Automated character rotation and quest sequence execution for Questionable.\n\nAutomates multi-character MSQ progression by intelligently switching between characters based on quest completion and level requirements. Features include:\n- Automatic character switching and quest tracking\n- MSQ progression monitoring across all characters\n- Allied Society quest rotation and prioritization\n- Event quest automation with prerequisite checking\n- Chauffeur Mode for following main character through quests\n- Data Center travel automation\n- Stop point configuration for controlled progression\n\nRequired Plugins: Questionable, AutoRetainer",
-    "DownloadCount": 8502,
+    "DownloadCount": 8522,
     "DownloadLinkInstall": "https://github.com/MacaronDream/QSTCompanion/releases/download/v1.1.38/QSTCompanion.zip",
     "DownloadLinkUpdate": "https://github.com/MacaronDream/QSTCompanion/releases/download/v1.1.38/QSTCompanion.zip",
     "IconUrl": "https://raw.githubusercontent.com/MacaronDream/QSTCompanion/main/icon.png",
@@ -4679,7 +4652,7 @@
     "Tags": [
       "Sea Of Stars"
     ],
-    "DownloadCount": 81016
+    "DownloadCount": 81120
   },
   {
     "Author": "Shiro",
@@ -4754,7 +4727,7 @@
     "Author": "CandyApple",
     "Name": "Anti-Racist Slappy & Grabby",
     "InternalName": "SlappyGrabby",
-    "AssemblyVersion": "0.1.1584.0",
+    "AssemblyVersion": "0.1.1660.0",
     "Description": "18+ only.\n\nHold your grab key (Alt) and click a character's body: a quick click slaps, holding grabs and pulls - your character reaches out with a hand, and it all jiggles back when you let go.\n\n- Group grab (Ctrl): both cheeks or both breasts at once.\n- Hand lock (L): your hands keep holding after you let go of the mouse.\n- Up / down mirror (.): group grabs move one side up, the other down.\n- Hold someone's hand and walk off: they walk with you, NPCs included.\n- Leashes (/slappy leash): leashes, chains, retractables, handcuffs and more - on NPCs, your own minion, or pairs who accept.\n\nSync: pair with friends using sync codes and you see each other's grabs and leashes. Holding hands, you really walk together - whoever moves last leads. Pairs are asked first before hand holding or being leashed, unless you chose to always allow them.\n\nSettings: /slappy",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/senko-forks/SlappyGrabby",
@@ -4773,10 +4746,10 @@
     "Punchline": "Grab, slap, hold hands and leash characters - with your own hands, synced with your pairs (18+)",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadCount": 1604,
-    "DownloadLinkInstall": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.1584/SlappyGrabby-v0.1.1584.zip",
-    "DownloadLinkTesting": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.1584/SlappyGrabby-v0.1.1584.zip",
-    "DownloadLinkUpdate": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.1584/SlappyGrabby-v0.1.1584.zip"
+    "DownloadCount": 2067,
+    "DownloadLinkInstall": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.1660/SlappyGrabby-v0.1.1660.zip",
+    "DownloadLinkTesting": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.1660/SlappyGrabby-v0.1.1660.zip",
+    "DownloadLinkUpdate": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.1660/SlappyGrabby-v0.1.1660.zip"
   },
   {
     "Author": "Eqbot, ViviAshe, astrodoobs, BeSlightly",
@@ -5028,7 +5001,7 @@
     ],
     "InternalName": "TouristMod",
     "RepoUrl": "https://github.com/alydevs/Tourist/",
-    "DownloadCount": 449,
+    "DownloadCount": 453,
     "LastUpdate": 1787079786,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/171/TouristMod/versions/1.15.1000.18/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/171/TouristMod/versions/1.15.1000.18/update/latest.zip",
@@ -5166,7 +5139,7 @@
     ],
     "DownloadLinkInstall": "https://github.com/exatrines/Veilay/releases/latest/download/Veilay.zip",
     "DownloadLinkUpdate": "https://github.com/exatrines/Veilay/releases/latest/download/Veilay.zip",
-    "DownloadCount": 94
+    "DownloadCount": 97
   },
   {
     "Author": "veyn",
@@ -5176,7 +5149,7 @@
     "Tags": [],
     "InternalName": "vfaux",
     "RepoUrl": "https://github.com/awgil/vfaux",
-    "DownloadCount": 100320,
+    "DownloadCount": 100333,
     "LastUpdate": 1777496806,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/29/vfaux/versions/0.0.0.12/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/29/vfaux/versions/0.0.0.12/update/latest.zip",
@@ -5253,7 +5226,7 @@
     ],
     "InternalName": "VIWI",
     "RepoUrl": null,
-    "DownloadCount": 45664,
+    "DownloadCount": 45684,
     "LastUpdate": 1780272595,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/108/VIWI/versions/0.0.0.62/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/108/VIWI/versions/0.0.0.62/update/latest.zip",
@@ -5293,7 +5266,7 @@
     "Tags": [],
     "InternalName": "vnavmesh",
     "RepoUrl": null,
-    "DownloadCount": 1998995,
+    "DownloadCount": 1999663,
     "LastUpdate": 1793814366,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/48/vnavmesh/versions/1.2.3.15/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/48/vnavmesh/versions/1.2.3.15/update/latest.zip",
@@ -5329,7 +5302,7 @@
     "DownloadLinkInstall": "https://github.com/ThatKwistine/WardrobePlugin/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/ThatKwistine/WardrobePlugin/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/ThatKwistine/WardrobePlugin/releases/latest/download/latest.zip",
-    "DownloadCount": 24104
+    "DownloadCount": 24215
   },
   {
     "Author": "Eauldane",
@@ -5443,7 +5416,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 2026,
+    "DownloadCount": 2037,
     "LastUpdate": 1746230400,
     "DownloadLinkInstall": "https://meowrs.com/https://github.com/MeowZWR/XIVWindowResizer/releases/download/2.0.0.2-x/XIVWindowResizerX.zip",
     "DownloadLinkUpdate": "https://meowrs.com/https://github.com/MeowZWR/XIVWindowResizer/releases/download/2.0.0.2-x/XIVWindowResizerX.zip",
@@ -5483,7 +5456,7 @@
     "Tags": [],
     "InternalName": "YesAlready",
     "RepoUrl": "https://github.com/PunishXIV/YesAlready",
-    "DownloadCount": 1676359,
+    "DownloadCount": 1677852,
     "LastUpdate": 1797416259,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.9.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.9.0/update/latest.zip",
@@ -5580,7 +5553,7 @@
     "IconUrl": "https://raw.githubusercontent.com/Kyuuso/dalamud-plugins/main/plugins/ZodiacHelper/images/icon.png",
     "TestingChangelog": "0.9.26, changes since 0.9.21:\n- Travel in cities: the trip now takes the aethernet when that saves a long walk, even when you are not standing at a crystal. It goes to the aetheryte or shard nearest you, attunes it if you have not, and hops to the shard nearest the NPC. A shard next to the NPC that you have not attuned is attuned on the way, so the next trip can hop. Before, the hop only happened right after a teleport and next to a crystal, and the city's own aetheryte never counted: in Radz-at-Han the trip from Jubrunnah to Gerolt ran 193 yalms with the aetheryte 27 yalms away. If something goes wrong at a shard, the trip walks on. Not tested in game yet.\n- Non-English clients: the menus 0.9.24 left in English now work too. G'jusana's book menu (the exchange entry, the four sets with their count, which reads \"[2/3]\" in German, and the paladin's swords and shields), the levemete menu (battlecraft and the three Grand Company entries) and the Zenith list at Jalzahn's furnace are read from the game data in the client language. Checked against the German menus recorded in game; the runs themselves are not tested yet.\n- Non-English clients: purchase confirmations, the menus of Jalzahn and Remon, Hubairtin and the sphere scrolls, the materia melder, the book discard confirmation, gil vendor purchases, repairs and the \"Battlecraft\" entry of the leve menu are now read from the game data in the client language. They matched only the English text, so a German client stopped at them (reported by a German tester). Still English only: the Trials of the Braves exchange menu, the Grand Company leve menu and the leve check by description, and the \" Zenith\" item list of Jalzahn; in another language those stop with the menu dumped to /xllog. Not tested in game yet.\n- Mini window: Stop now also stops the Grand Company exchange, repairs and the market board buyer. They kept running after Stop.\n- Status table: the [ach] legend is gone. The Zodiac weapons have no per-weapon achievements, so that mark never showed.\n- About 380 lines of unused code removed. No other change in behaviour.\n- Light farm from the inn: the inn is now picked by the plugin: only a city whose aetheryte and inn aethernet shard are both attuned, the city the player is in first, and another such city on the second try. With no choice given, Lifestream took the cheapest teleport whether or not that shard was attuned: from Radz-at-Han, which has no inn, the trip ended in Limsa Lominsa with \"Destination could not be found\", and the next day it timed out by the aethernet (MandervilleHelper tester, 2026-12-09).\nNot tested in game yet.",
     "Changelog": "0.9.1, changes since 0.9.0:\n- Once per game session, a little after you log in, a chat line says how to switch to the testing builds. They get fixes and new features several times a week (testing is at 0.9.26 now), while this release build is updated only now and then. Nothing else changed in this build.",
-    "DownloadCount": 1656,
+    "DownloadCount": 1711,
     "RepoTitle": "Kyuuso",
     "SourceRepoName": "ZodiacHelper",
     "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins"
@@ -5589,7 +5562,7 @@
     "Author": "akira0245, Ori, Kalle, Zune",
     "Name": "MidiBard 2 (BETA)",
     "InternalName": "ZuneBard",
-    "AssemblyVersion": "1.15.0.200",
+    "AssemblyVersion": "1.15.0.202",
     "DalamudApiLevel": 15,
     "Punchline": "Bard performance using midi files or keyboard.\nSupported by FFXIV Bards & Bands Community: discord.gg/ff14bard",
     "Description": "Bard performance using midi files or keyboard.\n- Solo and ensemble mode support\n- Text commands for instrument equip and switch\nSupported by FFXIV Bards & Bands Community: discord.gg/ff14bard\n\nPlugin from https://raw.githubusercontent.com/zunetrix/DalamudPlugins/main/pluginmaster.json",
@@ -5602,18 +5575,18 @@
       "bard"
     ],
     "IconUrl": "https://i.imgur.com/rjtwhnY.png",
-    "Changelog": "MIDI editor: piano keys line up with the grid rows and show every note name, click a key to hear it; all track lanes share one pitch scale, with a Lane Height option. Backup moved into Settings; Import rules sits next to Tags in the Song Library. Option to broadcast the keyboard scale. Library changes (sync, metadata, tags) reach the other clients. Fix: the last mini track preview was missing.",
+    "Changelog": "MIDI editor: track menu cleanup and Mute/Unmute This and Tracks Below; fewer false track name warnings",
     "DownloadCount": 0,
-    "LastUpdate": "1797817126",
-    "DownloadLinkInstall": "https://github.com/zunetrix/MidiBard2/releases/download/v1.15.0.200/ZuneBard-1.15.0.200.zip",
-    "DownloadLinkUpdate": "https://github.com/zunetrix/MidiBard2/releases/download/v1.15.0.200/ZuneBard-1.15.0.200.zip",
+    "LastUpdate": "1797910722",
+    "DownloadLinkInstall": "https://github.com/zunetrix/MidiBard2/releases/download/v1.15.0.202/ZuneBard-1.15.0.202.zip",
+    "DownloadLinkUpdate": "https://github.com/zunetrix/MidiBard2/releases/download/v1.15.0.202/ZuneBard-1.15.0.202.zip",
     "originRepository": "https://raw.githubusercontent.com/zunetrix/DalamudPlugins/main/pluginmaster.json"
   },
   {
     "Author": "akira0245, Ori, Kalle, Zune",
     "Name": "MidiBard 2 (ALPHA)",
     "InternalName": "ZuneBardAlpha",
-    "AssemblyVersion": "1.15.0.200",
+    "AssemblyVersion": "1.15.0.202",
     "DalamudApiLevel": 15,
     "Punchline": "Bard performance using midi files or keyboard.\nSupported by FFXIV Bards & Bands Community: discord.gg/ff14bard",
     "Description": "Bard performance using midi files or keyboard.\n- Solo and ensemble mode support\n- Text commands for instrument equip and switch\nSupported by FFXIV Bards & Bands Community: discord.gg/ff14bard\n\nPlugin from https://raw.githubusercontent.com/zunetrix/DalamudPlugins/main/pluginmaster.json",
@@ -5626,11 +5599,11 @@
       "bard"
     ],
     "IconUrl": "https://i.imgur.com/Am5a7yS.png",
-    "Changelog": "MIDI editor: piano keys line up with the grid rows and show every note name, click a key to hear it; all track lanes share one pitch scale, with a Lane Height option. Backup moved into Settings; Import rules sits next to Tags in the Song Library. Option to broadcast the keyboard scale. Library changes (sync, metadata, tags) reach the other clients. Fix: the last mini track preview was missing.",
+    "Changelog": "MIDI editor: track menu cleanup and Mute/Unmute This and Tracks Below; fewer false track name warnings",
     "DownloadCount": 0,
-    "LastUpdate": "1797817744",
-    "DownloadLinkInstall": "https://github.com/zunetrix/MidiBard2/releases/download/v1.15.0.200-alpha/ZuneBardAlpha-1.15.0.200.zip",
-    "DownloadLinkUpdate": "https://github.com/zunetrix/MidiBard2/releases/download/v1.15.0.200-alpha/ZuneBardAlpha-1.15.0.200.zip",
+    "LastUpdate": "1797910715",
+    "DownloadLinkInstall": "https://github.com/zunetrix/MidiBard2/releases/download/v1.15.0.202-alpha/ZuneBardAlpha-1.15.0.202.zip",
+    "DownloadLinkUpdate": "https://github.com/zunetrix/MidiBard2/releases/download/v1.15.0.202-alpha/ZuneBardAlpha-1.15.0.202.zip",
     "originRepository": "https://raw.githubusercontent.com/zunetrix/DalamudPlugins/main/pluginmaster.json"
   }
 ]

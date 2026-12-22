@@ -2725,7 +2725,7 @@
     "Url": "https://raw.githubusercontent.com/selken-ixx/SelkenDalamud/main/pluginmaster.json"
   },
   {
-    "Status": "OK",
+    "Status": "STALE_CACHE",
     "Count": 1,
     "Url": "https://raw.githubusercontent.com/serifas/Absolute-Roleplay/main/absolute_rp.json"
   },
@@ -3111,7 +3111,7 @@
   },
   {
     "Status": "OK",
-    "Count": 18,
+    "Count": 19,
     "Url": "https://raw.githubusercontent.com/Valiice/DalamudPluginRepo/master/repo.json"
   },
   {
