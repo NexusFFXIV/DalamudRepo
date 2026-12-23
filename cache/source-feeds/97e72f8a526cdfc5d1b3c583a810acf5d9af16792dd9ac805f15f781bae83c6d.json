@@ -25,7 +25,7 @@
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/PvpAutoLb/1.6.0.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 20540,
+    "DownloadCount": 20877,
     "LastUpdate": "1795333901",
     "TestingDalamudApiLevel": 15
   },
@@ -54,7 +54,7 @@
       "utility"
     ],
     "IconUrl": "https://grindless.pages.dev/icons/Mahjong.Plugin.Dalamud.png",
-    "DownloadCount": 14754,
+    "DownloadCount": 15016,
     "DownloadLinkInstall": "https://grindless.pages.dev/plugins/Mahjong.Plugin.Dalamud/0.2.1.0/latest.zip",
     "DownloadLinkUpdate": "https://grindless.pages.dev/plugins/Mahjong.Plugin.Dalamud/0.2.1.0/latest.zip",
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/Mahjong.Plugin.Dalamud/0.2.1.0/latest.zip",
@@ -87,7 +87,7 @@
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoDailyTribes/2.15.0.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 40559,
+    "DownloadCount": 42444,
     "LastUpdate": "1795964376",
     "TestingDalamudApiLevel": 15,
     "Changelog": "Works with Questionable 16.0 testing builds: runs no longer stop at the 'Prevent quest completion' check.\nWith Questionable 16, held hand-ins, rank checks between dailies and seasonal quests follow its new routing, quest start and live event list.\nWith Questionable 16, Ixal fishing dailies need WahTools instead of AutoHook, and a skipped daily says when Questionable refused to start it."
@@ -96,8 +96,8 @@
     "Author": "XeldarAlz",
     "Name": "Auto FATE Grind",
     "InternalName": "AutoFateGrind",
-    "AssemblyVersion": "2.25.0.0",
-    "TestingAssemblyVersion": "2.25.0.0",
+    "AssemblyVersion": "2.26.0.1",
+    "TestingAssemblyVersion": "2.26.0.1",
     "Description": "Farms FATEs for you: tick the zones, and the plugin teleports in, finds active FATEs, and runs them in a loop until your target is met.",
     "Punchline": "FATEs, farmed for you.",
     "RepoUrl": "https://github.com/XeldarAlz/FFXIV-AutoFATEGrind",
@@ -114,21 +114,22 @@
     ],
     "DalamudApiLevel": 15,
     "IconUrl": "https://grindless.pages.dev/icons/AutoFateGrind.png",
-    "DownloadLinkInstall": "https://grindless.pages.dev/plugins/AutoFateGrind/2.25.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://grindless.pages.dev/plugins/AutoFateGrind/2.25.0.0/latest.zip",
-    "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoFateGrind/2.25.0.0/latest.zip",
+    "DownloadLinkInstall": "https://grindless.pages.dev/plugins/AutoFateGrind/2.26.0.1/latest.zip",
+    "DownloadLinkUpdate": "https://grindless.pages.dev/plugins/AutoFateGrind/2.26.0.1/latest.zip",
+    "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoFateGrind/2.26.0.1/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 89076,
-    "LastUpdate": "1795333901",
-    "TestingDalamudApiLevel": 15
+    "DownloadCount": 90343,
+    "LastUpdate": "1797972972",
+    "TestingDalamudApiLevel": 15,
+    "Changelog": "Fixed Shared FATE ranks staying unknown when the plugin loads late in a long game session"
   },
   {
     "Author": "XeldarAlz",
     "Name": "Auto PVP Series Grind",
     "InternalName": "AutoPvpSeriesGrind",
-    "AssemblyVersion": "2.18.1.0",
-    "TestingAssemblyVersion": "2.18.1.0",
+    "AssemblyVersion": "2.19.0.0",
+    "TestingAssemblyVersion": "2.19.0.0",
     "Description": "Grinds PvP Series Malmstones in Crystalline Conflict Casual or Ranked Matches, or Frontline, with preview infantry support for Rival Wings (Hidden Gorge). Queues and plays until your goal is met.",
     "Punchline": "PvP Series, grinded for you.",
     "RepoUrl": "https://github.com/XeldarAlz/FFXIV-AutoPVPSeriesGrind",
@@ -148,15 +149,15 @@
     ],
     "DalamudApiLevel": 15,
     "IconUrl": "https://grindless.pages.dev/icons/AutoPvpSeriesGrind.png",
-    "DownloadLinkInstall": "https://grindless.pages.dev/plugins/AutoPvpSeriesGrind/2.18.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://grindless.pages.dev/plugins/AutoPvpSeriesGrind/2.18.1.0/latest.zip",
-    "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoPvpSeriesGrind/2.18.1.0/latest.zip",
+    "DownloadLinkInstall": "https://grindless.pages.dev/plugins/AutoPvpSeriesGrind/2.19.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://grindless.pages.dev/plugins/AutoPvpSeriesGrind/2.19.0.0/latest.zip",
+    "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoPvpSeriesGrind/2.19.0.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 26729,
-    "LastUpdate": "1795335390",
+    "DownloadCount": 27267,
+    "LastUpdate": "1797972712",
     "TestingDalamudApiLevel": 15,
-    "Changelog": "The Grind page shows which plugin handles limit breaks or whether they are turned off."
+    "Changelog": "Added a new 3D window: your Series is a climb of 30 steps, and clicking a step makes that rank your goal.\nAdded a live 3D view of the match with both teams, the crystal, danger zones and your target.\nAdded covering a hurt teammate on Paladin and cleansing a stunned one on Bard and White Mage.\nAdded a Ko-fi button to the About page.\nChanged the settings into six pieces on pedestals, and the themes into four arena lightings.\nChanged the window to work at any size, down to a narrow column.\nChanged shields and defensive skills to go up when enemies focus you, not when you are almost down.\nChanged every job's rotation to save its strongest hits for the right moment, like Ninja's Hyosho Ranryu and Bard's Harmonic Arrow.\nChanged Purify to also clear Heavy and Bind while an enemy is chasing you.\nChanged weaponskills to hit another enemy in reach when your target is guarding or too far, if the plugin picks targets.\nFixed Dragoon and Gunbreaker cutting their own limit break short.\nFixed limit breaks that ignore Guard being held back by it.\nFixed jump attacks carrying you alone into a crowd or back into the fight while retreating.\nFixed dashes and backsteps going over a ledge.\nFixed party-only heals and shields being aimed at players outside your party.\nFixed Start crashing the window after the game had been running for a long time."
   },
   {
     "Author": "XeldarAlz",
@@ -186,7 +187,7 @@
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoHuntGrinder/1.14.0.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 13573,
+    "DownloadCount": 14062,
     "LastUpdate": "1795333901",
     "TestingDalamudApiLevel": 15
   },
@@ -218,7 +219,7 @@
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoHuntTrain/1.8.0.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 5219,
+    "DownloadCount": 5601,
     "LastUpdate": "1795333901",
     "TestingDalamudApiLevel": 15
   },
@@ -250,7 +251,7 @@
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoSightseeingLog/1.12.1.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 7483,
+    "DownloadCount": 7793,
     "LastUpdate": "1792642717"
   },
   {
@@ -281,7 +282,7 @@
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoTripleTriadGrind/1.4.1.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 8599,
+    "DownloadCount": 9073,
     "LastUpdate": "1795335389",
     "Changelog": "Cached decks are checked against your cards and the current match rules before reuse."
   },
@@ -314,7 +315,7 @@
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoTreasureMaps/1.7.1.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 2323,
+    "DownloadCount": 2725,
     "LastUpdate": "1795335390",
     "TestingDalamudApiLevel": 15,
     "Changelog": "Set loot rolls per item. Automatic rolls apply only to verified map coffers."
@@ -346,7 +347,7 @@
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoShopper/1.10.1.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 2656,
+    "DownloadCount": 3114,
     "LastUpdate": "1795335390",
     "TestingDalamudApiLevel": 15,
     "Changelog": "After a restart, conflicting confirmations for the same purchase are flagged for review."
@@ -380,7 +381,7 @@
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoGcSupply/1.8.1.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 1961,
+    "DownloadCount": 2224,
     "LastUpdate": "1795335389",
     "TestingDalamudApiLevel": 15,
     "Changelog": "Expert Delivery shows protected items and expected seals before you hand anything in."
@@ -413,7 +414,7 @@
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoHouseLottery/1.5.0.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 1535,
+    "DownloadCount": 1736,
     "LastUpdate": "1795333901",
     "TestingDalamudApiLevel": 15
   },
@@ -445,7 +446,7 @@
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoSeller/1.8.1.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 2067,
+    "DownloadCount": 2383,
     "LastUpdate": "1795335389",
     "TestingDalamudApiLevel": 15,
     "Changelog": "After a restart, conflicting confirmations for the same sale are flagged for review."
@@ -476,7 +477,7 @@
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoKeyboundBrawler/1.7.0.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 13144,
+    "DownloadCount": 13702,
     "LastUpdate": "1795333901",
     "TestingDalamudApiLevel": 15
   }

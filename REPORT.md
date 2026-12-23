@@ -1,6 +1,6 @@
 # NexusFFXIV DalamudRepo – Build Report
 
-Generated: `12/22/2026 06:21:47`
+Generated: `12/23/2026 05:42:14`
 
 ## Outputs
 
@@ -16,10 +16,10 @@ Generated: `12/22/2026 06:21:47`
 | `full-repo.json` | 770 | OK |
 | `category-repos/combat.json` | 152 | OK |
 | `category-repos/glamour.json` | 211 | OK |
-| `category-repos/automation.json` | 283 | OK |
+| `category-repos/automation.json` | 284 | OK |
 | `category-repos/crafting.json` | 68 | OK |
 | `category-repos/qol.json` | 371 | OK |
-| `category-repos/social.json` | 140 | OK |
+| `category-repos/social.json` | 141 | OK |
 | `category-repos/housing.json` | 32 | OK |
 | `category-repos/audio.json` | 34 | OK |
 | `category-repos/dev.json` | 22 | OK |
@@ -32,10 +32,10 @@ Generated: `12/22/2026 06:21:47`
 |---|---:|---|
 | combat | 152 | `category-repos/combat.json` |
 | glamour | 211 | `category-repos/glamour.json` |
-| automation | 283 | `category-repos/automation.json` |
+| automation | 284 | `category-repos/automation.json` |
 | crafting | 68 | `category-repos/crafting.json` |
 | qol | 371 | `category-repos/qol.json` |
-| social | 140 | `category-repos/social.json` |
+| social | 141 | `category-repos/social.json` |
 | housing | 32 | `category-repos/housing.json` |
 | audio | 34 | `category-repos/audio.json` |
 | dev | 22 | `category-repos/dev.json` |
@@ -762,8 +762,8 @@ Deduplication groups: **628**. The winner order remains version, Puni/author pro
 | Auracite | 1.8.1.3 | 0 | FIRST_INPUT |
 | Aurum | 0.0.16 | 0 | FIRST_INPUT |
 | AutoDailyTribes | 2.15.0.0 | 0 | FIRST_INPUT |
-| AutoDuty | 0.0.0.408 | 0 | FIRST_INPUT |
-| AutoFateGrind | 2.25.0.0 | 0 | FIRST_INPUT |
+| AutoDuty | 0.0.0.409 | 0 | FIRST_INPUT |
+| AutoFateGrind | 2.26.0.1 | 0 | HIGHEST_VERSION |
 | AutoFrontline | 1.6.0.0 | 0 | FIRST_INPUT |
 | Autogardener | 0.3.9.2 | 0 | FIRST_INPUT |
 | AutoGcSupply | 1.8.1.0 | 0 | FIRST_INPUT |
@@ -776,6 +776,6 @@ Deduplication groups: **628**. The winner order remains version, Puni/author pro
 | AutoKeyboundBrawler | 1.7.0.0 | 0 | FIRST_INPUT |
 | AutoLogin | 1.3.1.6 | 0 | AUTHOR_MATCH |
 | AutomarketPro | 1.0.0.39 | 0 | HIGHEST_VERSION |
-| Automaton | 69.241 | 0 | FIRST_INPUT |
+| Automaton | 69.242 | 0 | FIRST_INPUT |
 
 Full machine-readable details remain in ``build-report.json`` and the HTML report.
