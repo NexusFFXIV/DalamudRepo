@@ -26,7 +26,7 @@
     "AssemblyVersion": "7.5.8.4",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/releases/download/7.5.8.4/ActionTimelineReborn.zip",
     "Changelog": "## What's Changed\r\n* Update RebornMaterial nuget for fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/pull/29\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/compare/7.5.8.3...7.5.8.4",
-    "DownloadCount": 48744
+    "DownloadCount": 48786
   },
   {
     "AcceptsFeedback": false,
@@ -35,7 +35,7 @@
     "Author": "Sevii",
     "DalamudApiLevel": 15,
     "Description": "Auto updates mods and allows for more customization such as color and compositing onto other files",
-    "DownloadCount": 275345,
+    "DownloadCount": 275403,
     "DownloadLinkInstall": "https://aetherment.sevii.dev/plugin/install",
     "DownloadLinkTesting": "https://aetherment.sevii.dev/plugin/install",
     "DownloadLinkUpdate": "https://aetherment.sevii.dev/plugin/update",
@@ -109,7 +109,7 @@
     ],
     "InternalName": "Artisan",
     "RepoUrl": "https://github.com/PunishXIV/Artisan",
-    "DownloadCount": 6519297,
+    "DownloadCount": 6521461,
     "LastUpdate": 1797081853,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.4.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.4.0/update/latest.zip",
@@ -148,7 +148,7 @@
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoDailyTribes/2.15.0.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 40559,
+    "DownloadCount": 42444,
     "LastUpdate": "1795964376",
     "TestingDalamudApiLevel": 15,
     "Changelog": "Works with Questionable 16.0 testing builds: runs no longer stop at the 'Prevent quest completion' check.\nWith Questionable 16, held hand-ins, rank checks between dailies and seasonal quests follow its new routing, quest start and live event list.\nWith Questionable 16, Ixal fishing dailies need WahTools instead of AutoHook, and a skipped daily says when Questionable refused to start it."
@@ -157,8 +157,8 @@
     "Author": "XeldarAlz",
     "Name": "Auto FATE Grind",
     "InternalName": "AutoFateGrind",
-    "AssemblyVersion": "2.25.0.0",
-    "TestingAssemblyVersion": "2.25.0.0",
+    "AssemblyVersion": "2.26.0.1",
+    "TestingAssemblyVersion": "2.26.0.1",
     "Description": "Farms FATEs for you: tick the zones, and the plugin teleports in, finds active FATEs, and runs them in a loop until your target is met.",
     "Punchline": "FATEs, farmed for you.",
     "RepoUrl": "https://github.com/XeldarAlz/FFXIV-AutoFATEGrind",
@@ -175,14 +175,15 @@
     ],
     "DalamudApiLevel": 15,
     "IconUrl": "https://grindless.pages.dev/icons/AutoFateGrind.png",
-    "DownloadLinkInstall": "https://grindless.pages.dev/plugins/AutoFateGrind/2.25.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://grindless.pages.dev/plugins/AutoFateGrind/2.25.0.0/latest.zip",
-    "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoFateGrind/2.25.0.0/latest.zip",
+    "DownloadLinkInstall": "https://grindless.pages.dev/plugins/AutoFateGrind/2.26.0.1/latest.zip",
+    "DownloadLinkUpdate": "https://grindless.pages.dev/plugins/AutoFateGrind/2.26.0.1/latest.zip",
+    "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoFateGrind/2.26.0.1/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 89076,
-    "LastUpdate": "1795333901",
-    "TestingDalamudApiLevel": 15
+    "DownloadCount": 90343,
+    "LastUpdate": "1797972972",
+    "TestingDalamudApiLevel": 15,
+    "Changelog": "Fixed Shared FATE ranks staying unknown when the plugin loads late in a long game session"
   },
   {
     "Author": "XeldarAlz",
@@ -213,7 +214,7 @@
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoGcSupply/1.8.1.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 1961,
+    "DownloadCount": 2224,
     "LastUpdate": "1795335389",
     "TestingDalamudApiLevel": 15,
     "Changelog": "Expert Delivery shows protected items and expected seals before you hand anything in."
@@ -229,7 +230,7 @@
     ],
     "InternalName": "AutoHook",
     "RepoUrl": "https://github.com/PunishXIV/AutoHook",
-    "DownloadCount": 3214775,
+    "DownloadCount": 3216358,
     "LastUpdate": 1797330660,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/47/AutoHook/versions/6.1.1.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/47/AutoHook/versions/6.1.1.7/update/latest.zip",
@@ -270,7 +271,7 @@
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoHouseLottery/1.5.0.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 1535,
+    "DownloadCount": 1736,
     "LastUpdate": "1795333901",
     "TestingDalamudApiLevel": 15
   },
@@ -302,7 +303,7 @@
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoHuntGrinder/1.14.0.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 13573,
+    "DownloadCount": 14062,
     "LastUpdate": "1795333901",
     "TestingDalamudApiLevel": 15
   },
@@ -334,7 +335,7 @@
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoHuntTrain/1.8.0.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 5219,
+    "DownloadCount": 5601,
     "LastUpdate": "1795333901",
     "TestingDalamudApiLevel": 15
   },
@@ -364,7 +365,7 @@
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoKeyboundBrawler/1.7.0.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 13144,
+    "DownloadCount": 13702,
     "LastUpdate": "1795333901",
     "TestingDalamudApiLevel": 15
   },
@@ -396,8 +397,8 @@
     "Author": "XeldarAlz",
     "Name": "Auto PVP Series Grind",
     "InternalName": "AutoPvpSeriesGrind",
-    "AssemblyVersion": "2.18.1.0",
-    "TestingAssemblyVersion": "2.18.1.0",
+    "AssemblyVersion": "2.19.0.0",
+    "TestingAssemblyVersion": "2.19.0.0",
     "Description": "Grinds PvP Series Malmstones in Crystalline Conflict Casual or Ranked Matches, or Frontline, with preview infantry support for Rival Wings (Hidden Gorge). Queues and plays until your goal is met.",
     "Punchline": "PvP Series, grinded for you.",
     "RepoUrl": "https://github.com/XeldarAlz/FFXIV-AutoPVPSeriesGrind",
@@ -417,15 +418,15 @@
     ],
     "DalamudApiLevel": 15,
     "IconUrl": "https://grindless.pages.dev/icons/AutoPvpSeriesGrind.png",
-    "DownloadLinkInstall": "https://grindless.pages.dev/plugins/AutoPvpSeriesGrind/2.18.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://grindless.pages.dev/plugins/AutoPvpSeriesGrind/2.18.1.0/latest.zip",
-    "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoPvpSeriesGrind/2.18.1.0/latest.zip",
+    "DownloadLinkInstall": "https://grindless.pages.dev/plugins/AutoPvpSeriesGrind/2.19.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://grindless.pages.dev/plugins/AutoPvpSeriesGrind/2.19.0.0/latest.zip",
+    "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoPvpSeriesGrind/2.19.0.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 26729,
-    "LastUpdate": "1795335390",
+    "DownloadCount": 27267,
+    "LastUpdate": "1797972712",
     "TestingDalamudApiLevel": 15,
-    "Changelog": "The Grind page shows which plugin handles limit breaks or whether they are turned off."
+    "Changelog": "Added a new 3D window: your Series is a climb of 30 steps, and clicking a step makes that rank your goal.\nAdded a live 3D view of the match with both teams, the crystal, danger zones and your target.\nAdded covering a hurt teammate on Paladin and cleansing a stunned one on Bard and White Mage.\nAdded a Ko-fi button to the About page.\nChanged the settings into six pieces on pedestals, and the themes into four arena lightings.\nChanged the window to work at any size, down to a narrow column.\nChanged shields and defensive skills to go up when enemies focus you, not when you are almost down.\nChanged every job's rotation to save its strongest hits for the right moment, like Ninja's Hyosho Ranryu and Bard's Harmonic Arrow.\nChanged Purify to also clear Heavy and Bind while an enemy is chasing you.\nChanged weaponskills to hit another enemy in reach when your target is guarding or too far, if the plugin picks targets.\nFixed Dragoon and Gunbreaker cutting their own limit break short.\nFixed limit breaks that ignore Guard being held back by it.\nFixed jump attacks carrying you alone into a crowd or back into the fight while retreating.\nFixed dashes and backsteps going over a ledge.\nFixed party-only heals and shields being aimed at players outside your party.\nFixed Start crashing the window after the game had been running for a long time."
   },
   {
     "Author": "kawaii, NightmareXIV",
@@ -435,7 +436,7 @@
     "Tags": [],
     "InternalName": "AutoRetainer",
     "RepoUrl": "https://github.com/PunishXIV/AutoRetainer",
-    "DownloadCount": 2932777,
+    "DownloadCount": 2938408,
     "LastUpdate": 1797212097,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.37/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.37/update/latest.zip",
@@ -476,7 +477,7 @@
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoSeller/1.8.1.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 2067,
+    "DownloadCount": 2383,
     "LastUpdate": "1795335389",
     "TestingDalamudApiLevel": 15,
     "Changelog": "After a restart, conflicting confirmations for the same sale are flagged for review."
@@ -508,7 +509,7 @@
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoShopper/1.10.1.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 2656,
+    "DownloadCount": 3114,
     "LastUpdate": "1795335390",
     "TestingDalamudApiLevel": 15,
     "Changelog": "After a restart, conflicting confirmations for the same purchase are flagged for review."
@@ -541,7 +542,7 @@
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoSightseeingLog/1.12.1.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 7483,
+    "DownloadCount": 7793,
     "LastUpdate": "1792642717"
   },
   {
@@ -573,7 +574,7 @@
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoTreasureMaps/1.7.1.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 2323,
+    "DownloadCount": 2725,
     "LastUpdate": "1795335390",
     "TestingDalamudApiLevel": 15,
     "Changelog": "Set loot rolls per item. Automatic rolls apply only to verified map coffers."
@@ -606,7 +607,7 @@
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoTripleTriadGrind/1.4.1.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 8599,
+    "DownloadCount": 9073,
     "LastUpdate": "1795335389",
     "Changelog": "Cached decks are checked against your cards and the current match rules before reuse."
   },
@@ -620,7 +621,7 @@
     ],
     "InternalName": "Avarice",
     "RepoUrl": "https://github.com/PunishXIV/Avarice",
-    "DownloadCount": 410844,
+    "DownloadCount": 411014,
     "LastUpdate": 1785546003,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/11/Avarice/versions/2.2.0.13/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/11/Avarice/versions/2.2.0.13/update/latest.zip",
@@ -680,7 +681,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "LastUpdated": 1791948307,
-    "DownloadCount": 66971,
+    "DownloadCount": 67182,
     "DownloadLinkInstall": "https://github.com/LeonBlade/BDTHPlugin/releases/download/1.7.4.2/BDTHPlugin.zip",
     "DownloadLinkTesting": "https://github.com/LeonBlade/BDTHPlugin/releases/download/1.7.4.2/BDTHPlugin.zip",
     "DownloadLinkUpdate": "https://github.com/LeonBlade/BDTHPlugin/releases/download/1.7.4.2/BDTHPlugin.zip"
@@ -736,13 +737,13 @@
     "Punchline": "Don't fail at raid mechanics anymore",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/BossmodReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/BossmodReborn/releases/download/7.5.8.34/latest.zip",
-    "AssemblyVersion": "7.5.8.34",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/BossmodReborn/releases/download/7.5.8.34/latest.zip",
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/BossmodReborn/releases/download/7.5.8.35/latest.zip",
+    "AssemblyVersion": "7.5.8.35",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/BossmodReborn/releases/download/7.5.8.35/latest.zip",
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/BossmodReborn/releases/download/7.5.8.17/latest.zip",
     "TestingAssemblyVersion": "7.5.8.17",
-    "Changelog": "## What's Changed\r\n* New Crowdin updates by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/BossmodReborn/pull/1433\r\n* BMR IPC update, minor fixes for some modules, added E10S and some skirmishes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/BossmodReborn/pull/1434\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/BossmodReborn/compare/7.5.8.33...7.5.8.34",
-    "DownloadCount": 4140591
+    "Changelog": "## What's Changed\r\n* RBMT update, config storage rework, and a some module work by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/BossmodReborn/pull/1436\r\n* New Crowdin updates by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/BossmodReborn/pull/1437\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/BossmodReborn/compare/7.5.8.34...7.5.8.35",
+    "DownloadCount": 4148288
   },
   {
     "Author": "Minmoose, Asgard and Contributors",
@@ -754,7 +755,7 @@
     "TestingAssemblyVersion": "0.8.0.12",
     "RepoUrl": "https://github.com/Etheirys/Brio",
     "ApplicableVersion": "any",
-    "DownloadCount": 2481472,
+    "DownloadCount": 2481844,
     "DalamudApiLevel": 15,
     "TestingDalamudApiLevel": 15,
     "DownloadLinkInstall": "https://github.com/Etheirys/Brio/releases/download/v0.8.0.12/Brio.zip",
@@ -912,7 +913,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anya-hichu/DeterministicPose/releases/download/0.0.5.0/DeterministicPose.zip",
     "DownloadLinkUpdate": "https://github.com/anya-hichu/DeterministicPose/releases/download/0.0.5.0/DeterministicPose.zip",
-    "DownloadCount": 6114,
+    "DownloadCount": 6117,
     "LastUpdate": 1777755172
   },
   {
@@ -1061,7 +1062,7 @@
     "AssemblyVersion": "7.5.0.3",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/EasyZoomReborn/releases/download/7.5.0.3/EasyZoomReborn.zip",
     "Changelog": "## What's Changed\r\n* Added pr buildtest by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/EasyZoomReborn/pull/17\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/EasyZoomReborn/compare/7.5.0.2...7.5.0.3",
-    "DownloadCount": 64654
+    "DownloadCount": 64674
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1094,13 +1095,13 @@
     "Punchline": "Simplify Gathering and Fishing to the extreme.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.28/latest.zip",
-    "AssemblyVersion": "7.5.8.28",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.28/latest.zip",
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.29/latest.zip",
+    "AssemblyVersion": "7.5.8.29",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.29/latest.zip",
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.24/latest.zip",
     "TestingAssemblyVersion": "7.5.8.24",
-    "Changelog": "## What's Changed\r\n* ja.json by @KouGithub2022 in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/709\r\n\r\n## New Contributors\r\n* @KouGithub2022 made their first contribution in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/709\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.27...7.5.8.28",
-    "DownloadCount": 1315422
+    "Changelog": "## What's Changed\r\n* Update ja.json by @KouGithub2022 in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/710\r\n* Hotfix for loading issue by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/711\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.28...7.5.8.29",
+    "DownloadCount": 1326105
   },
   {
     "Author": "Ottermandias",
@@ -1194,7 +1195,7 @@
     "AssemblyVersion": "7.5.8.4",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/releases/download/7.5.8.4/latest.zip",
     "Changelog": "## What's Changed\r\n* Added smaller window option, updated local hunt overlay by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/pull/4\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/compare/7.5.8.3...7.5.8.4",
-    "DownloadCount": 2483
+    "DownloadCount": 2526
   },
   {
     "Author": "NightmareXIV",
@@ -1364,7 +1365,7 @@
     ],
     "InternalName": "LazyLoot",
     "RepoUrl": "https://github.com/PunishXIV/LazyLoot",
-    "DownloadCount": 263126,
+    "DownloadCount": 263314,
     "LastUpdate": 1796753221,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/9/LazyLoot/versions/5.4.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/9/LazyLoot/versions/5.4.0.0/update/latest.zip",
@@ -1491,7 +1492,7 @@
       "utility"
     ],
     "IconUrl": "https://grindless.pages.dev/icons/Mahjong.Plugin.Dalamud.png",
-    "DownloadCount": 14754,
+    "DownloadCount": 15016,
     "DownloadLinkInstall": "https://grindless.pages.dev/plugins/Mahjong.Plugin.Dalamud/0.2.1.0/latest.zip",
     "DownloadLinkUpdate": "https://grindless.pages.dev/plugins/Mahjong.Plugin.Dalamud/0.2.1.0/latest.zip",
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/Mahjong.Plugin.Dalamud/0.2.1.0/latest.zip",
@@ -1508,7 +1509,7 @@
     ],
     "InternalName": "Marketbuddy",
     "RepoUrl": null,
-    "DownloadCount": 27272,
+    "DownloadCount": 27320,
     "LastUpdate": 1777575334,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/131/Marketbuddy/versions/0.2.4.2/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/131/Marketbuddy/versions/0.2.4.2/update/latest.zip",
@@ -1676,7 +1677,7 @@
     "AssemblyVersion": "7.5.8.4",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/releases/download/7.5.8.4/latest.zip",
     "Changelog": "## What's Changed\r\n* Update RebornMaterial for fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/NoSillyReborn/pull/9\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/NoSillyReborn/compare/7.5.8.3...7.5.8.4",
-    "DownloadCount": 10892
+    "DownloadCount": 10915
   },
   {
     "Author": "Waitsnake",
@@ -1724,7 +1725,7 @@
     "Tags": [],
     "InternalName": "Orbwalker",
     "RepoUrl": "https://github.com/PunishXIV/Orbwalker",
-    "DownloadCount": 96310,
+    "DownloadCount": 96459,
     "LastUpdate": 1796162486,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/12/Orbwalker/versions/1.0.1.11/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/12/Orbwalker/versions/1.0.1.11/update/latest.zip",
@@ -1748,7 +1749,7 @@
     ],
     "InternalName": "Palantir",
     "RepoUrl": "https://github.com/PunishXIV/Palantir",
-    "DownloadCount": 28596,
+    "DownloadCount": 28716,
     "LastUpdate": 1794057617,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/169/Palantir/versions/0.0.0.10/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/169/Palantir/versions/0.0.0.10/update/latest.zip",
@@ -1771,7 +1772,7 @@
     ],
     "InternalName": "PandorasBox",
     "RepoUrl": "https://github.com/PunishXIV/PandorasBox",
-    "DownloadCount": 1638728,
+    "DownloadCount": 1642435,
     "LastUpdate": 1797790471,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.7.0.10/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.7.0.10/update/latest.zip",
@@ -1813,11 +1814,11 @@
     "Punchline": "Shows a member-info overlay alongside party finder listings.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.6/latest.zip",
-    "AssemblyVersion": "7.5.8.6",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.6/latest.zip",
-    "Changelog": "## What's Changed\r\n* Update RebornMaterial nuget for various fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/pull/42\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/compare/7.5.8.5...7.5.8.6",
-    "DownloadCount": 89852
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.7/latest.zip",
+    "AssemblyVersion": "7.5.8.7",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.7/latest.zip",
+    "Changelog": "## What's Changed\r\n* RBMT update, fixes for tomestone lookups, config storage rework by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/pull/43\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/compare/7.5.8.6...7.5.8.7",
+    "DownloadCount": 91738
   },
   {
     "Author": "Anya Hichu",
@@ -1845,7 +1846,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anya-hichu/PatMeHonorific/releases/download/0.0.7.0/PatMeHonorific.zip",
     "DownloadLinkUpdate": "https://github.com/anya-hichu/PatMeHonorific/releases/download/0.0.7.0/PatMeHonorific.zip",
-    "DownloadCount": 16652,
+    "DownloadCount": 16667,
     "LastUpdate": 1777789047
   },
   {
@@ -1983,7 +1984,7 @@
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/PvpAutoLb/1.6.0.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 20540,
+    "DownloadCount": 20877,
     "LastUpdate": "1795333901",
     "TestingDalamudApiLevel": 15
   },
@@ -2033,7 +2034,7 @@
     ],
     "InternalName": "Questionable",
     "RepoUrl": "https://github.com/PunishXIV/Questionable",
-    "DownloadCount": 2690676,
+    "DownloadCount": 2693034,
     "LastUpdate": 1797725387,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/94/Questionable/versions/15.756.3.65/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/94/Questionable/versions/15.756.3.65/update/latest.zip",
@@ -2092,7 +2093,7 @@
     "AssemblyVersion": "7.5.0.0",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/RebornToolbox/releases/download/7.5.0.0/RebornToolbox.zip",
     "Changelog": "## What's Changed\r\n* api15 by @Shiori-Zephyr in https://github.com/FFXIV-CombatReborn/RebornToolbox/pull/16\r\n* API 15 compatibility by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RebornToolbox/pull/17\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/RebornToolbox/compare/7.4.5.0...7.5.0.0",
-    "DownloadCount": 32635
+    "DownloadCount": 32647
   },
   {
     "Author": "Anya Hichu",
@@ -2121,7 +2122,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anya-hichu/RecruitmentRefresher/releases/download/0.0.5.0/RecruitmentRefresher.zip",
     "DownloadLinkUpdate": "https://github.com/anya-hichu/RecruitmentRefresher/releases/download/0.0.5.0/RecruitmentRefresher.zip",
-    "DownloadCount": 4230,
+    "DownloadCount": 4231,
     "LastUpdate": 1777966535
   },
   {
@@ -2150,7 +2151,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anya-hichu/Reggiex/releases/download/0.0.3.0/Reggiex.zip",
     "DownloadLinkUpdate": "https://github.com/anya-hichu/Reggiex/releases/download/0.0.3.0/Reggiex.zip",
-    "DownloadCount": 5668,
+    "DownloadCount": 5669,
     "LastUpdate": 1777755839
   },
   {
@@ -2210,13 +2211,13 @@
     "Punchline": "Analyses combat information every frame and finds the best action.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.28/latest.zip",
-    "AssemblyVersion": "7.5.8.28",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.28/latest.zip",
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.29/latest.zip",
+    "AssemblyVersion": "7.5.8.29",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.29/latest.zip",
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.4.1.2/latest.zip",
     "TestingAssemblyVersion": "7.4.1.2",
-    "Changelog": "## What's Changed\r\n* New Crowdin updates by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1451\r\n* Fix cycle defaults, RBMT update by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1452\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/RotationSolverReborn/compare/7.5.8.27...7.5.8.28",
-    "DownloadCount": 3749496
+    "Changelog": "## What's Changed\r\n* Update RBMT, treasure dungeon mob targeting, and config storage by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1453\r\n* New Crowdin updates by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1454\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/RotationSolverReborn/compare/7.5.8.28...7.5.8.29",
+    "DownloadCount": 3756187
   },
   {
     "Author": "Taurenkey, Kage, NightmareXIV",
@@ -2230,7 +2231,7 @@
     ],
     "InternalName": "Saucy",
     "RepoUrl": "https://github.com/PunishXIV/Saucy",
-    "DownloadCount": 1409696,
+    "DownloadCount": 1411607,
     "LastUpdate": 1797632648,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/7/Saucy/versions/2.2.4.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/7/Saucy/versions/2.2.4.0/update/latest.zip",
@@ -2341,7 +2342,7 @@
     ],
     "InternalName": "Splatoon",
     "RepoUrl": "https://github.com/PunishXIV/Splatoon",
-    "DownloadCount": 2417065,
+    "DownloadCount": 2418577,
     "LastUpdate": 1794578642,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.34/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.34/update/latest.zip",
@@ -2487,7 +2488,7 @@
     "AssemblyVersion": "1.0.0.8",
     "DownloadLinkUpdate": "https://github.com/aventurescence/Understudy/releases/download/v1.0.0.8/latest.zip",
     "Changelog": "### chore: update Dalamud API level to 15 in pluginmanifest\r\n\n\n---\n*Assembly version: 1.0.0.8*\n\n\n**Full Changelog**: https://github.com/aventurescence/Understudy/compare/v1.0.0.7...v1.0.0.8",
-    "DownloadCount": 3846
+    "DownloadCount": 3850
   },
   {
     "Author": "NightmareXIV",
@@ -2516,7 +2517,7 @@
     "Tags": [],
     "InternalName": "vfallguy",
     "RepoUrl": null,
-    "DownloadCount": 70788,
+    "DownloadCount": 70804,
     "LastUpdate": 1791755090,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/41/vfallguy/versions/0.0.0.13/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/41/vfallguy/versions/0.0.0.13/update/latest.zip",
@@ -2534,7 +2535,7 @@
     "Tags": [],
     "InternalName": "vfaux",
     "RepoUrl": "https://github.com/awgil/vfaux",
-    "DownloadCount": 100330,
+    "DownloadCount": 100353,
     "LastUpdate": 1777496806,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/29/vfaux/versions/0.0.0.12/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/29/vfaux/versions/0.0.0.12/update/latest.zip",
@@ -2552,7 +2553,7 @@
     "Tags": [],
     "InternalName": "visland",
     "RepoUrl": "https://github.com/awgil/ffxiv_visland",
-    "DownloadCount": 951722,
+    "DownloadCount": 951927,
     "LastUpdate": 1794757512,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/28/visland/versions/0.0.0.153/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/28/visland/versions/0.0.0.153/update/latest.zip",
@@ -2570,7 +2571,7 @@
     "Tags": [],
     "InternalName": "vnavmesh",
     "RepoUrl": null,
-    "DownloadCount": 1999525,
+    "DownloadCount": 2000259,
     "LastUpdate": 1793814366,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/48/vnavmesh/versions/1.2.3.15/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/48/vnavmesh/versions/1.2.3.15/update/latest.zip",
@@ -2591,11 +2592,11 @@
     "Tags": [],
     "InternalName": "vsatisfy",
     "RepoUrl": null,
-    "DownloadCount": 208148,
-    "LastUpdate": 1797781376,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/58/vsatisfy/versions/0.0.0.52/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/58/vsatisfy/versions/0.0.0.52/update/latest.zip",
-    "AssemblyVersion": "0.0.0.52",
+    "DownloadCount": 210934,
+    "LastUpdate": 1797956209,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/58/vsatisfy/versions/0.0.0.53/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/58/vsatisfy/versions/0.0.0.53/update/latest.zip",
+    "AssemblyVersion": "0.0.0.53",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
     "Changelog": "",
@@ -2632,7 +2633,7 @@
     ],
     "InternalName": "WrathCombo",
     "RepoUrl": "https://github.com/PunishXIV/WrathCombo",
-    "DownloadCount": 1324301,
+    "DownloadCount": 1324782,
     "LastUpdate": 1796223532,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/update/latest.zip",
@@ -2701,7 +2702,7 @@
     "Tags": [],
     "InternalName": "YesAlready",
     "RepoUrl": "https://github.com/PunishXIV/YesAlready",
-    "DownloadCount": 1677554,
+    "DownloadCount": 1678704,
     "LastUpdate": 1797416259,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.9.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.9.0/update/latest.zip",
@@ -2744,6 +2745,6 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/ZodiacBuddyReborn/releases/download/7.2.5.3/ZodiacBuddyReborn.zip",
     "TestingAssemblyVersion": "7.2.5.3",
     "Changelog": "## What's Changed\r\n* Update AutoDuty IPCs by @Deathbeyond87 in https://github.com/FFXIV-CombatReborn/ZodiacBuddyReborn/pull/12\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/ZodiacBuddyReborn/compare/7.5.6.0...7.5.6.1",
-    "DownloadCount": 28074
+    "DownloadCount": 28104
   }
 ]
