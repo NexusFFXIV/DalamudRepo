@@ -10,7 +10,7 @@
     "Url": "https://aetherment.sevii.dev/plugin"
   },
   {
-    "Status": "OK",
+    "Status": "STALE_CACHE",
     "Count": 1,
     "Url": "https://codeberg.org/eorzeavibes/eorzeamapper-plugin/raw/branch/main/EorzeaVibesMapper/PluginRepo.json"
   },
@@ -20,7 +20,7 @@
     "Url": "https://codeberg.org/joshua-software-dev/CactusWatcher/raw/branch/master/repo.json"
   },
   {
-    "Status": "OK",
+    "Status": "STALE_CACHE",
     "Count": 1,
     "Url": "https://codeberg.org/ribbon-studios/Puppets/raw/branch/main/repo.json"
   },
@@ -1031,7 +1031,7 @@
   },
   {
     "Status": "OK",
-    "Count": 5,
+    "Count": 6,
     "Url": "https://raw.githubusercontent.com/extrant/DalamudPlugins/main/pluginmaster.json"
   },
   {
@@ -1215,7 +1215,7 @@
     "Url": "https://raw.githubusercontent.com/GitPaulo/RightClickSearchInfo/master/repo.json"
   },
   {
-    "Status": "OK",
+    "Status": "STALE_CACHE",
     "Count": 3,
     "Url": "https://raw.githubusercontent.com/Glaives-of-Eorzea/FFXIV.Plugin.Distribution/main/pluginmaster.json"
   },

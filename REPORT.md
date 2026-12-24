@@ -1,27 +1,27 @@
 # NexusFFXIV DalamudRepo – Build Report
 
-Generated: `12/23/2026 05:42:14`
+Generated: `12/24/2026 05:45:58`
 
 ## Outputs
 
 | File | Entries | Status |
 |---|---:|---|
 | `external-repo.json` | 0 | OK |
-| `gen-repo.json` | 768 | OK |
+| `gen-repo.json` | 769 | OK |
 | `common-repo.json` | 104 | OK |
 | `pluginmaster.json` | 1 | OK |
 | `puni-repos-runtime.yml (runtime source)` | 93 | OK |
 | `aetheryte-repos-runtime.yml (runtime source)` | 307 | OK |
 | `all-repo.json` | 442 | OK |
-| `full-repo.json` | 770 | OK |
-| `category-repos/combat.json` | 152 | OK |
-| `category-repos/glamour.json` | 211 | OK |
-| `category-repos/automation.json` | 284 | OK |
-| `category-repos/crafting.json` | 68 | OK |
-| `category-repos/qol.json` | 371 | OK |
-| `category-repos/social.json` | 141 | OK |
+| `full-repo.json` | 771 | OK |
+| `category-repos/combat.json` | 151 | OK |
+| `category-repos/glamour.json` | 210 | OK |
+| `category-repos/automation.json` | 283 | OK |
+| `category-repos/crafting.json` | 67 | OK |
+| `category-repos/qol.json` | 372 | OK |
+| `category-repos/social.json` | 140 | OK |
 | `category-repos/housing.json` | 32 | OK |
-| `category-repos/audio.json` | 34 | OK |
+| `category-repos/audio.json` | 33 | OK |
 | `category-repos/dev.json` | 22 | OK |
 | `category-repos/nsfw.json` | 6 | OK |
 | `category-repos/misc.json` | 34 | OK |
@@ -30,14 +30,14 @@ Generated: `12/23/2026 05:42:14`
 
 | Category | Entries | File |
 |---|---:|---|
-| combat | 152 | `category-repos/combat.json` |
-| glamour | 211 | `category-repos/glamour.json` |
-| automation | 284 | `category-repos/automation.json` |
-| crafting | 68 | `category-repos/crafting.json` |
-| qol | 371 | `category-repos/qol.json` |
-| social | 141 | `category-repos/social.json` |
+| combat | 151 | `category-repos/combat.json` |
+| glamour | 210 | `category-repos/glamour.json` |
+| automation | 283 | `category-repos/automation.json` |
+| crafting | 67 | `category-repos/crafting.json` |
+| qol | 372 | `category-repos/qol.json` |
+| social | 140 | `category-repos/social.json` |
 | housing | 32 | `category-repos/housing.json` |
-| audio | 34 | `category-repos/audio.json` |
+| audio | 33 | `category-repos/audio.json` |
 | dev | 22 | `category-repos/dev.json` |
 | nsfw | 6 | `category-repos/nsfw.json` |
 | misc | 34 | `category-repos/misc.json` |
@@ -48,9 +48,9 @@ Generated: `12/23/2026 05:42:14`
 |---|---|---:|
 | https://aemiliusxiv.github.io/DalamudPlugins/pluginmaster.json | OK | 5 |
 | https://aetherment.sevii.dev/plugin | OK | 1 |
-| https://codeberg.org/eorzeavibes/eorzeamapper-plugin/raw/branch/main/EorzeaVibesMapper/PluginRepo.json | OK | 1 |
+| https://codeberg.org/eorzeavibes/eorzeamapper-plugin/raw/branch/main/EorzeaVibesMapper/PluginRepo.json | STALE_CACHE | 1 |
 | https://codeberg.org/joshua-software-dev/CactusWatcher/raw/branch/master/repo.json | OK | 1 |
-| https://codeberg.org/ribbon-studios/Puppets/raw/branch/main/repo.json | OK | 1 |
+| https://codeberg.org/ribbon-studios/Puppets/raw/branch/main/repo.json | STALE_CACHE | 1 |
 | https://dalamud.xiv.zone | OK | 6 |
 | https://echoxiv.com/pluginmaster.json | OK | 5 |
 | https://gist.githubusercontent.com/CaiClone/0aad66569dbf63a9bbeec6a8e95a123f/raw/pluginmaster.json | OK | 1 |
@@ -252,7 +252,7 @@ Generated: `12/23/2026 05:42:14`
 | https://raw.githubusercontent.com/exatrines/DalamudPlugins/main/pluginmaster.json | OK | 10 |
 | https://raw.githubusercontent.com/Exter-N/Dynamis/dalamondieu/repo.json | OK | 2 |
 | https://raw.githubusercontent.com/Exter-N/Glamourer/main/repo.json | OK | 1 |
-| https://raw.githubusercontent.com/extrant/DalamudPlugins/main/pluginmaster.json | OK | 5 |
+| https://raw.githubusercontent.com/extrant/DalamudPlugins/main/pluginmaster.json | OK | 6 |
 | https://raw.githubusercontent.com/f0in/DalamudPluginRepo/master/pluginmaster.json | OK | 6 |
 | https://raw.githubusercontent.com/felpssantarosa/bloom-bell/master/repo.json | OK | 1 |
 | https://raw.githubusercontent.com/fenk19/DalamudPluginRepo/main/pluginmaster.json | OK | 2 |
@@ -289,7 +289,7 @@ Generated: `12/23/2026 05:42:14`
 | https://raw.githubusercontent.com/GitPaulo/DalamudRepo/main/pluginmaster.json | OK | 4 |
 | https://raw.githubusercontent.com/GitPaulo/FFXIVRankings/master/repo.json | OK | 1 |
 | https://raw.githubusercontent.com/GitPaulo/RightClickSearchInfo/master/repo.json | OK | 1 |
-| https://raw.githubusercontent.com/Glaives-of-Eorzea/FFXIV.Plugin.Distribution/main/pluginmaster.json | OK | 3 |
+| https://raw.githubusercontent.com/Glaives-of-Eorzea/FFXIV.Plugin.Distribution/main/pluginmaster.json | STALE_CACHE | 3 |
 | https://raw.githubusercontent.com/Glorou/mare.client/main/repo.json | OK | 1 |
 | https://raw.githubusercontent.com/Glyceri/Moodles/main/repo.json | OK | 1 |
 | https://raw.githubusercontent.com/goaaats/test/main/cool_custom_repo/repo.json | OK | 1 |
@@ -735,7 +735,7 @@ Deduplication groups: **628**. The winner order remains version, Puni/author pro
 | ActionWheel | 0.1.2.0 | 0 | FIRST_INPUT |
 | ActiveVenueFinder | 2.2.0.1 | 0 | FIRST_INPUT |
 | AdRunner | 1.2.0.0 | 0 | FIRST_INPUT |
-| ADS | 2.1.0.11 | 0 | HIGHEST_VERSION |
+| ADS | 2.2.0.0 | 0 | HIGHEST_VERSION |
 | AdventurerInNeed2 | 1.0.8.2 | 0 | FIRST_INPUT |
 | AetherCompassPreview | 1.6.4.0 | 0 | AUTHOR_MATCH |
 | AetherGotchi | 0.1.0.8 | 0 | HIGHEST_VERSION |
@@ -744,7 +744,7 @@ Deduplication groups: **628**. The winner order remains version, Puni/author pro
 | AetherRemoteClient | 2.10.3.3 | 0 | FIRST_INPUT |
 | AethertekPluginManager | 0.0.0.8 | 0 | FIRST_INPUT |
 | AetherVoice | 2.7.0.0 | 0 | AUTHOR_MATCH |
-| AetheryteLinkInChat | 7.5.2.0 | 0 | AUTHOR_MATCH |
+| AetheryteLinkInChat | 7.5.2.2 | 0 | AUTHOR_MATCH |
 | AirTablet | 1.1.0.15 | 0 | FIRST_INPUT |
 | AnimaHelper | 0.7.63.0 | 0 | HIGHEST_VERSION |
 | AnimSwapper | 1.0.1.0 | 0 | FIRST_INPUT |
@@ -761,19 +761,19 @@ Deduplication groups: **628**. The winner order remains version, Puni/author pro
 | Athavar.FFXIV.Plugin | 2.5.1.0 | 0 | AUTHOR_MATCH |
 | Auracite | 1.8.1.3 | 0 | FIRST_INPUT |
 | Aurum | 0.0.16 | 0 | FIRST_INPUT |
-| AutoDailyTribes | 2.15.0.0 | 0 | FIRST_INPUT |
+| AutoDailyTribes | 2.16.0.1 | 0 | HIGHEST_VERSION |
 | AutoDuty | 0.0.0.409 | 0 | FIRST_INPUT |
-| AutoFateGrind | 2.26.0.1 | 0 | HIGHEST_VERSION |
+| AutoFateGrind | 2.26.0.2 | 0 | HIGHEST_VERSION |
 | AutoFrontline | 1.6.0.0 | 0 | FIRST_INPUT |
 | Autogardener | 0.3.9.2 | 0 | FIRST_INPUT |
-| AutoGcSupply | 1.8.1.0 | 0 | FIRST_INPUT |
+| AutoGcSupply | 1.9.0.0 | 0 | HIGHEST_VERSION |
 | AutoGreet | 1.0.51.0 | 0 | FIRST_INPUT |
 | AutoHook | 6.1.1.7 | 0 | FIRST_INPUT |
-| AutoHouseLottery | 1.5.0.0 | 0 | FIRST_INPUT |
-| AutoHuntGrinder | 1.14.0.0 | 0 | FIRST_INPUT |
-| AutoHuntTrain | 1.8.0.0 | 0 | FIRST_INPUT |
+| AutoHouseLottery | 1.6.0.0 | 0 | HIGHEST_VERSION |
+| AutoHuntGrinder | 1.15.0.0 | 0 | HIGHEST_VERSION |
+| AutoHuntTrain | 1.9.0.0 | 0 | HIGHEST_VERSION |
 | AutoJailMarker | 3.4.3.1 | 0 | FIRST_INPUT |
-| AutoKeyboundBrawler | 1.7.0.0 | 0 | FIRST_INPUT |
+| AutoKeyboundBrawler | 1.8.0.0 | 0 | HIGHEST_VERSION |
 | AutoLogin | 1.3.1.6 | 0 | AUTHOR_MATCH |
 | AutomarketPro | 1.0.0.39 | 0 | HIGHEST_VERSION |
 | Automaton | 69.242 | 0 | FIRST_INPUT |
