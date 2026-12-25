@@ -2714,7 +2714,7 @@
     "TestingAssemblyVersion": "1.0.2.11",
     "TestingDalamudApiLevel": 13,
     "TestingDownloadUrl": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.11/KodakkuAssist-TW-1.0.2.11.zip",
-    "TestingAssemblyVersionFromZip": "1.0.2.11"
+    "TestingAssemblyVersionFromZip": null
   },
   "Komos": {
     "InternalName": "Komos",
@@ -3107,10 +3107,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "1.15.0.291",
+    "TestingAssemblyVersion": "1.15.0.292",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/pffxivtools/ffxiv-bard-plugins-linux/releases/download/MasterOfPuppets-1.15.0.291/MasterOfPuppets-1.15.0.291.zip",
-    "TestingAssemblyVersionFromZip": "1.15.0.291"
+    "TestingDownloadUrl": "https://github.com/pffxivtools/ffxiv-bard-plugins-linux/releases/download/MasterOfPuppets-1.15.0.292/MasterOfPuppets-1.15.0.292.zip",
+    "TestingAssemblyVersionFromZip": "1.15.0.292"
   },
   "MaterialUI": {
     "InternalName": "MaterialUI",
@@ -4636,10 +4636,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.1.1824.0",
+    "TestingAssemblyVersion": "0.1.1885.0",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.1824/SlappyGrabby-v0.1.1824.zip",
-    "TestingAssemblyVersionFromZip": "0.1.1824.0"
+    "TestingDownloadUrl": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.1885/SlappyGrabby-v0.1.1885.zip",
+    "TestingAssemblyVersionFromZip": "0.1.1885.0"
   },
   "Slidecaster": {
     "InternalName": "Slidecaster",
