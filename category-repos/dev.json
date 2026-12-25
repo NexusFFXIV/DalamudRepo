@@ -19,7 +19,7 @@
     "DownloadLinkUpdate": "https://github.com/xa-io/Aethertek-Plugin-Manager/releases/download/v0.0.0.8/latest.zip",
     "LastUpdate": 1794358196,
     "Changelog": "Aethertek Plugin Manager for Dalamud.",
-    "DownloadCount": 544,
+    "DownloadCount": 547,
     "RepoTitle": "XA",
     "SourceRepoName": "Aethertek-Plugin-Manager",
     "SourceRepoUrl": "https://github.com/xa-io/Aethertek-Plugin-Manager"
@@ -93,13 +93,13 @@
     ],
     "InternalName": "DalamudMCP",
     "RepoUrl": "https://github.com/NiGuangOwO/DalamudMCP",
-    "AssemblyVersion": "1.0.0.73",
+    "AssemblyVersion": "1.0.0.74",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "IconUrl": "https://raw.githubusercontent.com/NiGuangOwO/DalamudMCP/main/src/DalamudMCP/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudMCP/releases/download/v1.0.0.73/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudMCP/releases/download/v1.0.0.73/latest.zip",
-    "LastUpdate": "1797834965",
+    "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudMCP/releases/download/v1.0.0.74/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudMCP/releases/download/v1.0.0.74/latest.zip",
+    "LastUpdate": "1798112721",
     "DownloadCount": 0
   },
   {
@@ -125,7 +125,7 @@
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/dduck-public/master/icon.png",
     "DownloadLinkInstall": "https://github.com/McVaxius/dduck-public/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/dduck-public/releases/latest/download/latest.zip",
-    "DownloadCount": 1794,
+    "DownloadCount": 1820,
     "RepoTitle": "Dhog",
     "SourceRepoName": "dduck-public",
     "SourceRepoUrl": "https://github.com/McVaxius/dduck-public"
@@ -214,16 +214,16 @@
     "Punchline": "FFXIV NPATool",
     "Description": "一个用于分析游戏内网络包详细内容的Debug工具，更推荐开发人员使用。",
     "InternalName": "FFXIVNetworkPacketAnalysisTool",
-    "AssemblyVersion": "0.1.5.0",
-    "Changelog": "0.1.5.0：修复不重启游戏无法重新加载 / 更新插件的问题；新增多语言界面（简体中文 / English / 日本語，默认跟随 Dalamud 语言）；界面易用性改造：工具栏分组并适配小窗口、清空 / 删除可撤销、过滤框增加说明与一键「只看 / 隐藏这种包」、包列表更流畅且列可自定义、结构体字段与十六进制联动高亮、新的设置窗口。",
+    "AssemblyVersion": "0.1.6.0",
+    "Changelog": "0.1.6.0：新增 MCP 服务（默认关闭，只监听本机），让 Claude Code 等 AI 客户端读取并分析抓到的包，只读、不发包，可与 DalamudMCP 搭配；新增过滤方案与 = 精确匹配，过滤框重启后保留；按国服 2026.11.25 重新核对封包名称、更新解扰密钥表并修正多个战斗结构体；修复随游戏启动加载时拿不到在线 Opcode 表的问题。",
     "RepoUrl": "https://github.com/extrant/FFXIVNetworkPacketAnalysisTool",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 39,
-    "LastUpdate": 1796740700,
+    "DownloadCount": 50,
+    "LastUpdate": 1798123127,
     "DownloadLinkInstall": "https://github.com/extrant/FFXIVNetworkPacketAnalysisTool/releases/latest/download/FFXIVNetworkPacketAnalysisTool.zip",
     "DownloadLinkUpdate": "https://github.com/extrant/FFXIVNetworkPacketAnalysisTool/releases/latest/download/FFXIVNetworkPacketAnalysisTool.zip",
     "IconUrl": "https://raw.githubusercontent.com/extrant/IMGSave/refs/heads/main/FFXivStorkLauncher/NPATool.png"
@@ -313,7 +313,7 @@
     "DownloadLinkInstall": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
     "DownloadLinkTesting": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
     "DownloadLinkUpdate": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
-    "DownloadCount": 11901
+    "DownloadCount": 11927
   },
   {
     "Author": "Ankhito",
@@ -442,7 +442,7 @@
     "RepoUrl": "https://github.com/NightmareXIV/StandalonePluginManager",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
-    "DownloadCount": 8461,
+    "DownloadCount": 8480,
     "LastUpdate": 1793213251,
     "DownloadLinkInstall": "https://github.com/NightmareXIV/StandalonePluginManager/releases/download/1.0.0.5/latest.zip",
     "DownloadLinkUpdate": "https://github.com/NightmareXIV/StandalonePluginManager/releases/download/1.0.0.5/latest.zip",
@@ -510,7 +510,7 @@
     "DownloadLinkUpdate": "https://github.com/xa-io/XA-Zod/releases/download/v0.0.0.15/latest.zip",
     "LastUpdate": 1797819731,
     "Changelog": "XA Zod early beta access information.",
-    "DownloadCount": 384,
+    "DownloadCount": 387,
     "RepoTitle": "XA",
     "SourceRepoName": "XA-Zod",
     "SourceRepoUrl": "https://github.com/xa-io/XA-Zod"
