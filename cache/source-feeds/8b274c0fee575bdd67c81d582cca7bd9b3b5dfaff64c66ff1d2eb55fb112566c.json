@@ -31,7 +31,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/SpotifyHonorific/releases/download/v1.22.1/SpotifyHonorific.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/SpotifyHonorific/releases/download/v1.22.1/SpotifyHonorific.zip",
-    "DownloadCount": 24791,
+    "DownloadCount": 24859,
     "LastUpdate": 1797524319
   },
   {
@@ -92,7 +92,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/DiscordChatWebhook/releases/download/v1.4.0/DiscordChatWebhook.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/DiscordChatWebhook/releases/download/v1.4.0/DiscordChatWebhook.zip",
-    "DownloadCount": 297,
+    "DownloadCount": 298,
     "LastUpdate": 1797285071
   },
   {
@@ -124,7 +124,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/JobAutoSwitcher/releases/download/v1.3.3/JobAutoSwitcher.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/JobAutoSwitcher/releases/download/v1.3.3/JobAutoSwitcher.zip",
-    "DownloadCount": 12978,
+    "DownloadCount": 13005,
     "LastUpdate": 1797852233
   },
   {
@@ -157,7 +157,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/RetainerInventoryPrice/releases/download/v1.2.2/RetainerInventoryPrice.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/RetainerInventoryPrice/releases/download/v1.2.2/RetainerInventoryPrice.zip",
-    "DownloadCount": 224,
+    "DownloadCount": 225,
     "LastUpdate": 1790330480
   },
   {
@@ -191,7 +191,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/FoxyJumpscare/releases/download/v1.4.3/FoxyJumpscare.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/FoxyJumpscare/releases/download/v1.4.3/FoxyJumpscare.zip",
-    "DownloadCount": 225,
+    "DownloadCount": 226,
     "LastUpdate": 1797379048
   },
   {
@@ -254,7 +254,7 @@
     "AcceptsFeedback": false,
     "LastUpdate": 1783144150,
     "ImageUrls": [],
-    "DownloadCount": 269
+    "DownloadCount": 270
   },
   {
     "Author": "Vali",
@@ -314,7 +314,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/PlatePeek/releases/download/v1.4.0/PlatePeek.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/PlatePeek/releases/download/v1.4.0/PlatePeek.zip",
-    "DownloadCount": 490,
+    "DownloadCount": 495,
     "LastUpdate": 1797285048
   },
   {
@@ -345,7 +345,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/Culprit/releases/download/v1.2.0/Culprit.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/Culprit/releases/download/v1.2.0/Culprit.zip",
-    "DownloadCount": 385,
+    "DownloadCount": 388,
     "LastUpdate": 1797285039
   },
   {
@@ -375,7 +375,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/Chaperone/releases/download/v1.0.0/Chaperone.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/Chaperone/releases/download/v1.0.0/Chaperone.zip",
-    "DownloadCount": 64,
+    "DownloadCount": 65,
     "LastUpdate": 1791587923
   },
   {
@@ -438,7 +438,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/ReportHelper/releases/download/v1.0.0/ReportHelper.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/ReportHelper/releases/download/v1.0.0/ReportHelper.zip",
-    "DownloadCount": 55,
+    "DownloadCount": 56,
     "LastUpdate": 1795106430
   },
   {
@@ -561,7 +561,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/TomFoolery/releases/download/v1.0.0/TomFoolery.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/TomFoolery/releases/download/v1.0.0/TomFoolery.zip",
-    "DownloadCount": 17,
+    "DownloadCount": 19,
     "LastUpdate": 1797372367
   },
   {
@@ -597,8 +597,43 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/Chatterbox/releases/download/v1.3.1/Chatterbox.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/Chatterbox/releases/download/v1.3.1/Chatterbox.zip",
-    "DownloadCount": 53,
+    "DownloadCount": 55,
     "LastUpdate": 1797984962,
     "IconUrl": "https://raw.githubusercontent.com/Valiice/Chatterbox/main/images/icon.png"
+  },
+  {
+    "Author": "Vali",
+    "Name": "RelicRoute",
+    "InternalName": "RelicRoute",
+    "AssemblyVersion": "1.0.6.0",
+    "Description": "Pick a relic weapon and a job. RelicRoute reads what you own, shows the next step, counts items, light and other progress, and offers several ways to get each part with their exact cost. Click a place to teleport there with Lifestream, and watched FATEs are marked on your map when they spawn. Open it with /relicroute. This is a beta: if a step or number looks wrong, please say so on Discord.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Valiice/RelicRoute",
+    "Tags": [
+      "relic",
+      "zodiac",
+      "anima",
+      "eureka",
+      "bozja",
+      "manderville",
+      "phantom",
+      "fate"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Every relic weapon step in one window, with what to buy, farm and where to go.",
+    "AcceptsFeedback": true,
+    "ImageUrls": [],
+    "Changelog": "- Improved: Steps now name the exact weapon to equip, like \"Equip Cronus\", and show which weapon you are working towards.\n- Improved: Clearer notes on which weapon to wear for the Anima steps and the first Zodiac step.",
+    "DownloadLinkInstall": "https://github.com/Valiice/RelicRoute/releases/download/v1.0.6/RelicRoute.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkTesting": "https://github.com/Valiice/RelicRoute/releases/download/v1.0.6/RelicRoute.zip",
+    "DownloadLinkUpdate": "https://github.com/Valiice/RelicRoute/releases/download/v1.0.6/RelicRoute.zip",
+    "DownloadCount": 27,
+    "LastUpdate": 1798256614
   }
 ]

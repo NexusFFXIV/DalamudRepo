@@ -1,26 +1,26 @@
 # NexusFFXIV DalamudRepo – Build Report
 
-Generated: `12/25/2026 05:34:22`
+Generated: `12/26/2026 05:31:25`
 
 ## Outputs
 
 | File | Entries | Status |
 |---|---:|---|
 | `external-repo.json` | 0 | OK |
-| `gen-repo.json` | 770 | OK |
-| `common-repo.json` | 104 | OK |
+| `gen-repo.json` | 773 | OK |
+| `common-repo.json` | 106 | OK |
 | `pluginmaster.json` | 1 | OK |
 | `puni-repos-runtime.yml (runtime source)` | 93 | OK |
 | `aetheryte-repos-runtime.yml (runtime source)` | 308 | OK |
-| `all-repo.json` | 443 | OK |
-| `full-repo.json` | 773 | OK |
-| `category-repos/combat.json` | 152 | OK |
-| `category-repos/glamour.json` | 211 | OK |
-| `category-repos/automation.json` | 283 | OK |
+| `all-repo.json` | 444 | OK |
+| `full-repo.json` | 775 | OK |
+| `category-repos/combat.json` | 153 | OK |
+| `category-repos/glamour.json` | 213 | OK |
+| `category-repos/automation.json` | 285 | OK |
 | `category-repos/crafting.json` | 67 | OK |
-| `category-repos/qol.json` | 372 | OK |
-| `category-repos/social.json` | 140 | OK |
-| `category-repos/housing.json` | 32 | OK |
+| `category-repos/qol.json` | 373 | OK |
+| `category-repos/social.json` | 141 | OK |
+| `category-repos/housing.json` | 33 | OK |
 | `category-repos/audio.json` | 33 | OK |
 | `category-repos/dev.json` | 22 | OK |
 | `category-repos/nsfw.json` | 6 | OK |
@@ -30,13 +30,13 @@ Generated: `12/25/2026 05:34:22`
 
 | Category | Entries | File |
 |---|---:|---|
-| combat | 152 | `category-repos/combat.json` |
-| glamour | 211 | `category-repos/glamour.json` |
-| automation | 283 | `category-repos/automation.json` |
+| combat | 153 | `category-repos/combat.json` |
+| glamour | 213 | `category-repos/glamour.json` |
+| automation | 285 | `category-repos/automation.json` |
 | crafting | 67 | `category-repos/crafting.json` |
-| qol | 372 | `category-repos/qol.json` |
-| social | 140 | `category-repos/social.json` |
-| housing | 32 | `category-repos/housing.json` |
+| qol | 373 | `category-repos/qol.json` |
+| social | 141 | `category-repos/social.json` |
+| housing | 33 | `category-repos/housing.json` |
 | audio | 33 | `category-repos/audio.json` |
 | dev | 22 | `category-repos/dev.json` |
 | nsfw | 6 | `category-repos/nsfw.json` |
@@ -67,9 +67,9 @@ Generated: `12/25/2026 05:34:22`
 | https://gitlab.com/tancred/mit-display/-/raw/main/repo.json | OK | 1 |
 | https://gitlab.com/wingar/LMeter/-/raw/master/repo.json | OK | 1 |
 | https://gitlab.com/XenHat/dalamudrepo/-/raw/main/repo.json | OK | 76 |
-| https://grindless.pages.dev/repo.json | OK | 15 |
+| https://grindless.pages.dev/repo.json | OK | 16 |
 | https://kirisamevanilla.github.io/ffxiv/dalamudrepo.json | OK | 7 |
-| https://love.puni.sh/ment.json | OK | 14 |
+| https://love.puni.sh/ment.json | OK | 15 |
 | https://markjsosnowski.github.io/FFXIV/plugin_repo.json | OK | 2 |
 | https://nexzro.github.io/Repo/repo.json | OK | 2 |
 | https://playersync.io/download/plugin/repo.json | OK | 1 |
@@ -388,10 +388,10 @@ Generated: `12/25/2026 05:34:22`
 | https://raw.githubusercontent.com/LeonBlade/DalamudPlugins/main/repo.json | OK | 1 |
 | https://raw.githubusercontent.com/levinkin/MyDalamudPlugins/main/pluginmaster.json | OK | 1 |
 | https://raw.githubusercontent.com/lewizard14/dematerial-synths/main/manifest.json | OK | 1 |
-| https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/pluginmaster_gh.json | OK | 32 |
-| https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/pluginmaster.json | OK | 32 |
+| https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/pluginmaster_gh.json | OK | 33 |
+| https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/pluginmaster.json | OK | 33 |
 | https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/store/carvel/pluginmaster.json | OK | 7 |
-| https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/store/punish/pluginmaster.json | OK | 14 |
+| https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/store/punish/pluginmaster.json | OK | 15 |
 | https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/store/sevii/pluginmaster.json | OK | 1 |
 | https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/store/veyn/pluginmaster.json | OK | 5 |
 | https://raw.githubusercontent.com/LiangYuxuan/ffxiv-materialui-accent-cn/master/repo_gh.json | OK | 1 |
@@ -643,7 +643,7 @@ Generated: `12/25/2026 05:34:22`
 | https://raw.githubusercontent.com/TheDeathDragon/SkinTattoo/master/repo.json | OK | 1 |
 | https://raw.githubusercontent.com/TheGreenkey/MakePlacePlugin/master/MakePlacePlugin.json | OK | 1 |
 | https://raw.githubusercontent.com/TheHeadpatCat/DalamudPlugins/main/repo.json | OK | 2 |
-| https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json | OK | 153 |
+| https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json | OK | 154 |
 | https://raw.githubusercontent.com/TheRedheadedWitch/FFXIVRepository/main/repo.json | OK | 3 |
 | https://raw.githubusercontent.com/thesuccubus/repo/main/pluginmaster.json | OK | 1 |
 | https://raw.githubusercontent.com/thetrueyoshifan/Glamourer/main/repo.json | OK | 1 |
@@ -668,7 +668,7 @@ Generated: `12/25/2026 05:34:22`
 | https://raw.githubusercontent.com/UnlostWorld/StudioFourteen/Live/repo.json | OK | 1 |
 | https://raw.githubusercontent.com/UrsaBear/MyDalamudPlugins/master/pluginmaster.json | OK | 4 |
 | https://raw.githubusercontent.com/Valentine-Tools/Brio/main/repo.json | OK | 1 |
-| https://raw.githubusercontent.com/Valiice/DalamudPluginRepo/master/repo.json | OK | 19 |
+| https://raw.githubusercontent.com/Valiice/DalamudPluginRepo/master/repo.json | OK | 20 |
 | https://raw.githubusercontent.com/VariableVixen/MyDalamudPlugins/master/pluginmaster.json | OK | 5 |
 | https://raw.githubusercontent.com/Viktoria-9999/Icarus/main/repo.json | OK | 1 |
 | https://raw.githubusercontent.com/VimaFFXIV/DalamudPlugins/master/repo.json | OK | 3 |
@@ -683,7 +683,7 @@ Generated: `12/25/2026 05:34:22`
 | https://raw.githubusercontent.com/WesleyLuk90/ffxiv-vr/master/PluginRepo/pluginmaster.json | OK | 1 |
 | https://raw.githubusercontent.com/WigglyCorp/DalamudPlugins/main/pluginmaster.json | OK | 4 |
 | https://raw.githubusercontent.com/WigglyMuffin/DalamudPlugins/main/pluginmaster.json | OK | 4 |
-| https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json | OK | 475 |
+| https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json | OK | 476 |
 | https://raw.githubusercontent.com/WINDOWCOLLAPSIBLE/404notfound/master/pluginmaster.json | OK | 1 |
 | https://raw.githubusercontent.com/WINDOWCOLLAPSIBLE/someutils/master/pluginmaster.json | OK | 3 |
 | https://raw.githubusercontent.com/wolfcomp/IllegalPluginsDetected/main/repo.json | OK | 1 |
@@ -723,7 +723,7 @@ Generated: `12/25/2026 05:34:22`
 
 ## Deduplication
 
-Deduplication groups: **628**. The winner order remains version, Puni/author provenance, upstream provenance, source priority, then deterministic input order.
+Deduplication groups: **629**. The winner order remains version, Puni/author provenance, upstream provenance, source priority, then deterministic input order.
 
 | Plugin | Winner version | Winner source priority | Winner reason |
 |---|---|---:|---|
@@ -757,7 +757,7 @@ Deduplication groups: **628**. The winner order remains version, Puni/author pro
 | ARDiscard | 8.5 | 0 | FIRST_INPUT |
 | ArmoireAutoFill | 0.5.7.6 | 0 | FIRST_INPUT |
 | ArmouryCleaner | 1.0.18.0 | 0 | FIRST_INPUT |
-| Artisan | 5.0.4.0 | 0 | FIRST_INPUT |
+| Artisan | 5.0.5.0 | 0 | FIRST_INPUT |
 | Athavar.FFXIV.Plugin | 2.5.1.0 | 0 | AUTHOR_MATCH |
 | Auracite | 1.8.1.3 | 0 | FIRST_INPUT |
 | Aurum | 0.0.16 | 0 | FIRST_INPUT |
