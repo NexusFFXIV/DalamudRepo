@@ -1,30 +1,6 @@
 [
   {
     "Author": "nainaiowo",
-    "Name": "Eidos",
-    "Punchline": "A Gposing tool.",
-    "Description": "A Gposing and scene tool.\n",
-    "Tags": [
-      "gpose",
-      "pose",
-      "scene",
-      "studio"
-    ],
-    "InternalName": "Eidos",
-    "RepoUrl": "https://github.com/Nainaiowo/Eidos",
-    "DownloadCount": 371,
-    "LastUpdate": 1785334785,
-    "TestingAssemblyVersion": "0.1.0.94",
-    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/168/Eidos/versions/0.1.0.94/install/testing.zip",
-    "TestingDalamudApiLevel": "15",
-    "IsTestingExclusive": true,
-    "AssemblyVersion": "0.1.0.94",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "In Pose > Body controls, select Left hand and use the arrows to place it. Drag the curved handle at the elbow to swing the elbow while the hand stays in place. The arm remembers its bend direction when you release and move the hand again, including after straightening and bending the arm. Each drag has its own Undo step."
-  },
-  {
-    "Author": "nainaiowo",
     "Name": "Better Deaths",
     "Punchline": "A clearer party death review.",
     "Description": "Records party deaths with pull grouping, fatal events, active statuses, and recent action timelines.",
@@ -36,7 +12,7 @@
     ],
     "InternalName": "BetterDeaths",
     "RepoUrl": "https://github.com/Nainaiowo/better-deaths",
-    "DownloadCount": 25028,
+    "DownloadCount": 25048,
     "LastUpdate": 1797084137,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/160/BetterDeaths/versions/1.0.0.86/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/160/BetterDeaths/versions/1.0.0.86/update/latest.zip",
@@ -69,7 +45,7 @@
     ],
     "InternalName": "ChibiChaos",
     "RepoUrl": "https://github.com/Nainaiowo/chibi-chaos",
-    "DownloadCount": 429,
+    "DownloadCount": 430,
     "LastUpdate": 1782971187,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/161/ChibiChaos/versions/0.1.17.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/161/ChibiChaos/versions/0.1.17.7/update/latest.zip",
@@ -94,7 +70,7 @@
     ],
     "InternalName": "DMUP4DebuffHelper",
     "RepoUrl": "https://github.com/Nainaiowo/dmu-p4-debuff-helper",
-    "DownloadCount": 2145,
+    "DownloadCount": 2149,
     "LastUpdate": 1787615360,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/162/DMUP4DebuffHelper/versions/0.1.0.18/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/162/DMUP4DebuffHelper/versions/0.1.0.18/update/latest.zip",
@@ -117,7 +93,7 @@
     ],
     "InternalName": "DMUMits",
     "RepoUrl": "https://github.com/Nainaiowo/dmu-mits",
-    "DownloadCount": 1181,
+    "DownloadCount": 1182,
     "LastUpdate": 1796259775,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/166/DMUMits/versions/0.1.0.20/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/166/DMUMits/versions/0.1.0.20/update/latest.zip",
@@ -125,5 +101,29 @@
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
     "Changelog": "Ikuya+ now reminds tanks on entering DMU or selecting the plan in duty to confirm their P3 strategy and MT/OT boss assignment. Tank role and Chaos/Exdeath assignment can now be saved in settings as well as with /dmit."
+  },
+  {
+    "Author": "nainaiowo",
+    "Name": "Eidos",
+    "Punchline": "A Gposing tool.",
+    "Description": "A Gposing and scene tool.\n",
+    "Tags": [
+      "gpose",
+      "pose",
+      "scene",
+      "studio"
+    ],
+    "InternalName": "Eidos",
+    "RepoUrl": "https://github.com/Nainaiowo/Eidos",
+    "DownloadCount": 372,
+    "LastUpdate": 1785334785,
+    "TestingAssemblyVersion": "0.1.0.94",
+    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/168/Eidos/versions/0.1.0.94/install/testing.zip",
+    "TestingDalamudApiLevel": "15",
+    "IsTestingExclusive": true,
+    "AssemblyVersion": "0.1.0.94",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "In Pose > Body controls, select Left hand and use the arrows to place it. Drag the curved handle at the elbow to swing the elbow while the hand stays in place. The arm remembers its bend direction when you release and move the hand again, including after straightening and bending the arm. Each drag has its own Undo step."
   }
 ]

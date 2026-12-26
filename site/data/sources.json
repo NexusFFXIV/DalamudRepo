@@ -106,7 +106,7 @@
   },
   {
     "Status": "OK",
-    "Count": 15,
+    "Count": 16,
     "Url": "https://grindless.pages.dev/repo.json"
   },
   {
@@ -116,7 +116,7 @@
   },
   {
     "Status": "OK",
-    "Count": 14,
+    "Count": 15,
     "Url": "https://love.puni.sh/ment.json"
   },
   {
@@ -1711,12 +1711,12 @@
   },
   {
     "Status": "OK",
-    "Count": 32,
+    "Count": 33,
     "Url": "https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/pluginmaster_gh.json"
   },
   {
     "Status": "OK",
-    "Count": 32,
+    "Count": 33,
     "Url": "https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/pluginmaster.json"
   },
   {
@@ -1726,7 +1726,7 @@
   },
   {
     "Status": "OK",
-    "Count": 14,
+    "Count": 15,
     "Url": "https://raw.githubusercontent.com/LiangYuxuan/dalamud-plugin-cn-fetcher/master/store/punish/pluginmaster.json"
   },
   {
@@ -2986,7 +2986,7 @@
   },
   {
     "Status": "OK",
-    "Count": 153,
+    "Count": 154,
     "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json"
   },
   {
@@ -3111,7 +3111,7 @@
   },
   {
     "Status": "OK",
-    "Count": 19,
+    "Count": 20,
     "Url": "https://raw.githubusercontent.com/Valiice/DalamudPluginRepo/master/repo.json"
   },
   {
@@ -3186,7 +3186,7 @@
   },
   {
     "Status": "OK",
-    "Count": 475,
+    "Count": 476,
     "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json"
   },
   {

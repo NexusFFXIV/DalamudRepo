@@ -1,48 +1,6 @@
 [
   {
     "Author": "OOF Games",
-    "Name": "Truth or Dare",
-    "Punchline": "Run Truth or Dare rounds at your venue without tracking rolls by hand.",
-    "Description": "Opens a timed entry window, records one /random or /dice roll per player, then works out who asks and who answers. Highest roller sets the prompt, lowest takes it. Editable truth and dare lists feed !truth and !dare, plus jackpots, bonus prizes and settings profiles.",
-    "Tags": [
-      "truth or dare",
-      "tod",
-      "venue",
-      "roll",
-      "random",
-      "party",
-      "games",
-      "prompts"
-    ],
-    "InternalName": "TruthOrDare",
-    "RepoUrl": "https://github.com/OOFGamesss/TruthOrDare",
-    "DownloadCount": 350,
-    "LastUpdate": 1788295668,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/172/TruthOrDare/versions/1.0.0.0/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/172/TruthOrDare/versions/1.0.0.0/update/latest.zip",
-    "AssemblyVersion": "1.0.0.0",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "- Truth or Dare 1.0 Release!\n- Run Truth or Dare rounds at your venue without tracking rolls by hand.",
-    "TestingAssemblyVersion": "2.0.0.1",
-    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/172/TruthOrDare/versions/2.0.0.1/install/testing.zip",
-    "TestingDalamudApiLevel": "15",
-    "IconUrl": "https://puni.sh/api/plugins/icon/172",
-    "ImageUrls": [
-      "https://s3.puni.sh/media/plugin/172/image-pczg9cqrya8.png",
-      "https://s3.puni.sh/media/plugin/172/image-7xjgylfcm5e.png",
-      "https://s3.puni.sh/media/plugin/172/image-ueeakrqlbri.png",
-      "https://s3.puni.sh/media/plugin/172/image-p5eb3y5iju.png",
-      "https://s3.puni.sh/media/plugin/172/image-ml67zuokqgh.png",
-      "https://s3.puni.sh/media/plugin/172/image-4o6sopk2pjm.png",
-      "https://s3.puni.sh/media/plugin/172/image-upanwxboba.png",
-      "https://s3.puni.sh/media/plugin/172/image-npzurx9v8e.png",
-      "https://s3.puni.sh/media/plugin/172/image-dqw67qs6pm9.png",
-      "https://s3.puni.sh/media/plugin/172/image-gqcn81qz30b.png"
-    ]
-  },
-  {
-    "Author": "OOF Games",
     "Name": "Chocobo Racing",
     "Punchline": "Host live Chocobo Racing events with zero manual bookkeeping.",
     "Description": "Host live Chocobo Racing events at your venue with zero manual bookkeeping. Bets are captured from party and alliance chat automatically, player banks track every balance, and payouts are calculated at the click of a button. Run 2-10 chocobos with custom track lengths, odds, and branded chat messages. Full race history and profit/loss reporting included. Spectators can watch live and your players can place bets online with a PIN with the brand new webview feature.",
@@ -106,7 +64,7 @@
     ],
     "InternalName": "GambaWhere",
     "RepoUrl": "https://github.com/OOFGamesss/GambaWhere",
-    "DownloadCount": 1164,
+    "DownloadCount": 1166,
     "LastUpdate": 1796485067,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/158/GambaWhere/versions/1.0.9.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/158/GambaWhere/versions/1.0.9.0/update/latest.zip",
@@ -174,6 +132,48 @@
       "https://s3.puni.sh/media/plugin/163/image-cekwrkwny0o.png",
       "https://s3.puni.sh/media/plugin/163/image-qzlngjs0g3s.png",
       "https://s3.puni.sh/media/plugin/163/image-eg915zn196.png"
+    ]
+  },
+  {
+    "Author": "OOF Games",
+    "Name": "Truth or Dare",
+    "Punchline": "Run Truth or Dare rounds at your venue without tracking rolls by hand.",
+    "Description": "Opens a timed entry window, records one /random or /dice roll per player, then works out who asks and who answers. Highest roller sets the prompt, lowest takes it. Editable truth and dare lists feed !truth and !dare, plus jackpots, bonus prizes and settings profiles.",
+    "Tags": [
+      "truth or dare",
+      "tod",
+      "venue",
+      "roll",
+      "random",
+      "party",
+      "games",
+      "prompts"
+    ],
+    "InternalName": "TruthOrDare",
+    "RepoUrl": "https://github.com/OOFGamesss/TruthOrDare",
+    "DownloadCount": 350,
+    "LastUpdate": 1788295668,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/172/TruthOrDare/versions/1.0.0.0/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/172/TruthOrDare/versions/1.0.0.0/update/latest.zip",
+    "AssemblyVersion": "1.0.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "- Truth or Dare 1.0 Release!\n- Run Truth or Dare rounds at your venue without tracking rolls by hand.",
+    "TestingAssemblyVersion": "2.0.0.1",
+    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/172/TruthOrDare/versions/2.0.0.1/install/testing.zip",
+    "TestingDalamudApiLevel": "15",
+    "IconUrl": "https://puni.sh/api/plugins/icon/172",
+    "ImageUrls": [
+      "https://s3.puni.sh/media/plugin/172/image-pczg9cqrya8.png",
+      "https://s3.puni.sh/media/plugin/172/image-7xjgylfcm5e.png",
+      "https://s3.puni.sh/media/plugin/172/image-ueeakrqlbri.png",
+      "https://s3.puni.sh/media/plugin/172/image-p5eb3y5iju.png",
+      "https://s3.puni.sh/media/plugin/172/image-ml67zuokqgh.png",
+      "https://s3.puni.sh/media/plugin/172/image-4o6sopk2pjm.png",
+      "https://s3.puni.sh/media/plugin/172/image-upanwxboba.png",
+      "https://s3.puni.sh/media/plugin/172/image-npzurx9v8e.png",
+      "https://s3.puni.sh/media/plugin/172/image-dqw67qs6pm9.png",
+      "https://s3.puni.sh/media/plugin/172/image-gqcn81qz30b.png"
     ]
   }
 ]

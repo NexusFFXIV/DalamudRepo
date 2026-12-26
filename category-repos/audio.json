@@ -179,7 +179,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/Chatterbox/releases/download/v1.3.1/Chatterbox.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/Chatterbox/releases/download/v1.3.1/Chatterbox.zip",
-    "DownloadCount": 53,
+    "DownloadCount": 55,
     "LastUpdate": 1797984962,
     "IconUrl": "https://raw.githubusercontent.com/Valiice/Chatterbox/main/images/icon.png"
   },
@@ -233,7 +233,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/dheacon/releases/download/v3.0.0.20/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/dheacon/releases/download/v3.0.0.20/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/dheacon/main/dheacon/images/icon.png",
-    "DownloadCount": 1083,
+    "DownloadCount": 1084,
     "RepoTitle": "Dhog",
     "SourceRepoName": "dheacon",
     "SourceRepoUrl": "https://github.com/McVaxius/dheacon"
@@ -315,7 +315,7 @@
     "DownloadLinkTesting": "https://github.com/Kyuuso/dalamud-plugins/releases/download/EurekaSuite-v2.9.35-preview/EurekaSuite-v2.9.35-preview.zip",
     "TestingChangelog": "2.9.35, changes since 2.9.30:\n- Bunny Fate Engine: on the way to the Crystal Forge in Pagos, the character jumped past the forge's platform and landed on the ground below it. It ran straight out from the ledge while mounted, and the platform is at most 13 yalms deep there. It now dismounts first and jumps along the platform, which reaches 52 yalms that way. After three jumps that miss, the trip is given up and the kettle is ignored for 30 minutes. This needs the access package for 2.9.35.\n- Removed code the plugin no longer used and 157 interface texts that no window showed, in all 15 languages. Nothing changes in how it works.\n- Korean and Chinese clients are supported. Their game files have no English names, and the plugin finds NPCs, items, quests, menus and enemies by their English name, so it found nothing there. It now brings its own list of the names it uses. The Taiwanese client is not supported yet: its Dalamud is on API 13 and does not load current plugins.\n- Korean clients: Universalis does not know the data center name of the Korean client, so the price search failed. It now asks for the Korean region.\n- On a Korean or Chinese client the window starts in Korean or Simplified Chinese the first time. You can change it in the appearance settings.\n- Bug reports now include the language of the game client.\n- Bunny Fate Engine: accepting a raise and confirming the Crystal Forge read the question from a part of the window that was empty in the prompts recorded in Bozja, so they probably never answered. They now read the text the window was opened with. This needs the access package for 2.9.32.\n- Repairs, logogram appraisal, junk discarding and the return after a KO answered Yes to any open question. An invite from another player is now left for you.\n- The 95 interface texts that were still in English on German, French and Japanese are translated: the relic tab, the background settings and the trial messages.\n- Relic tab, German and French clients: names with special spaces or hidden hyphens now match.\n- Opening the lockbox loot page read the names of all 50,000 game items at once. It now looks up only the ones it lists.\n- Loading: the relic tab used to read the names of all 50,000 game items on the game thread the first time it needed one. It now does that in the background. On German, French and Japanese clients the name list also takes about 1 MB of memory instead of 25.\n- The enemy and action databases are written to a second file first, so a crash while saving no longer leaves half a file.\n- An error in the relic tab no longer stops its alerts and achievements on every frame, and a repeated error is logged once every 10 seconds.\n- Bunny Fate Engine: it can now go to the Crystal Forge in Pagos and Pyros and turn the kettle's aether into crystals. Before, bunny and NM runs kept going with a full kettle, which gains nothing more. The setting \"Forge when the kettle is full\" is off by default. \"Forge now\" makes a single trip, with or without a run. Both are in the Bunny Fate Engine settings. In Pagos the way in and the way out are drops from a ledge and cost HP. This needs the access package for 2.9.31.\nThe Korean and Chinese support was checked against the game texts of both clients. The fixes of 2.9.32 and 2.9.33 have not been tested in game yet. The new jump in Pagos was measured on the navigation mesh and has not been tested in game either.",
     "Changelog": "2.2.1, changes since 2.2.0:\n- Once per game session, a little after you log in, a chat line says how to switch to the testing builds. They get fixes and new features several times a week (testing is at 2.9.24 now), while this release build is updated only now and then. Nothing else changed in this build.",
-    "DownloadCount": 982,
+    "DownloadCount": 1025,
     "RepoTitle": "Kyuuso",
     "SourceRepoName": "EurekaSuite-releases",
     "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins"
@@ -735,7 +735,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/TTSL/releases/download/v1.0.0.21/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/TTSL/releases/download/v1.0.0.21/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/TTSL/master/TTSL/images/icon.png",
-    "DownloadCount": 1648,
+    "DownloadCount": 1652,
     "RepoTitle": "Dhog",
     "SourceRepoName": "TTSL",
     "SourceRepoUrl": "https://github.com/McVaxius/TTSL"
@@ -837,7 +837,7 @@
     "DalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 1881,
+    "DownloadCount": 1887,
     "LastUpdate": 0,
     "DownloadLinkInstall": "https://meowrs.com/https://github.com/MeowZWR/XivMediaPlayer/releases/download/0.1.7.6-cn/XivMediaPlayer.zip",
     "DownloadLinkTesting": "https://meowrs.com/https://github.com/MeowZWR/XivMediaPlayer/releases/download/0.1.7.6-cn/XivMediaPlayer.zip",

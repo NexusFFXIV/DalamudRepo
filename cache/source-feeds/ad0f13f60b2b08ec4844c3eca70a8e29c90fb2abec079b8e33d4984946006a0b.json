@@ -1,27 +1,6 @@
 [
   {
     "Author": "Asuna",
-    "Name": "AutoMinion",
-    "Punchline": "Automatically dismiss your minion when entering a house and summon it back when you leave",
-    "Description": "Automatically dismiss your minion when entering a house and summon it back when you leave",
-    "Tags": [
-      "minion",
-      "venues"
-    ],
-    "InternalName": "AutoMinion",
-    "RepoUrl": "https://projects.gamba.pro/Asuna/AutoMinion",
-    "DownloadCount": 565,
-    "LastUpdate": 1790717830,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/142/AutoMinion/versions/1.1.0.10/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/142/AutoMinion/versions/1.1.0.10/update/latest.zip",
-    "AssemblyVersion": "1.1.0.10",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "Fixing crash from not on main thread",
-    "IconUrl": "https://puni.sh/api/plugins/icon/142"
-  },
-  {
-    "Author": "Asuna",
     "Name": "SimpleMiniGames",
     "Punchline": "DICE! GAMES! UNO! Cards Against Humanity!",
     "Description": "A fun collection of bar games, Cards Against Humanity, Liar's Dice and UNO",
@@ -41,7 +20,7 @@
     ],
     "InternalName": "SimpleMiniGames",
     "RepoUrl": "https://projects.gamba.pro/Asuna/simpleminigames",
-    "DownloadCount": 6714,
+    "DownloadCount": 6717,
     "LastUpdate": 1796444302,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/141/SimpleMiniGames/versions/1.0.4.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/141/SimpleMiniGames/versions/1.0.4.0/update/latest.zip",
@@ -56,6 +35,27 @@
   },
   {
     "Author": "Asuna",
+    "Name": "AutoMinion",
+    "Punchline": "Automatically dismiss your minion when entering a house and summon it back when you leave",
+    "Description": "Automatically dismiss your minion when entering a house and summon it back when you leave",
+    "Tags": [
+      "minion",
+      "venues"
+    ],
+    "InternalName": "AutoMinion",
+    "RepoUrl": "https://projects.gamba.pro/Asuna/AutoMinion",
+    "DownloadCount": 566,
+    "LastUpdate": 1790717830,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/142/AutoMinion/versions/1.1.0.10/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/142/AutoMinion/versions/1.1.0.10/update/latest.zip",
+    "AssemblyVersion": "1.1.0.10",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "Fixing crash from not on main thread",
+    "IconUrl": "https://puni.sh/api/plugins/icon/142"
+  },
+  {
+    "Author": "Asuna",
     "Name": "HuntAlerts",
     "Punchline": "Notifies you when hunt trains are starting soon",
     "Description": "Notifies you when hunt trains are starting soon\nSupports NA/EU/OCE/JP",
@@ -67,7 +67,7 @@
     ],
     "InternalName": "HuntAlerts",
     "RepoUrl": "https://projects.gamba.pro/Asuna/HuntAlerts",
-    "DownloadCount": 21025,
+    "DownloadCount": 21068,
     "LastUpdate": 1797140859,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/143/HuntAlerts/versions/1.4.1.16/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/143/HuntAlerts/versions/1.4.1.16/update/latest.zip",
