@@ -1,24 +1,24 @@
 # NexusFFXIV DalamudRepo – Build Report
 
-Generated: `12/26/2026 05:31:25`
+Generated: `12/27/2026 05:17:50`
 
 ## Outputs
 
 | File | Entries | Status |
 |---|---:|---|
 | `external-repo.json` | 0 | OK |
-| `gen-repo.json` | 773 | OK |
-| `common-repo.json` | 106 | OK |
+| `gen-repo.json` | 774 | OK |
+| `common-repo.json` | 107 | OK |
 | `pluginmaster.json` | 1 | OK |
 | `puni-repos-runtime.yml (runtime source)` | 93 | OK |
 | `aetheryte-repos-runtime.yml (runtime source)` | 308 | OK |
-| `all-repo.json` | 444 | OK |
-| `full-repo.json` | 775 | OK |
-| `category-repos/combat.json` | 153 | OK |
+| `all-repo.json` | 445 | OK |
+| `full-repo.json` | 776 | OK |
+| `category-repos/combat.json` | 154 | OK |
 | `category-repos/glamour.json` | 213 | OK |
-| `category-repos/automation.json` | 285 | OK |
+| `category-repos/automation.json` | 286 | OK |
 | `category-repos/crafting.json` | 67 | OK |
-| `category-repos/qol.json` | 373 | OK |
+| `category-repos/qol.json` | 374 | OK |
 | `category-repos/social.json` | 141 | OK |
 | `category-repos/housing.json` | 33 | OK |
 | `category-repos/audio.json` | 33 | OK |
@@ -30,11 +30,11 @@ Generated: `12/26/2026 05:31:25`
 
 | Category | Entries | File |
 |---|---:|---|
-| combat | 153 | `category-repos/combat.json` |
+| combat | 154 | `category-repos/combat.json` |
 | glamour | 213 | `category-repos/glamour.json` |
-| automation | 285 | `category-repos/automation.json` |
+| automation | 286 | `category-repos/automation.json` |
 | crafting | 67 | `category-repos/crafting.json` |
-| qol | 373 | `category-repos/qol.json` |
+| qol | 374 | `category-repos/qol.json` |
 | social | 141 | `category-repos/social.json` |
 | housing | 33 | `category-repos/housing.json` |
 | audio | 33 | `category-repos/audio.json` |
@@ -256,7 +256,7 @@ Generated: `12/26/2026 05:31:25`
 | https://raw.githubusercontent.com/f0in/DalamudPluginRepo/master/pluginmaster.json | OK | 6 |
 | https://raw.githubusercontent.com/felpssantarosa/bloom-bell/master/repo.json | OK | 1 |
 | https://raw.githubusercontent.com/fenk19/DalamudPluginRepo/main/pluginmaster.json | OK | 2 |
-| https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json | OK | 11 |
+| https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json | OK | 12 |
 | https://raw.githubusercontent.com/FFXIV-CombatReborn/RotationSolverReborn/main/manifest.json | OK | 1 |
 | https://raw.githubusercontent.com/FFXIV-Sonar/SonarRepo/main/pluginmaster.json | OK | 3 |
 | https://raw.githubusercontent.com/ffxivcode/Marketbuddy/main/repo.json | OK | 1 |
@@ -274,7 +274,7 @@ Generated: `12/26/2026 05:31:25`
 | https://raw.githubusercontent.com/FunkyJumbo/DPS-In-Server-Bar-Info/master/pluginmaster.json | OK | 1 |
 | https://raw.githubusercontent.com/FunkyJumbo/MyDalamudPlugins/main/pluginmaster.json | OK | 1 |
 | https://raw.githubusercontent.com/fuzzycore/ffxivrepo/main/pluginmaster.json | OK | 2 |
-| https://raw.githubusercontent.com/FXStrato/ffxiv-plugins-uni/main/repo.json | OK | 108 |
+| https://raw.githubusercontent.com/FXStrato/ffxiv-plugins-uni/main/repo.json | OK | 109 |
 | https://raw.githubusercontent.com/fyteclubplugin/fyteclub/main/plugin/repo.json | OK | 1 |
 | https://raw.githubusercontent.com/gamous/DalamudPluginsCN-Dev/main/MordionGaol.json | OK | 1 |
 | https://raw.githubusercontent.com/gamous/DalamudPluginsCN-Dev/main/PluginMaster.json | OK | 12 |
@@ -643,7 +643,7 @@ Generated: `12/26/2026 05:31:25`
 | https://raw.githubusercontent.com/TheDeathDragon/SkinTattoo/master/repo.json | OK | 1 |
 | https://raw.githubusercontent.com/TheGreenkey/MakePlacePlugin/master/MakePlacePlugin.json | OK | 1 |
 | https://raw.githubusercontent.com/TheHeadpatCat/DalamudPlugins/main/repo.json | OK | 2 |
-| https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json | OK | 154 |
+| https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json | OK | 155 |
 | https://raw.githubusercontent.com/TheRedheadedWitch/FFXIVRepository/main/repo.json | OK | 3 |
 | https://raw.githubusercontent.com/thesuccubus/repo/main/pluginmaster.json | OK | 1 |
 | https://raw.githubusercontent.com/thetrueyoshifan/Glamourer/main/repo.json | OK | 1 |
@@ -683,7 +683,7 @@ Generated: `12/26/2026 05:31:25`
 | https://raw.githubusercontent.com/WesleyLuk90/ffxiv-vr/master/PluginRepo/pluginmaster.json | OK | 1 |
 | https://raw.githubusercontent.com/WigglyCorp/DalamudPlugins/main/pluginmaster.json | OK | 4 |
 | https://raw.githubusercontent.com/WigglyMuffin/DalamudPlugins/main/pluginmaster.json | OK | 4 |
-| https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json | OK | 476 |
+| https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json | OK | 478 |
 | https://raw.githubusercontent.com/WINDOWCOLLAPSIBLE/404notfound/master/pluginmaster.json | OK | 1 |
 | https://raw.githubusercontent.com/WINDOWCOLLAPSIBLE/someutils/master/pluginmaster.json | OK | 3 |
 | https://raw.githubusercontent.com/wolfcomp/IllegalPluginsDetected/main/repo.json | OK | 1 |
@@ -723,7 +723,7 @@ Generated: `12/26/2026 05:31:25`
 
 ## Deduplication
 
-Deduplication groups: **629**. The winner order remains version, Puni/author provenance, upstream provenance, source priority, then deterministic input order.
+Deduplication groups: **631**. The winner order remains version, Puni/author provenance, upstream provenance, source priority, then deterministic input order.
 
 | Plugin | Winner version | Winner source priority | Winner reason |
 |---|---|---:|---|
@@ -731,7 +731,7 @@ Deduplication groups: **629**. The winner order remains version, Puni/author pro
 | AchManager | 1.7.0.0 | 0 | AUTHOR_MATCH |
 | ActionEffectRange | 2.0.1.6 | 0 | AUTHOR_MATCH |
 | ActionTimelineEx | 1.4.15 | 0 | HIGHEST_VERSION |
-| ActionTimelineReborn | 7.5.8.4 | 0 | FIRST_INPUT |
+| ActionTimelineReborn | 7.5.8.6 | 0 | FIRST_INPUT |
 | ActionWheel | 0.1.2.0 | 0 | FIRST_INPUT |
 | ActiveVenueFinder | 2.2.0.1 | 0 | FIRST_INPUT |
 | AdRunner | 1.2.0.0 | 0 | FIRST_INPUT |
@@ -762,6 +762,7 @@ Deduplication groups: **629**. The winner order remains version, Puni/author pro
 | Auracite | 1.8.1.3 | 0 | FIRST_INPUT |
 | Aurum | 0.0.16 | 0 | FIRST_INPUT |
 | AutoDailyTribes | 2.16.0.1 | 0 | FIRST_INPUT |
+| AutoDeepDungeon | 1.0.0.0 | 0 | FIRST_INPUT |
 | AutoDuty | 0.0.0.409 | 0 | FIRST_INPUT |
 | AutoFateGrind | 2.26.0.2 | 0 | FIRST_INPUT |
 | AutoFrontline | 1.6.0.0 | 0 | FIRST_INPUT |
@@ -776,6 +777,5 @@ Deduplication groups: **629**. The winner order remains version, Puni/author pro
 | AutoKeyboundBrawler | 1.8.0.0 | 0 | FIRST_INPUT |
 | AutoLogin | 1.3.1.6 | 0 | AUTHOR_MATCH |
 | AutomarketPro | 1.0.0.39 | 0 | HIGHEST_VERSION |
-| Automaton | 69.242 | 0 | FIRST_INPUT |
 
 Full machine-readable details remain in ``build-report.json`` and the HTML report.

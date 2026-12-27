@@ -22,11 +22,11 @@
     "Punchline": "Show your actions in real-time.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/releases/download/7.5.8.4/ActionTimelineReborn.zip",
-    "AssemblyVersion": "7.5.8.4",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/releases/download/7.5.8.4/ActionTimelineReborn.zip",
-    "Changelog": "## What's Changed\r\n* Update RebornMaterial nuget for fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/pull/29\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/compare/7.5.8.3...7.5.8.4",
-    "DownloadCount": 48917
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/releases/download/7.5.8.6/latest.zip",
+    "AssemblyVersion": "7.5.8.6",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/releases/download/7.5.8.6/latest.zip",
+    "Changelog": "**Full Changelog**: https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/compare/7.5.8.5...7.5.8.6",
+    "DownloadCount": 49362
   },
   {
     "Name": "ActionTimelineReplacement(aka. ATR)",
@@ -169,7 +169,7 @@
     ],
     "InternalName": "Artisan",
     "RepoUrl": "https://github.com/PunishXIV/Artisan",
-    "DownloadCount": 6541514,
+    "DownloadCount": 6559243,
     "LastUpdate": 1798228904,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.5.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.5.0/update/latest.zip",
@@ -294,7 +294,7 @@
     ],
     "InternalName": "AutoDuty",
     "RepoUrl": "https://github.com/erdelf/AutoDuty",
-    "DownloadCount": 2604987,
+    "DownloadCount": 2607729,
     "LastUpdate": 1797979301,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.409/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.409/update/latest.zip",
@@ -356,7 +356,7 @@
     ],
     "IconUrl": "https://raw.githubusercontent.com/exatrines/AutoFrontline/main/AutoFrontline/Data/plugin-icon.png",
     "ImageUrl": "",
-    "DownloadCount": 364
+    "DownloadCount": 371
   },
   {
     "Author": "Rowsai",
@@ -449,7 +449,7 @@
     ],
     "InternalName": "Avarice",
     "RepoUrl": "https://github.com/PunishXIV/Avarice",
-    "DownloadCount": 411507,
+    "DownloadCount": 411700,
     "LastUpdate": 1785546003,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/11/Avarice/versions/2.2.0.13/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/11/Avarice/versions/2.2.0.13/update/latest.zip",
@@ -518,7 +518,7 @@
     ],
     "InternalName": "BetterDeaths",
     "RepoUrl": "https://github.com/Nainaiowo/better-deaths",
-    "DownloadCount": 25048,
+    "DownloadCount": 25065,
     "LastUpdate": 1797084137,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/160/BetterDeaths/versions/1.0.0.86/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/160/BetterDeaths/versions/1.0.0.86/update/latest.zip",
@@ -685,7 +685,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v3.5.0.6/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v3.5.0.6/latest.zip",
     "DownloadCountBasis": "bmr-package-v1",
-    "DownloadCount": 8062,
+    "DownloadCount": 8179,
     "RepoTitle": "Dhog",
     "SourceRepoName": "BMRVariantLoader-Public",
     "SourceRepoUrl": "https://github.com/McVaxius/BMRVariantLoader-Public"
@@ -698,7 +698,7 @@
     "Tags": [],
     "InternalName": "BossMod",
     "RepoUrl": "https://github.com/awgil/ffxiv_bossmod",
-    "DownloadCount": 3090351,
+    "DownloadCount": 3093131,
     "LastUpdate": 1797618925,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.29/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.29/update/latest.zip",
@@ -784,7 +784,7 @@
     "IconUrl": "https://raw.githubusercontent.com/Kyuuso/dalamud-plugins/main/plugins/BozjaSuite/images/icon.png",
     "TestingChangelog": "0.7.26, changes since 0.7.21:\n- Automation: the trip to a skirmish now takes the aethernet when that saves at least 150 yalms of riding. It rides to the nearest Bozjan aetheryte or aethernet shard, picks the attuned one closest to the skirmish and rides on from there. The closest skirmish is also chosen with these trips counted. If the menu does not open or the shard is not attuned, it rides as before. The option is under \"What to do\" in the Automation tab and starts on.\n- With \"Skip engagements without a BMR module\" enabled, automation now pauses and warns you in chat if you or your party leader register for an unsupported critical engagement. It resumes when you leave the engagement or turn off the setting.\n- Removed code the plugin no longer used and 7 interface texts that no window showed. Nothing changes in how it works.\n- The automation access package could not be built for 0.7.22. 0.7.23 and later have one.\n- Korean and Chinese clients are supported. Their game files have no English names, and the plugin finds NPCs, items, quests, menus and enemies by their English name, so it found nothing there. It now brings its own list of the names it uses. The Taiwanese client is not supported yet: its Dalamud is on API 13 and does not load current plugins.\n- Korean clients: Universalis does not know the data center name of the Korean client, so the price search failed. It now asks for the Korean region.\n- Bug reports now include the language of the game client.\nThe Korean and Chinese support was checked against the game texts of both clients. The aethernet trips of 0.7.26 and the fixes of 0.7.23 and 0.7.25 have not been tested in game yet.",
     "Changelog": "0.1.1, changes since 0.1.0:\n- Once per game session, a little after you log in, a chat line says how to switch to the testing builds. They get fixes and new features several times a week (testing is at 0.7.14 now), while this release build is updated only now and then. Nothing else changed in this build.",
-    "DownloadCount": 619,
+    "DownloadCount": 634,
     "RepoTitle": "Kyuuso",
     "SourceRepoName": "BozjaSuite",
     "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins"
@@ -900,7 +900,7 @@
     ],
     "InternalName": "CCAnonymizer",
     "RepoUrl": "https://github.com/spide-r/CCAnonymizer",
-    "DownloadCount": 552,
+    "DownloadCount": 553,
     "LastUpdate": 1777571150,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/72/CCAnonymizer/versions/0.4.1.1/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/72/CCAnonymizer/versions/0.4.1.1/update/latest.zip",
@@ -967,7 +967,7 @@
     ],
     "InternalName": "ChibiChaos",
     "RepoUrl": "https://github.com/Nainaiowo/chibi-chaos",
-    "DownloadCount": 430,
+    "DownloadCount": 431,
     "LastUpdate": 1782971187,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/161/ChibiChaos/versions/0.1.17.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/161/ChibiChaos/versions/0.1.17.7/update/latest.zip",
@@ -1176,7 +1176,7 @@
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/dduck-public/master/icon.png",
     "DownloadLinkInstall": "https://github.com/McVaxius/dduck-public/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/dduck-public/releases/latest/download/latest.zip",
-    "DownloadCount": 1875,
+    "DownloadCount": 1923,
     "RepoTitle": "Dhog",
     "SourceRepoName": "dduck-public",
     "SourceRepoUrl": "https://github.com/McVaxius/dduck-public"
@@ -1203,7 +1203,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/dheacon/releases/download/v3.0.0.20/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/dheacon/releases/download/v3.0.0.20/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/dheacon/main/dheacon/images/icon.png",
-    "DownloadCount": 1084,
+    "DownloadCount": 1086,
     "RepoTitle": "Dhog",
     "SourceRepoName": "dheacon",
     "SourceRepoUrl": "https://github.com/McVaxius/dheacon"
@@ -1221,7 +1221,7 @@
     ],
     "InternalName": "DMUMits",
     "RepoUrl": "https://github.com/Nainaiowo/dmu-mits",
-    "DownloadCount": 1182,
+    "DownloadCount": 1185,
     "LastUpdate": 1796259775,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/166/DMUMits/versions/0.1.0.20/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/166/DMUMits/versions/0.1.0.20/update/latest.zip",
@@ -1253,7 +1253,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/DPS/releases/download/v4.0.0.5/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/DPS/releases/download/v4.0.0.5/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/DPS/master/DPS/images/icon.png",
-    "DownloadCount": 3325,
+    "DownloadCount": 3331,
     "RepoTitle": "Dhog",
     "SourceRepoName": "DPS",
     "SourceRepoUrl": "https://github.com/McVaxius/DPS"
@@ -1350,7 +1350,7 @@
     "DownloadLinkTesting": "https://github.com/Kyuuso/dalamud-plugins/releases/download/EurekaSuite-v2.9.35-preview/EurekaSuite-v2.9.35-preview.zip",
     "TestingChangelog": "2.9.35, changes since 2.9.30:\n- Bunny Fate Engine: on the way to the Crystal Forge in Pagos, the character jumped past the forge's platform and landed on the ground below it. It ran straight out from the ledge while mounted, and the platform is at most 13 yalms deep there. It now dismounts first and jumps along the platform, which reaches 52 yalms that way. After three jumps that miss, the trip is given up and the kettle is ignored for 30 minutes. This needs the access package for 2.9.35.\n- Removed code the plugin no longer used and 157 interface texts that no window showed, in all 15 languages. Nothing changes in how it works.\n- Korean and Chinese clients are supported. Their game files have no English names, and the plugin finds NPCs, items, quests, menus and enemies by their English name, so it found nothing there. It now brings its own list of the names it uses. The Taiwanese client is not supported yet: its Dalamud is on API 13 and does not load current plugins.\n- Korean clients: Universalis does not know the data center name of the Korean client, so the price search failed. It now asks for the Korean region.\n- On a Korean or Chinese client the window starts in Korean or Simplified Chinese the first time. You can change it in the appearance settings.\n- Bug reports now include the language of the game client.\n- Bunny Fate Engine: accepting a raise and confirming the Crystal Forge read the question from a part of the window that was empty in the prompts recorded in Bozja, so they probably never answered. They now read the text the window was opened with. This needs the access package for 2.9.32.\n- Repairs, logogram appraisal, junk discarding and the return after a KO answered Yes to any open question. An invite from another player is now left for you.\n- The 95 interface texts that were still in English on German, French and Japanese are translated: the relic tab, the background settings and the trial messages.\n- Relic tab, German and French clients: names with special spaces or hidden hyphens now match.\n- Opening the lockbox loot page read the names of all 50,000 game items at once. It now looks up only the ones it lists.\n- Loading: the relic tab used to read the names of all 50,000 game items on the game thread the first time it needed one. It now does that in the background. On German, French and Japanese clients the name list also takes about 1 MB of memory instead of 25.\n- The enemy and action databases are written to a second file first, so a crash while saving no longer leaves half a file.\n- An error in the relic tab no longer stops its alerts and achievements on every frame, and a repeated error is logged once every 10 seconds.\n- Bunny Fate Engine: it can now go to the Crystal Forge in Pagos and Pyros and turn the kettle's aether into crystals. Before, bunny and NM runs kept going with a full kettle, which gains nothing more. The setting \"Forge when the kettle is full\" is off by default. \"Forge now\" makes a single trip, with or without a run. Both are in the Bunny Fate Engine settings. In Pagos the way in and the way out are drops from a ledge and cost HP. This needs the access package for 2.9.31.\nThe Korean and Chinese support was checked against the game texts of both clients. The fixes of 2.9.32 and 2.9.33 have not been tested in game yet. The new jump in Pagos was measured on the navigation mesh and has not been tested in game either.",
     "Changelog": "2.2.1, changes since 2.2.0:\n- Once per game session, a little after you log in, a chat line says how to switch to the testing builds. They get fixes and new features several times a week (testing is at 2.9.24 now), while this release build is updated only now and then. Nothing else changed in this build.",
-    "DownloadCount": 1025,
+    "DownloadCount": 1040,
     "RepoTitle": "Kyuuso",
     "SourceRepoName": "EurekaSuite-releases",
     "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins"
@@ -1482,21 +1482,17 @@
       "follow",
       "automation",
       "party",
-      "mount",
-      "aethertek"
+      "mount"
     ],
     "RepoUrl": "https://github.com/McVaxius/FrenRider",
-    "AssemblyVersion": "4.1.0.48",
+    "AssemblyVersion": "4.4.0.0",
     "DalamudApiLevel": 15,
-    "DownloadLinkInstall": "https://github.com/McVaxius/FrenRider/releases/download/v4.1.0.48/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/McVaxius/FrenRider/releases/download/v4.1.0.48/latest.zip",
+    "DownloadLinkInstall": "https://github.com/McVaxius/FrenRider/releases/download/v4.4.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/McVaxius/FrenRider/releases/download/v4.4.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/McVaxius/FrenRider/releases/download/v4.4.0.0/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LoadPriority": 0,
-    "DownloadCount": 13980,
-    "RepoTitle": "Dhog",
-    "SourceRepoName": "FrenRider",
-    "SourceRepoUrl": "https://github.com/McVaxius/FrenRider"
+    "LoadPriority": 0
   },
   {
     "Author": "Rowsai",
@@ -1552,12 +1548,12 @@
     "Punchline": "Simplify Gathering and Fishing to the extreme.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.31/latest.zip",
-    "AssemblyVersion": "7.5.8.31",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.31/latest.zip",
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.33/latest.zip",
+    "AssemblyVersion": "7.5.8.33",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.33/latest.zip",
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.24/latest.zip",
     "TestingAssemblyVersion": "7.5.8.24",
-    "Changelog": "## What's Changed\r\n* Fix for gather log marking by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/714\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.30...7.5.8.31"
+    "Changelog": "## What's Changed\r\n* Added Mapping The Realm support as an nav option by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/716\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.32...7.5.8.33"
   },
   {
     "Author": "yagi2",
@@ -1711,7 +1707,7 @@
     ],
     "DownloadLinkInstall": "https://github.com/exatrines/Goetia/releases/download/v1.1.2/Goetia.zip",
     "DownloadLinkUpdate": "https://github.com/exatrines/Goetia/releases/download/v1.1.2/Goetia.zip",
-    "DownloadCount": 164
+    "DownloadCount": 166
   },
   {
     "Author": "NennMichSchinken",
@@ -1819,7 +1815,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadPriority": 0,
-    "DownloadCount": 4025,
+    "DownloadCount": 4027,
     "RepoTitle": "Dhog",
     "SourceRepoName": "HelloFellowHuman",
     "SourceRepoUrl": "https://github.com/McVaxius/HelloFellowHuman"
@@ -1832,7 +1828,7 @@
     "Tags": [],
     "InternalName": "Henchman",
     "RepoUrl": "https://github.com/Knightmore/Henchman",
-    "DownloadCount": 291903,
+    "DownloadCount": 293858,
     "LastUpdate": 1798246909,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.14/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.14/update/latest.zip",
@@ -1892,7 +1888,7 @@
     ],
     "DownloadLinkInstall": "https://github.com/exatrines/HPBalanceChecker/releases/download/v0.1.0/HPBalanceChecker.zip",
     "DownloadLinkUpdate": "https://github.com/exatrines/HPBalanceChecker/releases/download/v0.1.0/HPBalanceChecker.zip",
-    "DownloadCount": 11
+    "DownloadCount": 14
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1918,11 +1914,11 @@
     "Punchline": "A buddy for hunts.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/releases/download/7.5.8.4/latest.zip",
-    "AssemblyVersion": "7.5.8.4",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/releases/download/7.5.8.4/latest.zip",
-    "Changelog": "## What's Changed\r\n* Added smaller window option, updated local hunt overlay by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/pull/4\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/compare/7.5.8.3...7.5.8.4",
-    "DownloadCount": 2662
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/releases/download/7.5.8.5/latest.zip",
+    "AssemblyVersion": "7.5.8.5",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/releases/download/7.5.8.5/latest.zip",
+    "Changelog": "## What's Changed\r\n* RBMT bump and configstore rework by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/pull/5\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/compare/7.5.8.4...7.5.8.5",
+    "DownloadCount": 3098
   },
   {
     "Author": "Ankhito",
@@ -1972,7 +1968,7 @@
     ],
     "InternalName": "IAmReady",
     "RepoUrl": "https://github.com/NeoGriever/IAmReady",
-    "DownloadCount": 397,
+    "DownloadCount": 399,
     "LastUpdate": 1778900353,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/121/IAmReady/versions/1.1.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/121/IAmReady/versions/1.1.0.0/update/latest.zip",
@@ -2006,7 +2002,7 @@
     "DownloadLinkInstall": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
     "DownloadLinkTesting": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
     "DownloadLinkUpdate": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
-    "DownloadCount": 11971
+    "DownloadCount": 11973
   },
   {
     "Author": "J3",
@@ -2221,9 +2217,9 @@
     "Description": "One in-game window for the whole lalalazy suite. Turn plugins on and off, change their common settings and open their windows from one place, with Gluttony Combo's Auto-Rotation switch and drag-to-hotbar action buttons up front, plus a server info bar entry. Open it with /lazy.",
     "InternalName": "LazyHub",
     "AssemblyVersion": "0.1.1.1",
-    "TestingAssemblyVersion": "0.1.1.37",
+    "TestingAssemblyVersion": "0.1.1.38",
     "TestingDalamudApiLevel": 15,
-    "Changelog": "v0.1.1.37 (2026-12-23) [testing]\n- Refreshed the bundled native-window toolkit (KamiToolKit) to the upstream update that stops the toolkit's own full-screen overlay windows from being hidden when the game sends them a hide request, and stops the toolkit from counting a node twice when it is inserted before or after all of a parent's existing children.\n- The hub window is a regular native window, not one of the toolkit's full-screen overlay windows, so its hide and close behavior is unchanged: Escape and the close button still close it. Its nodes are only appended as a last child or placed right after an existing node, so the corrected child count does not touch it. No other hub behavior changes.\n\nv0.1.1.36 (2026-12-22) [testing]\n- Refreshed the bundled native-window toolkit (KamiToolKit) to the upstream update that stops the game from closing the toolkit's own full-screen overlay windows when a close request reaches them.\n- The hub window is a regular native window, not one of the toolkit's full-screen overlay windows, so its close behavior is unchanged: Escape and the close button still close it. No other hub behavior changes.\n\nv0.1.1.35 (2026-12-21) [testing]\n- Refreshed the bundled native-window toolkit (KamiToolKit) to the upstream update: a native window now sets the game's keep-open-on-loading-screen flag when it opens (a new CloseOnZoneTransition option turns the old setting back on), and a hide request from the game now only closes the window when the game asks for a real close (Escape, the close button) - a plain hide keeps the window alive so it can be shown again; numeric input nodes position their parts with vectors and expose focus input, a focus border and a cursor node for controller navigation; and component nodes can hand keyboard or controller focus to another node.\n- The hub window now carries the keep-open-on-loading-screen setting, so the game keeps it across a zone change (hidden during the loading screen, back afterwards) instead of closing it; Escape and the close button still close it. The hub builds no numeric input node and never hands focus to a node. No other hub behavior changes.\n\nv0.1.1.34 (2026-12-20) [testing]\n- Refreshed the bundled native-window toolkit (KamiToolKit) to the upstream update: a dropdown can no longer run an action right before it opens (the different-label-for-the-selected-entry option from the previous update stays), and the toolkit's node base gains a helper that asks the parent window to refresh its click areas; nothing in the toolkit calls that helper yet.\n- The hub window builds no dropdown and defines no node class of its own, and its two window classes derive from the toolkit's window base rather than its node base, so none of the changed lines are on its path and no hub behavior change is expected. No other behavior changes.\n\nv0.1.1.33 (2026-12-19) [testing]\n- Refreshed the bundled native-window toolkit (KamiToolKit) to the upstream update: a dropdown no longer toggles itself when it is clicked to open, an open dropdown now closes when you click anywhere outside it, the open list is centered under the dropdown and kept inside the screen even when a custom popup width is set, a dropdown can show a different label for the selected entry than the list entries and can run an action right before it opens, and list nodes can draw thin separators between their entries.\n- The hub window builds no dropdown or list node and holds none of the changed node interfaces, so no hub behavior change is expected. No other behavior changes.\n\nv0.1.1.32 (2026-12-17) [testing]\n- Refreshed the bundled native-window toolkit (KamiToolKit) to the upstream update: every node interface now declares the shared node interface as its base, so code holding one of those interface types can reach the common node members (the ratio-split interface is now built on the layout-node interface and no longer declares its own add-node method); the color-display nodes (color square, color image, color edit and the color preview with input) expose the color they show as DisplayedColor and DisplayedColorHsva, and the inherited Color and ColorHsva on those nodes now forward to them instead of being hidden by same-named members; and setting a list node's entries now also refreshes the window's collision node list.\n- The hub window builds no color, list or ratio-split node and holds none of the changed node interfaces, so no hub behavior change is expected. No other behavior changes.",
+    "Changelog": "v0.1.1.38 (2026-12-26) [testing]\n- Refreshed the bundled native-window toolkit (KamiToolKit) to the upstream update that moves the toolkit's full-screen overlay windows onto the game client's own overlay support (Dalamud's native overlay provider) instead of the toolkit's own overlay window code, and adds helper methods for overlay windows. The bundled toolkit is now built against Dalamud 15.0.5.0 (the previous build reference was 15.0.4.0); only the toolkit's overlay-window classes use the new 15.0.5.0 interface, and the hub window never uses those classes.\n- The hub window is a regular native window, not one of the toolkit's overlay windows; the base window class it builds on only lost an unused import and had a comment updated, so no hub behavior changes.\n\nv0.1.1.37 (2026-12-23) [testing]\n- Refreshed the bundled native-window toolkit (KamiToolKit) to the upstream update that stops the toolkit's own full-screen overlay windows from being hidden when the game sends them a hide request, and stops the toolkit from counting a node twice when it is inserted before or after all of a parent's existing children.\n- The hub window is a regular native window, not one of the toolkit's full-screen overlay windows, so its hide and close behavior is unchanged: Escape and the close button still close it. Its nodes are only appended as a last child or placed right after an existing node, so the corrected child count does not touch it. No other hub behavior changes.\n\nv0.1.1.36 (2026-12-22) [testing]\n- Refreshed the bundled native-window toolkit (KamiToolKit) to the upstream update that stops the game from closing the toolkit's own full-screen overlay windows when a close request reaches them.\n- The hub window is a regular native window, not one of the toolkit's full-screen overlay windows, so its close behavior is unchanged: Escape and the close button still close it. No other hub behavior changes.\n\nv0.1.1.35 (2026-12-21) [testing]\n- Refreshed the bundled native-window toolkit (KamiToolKit) to the upstream update: a native window now sets the game's keep-open-on-loading-screen flag when it opens (a new CloseOnZoneTransition option turns the old setting back on), and a hide request from the game now only closes the window when the game asks for a real close (Escape, the close button) - a plain hide keeps the window alive so it can be shown again; numeric input nodes position their parts with vectors and expose focus input, a focus border and a cursor node for controller navigation; and component nodes can hand keyboard or controller focus to another node.\n- The hub window now carries the keep-open-on-loading-screen setting, so the game keeps it across a zone change (hidden during the loading screen, back afterwards) instead of closing it; Escape and the close button still close it. The hub builds no numeric input node and never hands focus to a node. No other hub behavior changes.\n\nv0.1.1.34 (2026-12-20) [testing]\n- Refreshed the bundled native-window toolkit (KamiToolKit) to the upstream update: a dropdown can no longer run an action right before it opens (the different-label-for-the-selected-entry option from the previous update stays), and the toolkit's node base gains a helper that asks the parent window to refresh its click areas; nothing in the toolkit calls that helper yet.\n- The hub window builds no dropdown and defines no node class of its own, and its two window classes derive from the toolkit's window base rather than its node base, so none of the changed lines are on its path and no hub behavior change is expected. No other behavior changes.\n\nv0.1.1.33 (2026-12-19) [testing]\n- Refreshed the bundled native-window toolkit (KamiToolKit) to the upstream update: a dropdown no longer toggles itself when it is clicked to open, an open dropdown now closes when you click anywhere outside it, the open list is centered under the dropdown and kept inside the screen even when a custom popup width is set, a dropdown can show a different label for the selected entry than the list entries and can run an action right before it opens, and list nodes can draw thin separators between their entries.\n- The hub window builds no dropdown or list node and holds none of the changed node interfaces, so no hub behavior change is expected. No other behavior changes.",
     "RepoUrl": "https://github.com/dajoey/lalalazy/tree/main/src/LazyHub",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -2231,7 +2227,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://github.com/dajoey/lalalazy/releases/download/LazyHub-v0.1.1.1/LazyHub.zip",
     "DownloadLinkUpdate": "https://github.com/dajoey/lalalazy/releases/download/LazyHub-v0.1.1.1/LazyHub.zip",
-    "DownloadLinkTesting": "https://github.com/dajoey/lalalazy/releases/download/LazyHub-v0.1.1.37/LazyHub-testing.zip",
+    "DownloadLinkTesting": "https://github.com/dajoey/lalalazy/releases/download/LazyHub-v0.1.1.38/LazyHub-testing.zip",
     "Tags": [
       "hub",
       "ui",
@@ -2318,23 +2314,22 @@
     "Author": "Zune",
     "Name": "Master Of Puppets",
     "InternalName": "MasterOfPuppets",
-    "AssemblyVersion": "1.15.0.293",
+    "AssemblyVersion": "1.15.0.294",
     "DalamudApiLevel": 15,
     "Punchline": "Gremlins Control Center",
-    "Description": "FFXIV plugin that lets you create and send custom actions (similar to in-game macros), either locally or via chat-based broadcast. It supports broadcasting actions to multiple clients locally, or through in-game chat channels such as Party, Linkshell, and Cross-World Linkshell. Use it to trigger custom actions like emotes, minions, mounts, fashion changes, and more.",
+    "Description": "FFXIV plugin that lets you create and send custom actions (similar to in-game macros), either locally or via chat-based broadcast. It supports broadcasting actions to multiple clients locally, or through in-game chat channels such as Party, Linkshell, and Cross-World Linkshell. Use it to trigger custom actions like emotes, minions, mounts, fashion changes, and more.\n\nPlugin from https://raw.githubusercontent.com/zunetrix/DalamudPlugins/main/pluginmaster.json",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/zunetrix/MasterOfPuppets",
     "Tags": [
       "utility"
     ],
     "IconUrl": "https://i.imgur.com/uFq8py7.png",
-    "Changelog": "Auto login: waits for the character data to load before searching the worlds, and searches a second time if a world did not finish loading. Fixes cases where it went through every world without finding a character that was there.",
+    "Changelog": "Bars: show or hide the bars on this client with /mop bars on|off|toggle, or a single one with /mop bars off \"My Bar\". Commands: quotes are needed only for a value with spaces, so /mop performance on nameplates works without them.",
     "DownloadCount": 0,
-    "LastUpdate": "1798180070",
-    "DownloadLinkInstall": "https://github.com/pffxivtools/ffxiv-bard-plugins-linux/releases/download/MasterOfPuppets-1.15.0.293/MasterOfPuppets-1.15.0.293.zip",
-    "DownloadLinkUpdate": "https://github.com/pffxivtools/ffxiv-bard-plugins-linux/releases/download/MasterOfPuppets-1.15.0.293/MasterOfPuppets-1.15.0.293.zip",
-    "DownloadLinkTesting": "https://github.com/pffxivtools/ffxiv-bard-plugins-linux/releases/download/MasterOfPuppets-1.15.0.293/MasterOfPuppets-1.15.0.293.zip",
-    "IsHide": false
+    "LastUpdate": "1798323074",
+    "DownloadLinkInstall": "https://github.com/zunetrix/MasterOfPuppets/releases/download/v1.15.0.294/MasterOfPuppets-1.15.0.294.zip",
+    "DownloadLinkUpdate": "https://github.com/zunetrix/MasterOfPuppets/releases/download/v1.15.0.294/MasterOfPuppets-1.15.0.294.zip",
+    "originRepository": "https://raw.githubusercontent.com/zunetrix/DalamudPlugins/main/pluginmaster.json"
   },
   {
     "Author": "Aschy",
@@ -2451,7 +2446,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadPriority": 0,
-    "DownloadCount": 11139,
+    "DownloadCount": 11195,
     "RepoTitle": "Dhog",
     "SourceRepoName": "MOGTOME",
     "SourceRepoUrl": "https://github.com/McVaxius/MOGTOME"
@@ -2548,6 +2543,43 @@
       "ui",
       "raiding"
     ]
+  },
+  {
+    "Author": "The Combat Reborn Team",
+    "Name": "NavReborn",
+    "InternalName": "NavReborn",
+    "Description": "Builds and queries Final Fantasy XIV zone navigation meshes and 3D flight volumes, with out-of-process building, path smoothing, movement control, and IPC endpoints.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "Tags": [
+      "navigation",
+      "navmesh",
+      "pathfinding",
+      "movement",
+      "flying",
+      "ipc",
+      "utility"
+    ],
+    "CategoryTags": [
+      "utility"
+    ],
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IsTestingExclusive": false,
+    "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/NR_Icon.png",
+    "Punchline": "Navigation mesh builder, pathfinder, and movement controller.",
+    "RepoUrl": "https://github.com/FFXIV-CombatReborn/NavReborn",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/NavReborn/releases/download/7.5.8.4/latest.zip",
+    "AssemblyVersion": "7.5.8.4",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/NavReborn/releases/download/7.5.8.4/latest.zip",
+    "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/NavReborn/releases/download/7.5.8.1/latest.zip",
+    "TestingAssemblyVersion": "7.5.8.1",
+    "Changelog": "**Full Changelog**: https://github.com/FFXIV-CombatReborn/NavReborn/compare/7.5.8.3...7.5.8.4",
+    "DownloadCount": 17
   },
   {
     "Author": "NaughtyNeko",
@@ -2696,11 +2728,11 @@
     "Punchline": "For those who click their own buttons, but sometimes click the wrong ones.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/NoSillyReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/releases/download/7.5.8.4/latest.zip",
-    "AssemblyVersion": "7.5.8.4",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/releases/download/7.5.8.4/latest.zip",
-    "Changelog": "## What's Changed\r\n* Update RebornMaterial for fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/NoSillyReborn/pull/9\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/NoSillyReborn/compare/7.5.8.3...7.5.8.4",
-    "DownloadCount": 10988
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/releases/download/7.5.8.5/latest.zip",
+    "AssemblyVersion": "7.5.8.5",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/releases/download/7.5.8.5/latest.zip",
+    "Changelog": "## What's Changed\r\n* RBMT update and configstore rework by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/NoSillyReborn/pull/10\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/NoSillyReborn/compare/7.5.8.4...7.5.8.5",
+    "DownloadCount": 11313
   },
   {
     "Author": "Small_Miao",
@@ -2816,7 +2848,7 @@
     ],
     "DownloadLinkInstall": "https://github.com/exatrines/Oracle/releases/download/v1.3.4/Oracle.zip",
     "DownloadLinkUpdate": "https://github.com/exatrines/Oracle/releases/download/v1.3.4/Oracle.zip",
-    "DownloadCount": 2335
+    "DownloadCount": 2337
   },
   {
     "Author": "kawaii, NightmareXIV",
@@ -2826,7 +2858,7 @@
     "Tags": [],
     "InternalName": "Orbwalker",
     "RepoUrl": "https://github.com/PunishXIV/Orbwalker",
-    "DownloadCount": 96933,
+    "DownloadCount": 97128,
     "LastUpdate": 1796162486,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/12/Orbwalker/versions/1.0.1.11/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/12/Orbwalker/versions/1.0.1.11/update/latest.zip",
@@ -2915,11 +2947,11 @@
     "Punchline": "Shows a member-info overlay alongside party finder listings.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.7/latest.zip",
-    "AssemblyVersion": "7.5.8.7",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.7/latest.zip",
-    "Changelog": "## What's Changed\r\n* RBMT update, fixes for tomestone lookups, config storage rework by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/pull/43\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/compare/7.5.8.6...7.5.8.7",
-    "DownloadCount": 93159
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.8/latest.zip",
+    "AssemblyVersion": "7.5.8.8",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.8/latest.zip",
+    "Changelog": "**Full Changelog**: https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/compare/7.5.8.7...7.5.8.8",
+    "DownloadCount": 94851
   },
   {
     "Author": "Anna",
@@ -3125,8 +3157,8 @@
     "Description": "PvP-only auto-rotation for FFXIV. Activates in PvP zones.",
     "InternalName": "PvPSolver",
     "AssemblyVersion": "0.1.2.18",
-    "TestingAssemblyVersion": "0.1.2.46",
-    "Changelog": "v0.1.2.46 (2026-12-25) [testing]\n- Action charges at a lower level: when the character's synced level grants only one charge of an action that has several at max level, the solver now counts that single charge from the action's recast timer (ready = 1, recovering = 0) instead of the game's charge counter.\n- \"Will the action be back within N GCDs\": the check now compares only the part of the recast timer the character can use; the time that belongs to charges the level does not grant is subtracted first, so a level-synced charge action is no longer held back for a charge it cannot hold.\n- Time until the next charge: reads 0 as soon as the character holds every charge the level grants.\n- Ported from upstream RotationSolverReborn eac3a8889f (range 299c6d0dea..eac3a8889f: the charge-model fix in ActionCooldownInfo.cs, which is the engine code this plugin has matching code for). Not carried: the PvE job-rotation changes and the upstream changelog file.\n- Where the synced level already grants every charge of an action (the usual case), the new logic does not engage and behavior is unchanged. Testing channel only; the production channel is unchanged. Not verified in play yet.",
+    "TestingAssemblyVersion": "0.1.2.47",
+    "Changelog": "v0.1.2.47 (2026-12-26) [testing]\n- Time until the next charge of a multi-charge action: read as the recast total over the level-100 charge count minus the elapsed time. This replaces the charge-counter and modulo walk, which could misread the wait while a charge was recovering. The recast groups are looked up by the adjusted action id.\n- Cooldown delay removal: the frame time the adjustment is computed from is scaled by the game speed multiplier, so the arithmetic stays in game time (the multiplier is 1.0 in normal play, so nothing changes there).\n- Ported from upstream RotationSolverReborn 595a796091 (range eac3a8889f..595a796091: c0ee3c120 Update RBMT, fix for animation lock tweaks, the two ActionManagerEx hunks this plugin has matching code for; the animation-lock sanity-check hunk was already in). Not carried: the action-effect hook guard for PvE mudras (hook architecture this plugin does not have; PvE action ids) and the RebornMaterial package bump (not referenced). Testing channel only; the production channel is unchanged. Not verified in play yet.",
     "RepoUrl": "https://github.com/dajoey/lalalazy/tree/main/src/PvPSolver",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -3135,7 +3167,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://github.com/dajoey/lalalazy/releases/download/PvPSolver-v0.1.2.18/PvPSolver.zip",
     "DownloadLinkUpdate": "https://github.com/dajoey/lalalazy/releases/download/PvPSolver-v0.1.2.18/PvPSolver.zip",
-    "DownloadLinkTesting": "https://github.com/dajoey/lalalazy/releases/download/PvPSolver-v0.1.2.46/PvPSolver-testing.zip",
+    "DownloadLinkTesting": "https://github.com/dajoey/lalalazy/releases/download/PvPSolver-v0.1.2.47/PvPSolver-testing.zip",
     "Tags": null,
     "CategoryTags": null,
     "IconUrl": "https://raw.githubusercontent.com/dajoey/lalalazy/main/LalaImages/pvpsolver-icon.png",
@@ -3151,7 +3183,7 @@
     "Author": "MacaronDream, DhogGPT, XA",
     "DalamudApiLevel": 15,
     "Description": "Automated character rotation and quest sequence execution for Questionable.\n\nAutomates multi-character MSQ progression by intelligently switching between characters based on quest completion and level requirements. Features include:\n- Automatic character switching and quest tracking\n- MSQ progression monitoring across all characters\n- Allied Society quest rotation and prioritization\n- Event quest automation with prerequisite checking\n- Chauffeur Mode for following main character through quests\n- Data Center travel automation\n- Stop point configuration for controlled progression\n\nRequired Plugins: Questionable, AutoRetainer",
-    "DownloadCount": 8722,
+    "DownloadCount": 8758,
     "DownloadLinkInstall": "https://github.com/MacaronDream/QSTCompanion/releases/download/v1.1.39/QSTCompanion.zip",
     "DownloadLinkUpdate": "https://github.com/MacaronDream/QSTCompanion/releases/download/v1.1.39/QSTCompanion.zip",
     "IconUrl": "https://raw.githubusercontent.com/MacaronDream/QSTCompanion/main/icon.png",
@@ -3266,20 +3298,20 @@
     "Description": "Augments existing raids with custom mechanics just for fun.",
     "Punchline": "Custom raid mechanics",
     "InternalName": "RaidsRewritten",
-    "AssemblyVersion": "1.2.3.0",
-    "TestingAssemblyVersion": "1.2.3.0",
+    "AssemblyVersion": "2.3.9.0",
+    "TestingAssemblyVersion": "2.3.9.0",
     "RepoUrl": "https://github.com/Ricimon/FFXIV-RaidsRewritten",
     "IconUrl": "https://raw.githubusercontent.com/Ricimon/FFXIV-RaidsRewritten/main/images/icon.png",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "LastUpdate": 1795040637,
+    "LastUpdate": 1798330680,
     "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/Ricimon/FFXIV-RaidsRewritten/releases/download/v1.2.3/RaidsRewritten_v1.2.3.zip",
-    "DownloadLinkTesting": "https://github.com/Ricimon/FFXIV-RaidsRewritten/releases/download/v1.2.3/RaidsRewritten_v1.2.3.zip",
-    "DownloadLinkUpdate": "https://github.com/Ricimon/FFXIV-RaidsRewritten/releases/download/v1.2.3/RaidsRewritten_v1.2.3.zip",
-    "Changelog": "Movement override now properly disables LMB+RMB character control. Fix improperly grayed out buttons on cross hotbar."
+    "DownloadLinkInstall": "https://github.com/Ricimon/FFXIV-RaidsRewritten/releases/download/v2.3.9/RaidsRewritten_v2.3.9.zip",
+    "DownloadLinkTesting": "https://github.com/Ricimon/FFXIV-RaidsRewritten/releases/download/v2.3.9/RaidsRewritten_v2.3.9.zip",
+    "DownloadLinkUpdate": "https://github.com/Ricimon/FFXIV-RaidsRewritten/releases/download/v2.3.9/RaidsRewritten_v2.3.9.zip",
+    "Changelog": "TEA Rewritten early access"
   },
   {
     "Author": "UnknownX",
@@ -3315,7 +3347,7 @@
     "Tags": [],
     "InternalName": "ReActionEx",
     "RepoUrl": "https://puni.sh/api/repository/taurenkey",
-    "DownloadCount": 8298,
+    "DownloadCount": 8302,
     "LastUpdate": 1777883909,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/55/ReActionEx/versions/1.0.1.2/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/55/ReActionEx/versions/1.0.1.2/update/latest.zip",
@@ -3767,7 +3799,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/TTSL/releases/download/v1.0.0.21/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/TTSL/releases/download/v1.0.0.21/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/TTSL/master/TTSL/images/icon.png",
-    "DownloadCount": 1652,
+    "DownloadCount": 1654,
     "RepoTitle": "Dhog",
     "SourceRepoName": "TTSL",
     "SourceRepoUrl": "https://github.com/McVaxius/TTSL"
@@ -3908,7 +3940,7 @@
     ],
     "DownloadLinkInstall": "https://github.com/exatrines/Veilay/releases/latest/download/Veilay.zip",
     "DownloadLinkUpdate": "https://github.com/exatrines/Veilay/releases/latest/download/Veilay.zip",
-    "DownloadCount": 103
+    "DownloadCount": 105
   },
   {
     "Author": "Team Wrath",
@@ -3922,7 +3954,7 @@
     ],
     "InternalName": "WrathCombo",
     "RepoUrl": "https://github.com/PunishXIV/WrathCombo",
-    "DownloadCount": 1326514,
+    "DownloadCount": 1327385,
     "LastUpdate": 1796223532,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/update/latest.zip",
@@ -4071,7 +4103,7 @@
     "IconUrl": "https://raw.githubusercontent.com/Kyuuso/dalamud-plugins/main/plugins/ZodiacHelper/images/icon.png",
     "TestingChangelog": "0.9.30, changes since 0.9.25:\n- Removed code the plugin no longer used. Nothing changes in how it works.\n- Korean and Chinese clients are supported. Their game files have no English names, and the plugin finds menus, quests, items and NPCs by their English name, so it found nothing there. It now brings its own list of the names it uses. The Taiwanese client is not supported yet: its Dalamud is on API 13 and does not load current plugins.\n- Korean clients: Universalis does not know the data center name of the Korean client, so the price search failed. It now asks for the Korean region.\n- Bug reports now include the language of the game client.\n- \"/zhelper stop\" and the Stop call for other plugins now stop everything. The melder, the Braves, relic and stage quests, the Poetics farm, the sphere scroll shop, purchases and unlock runs kept going when you had started them from a tab. IsBusy now counts all of them too.\n- With an Animus weapon in your bags, the sphere scroll part of the window searched all 50,000 game items on every frame. It now looks the scroll up once.\n- French clients: names and prompts with a special space before \"!\", \"?\" or \":\" now match (222 of the game's 5,374 quest names have one). German and French item names with hidden hyphens match too.\n- Yes/No questions from other players (party, friend and free company invites, teleport offers) are left for you. Repairs answered Yes to any question that opened at that moment.\n- Loading: the plugin used to read the names of all 50,000 game items on the game thread the first time it needed one. It now does that in the background. On German, French and Japanese clients the name list also takes about 1 MB of memory instead of 25.\n- An error in one part of the plugin no longer stops the other parts on every frame, and the log gets it once every 10 seconds instead of on every frame. Unloading the plugin now runs every step even when one fails.\n- Fixed book targets, levequests, kill messages, vendor purchases and materia matching on non-English clients. Relic steps now recognize localized NPC menus and skip unfamiliar prompts.\n- Travel in cities: the trip now takes the aethernet when that saves a long walk, even when you are not standing at a crystal. It goes to the aetheryte or shard nearest you, attunes it if you have not, and hops to the shard nearest the NPC. A shard next to the NPC that you have not attuned is attuned on the way, so the next trip can hop. Before, the hop only happened right after a teleport and next to a crystal, and the city's own aetheryte never counted: in Radz-at-Han the trip from Jubrunnah to Gerolt ran 193 yalms with the aetheryte 27 yalms away. If something goes wrong at a shard, the trip walks on. Not tested in game yet.\nThe Korean and Chinese support was checked against the game texts of both clients. The fixes of 0.9.28 and 0.9.29 have not been tested in game yet.",
     "Changelog": "0.9.1, changes since 0.9.0:\n- Once per game session, a little after you log in, a chat line says how to switch to the testing builds. They get fixes and new features several times a week (testing is at 0.9.26 now), while this release build is updated only now and then. Nothing else changed in this build.",
-    "DownloadCount": 1835,
+    "DownloadCount": 1857,
     "RepoTitle": "Kyuuso",
     "SourceRepoName": "ZodiacHelper",
     "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins"
