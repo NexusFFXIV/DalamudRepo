@@ -37,7 +37,7 @@
     ],
     "InternalName": "ActiveVenueFinder",
     "RepoUrl": "https://github.com/NeoGriever/ActiveVenueFinder",
-    "DownloadCount": 1227,
+    "DownloadCount": 1228,
     "LastUpdate": 1791940244,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/129/ActiveVenueFinder/versions/2.2.0.1/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/129/ActiveVenueFinder/versions/2.2.0.1/update/latest.zip",
@@ -63,7 +63,7 @@
     ],
     "InternalName": "AetherLovePlugin",
     "RepoUrl": "https://github.com/FFXIV-Aetherlove/Aetherlove",
-    "DownloadCount": 152771,
+    "DownloadCount": 152873,
     "LastUpdate": 1797519476,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/154/AetherLovePlugin/versions/2.9.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/154/AetherLovePlugin/versions/2.9.0.0/update/latest.zip",
@@ -104,7 +104,7 @@
     "DownloadLinkTesting": "https://media.aetherphone.net/guides/plugin-mirror/aetherphone/1.5.1.2/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 713187,
+    "DownloadCount": 713745,
     "LastUpdate": "1797020763",
     "originRepository": "https://aetherphone.net/repo.json"
   },
@@ -310,7 +310,7 @@
     ],
     "InternalName": "AutoMinion",
     "RepoUrl": "https://projects.gamba.pro/Asuna/AutoMinion",
-    "DownloadCount": 566,
+    "DownloadCount": 570,
     "LastUpdate": 1790717830,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/142/AutoMinion/versions/1.1.0.10/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/142/AutoMinion/versions/1.1.0.10/update/latest.zip",
@@ -488,7 +488,7 @@
     ],
     "InternalName": "BetterDiscordRichPresence",
     "RepoUrl": "https://github.com/RayaSerahill/BetterDiscordRichpresence",
-    "DownloadCount": 592,
+    "DownloadCount": 598,
     "LastUpdate": 1797523415,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/164/BetterDiscordRichPresence/versions/1.2.1.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/164/BetterDiscordRichPresence/versions/1.2.1.0/update/latest.zip",
@@ -516,7 +516,7 @@
     ],
     "InternalName": "BlackJackButtler",
     "RepoUrl": "https://github.com/NeoGriever/BlackJackButtler",
-    "DownloadCount": 3735,
+    "DownloadCount": 3748,
     "LastUpdate": 1797955142,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/118/BlackJackButtler/versions/2.0.2.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/118/BlackJackButtler/versions/2.0.2.0/update/latest.zip",
@@ -663,7 +663,7 @@
     ],
     "InternalName": "CatTweaks",
     "RepoUrl": "https://github.com/BoxuChan/CatTweaks",
-    "DownloadCount": 613,
+    "DownloadCount": 622,
     "LastUpdate": 1797858248,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/190/CatTweaks/versions/1.6.1.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/190/CatTweaks/versions/1.6.1.0/update/latest.zip",
@@ -786,7 +786,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/Chatterbox/releases/download/v1.3.1/Chatterbox.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/Chatterbox/releases/download/v1.3.1/Chatterbox.zip",
-    "DownloadCount": 55,
+    "DownloadCount": 57,
     "LastUpdate": 1797984962,
     "IconUrl": "https://raw.githubusercontent.com/Valiice/Chatterbox/main/images/icon.png"
   },
@@ -867,7 +867,7 @@
     "Punchline": "Stand-alone healing/JOAT/powerleveling and authenticated Helper/Newb pairing.",
     "Description": "HealBot has four operating roles: Off, Stand-alone, Helper, and Newb. Stand-alone runs HealBot, healer-first JOAT, or BRD/MCH PowerlevelBot without networking. Helper listens for one authenticated Newb and activates JOAT for remote healing and chase; Newb connects asynchronously and performs no local healing or attacking. Pairing traffic is authenticated but not encrypted, so names and coordinates remain visible on the network. Use /healbot, /hb, or /copellia to open.",
     "InternalName": "Coppelia",
-    "AssemblyVersion": "3.0.0.22",
+    "AssemblyVersion": "3.2.0.0",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -881,13 +881,14 @@
       "utility"
     ],
     "RepoUrl": "https://github.com/McVaxius/Coppelia",
-    "DownloadLinkInstall": "https://github.com/McVaxius/Coppelia/releases/download/v3.0.0.22/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/McVaxius/Coppelia/releases/download/v3.0.0.22/latest.zip",
+    "DownloadLinkInstall": "https://github.com/McVaxius/Coppelia/releases/download/v3.2.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/McVaxius/Coppelia/releases/download/v3.2.0.0/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/Coppelia/main/Coppelia/images/icon.png",
-    "DownloadCount": 1083,
     "RepoTitle": "Dhog",
     "SourceRepoName": "Coppelia",
-    "SourceRepoUrl": "https://github.com/McVaxius/Coppelia"
+    "SourceRepoUrl": "https://github.com/McVaxius/Coppelia",
+    "DownloadCount": 1106,
+    "PackageTracking": 1
   },
   {
     "Author": "DodingDaga",
@@ -1025,15 +1026,15 @@
     "Author": "McVaxius",
     "Name": "DhogNav",
     "InternalName": "DhogNav",
-    "AssemblyVersion": "3.1.0.1",
+    "AssemblyVersion": "3.1.0.2",
     "Punchline": "DhogNav information and privately granted module access.",
     "Description": "The free public DhogNav plugin provides information and loads authorized DhogNav modules. Module access is arranged privately with McVaxius through the community Discord.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "RepoUrl": "https://github.com/McVaxius/dhognav-public",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/dhognav-public/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/McVaxius/dhognav-public/releases/latest/download/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/McVaxius/dhognav-public/releases/latest/download/latest.zip",
+    "DownloadLinkInstall": "https://github.com/McVaxius/dhognav-public/releases/download/v3.1.0.2/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/McVaxius/dhognav-public/releases/download/v3.1.0.2/latest.zip",
     "Tags": [
       "DhogNav",
       "utility",
@@ -1042,10 +1043,11 @@
     "CategoryTags": [
       "utility"
     ],
-    "DownloadCount": 483,
     "RepoTitle": "Dhog",
     "SourceRepoName": "dhognav-public",
-    "SourceRepoUrl": "https://github.com/McVaxius/dhognav-public"
+    "SourceRepoUrl": "https://github.com/McVaxius/dhognav-public",
+    "DownloadCount": 492,
+    "PackageTracking": 1
   },
   {
     "Author": "Anya Hichu",
@@ -1073,7 +1075,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anya-hichu/DiscordActivityHonorific/releases/download/0.0.5.0/DiscordActivityHonorific.zip",
     "DownloadLinkUpdate": "https://github.com/anya-hichu/DiscordActivityHonorific/releases/download/0.0.5.0/DiscordActivityHonorific.zip",
-    "DownloadCount": 9859,
+    "DownloadCount": 9861,
     "LastUpdate": 1777755102
   },
   {
@@ -1349,7 +1351,7 @@
     ],
     "InternalName": "ExplorersIcebox",
     "RepoUrl": "https://github.com/LeontopodiumNivale14/Explorers-Icebox/tree/master",
-    "DownloadCount": 56265,
+    "DownloadCount": 56320,
     "LastUpdate": 1779884677,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/64/ExplorersIcebox/versions/1.1.0.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/64/ExplorersIcebox/versions/1.1.0.3/update/latest.zip",
@@ -1384,14 +1386,14 @@
     ],
     "InternalName": "FCCH",
     "RepoUrl": "https://github.com/Nexaii/FCCH",
-    "DownloadCount": 4605,
-    "LastUpdate": 1798174918,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/149/FCCH/versions/2.8.0.0/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/149/FCCH/versions/2.8.0.0/update/latest.zip",
-    "AssemblyVersion": "2.8.0.0",
+    "DownloadCount": 4826,
+    "LastUpdate": 1798410674,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/149/FCCH/versions/2.9.0.0/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/149/FCCH/versions/2.9.0.0/update/latest.zip",
+    "AssemblyVersion": "2.9.0.0",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "- Gil button on the chest toolbar. Left click deposits, right click withdraws. Turn it on in Settings > General > Gil.\n- Deposit on chest open is now Auto Deposit.\n- The toolbar keeps your button order after a reload.",
+    "Changelog": "- German. Pick it in Settings > General > Language, or leave Automatic to follow Dalamud.\n- Long tooltips wrap.",
     "IconUrl": "https://puni.sh/api/plugins/icon/149"
   },
   {
@@ -1522,7 +1524,7 @@
     "Punchline": "Inspector Footybrand is here to make sure your feet are ok. Don't worry the inspector respects Lodestone privacy.",
     "Description": "Footballer is a private privacy-respecting foot showcase plugin with a saved main-window krangle toggle, cached Lodestone face gating, preview-only barefoot mode, and hidden debug research surfaces.",
     "InternalName": "footballer",
-    "AssemblyVersion": "2.0.0.26",
+    "AssemblyVersion": "2.0.0.27",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -1536,16 +1538,17 @@
       "utility"
     ],
     "RepoUrl": "https://github.com/McVaxius/footballer",
-    "DownloadLinkInstall": "https://github.com/McVaxius/footballer/releases/download/v2.0.0.26/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/McVaxius/footballer/releases/download/v2.0.0.26/latest.zip",
+    "DownloadLinkInstall": "https://github.com/McVaxius/footballer/releases/download/v2.0.0.27/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/McVaxius/footballer/releases/download/v2.0.0.27/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/footballer/main/footballer/images/icon.png",
     "ImageUrls": [
-      "https://github.com/McVaxius/footballer/releases/download/v2.0.0.26/preview-1.png"
+      "https://github.com/McVaxius/footballer/releases/download/v2.0.0.27/preview-1.png"
     ],
-    "DownloadCount": 1157,
     "RepoTitle": "Dhog",
     "SourceRepoName": "footballer",
-    "SourceRepoUrl": "https://github.com/McVaxius/footballer"
+    "SourceRepoUrl": "https://github.com/McVaxius/footballer",
+    "DownloadCount": 1165,
+    "PackageTracking": 1
   },
   {
     "Author": "Catphinaud",
@@ -1636,7 +1639,7 @@
     ],
     "InternalName": "GambaWhere",
     "RepoUrl": "https://github.com/OOFGamesss/GambaWhere",
-    "DownloadCount": 1168,
+    "DownloadCount": 1169,
     "LastUpdate": 1796485067,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/158/GambaWhere/versions/1.0.9.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/158/GambaWhere/versions/1.0.9.0/update/latest.zip",
@@ -1823,17 +1826,18 @@
       "aethertek"
     ],
     "RepoUrl": "https://github.com/McVaxius/HelloFellowHuman",
-    "AssemblyVersion": "2.0.0.25",
+    "AssemblyVersion": "2.0.0.26",
     "DalamudApiLevel": 15,
-    "DownloadLinkInstall": "https://github.com/McVaxius/HelloFellowHuman/releases/download/v2.0.0.25/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/McVaxius/HelloFellowHuman/releases/download/v2.0.0.25/latest.zip",
+    "DownloadLinkInstall": "https://github.com/McVaxius/HelloFellowHuman/releases/download/v2.0.0.26/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/McVaxius/HelloFellowHuman/releases/download/v2.0.0.26/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadPriority": 0,
-    "DownloadCount": 4027,
     "RepoTitle": "Dhog",
     "SourceRepoName": "HelloFellowHuman",
-    "SourceRepoUrl": "https://github.com/McVaxius/HelloFellowHuman"
+    "SourceRepoUrl": "https://github.com/McVaxius/HelloFellowHuman",
+    "DownloadCount": 4068,
+    "PackageTracking": 1
   },
   {
     "Author": "The Enceladeum",
@@ -2265,7 +2269,7 @@
     "DalamudApiLevel": 15,
     "TestingDalamudApiLevel": 0,
     "DownloadCount": 0,
-    "LastUpdate": 1798321038,
+    "LastUpdate": 1798437013,
     "DownloadLinkInstall": "https://github.com/VimaFFXIV/MacroVault/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/VimaFFXIV/MacroVault/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/VimaFFXIV/MacroVault/releases/latest/download/latest.zip",
@@ -2304,7 +2308,7 @@
     "Author": "Zune",
     "Name": "Master Of Puppets",
     "InternalName": "MasterOfPuppets",
-    "AssemblyVersion": "1.15.0.294",
+    "AssemblyVersion": "1.15.0.295",
     "DalamudApiLevel": 15,
     "Punchline": "Gremlins Control Center",
     "Description": "FFXIV plugin that lets you create and send custom actions (similar to in-game macros), either locally or via chat-based broadcast. It supports broadcasting actions to multiple clients locally, or through in-game chat channels such as Party, Linkshell, and Cross-World Linkshell. Use it to trigger custom actions like emotes, minions, mounts, fashion changes, and more.\n\nPlugin from https://raw.githubusercontent.com/zunetrix/DalamudPlugins/main/pluginmaster.json",
@@ -2314,11 +2318,11 @@
       "utility"
     ],
     "IconUrl": "https://i.imgur.com/uFq8py7.png",
-    "Changelog": "Bars: show or hide the bars on this client with /mop bars on|off|toggle, or a single one with /mop bars off \"My Bar\". Commands: quotes are needed only for a value with spaces, so /mop performance on nameplates works without them.",
+    "Changelog": "Bars: use your own images as button icons (bar editor, Custom image...); images from another folder are copied to the plugin's icons folder. Importing from QoL Bar brings its custom icons along. The game's icon 0 can now be used as an icon.",
     "DownloadCount": 0,
-    "LastUpdate": "1798323074",
-    "DownloadLinkInstall": "https://github.com/zunetrix/MasterOfPuppets/releases/download/v1.15.0.294/MasterOfPuppets-1.15.0.294.zip",
-    "DownloadLinkUpdate": "https://github.com/zunetrix/MasterOfPuppets/releases/download/v1.15.0.294/MasterOfPuppets-1.15.0.294.zip",
+    "LastUpdate": "1798394667",
+    "DownloadLinkInstall": "https://github.com/zunetrix/MasterOfPuppets/releases/download/v1.15.0.295/MasterOfPuppets-1.15.0.295.zip",
+    "DownloadLinkUpdate": "https://github.com/zunetrix/MasterOfPuppets/releases/download/v1.15.0.295/MasterOfPuppets-1.15.0.295.zip",
     "originRepository": "https://raw.githubusercontent.com/zunetrix/DalamudPlugins/main/pluginmaster.json"
   },
   {
@@ -2369,7 +2373,7 @@
     ],
     "InternalName": "MiniGamesEmporium",
     "RepoUrl": "https://github.com/OOFGamesss/MiniGamesEmporium",
-    "DownloadCount": 727,
+    "DownloadCount": 728,
     "LastUpdate": 1797093013,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/163/MiniGamesEmporium/versions/0.0.16.5/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/163/MiniGamesEmporium/versions/0.0.16.5/update/latest.zip",
@@ -2535,7 +2539,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anya-hichu/PatMeHonorific/releases/download/0.0.7.0/PatMeHonorific.zip",
     "DownloadLinkUpdate": "https://github.com/anya-hichu/PatMeHonorific/releases/download/0.0.7.0/PatMeHonorific.zip",
-    "DownloadCount": 16696,
+    "DownloadCount": 16709,
     "LastUpdate": 1777789047
   },
   {
@@ -2871,7 +2875,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anya-hichu/Reggiex/releases/download/0.0.3.0/Reggiex.zip",
     "DownloadLinkUpdate": "https://github.com/anya-hichu/Reggiex/releases/download/0.0.3.0/Reggiex.zip",
-    "DownloadCount": 5678,
+    "DownloadCount": 5680,
     "LastUpdate": 1777755839
   },
   {
@@ -2906,7 +2910,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/RelicRoute/releases/download/v1.0.7/RelicRoute.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/RelicRoute/releases/download/v1.0.7/RelicRoute.zip",
-    "DownloadCount": 37,
+    "DownloadCount": 41,
     "LastUpdate": 1798264978
   },
   {
@@ -3051,7 +3055,7 @@
     ],
     "InternalName": "SimpleMiniGames",
     "RepoUrl": "https://projects.gamba.pro/Asuna/simpleminigames",
-    "DownloadCount": 6728,
+    "DownloadCount": 6730,
     "LastUpdate": 1796444302,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/141/SimpleMiniGames/versions/1.0.4.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/141/SimpleMiniGames/versions/1.0.4.0/update/latest.zip",
@@ -3291,7 +3295,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/SpotifyHonorific/releases/download/v1.22.1/SpotifyHonorific.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/SpotifyHonorific/releases/download/v1.22.1/SpotifyHonorific.zip",
-    "DownloadCount": 24871,
+    "DownloadCount": 24929,
     "LastUpdate": 1797524319
   },
   {
@@ -3442,7 +3446,7 @@
     ],
     "InternalName": "TruthOrDare",
     "RepoUrl": "https://github.com/OOFGamesss/TruthOrDare",
-    "DownloadCount": 352,
+    "DownloadCount": 355,
     "LastUpdate": 1788295668,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/172/TruthOrDare/versions/1.0.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/172/TruthOrDare/versions/1.0.0.0/update/latest.zip",
@@ -3551,7 +3555,7 @@
     ],
     "InternalName": "VenueScope",
     "RepoUrl": null,
-    "DownloadCount": 16730,
+    "DownloadCount": 16736,
     "LastUpdate": 1796308609,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/122/VenueScope/versions/1.1.1.2/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/122/VenueScope/versions/1.1.1.2/update/latest.zip",
@@ -3623,7 +3627,7 @@
     "Tags": [],
     "InternalName": "WahJumps",
     "RepoUrl": "https://git.wahapp.com/wah/WahJumps",
-    "DownloadCount": 4130,
+    "DownloadCount": 4150,
     "LastUpdate": 1797297836,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/93/WahJumps/versions/20.0.0.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/93/WahJumps/versions/20.0.0.3/update/latest.zip",
@@ -3671,7 +3675,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": 1777852470,
-    "DownloadCount": 71568,
+    "DownloadCount": 71580,
     "DownloadLinkInstall": "https://github.com/WorkingRobot/Waitingway/releases/download/2.4.2/latestUnofficial.zip",
     "DownloadLinkUpdate": "https://github.com/WorkingRobot/Waitingway/releases/download/2.4.2/latestUnofficial.zip",
     "DownloadLinkTesting": "https://github.com/WorkingRobot/Waitingway/releases/download/2.4.2/latestUnofficial.zip"
@@ -3740,7 +3744,7 @@
     "DalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 1895,
+    "DownloadCount": 1908,
     "LastUpdate": 0,
     "DownloadLinkInstall": "https://meowrs.com/https://github.com/MeowZWR/XivMediaPlayer/releases/download/0.1.7.6-cn/XivMediaPlayer.zip",
     "DownloadLinkTesting": "https://meowrs.com/https://github.com/MeowZWR/XivMediaPlayer/releases/download/0.1.7.6-cn/XivMediaPlayer.zip",
