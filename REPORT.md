@@ -1,6 +1,6 @@
 # NexusFFXIV DalamudRepo – Build Report
 
-Generated: `12/27/2026 05:17:50`
+Generated: `12/28/2026 05:51:10`
 
 ## Outputs
 
@@ -16,9 +16,9 @@ Generated: `12/27/2026 05:17:50`
 | `full-repo.json` | 776 | OK |
 | `category-repos/combat.json` | 154 | OK |
 | `category-repos/glamour.json` | 213 | OK |
-| `category-repos/automation.json` | 286 | OK |
+| `category-repos/automation.json` | 285 | OK |
 | `category-repos/crafting.json` | 67 | OK |
-| `category-repos/qol.json` | 374 | OK |
+| `category-repos/qol.json` | 373 | OK |
 | `category-repos/social.json` | 141 | OK |
 | `category-repos/housing.json` | 33 | OK |
 | `category-repos/audio.json` | 33 | OK |
@@ -32,9 +32,9 @@ Generated: `12/27/2026 05:17:50`
 |---|---:|---|
 | combat | 154 | `category-repos/combat.json` |
 | glamour | 213 | `category-repos/glamour.json` |
-| automation | 286 | `category-repos/automation.json` |
+| automation | 285 | `category-repos/automation.json` |
 | crafting | 67 | `category-repos/crafting.json` |
-| qol | 374 | `category-repos/qol.json` |
+| qol | 373 | `category-repos/qol.json` |
 | social | 141 | `category-repos/social.json` |
 | housing | 33 | `category-repos/housing.json` |
 | audio | 33 | `category-repos/audio.json` |
@@ -48,9 +48,9 @@ Generated: `12/27/2026 05:17:50`
 |---|---|---:|
 | https://aemiliusxiv.github.io/DalamudPlugins/pluginmaster.json | OK | 5 |
 | https://aetherment.sevii.dev/plugin | OK | 1 |
-| https://codeberg.org/eorzeavibes/eorzeamapper-plugin/raw/branch/main/EorzeaVibesMapper/PluginRepo.json | OK | 1 |
-| https://codeberg.org/joshua-software-dev/CactusWatcher/raw/branch/master/repo.json | OK | 1 |
-| https://codeberg.org/ribbon-studios/Puppets/raw/branch/main/repo.json | OK | 1 |
+| https://codeberg.org/eorzeavibes/eorzeamapper-plugin/raw/branch/main/EorzeaVibesMapper/PluginRepo.json | STALE_CACHE | 1 |
+| https://codeberg.org/joshua-software-dev/CactusWatcher/raw/branch/master/repo.json | STALE_CACHE | 1 |
+| https://codeberg.org/ribbon-studios/Puppets/raw/branch/main/repo.json | STALE_CACHE | 1 |
 | https://dalamud.xiv.zone | OK | 6 |
 | https://echoxiv.com/pluginmaster.json | OK | 5 |
 | https://gist.githubusercontent.com/CaiClone/0aad66569dbf63a9bbeec6a8e95a123f/raw/pluginmaster.json | OK | 1 |
@@ -528,7 +528,7 @@ Generated: `12/27/2026 05:17:50`
 | https://raw.githubusercontent.com/PsychicNoodles/DalamudPluginRepo/master/pluginmaster.json | OK | 6 |
 | https://raw.githubusercontent.com/PunishXIV/Splatoon/main/Splatoon/Splatoon.json | OK | 1 |
 | https://raw.githubusercontent.com/PYRiTEmonark/GearsetHelperPlugin/main/testing-repo.json | OK | 1 |
-| https://raw.githubusercontent.com/QiongHHHZZZ/DalamudPlugins/main/pluginmaster.json | OK | 5 |
+| https://raw.githubusercontent.com/QiongHHHZZZ/DalamudPlugins/main/pluginmaster.json | OK | 4 |
 | https://raw.githubusercontent.com/qjn-io/MakePlacePlugin3/master/MakePlacePlugin.json | OK | 1 |
 | https://raw.githubusercontent.com/RaidenvBlack/RaidenvPlugins/main/repo.json | OK | 5 |
 | https://raw.githubusercontent.com/RaidenvBlack/Updated/main/repo.json | OK | 6 |
@@ -735,7 +735,7 @@ Deduplication groups: **631**. The winner order remains version, Puni/author pro
 | ActionWheel | 0.1.2.0 | 0 | FIRST_INPUT |
 | ActiveVenueFinder | 2.2.0.1 | 0 | FIRST_INPUT |
 | AdRunner | 1.2.0.0 | 0 | FIRST_INPUT |
-| ADS | 2.2.0.2 | 0 | HIGHEST_VERSION |
+| ADS | 2.2.0.4 | 0 | HIGHEST_VERSION |
 | AdventurerInNeed2 | 1.0.8.2 | 0 | FIRST_INPUT |
 | AetherCompassPreview | 1.6.4.0 | 0 | AUTHOR_MATCH |
 | AetherGotchi | 0.1.0.8 | 0 | HIGHEST_VERSION |
@@ -746,7 +746,7 @@ Deduplication groups: **631**. The winner order remains version, Puni/author pro
 | AetherVoice | 2.7.0.0 | 0 | AUTHOR_MATCH |
 | AetheryteLinkInChat | 7.5.2.2 | 0 | AUTHOR_MATCH |
 | AirTablet | 1.1.0.15 | 0 | FIRST_INPUT |
-| AnimaHelper | 0.7.67.0 | 0 | HIGHEST_VERSION |
+| AnimaHelper | 0.7.68.0 | 0 | HIGHEST_VERSION |
 | AnimSwapper | 1.0.1.0 | 0 | FIRST_INPUT |
 | AnoMech | 0.5.3.0 | 0 | AUTHOR_MATCH |
 | AntiAfkKick-Dalamud | 2.1.0.12 | 0 | FIRST_INPUT |

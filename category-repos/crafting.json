@@ -97,7 +97,7 @@
     ],
     "InternalName": "Artisan",
     "RepoUrl": "https://github.com/PunishXIV/Artisan",
-    "DownloadCount": 6559243,
+    "DownloadCount": 6568675,
     "LastUpdate": 1798228904,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.5.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.5.0/update/latest.zip",
@@ -324,7 +324,7 @@
     ],
     "InternalName": "AutoHook",
     "RepoUrl": "https://github.com/PunishXIV/AutoHook",
-    "DownloadCount": 3222035,
+    "DownloadCount": 3223289,
     "LastUpdate": 1797330660,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/47/AutoHook/versions/6.1.1.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/47/AutoHook/versions/6.1.1.7/update/latest.zip",
@@ -447,7 +447,7 @@
     "DownloadLinkTesting": "https://github.com/penguin4glte/AutoRetainerSellList/releases/download/1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/penguin4glte/AutoRetainerSellList/releases/download/1.2.6/latest.zip",
     "Changelog": "Fixed wrong selling prices (higher than the actual lowest listing) when used together with Marketbuddy. Marketbuddy clicks \"Compare Prices\" automatically when the sell window opens, so two market board requests were sent for the same item; the second one reset the game's listing data and its response could be delayed or never arrive, and the price was then calculated from incomplete listings. The plugin now pauses Marketbuddy's automatic actions (via its IPC lock) while the automation is running, reuses a request that was already made for the open sell window instead of sending a second one, and waits until all listings have been received before calculating the price.",
-    "DownloadCount": 165
+    "DownloadCount": 166
   },
   {
     "Author": "XeldarAlz",
@@ -637,10 +637,11 @@
     "IconUrl": "https://raw.githubusercontent.com/Kyuuso/dalamud-plugins/main/plugins/BozjaSuite/images/icon.png",
     "TestingChangelog": "0.7.26, changes since 0.7.21:\n- Automation: the trip to a skirmish now takes the aethernet when that saves at least 150 yalms of riding. It rides to the nearest Bozjan aetheryte or aethernet shard, picks the attuned one closest to the skirmish and rides on from there. The closest skirmish is also chosen with these trips counted. If the menu does not open or the shard is not attuned, it rides as before. The option is under \"What to do\" in the Automation tab and starts on.\n- With \"Skip engagements without a BMR module\" enabled, automation now pauses and warns you in chat if you or your party leader register for an unsupported critical engagement. It resumes when you leave the engagement or turn off the setting.\n- Removed code the plugin no longer used and 7 interface texts that no window showed. Nothing changes in how it works.\n- The automation access package could not be built for 0.7.22. 0.7.23 and later have one.\n- Korean and Chinese clients are supported. Their game files have no English names, and the plugin finds NPCs, items, quests, menus and enemies by their English name, so it found nothing there. It now brings its own list of the names it uses. The Taiwanese client is not supported yet: its Dalamud is on API 13 and does not load current plugins.\n- Korean clients: Universalis does not know the data center name of the Korean client, so the price search failed. It now asks for the Korean region.\n- Bug reports now include the language of the game client.\nThe Korean and Chinese support was checked against the game texts of both clients. The aethernet trips of 0.7.26 and the fixes of 0.7.23 and 0.7.25 have not been tested in game yet.",
     "Changelog": "0.1.1, changes since 0.1.0:\n- Once per game session, a little after you log in, a chat line says how to switch to the testing builds. They get fixes and new features several times a week (testing is at 0.7.14 now), while this release build is updated only now and then. Nothing else changed in this build.",
-    "DownloadCount": 634,
+    "DownloadCount": 656,
     "RepoTitle": "Kyuuso",
     "SourceRepoName": "BozjaSuite",
-    "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins"
+    "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins",
+    "PackageTracking": 1
   },
   {
     "Author": "John Wilson (jdw-ss)",
@@ -680,7 +681,7 @@
     ],
     "InternalName": "ChilledLeves",
     "RepoUrl": "https://github.com/LeontopodiumNivale14/LeveItAlone",
-    "DownloadCount": 169253,
+    "DownloadCount": 172149,
     "LastUpdate": 1798329843,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/68/ChilledLeves/versions/1.0.2.9/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/68/ChilledLeves/versions/1.0.2.9/update/latest.zip",
@@ -729,7 +730,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": 1780898814,
-    "DownloadCount": 2595316,
+    "DownloadCount": 2595405,
     "DownloadLinkInstall": "https://github.com/WorkingRobot/Craftimizer/releases/download/2.11.0.2/latestUnofficial.zip",
     "DownloadLinkUpdate": "https://github.com/WorkingRobot/Craftimizer/releases/download/2.11.0.2/latestUnofficial.zip",
     "DownloadLinkTesting": "https://github.com/WorkingRobot/Craftimizer/releases/download/2.11.0.2/latestUnofficial.zip"
@@ -783,7 +784,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/SHOEGAZEssb/Dagobert/releases/download/v1.15.1.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/SHOEGAZEssb/Dagobert/releases/download/v1.15.1.0/latest.zip",
-    "DownloadCount": 28965,
+    "DownloadCount": 29000,
     "LastUpdate": "1794591364"
   },
   {
@@ -873,7 +874,7 @@
     ],
     "InternalName": "ExplorersIcebox",
     "RepoUrl": "https://github.com/LeontopodiumNivale14/Explorers-Icebox/tree/master",
-    "DownloadCount": 56265,
+    "DownloadCount": 56320,
     "LastUpdate": 1779884677,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/64/ExplorersIcebox/versions/1.1.0.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/64/ExplorersIcebox/versions/1.1.0.3/update/latest.zip",
@@ -908,14 +909,14 @@
     ],
     "InternalName": "FCCH",
     "RepoUrl": "https://github.com/Nexaii/FCCH",
-    "DownloadCount": 4605,
-    "LastUpdate": 1798174918,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/149/FCCH/versions/2.8.0.0/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/149/FCCH/versions/2.8.0.0/update/latest.zip",
-    "AssemblyVersion": "2.8.0.0",
+    "DownloadCount": 4826,
+    "LastUpdate": 1798410674,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/149/FCCH/versions/2.9.0.0/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/149/FCCH/versions/2.9.0.0/update/latest.zip",
+    "AssemblyVersion": "2.9.0.0",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "- Gil button on the chest toolbar. Left click deposits, right click withdraws. Turn it on in Settings > General > Gil.\n- Deposit on chest open is now Auto Deposit.\n- The toolbar keeps your button order after a reload.",
+    "Changelog": "- German. Pick it in Settings > General > Language, or leave Automatic to follow Dalamud.\n- Long tooltips wrap.",
     "IconUrl": "https://puni.sh/api/plugins/icon/149"
   },
   {
@@ -950,12 +951,12 @@
     "Punchline": "Simplify Gathering and Fishing to the extreme.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.33/latest.zip",
-    "AssemblyVersion": "7.5.8.33",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.33/latest.zip",
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.35/latest.zip",
+    "AssemblyVersion": "7.5.8.35",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.35/latest.zip",
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.24/latest.zip",
     "TestingAssemblyVersion": "7.5.8.24",
-    "Changelog": "## What's Changed\r\n* Added Mapping The Realm support as an nav option by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/716\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.32...7.5.8.33"
+    "Changelog": "## What's Changed\r\n* Fixes for nav weirdness now that theres multiple nav options by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/720\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.34...7.5.8.35"
   },
   {
     "Author": "Ice",
@@ -974,7 +975,7 @@
     ],
     "InternalName": "GatherChill",
     "RepoUrl": "https://github.com/LeontopodiumNivale14/Gather-Chill",
-    "DownloadCount": 22908,
+    "DownloadCount": 26032,
     "LastUpdate": 1798332276,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/138/GatherChill/versions/1.0.0.21/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/138/GatherChill/versions/1.0.0.21/update/latest.zip",
@@ -1084,7 +1085,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/ArcanineLS/HrothgarMakeCoin/releases/download/v1.14.4.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/ArcanineLS/HrothgarMakeCoin/releases/download/v1.14.4.0/latest.zip",
-    "DownloadCount": 130,
+    "DownloadCount": 131,
     "LastUpdate": "1784087398"
   },
   {
@@ -1306,10 +1307,11 @@
     "IconUrl": "https://raw.githubusercontent.com/Kyuuso/dalamud-plugins/main/plugins/MandervilleHelper/images/icon.png",
     "TestingChangelog": "0.7.10, changes since 0.7.5:\n- Trips that start in the Phantom Village, Gangos, the Gold Saucer or the Doman Enclave: the plugin took these places for maps that only a quest opens, looked for an exit for 2 minutes and stopped. It now teleports from there. PhantomHelper had the same problem.\n- Removed code the plugin no longer used. Nothing changes in how it works.\n- Korean and Chinese clients are supported. Their game files have no English names, and the plugin finds menus, quests, items and NPCs by their English name, so it found nothing there. It now brings its own list of the names it uses. The Taiwanese client is not supported yet: its Dalamud is on API 13 and does not load current plugins.\n- Bug reports now include the language of the game client.\n- German and French clients: the job choice of a quest is found on female characters too (\"guerrière\", \"Astrologin\").\n- French clients: 222 of the game's 5,374 quest names have a special space before \"!\", \"?\" or \":\" and were not found in an NPC's list. They are found now.\n- Yes/No questions from other players (party, friend and free company invites, teleport offers) are left for you. The run compared short job codes anywhere in the question, and \"AST\" is also in \"Eastern La Noscea\", so it could accept a teleport offer while it waited for its own question. Repairs answered Yes to any question that opened at that moment.\n- Loading: the plugin used to read the names of all 50,000 game items on the game thread the first time it needed one. It now does that in the background. On German, French and Japanese clients the name list also takes about 1 MB of memory instead of 25.\n- An error in one part of the plugin no longer stops the other parts on every frame, and the log gets it once every 10 seconds instead of on every frame. Unloading the plugin now runs every step even when one fails.\n- Stages 2 to 4: the artisan takes the old relic only when it is not equipped. The run now equips another weapon of the same kind before the turn-in, and for Paladin takes the shield off too. It never equips a weapon that can still be sold, because equipping binds it. If you hold no other weapon of that kind, the run stops before the turn-in and says so.\n- \"All jobs\" and \"No jobs\" buttons above the job list.\n- NPCs that stand on the same spot in several versions, one per point in the quests: if the expected one is not there, the run now talks to the one that is. PhantomHelper had this problem with Dodokkuli; Gerolt in Radz-at-Han has two versions.\nThe Korean and Chinese support was checked against the game texts of both clients. The fixes of 0.7.7, 0.7.8 and 0.7.10 have not been tested in game yet.",
     "Changelog": "0.7.0, changes since 0.6.42:\n- 0.7.0 is also the new release build, the first since 0.1.0: the release channel now gets the same plugin as testing, with every fix since 0.1.0. Testing builds keep coming first; to get them, see the plugin description.\n- Travel in cities: the trip now takes the aethernet when that saves a long walk, even when you are not standing at a crystal. It goes to the aetheryte or shard nearest you, attunes it if you have not, and hops to the shard nearest the NPC. A shard next to the NPC that you have not attuned is attuned on the way, so the next trip can hop. Before, the hop only happened right after a teleport and next to a crystal, and the city's own aetheryte never counted: in Radz-at-Han the trip from Jubrunnah to Gerolt ran 193 yalms with the aetheryte 27 yalms away. If something goes wrong at a shard, the trip walks on. Not tested in game yet.\n- Non-English clients: buttons, NPC menus, talk prompts, \"Skip cutscene?\", purchase and repair confirmations and shop lists are now read from the game data in the client language. The runs matched only the English text, so a German client never pressed \"Annehmen\" (Accept) and stopped at the first menu (reported by a German tester). When an errand buys an item, the menu also looks for the names of that NPC's shops that sell it. English clients behave as before. This covers the \"Adjust the attributes\" option and the attribute confirmation too. Not tested in game yet.\n- About 200 lines of unused code removed. No change in behaviour.\n- Poetics runs from the inn: the inn is now picked by the plugin: only a city whose aetheryte and inn aethernet shard are both attuned, the city the player is in first, and another such city on the second try. With no choice given, Lifestream took the cheapest teleport whether or not that shard was attuned: from Radz-at-Han, which has no inn, the trip ended in Limsa Lominsa with \"Destination could not be found\", and the next day it timed out by the aethernet (MandervilleHelper tester, 2026-12-09).\n- Gentlemen at Heart (stage 4 unlock): WigglyQuest stopped at \"Duty - The Gilded Araya\" and waited for the player, since AutoDuty has no path for that trial (tester, 0.6.42). When WigglyQuest stands still for 20 s at a Duty Finder duty of the quest that is open and not cleared yet, the plugin now stops it, runs the duty itself unsynced (Trial mode, through DAD or AutoDuty, as ZodiacHelper does for its trials) and starts the quest again after the clear. The Gilded Araya allows an undersized party, so it can be run unsynced.\nTested in game: the stat choice and its confirmation, the Poetics runs and the Jubrunnah purchase, The Gilded Araya run of 0.6.43 (cleared, but it took 22 minutes) and the second inn trip of 0.6.42. Not tested yet: the 0.6.42 Generational Bonding fixes and the inn pick.",
-    "DownloadCount": 477,
+    "DownloadCount": 500,
     "RepoTitle": "Kyuuso",
     "SourceRepoName": "MandervilleHelper",
-    "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins"
+    "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins",
+    "PackageTracking": 1
   },
   {
     "Author": "Chalkos, NightmareXIV",
@@ -1321,7 +1323,7 @@
     ],
     "InternalName": "Marketbuddy",
     "RepoUrl": null,
-    "DownloadCount": 27546,
+    "DownloadCount": 27603,
     "LastUpdate": 1777575334,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/131/Marketbuddy/versions/0.2.4.2/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/131/Marketbuddy/versions/0.2.4.2/update/latest.zip",
@@ -1461,7 +1463,7 @@
     "RepoUrl": "https://github.com/NightmareXIV/Prioritizer",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
-    "DownloadCount": 27710,
+    "DownloadCount": 27724,
     "LastUpdate": 1777527967,
     "DownloadLinkInstall": "https://github.com/NightmareXIV/Prioritizer/releases/download/2.0.1.4/latest.zip",
     "DownloadLinkUpdate": "https://github.com/NightmareXIV/Prioritizer/releases/download/2.0.1.4/latest.zip",
@@ -1492,11 +1494,11 @@
     ],
     "InternalName": "RelicTracker",
     "RepoUrl": "https://github.com/Kagekazu/Reliquary",
-    "DownloadCount": 10996,
-    "LastUpdate": 1798333689,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/159/RelicTracker/versions/3.1.0.2/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/159/RelicTracker/versions/3.1.0.2/update/latest.zip",
-    "AssemblyVersion": "3.1.0.2",
+    "DownloadCount": 11663,
+    "LastUpdate": 1798424095,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/159/RelicTracker/versions/3.1.0.3/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/159/RelicTracker/versions/3.1.0.3/update/latest.zip",
+    "AssemblyVersion": "3.1.0.3",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
     "Changelog": "",
@@ -1615,7 +1617,7 @@
     "Tags": [],
     "InternalName": "SomethingNeedDoing",
     "RepoUrl": "https://github.com/Jaksuhn/SomethingNeedDoing",
-    "DownloadCount": 873999,
+    "DownloadCount": 874150,
     "LastUpdate": 1796336787,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/25/SomethingNeedDoing/versions/15.20/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/25/SomethingNeedDoing/versions/15.20/update/latest.zip",
@@ -1703,7 +1705,7 @@
     "AssemblyVersion": "1.0.6.7",
     "DownloadLinkUpdate": "https://github.com/Recursive-Entity-Matrix/SupermarketSweep/releases/download/1.0.6.7/SupermarketSweep.zip",
     "Changelog": "## What's Changed\r\n* Upgrade to Dalamud API Level 15 and update project references by @NostraThomas99 in https://github.com/NostraThomas99/SupermarketSweep/pull/5\r\n\r\n\r\n**Full Changelog**: https://github.com/NostraThomas99/SupermarketSweep/compare/1.0.2.0...1.0.6.7",
-    "DownloadCount": 2818
+    "DownloadCount": 2822
   },
   {
     "AssemblyVersion": "0.4.10.0",
@@ -1769,7 +1771,7 @@
     "Tags": [],
     "InternalName": "visland",
     "RepoUrl": "https://github.com/awgil/ffxiv_visland",
-    "DownloadCount": 952808,
+    "DownloadCount": 953061,
     "LastUpdate": 1794757512,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/28/visland/versions/0.0.0.153/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/28/visland/versions/0.0.0.153/update/latest.zip",
@@ -1787,7 +1789,7 @@
     "Tags": [],
     "InternalName": "YesAlready",
     "RepoUrl": "https://github.com/PunishXIV/YesAlready",
-    "DownloadCount": 1682567,
+    "DownloadCount": 1683455,
     "LastUpdate": 1797416259,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.9.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.9.0/update/latest.zip",
@@ -1852,9 +1854,10 @@
     "IconUrl": "https://raw.githubusercontent.com/Kyuuso/dalamud-plugins/main/plugins/ZodiacHelper/images/icon.png",
     "TestingChangelog": "0.9.30, changes since 0.9.25:\n- Removed code the plugin no longer used. Nothing changes in how it works.\n- Korean and Chinese clients are supported. Their game files have no English names, and the plugin finds menus, quests, items and NPCs by their English name, so it found nothing there. It now brings its own list of the names it uses. The Taiwanese client is not supported yet: its Dalamud is on API 13 and does not load current plugins.\n- Korean clients: Universalis does not know the data center name of the Korean client, so the price search failed. It now asks for the Korean region.\n- Bug reports now include the language of the game client.\n- \"/zhelper stop\" and the Stop call for other plugins now stop everything. The melder, the Braves, relic and stage quests, the Poetics farm, the sphere scroll shop, purchases and unlock runs kept going when you had started them from a tab. IsBusy now counts all of them too.\n- With an Animus weapon in your bags, the sphere scroll part of the window searched all 50,000 game items on every frame. It now looks the scroll up once.\n- French clients: names and prompts with a special space before \"!\", \"?\" or \":\" now match (222 of the game's 5,374 quest names have one). German and French item names with hidden hyphens match too.\n- Yes/No questions from other players (party, friend and free company invites, teleport offers) are left for you. Repairs answered Yes to any question that opened at that moment.\n- Loading: the plugin used to read the names of all 50,000 game items on the game thread the first time it needed one. It now does that in the background. On German, French and Japanese clients the name list also takes about 1 MB of memory instead of 25.\n- An error in one part of the plugin no longer stops the other parts on every frame, and the log gets it once every 10 seconds instead of on every frame. Unloading the plugin now runs every step even when one fails.\n- Fixed book targets, levequests, kill messages, vendor purchases and materia matching on non-English clients. Relic steps now recognize localized NPC menus and skip unfamiliar prompts.\n- Travel in cities: the trip now takes the aethernet when that saves a long walk, even when you are not standing at a crystal. It goes to the aetheryte or shard nearest you, attunes it if you have not, and hops to the shard nearest the NPC. A shard next to the NPC that you have not attuned is attuned on the way, so the next trip can hop. Before, the hop only happened right after a teleport and next to a crystal, and the city's own aetheryte never counted: in Radz-at-Han the trip from Jubrunnah to Gerolt ran 193 yalms with the aetheryte 27 yalms away. If something goes wrong at a shard, the trip walks on. Not tested in game yet.\nThe Korean and Chinese support was checked against the game texts of both clients. The fixes of 0.9.28 and 0.9.29 have not been tested in game yet.",
     "Changelog": "0.9.1, changes since 0.9.0:\n- Once per game session, a little after you log in, a chat line says how to switch to the testing builds. They get fixes and new features several times a week (testing is at 0.9.26 now), while this release build is updated only now and then. Nothing else changed in this build.",
-    "DownloadCount": 1857,
+    "DownloadCount": 1880,
     "RepoTitle": "Kyuuso",
     "SourceRepoName": "ZodiacHelper",
-    "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins"
+    "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins",
+    "PackageTracking": 1
   }
 ]
