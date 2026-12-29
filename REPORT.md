@@ -1,6 +1,6 @@
 # NexusFFXIV DalamudRepo – Build Report
 
-Generated: `12/29/2026 00:08:11`
+Generated: `12/29/2026 06:49:00`
 
 ## Outputs
 
@@ -22,7 +22,7 @@ Generated: `12/29/2026 00:08:11`
 | `category-repos/social.json` | 141 | OK |
 | `category-repos/housing.json` | 33 | OK |
 | `category-repos/audio.json` | 33 | OK |
-| `category-repos/dev.json` | 22 | OK |
+| `category-repos/dev.json` | 23 | OK |
 | `category-repos/nsfw.json` | 6 | OK |
 | `category-repos/misc.json` | 34 | OK |
 
@@ -38,7 +38,7 @@ Generated: `12/29/2026 00:08:11`
 | social | 141 | `category-repos/social.json` |
 | housing | 33 | `category-repos/housing.json` |
 | audio | 33 | `category-repos/audio.json` |
-| dev | 22 | `category-repos/dev.json` |
+| dev | 23 | `category-repos/dev.json` |
 | nsfw | 6 | `category-repos/nsfw.json` |
 | misc | 34 | `category-repos/misc.json` |
 
@@ -683,7 +683,7 @@ Generated: `12/29/2026 00:08:11`
 | https://raw.githubusercontent.com/WesleyLuk90/ffxiv-vr/master/PluginRepo/pluginmaster.json | OK | 1 |
 | https://raw.githubusercontent.com/WigglyCorp/DalamudPlugins/main/pluginmaster.json | OK | 4 |
 | https://raw.githubusercontent.com/WigglyMuffin/DalamudPlugins/main/pluginmaster.json | OK | 4 |
-| https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json | OK | 478 |
+| https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json | OK | 477 |
 | https://raw.githubusercontent.com/WINDOWCOLLAPSIBLE/404notfound/master/pluginmaster.json | OK | 1 |
 | https://raw.githubusercontent.com/WINDOWCOLLAPSIBLE/someutils/master/pluginmaster.json | OK | 3 |
 | https://raw.githubusercontent.com/wolfcomp/IllegalPluginsDetected/main/repo.json | OK | 1 |
@@ -723,7 +723,7 @@ Generated: `12/29/2026 00:08:11`
 
 ## Deduplication
 
-Deduplication groups: **631**. The winner order remains version, Puni/author provenance, upstream provenance, source priority, then deterministic input order.
+Deduplication groups: **630**. The winner order remains version, Puni/author provenance, upstream provenance, source priority, then deterministic input order.
 
 | Plugin | Winner version | Winner source priority | Winner reason |
 |---|---|---:|---|

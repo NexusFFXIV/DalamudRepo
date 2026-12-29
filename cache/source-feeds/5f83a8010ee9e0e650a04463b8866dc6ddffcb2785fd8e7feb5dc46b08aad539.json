@@ -211,7 +211,7 @@
     "IsHide": false,
     "InternalName": "Lifestream",
     "AssemblyVersion": "2.6.1.10",
-    "TestingAssemblyVersion": "2.6.2.5",
+    "TestingAssemblyVersion": "2.6.2.6",
     "IsTestingExclusive": false,
     "IsAvailableForTesting": true,
     "RepoUrl": "https://github.com/NightmareXIV/Lifestream",
@@ -220,7 +220,7 @@
     "TestingDalamudApiLevel": 15,
     "DownloadLinkInstall": "https://github.com/NightmareXIV/Lifestream/releases/download/2.6.1.10/latest.zip",
     "DownloadLinkUpdate": "https://github.com/NightmareXIV/Lifestream/releases/download/2.6.1.10/latest.zip",
-    "DownloadLinkTesting": "https://github.com/NightmareXIV/Lifestream/releases/download/2.6.2.5/latest.zip",
+    "DownloadLinkTesting": "https://github.com/NightmareXIV/Lifestream/releases/download/2.6.2.6/latest.zip",
     "SupportsProfiles": true,
     "IconUrl": "https://raw.githubusercontent.com/NightmareXIV/Lifestream/main/Lifestream/images/icon.png",
     "Tags": [
