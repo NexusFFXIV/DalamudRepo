@@ -1,6 +1,6 @@
 # NexusFFXIV DalamudRepo – Build Report
 
-Generated: `12/28/2026 05:51:10`
+Generated: `12/29/2026 00:08:11`
 
 ## Outputs
 
@@ -10,9 +10,9 @@ Generated: `12/28/2026 05:51:10`
 | `gen-repo.json` | 774 | OK |
 | `common-repo.json` | 107 | OK |
 | `pluginmaster.json` | 1 | OK |
-| `puni-repos-runtime.yml (runtime source)` | 93 | OK |
+| `puni-repos-runtime.yml (runtime source)` | 92 | OK |
 | `aetheryte-repos-runtime.yml (runtime source)` | 308 | OK |
-| `all-repo.json` | 445 | OK |
+| `all-repo.json` | 444 | OK |
 | `full-repo.json` | 776 | OK |
 | `category-repos/combat.json` | 154 | OK |
 | `category-repos/glamour.json` | 213 | OK |
@@ -48,9 +48,9 @@ Generated: `12/28/2026 05:51:10`
 |---|---|---:|
 | https://aemiliusxiv.github.io/DalamudPlugins/pluginmaster.json | OK | 5 |
 | https://aetherment.sevii.dev/plugin | OK | 1 |
-| https://codeberg.org/eorzeavibes/eorzeamapper-plugin/raw/branch/main/EorzeaVibesMapper/PluginRepo.json | STALE_CACHE | 1 |
-| https://codeberg.org/joshua-software-dev/CactusWatcher/raw/branch/master/repo.json | STALE_CACHE | 1 |
-| https://codeberg.org/ribbon-studios/Puppets/raw/branch/main/repo.json | STALE_CACHE | 1 |
+| https://codeberg.org/eorzeavibes/eorzeamapper-plugin/raw/branch/main/EorzeaVibesMapper/PluginRepo.json | OK | 1 |
+| https://codeberg.org/joshua-software-dev/CactusWatcher/raw/branch/master/repo.json | OK | 1 |
+| https://codeberg.org/ribbon-studios/Puppets/raw/branch/main/repo.json | OK | 1 |
 | https://dalamud.xiv.zone | OK | 6 |
 | https://echoxiv.com/pluginmaster.json | OK | 5 |
 | https://gist.githubusercontent.com/CaiClone/0aad66569dbf63a9bbeec6a8e95a123f/raw/pluginmaster.json | OK | 1 |
@@ -95,7 +95,7 @@ Generated: `12/28/2026 05:51:10`
 | https://puni.sh/api/repository/kage | OK | 2 |
 | https://puni.sh/api/repository/kawaii | OK | 4 |
 | https://puni.sh/api/repository/knightmore | OK | 4 |
-| https://puni.sh/api/repository/nainai | OK | 5 |
+| https://puni.sh/api/repository/nainai | OK | 4 |
 | https://puni.sh/api/repository/nala | OK | 2 |
 | https://puni.sh/api/repository/nexai | OK | 2 |
 | https://puni.sh/api/repository/oof-games | OK | 4 |
@@ -735,7 +735,7 @@ Deduplication groups: **631**. The winner order remains version, Puni/author pro
 | ActionWheel | 0.1.2.0 | 0 | FIRST_INPUT |
 | ActiveVenueFinder | 2.2.0.1 | 0 | FIRST_INPUT |
 | AdRunner | 1.2.0.0 | 0 | FIRST_INPUT |
-| ADS | 2.2.0.4 | 0 | HIGHEST_VERSION |
+| ADS | 2.4.0.0 | 0 | HIGHEST_VERSION |
 | AdventurerInNeed2 | 1.0.8.2 | 0 | FIRST_INPUT |
 | AetherCompassPreview | 1.6.4.0 | 0 | AUTHOR_MATCH |
 | AetherGotchi | 0.1.0.8 | 0 | HIGHEST_VERSION |

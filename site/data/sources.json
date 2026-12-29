@@ -10,17 +10,17 @@
     "Url": "https://aetherment.sevii.dev/plugin"
   },
   {
-    "Status": "STALE_CACHE",
+    "Status": "OK",
     "Count": 1,
     "Url": "https://codeberg.org/eorzeavibes/eorzeamapper-plugin/raw/branch/main/EorzeaVibesMapper/PluginRepo.json"
   },
   {
-    "Status": "STALE_CACHE",
+    "Status": "OK",
     "Count": 1,
     "Url": "https://codeberg.org/joshua-software-dev/CactusWatcher/raw/branch/master/repo.json"
   },
   {
-    "Status": "STALE_CACHE",
+    "Status": "OK",
     "Count": 1,
     "Url": "https://codeberg.org/ribbon-studios/Puppets/raw/branch/main/repo.json"
   },
@@ -246,7 +246,7 @@
   },
   {
     "Status": "OK",
-    "Count": 5,
+    "Count": 4,
     "Url": "https://puni.sh/api/repository/nainai"
   },
   {

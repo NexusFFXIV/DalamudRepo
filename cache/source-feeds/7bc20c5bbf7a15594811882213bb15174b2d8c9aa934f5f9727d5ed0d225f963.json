@@ -39,7 +39,7 @@
     ],
     "RepoUrl": "https://github.com/SparkBarry/Radar",
     "IconUrl": "https://raw.githubusercontent.com/SparkBarry/Radar/main/Radar.png",
-    "AssemblyVersion": "2.1.1.7",
+    "AssemblyVersion": "2.2.0.0",
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
