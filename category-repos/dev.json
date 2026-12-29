@@ -211,6 +211,30 @@
     "IconUrl": "https://raw.githubusercontent.com/Exter-N/Dynamis/main/Dynamis/DynamisWithSMA128.png"
   },
   {
+    "Author": "nainaiowo",
+    "Name": "Eidos",
+    "ApplicableVersion": "any",
+    "AssemblyVersion": "0.1.0.94",
+    "Changelog": "In Pose > Body controls, select Left hand and use the arrows to place it. Drag the curved handle at the elbow to swing the elbow while the hand stays in place. The arm remembers its bend direction when you release and move the hand again, including after straightening and bending the arm. Each drag has its own Undo step.",
+    "DalamudApiLevel": "15",
+    "Description": "A Gposing and scene tool.\n\nhttps://puni.sh/api/repository/nainai",
+    "DownloadCount": 363,
+    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/168/Eidos/versions/0.1.0.94/install/testing.zip",
+    "InternalName": "Eidos",
+    "IsTestingExclusive": true,
+    "LastUpdate": 1785334785,
+    "Punchline": "A Gposing tool.",
+    "RepoUrl": "https://github.com/Nainaiowo/Eidos",
+    "Tags": [
+      "gpose",
+      "pose",
+      "scene",
+      "studio"
+    ],
+    "TestingAssemblyVersion": "0.1.0.94",
+    "TestingDalamudApiLevel": "15"
+  },
+  {
     "Author": "Siren, Yarukon",
     "Name": "FFXIV Network Packet Analysis Tool",
     "Punchline": "FFXIV NPATool",
@@ -315,7 +339,7 @@
     "DownloadLinkInstall": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
     "DownloadLinkTesting": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
     "DownloadLinkUpdate": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
-    "DownloadCount": 12025
+    "DownloadCount": 12058
   },
   {
     "Author": "Ankhito",
@@ -444,7 +468,7 @@
     "RepoUrl": "https://github.com/NightmareXIV/StandalonePluginManager",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
-    "DownloadCount": 8507,
+    "DownloadCount": 8516,
     "LastUpdate": 1793213251,
     "DownloadLinkInstall": "https://github.com/NightmareXIV/StandalonePluginManager/releases/download/1.0.0.5/latest.zip",
     "DownloadLinkUpdate": "https://github.com/NightmareXIV/StandalonePluginManager/releases/download/1.0.0.5/latest.zip",
