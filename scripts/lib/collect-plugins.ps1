@@ -564,6 +564,7 @@ function Collect-NexusPool {
         $name = $plugin.internalName
         $repo = $plugin.repo
         $iconPath = $plugin.icon
+        $iconBranch = if ([string]::IsNullOrWhiteSpace([string]$plugin.iconBranch)) { 'main' } else { [string]$plugin.iconBranch }
 
         $allReleases = Invoke-GhApi "repos/$repo/releases"
         $stable = Get-LatestRelease -Releases $allReleases -Prerelease $false
@@ -616,7 +617,7 @@ function Collect-NexusPool {
             DalamudApiLevel = $primaryManifest.DalamudApiLevel
             AssemblyVersion = $primaryManifest.AssemblyVersion
             RepoUrl = "https://github.com/$repo"
-            IconUrl = "https://raw.githubusercontent.com/$repo/main/$iconPath"
+            IconUrl = "https://raw.githubusercontent.com/$repo/$iconBranch/$iconPath"
             AcceptsFeedback = if ($null -ne $primaryManifest.AcceptsFeedback) { $primaryManifest.AcceptsFeedback } else { $true }
             FeedbackMessage = $primaryManifest.FeedbackMessage
             # GitHub creates the release notes after the plugin artifact is

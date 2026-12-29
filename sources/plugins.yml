@@ -9,3 +9,7 @@ plugins:
   - internalName: PlayerNexusTracker
     repo: NexusFFXIV/PlayerNexusTracker
     icon: PlayerNexusTracker.Plugin/images/icon.png
+  - internalName: CurrencyTrackerReborn
+    repo: NexusFFXIV/CurrencyTracker
+    icon: Assets/icon.png
+    iconBranch: master
