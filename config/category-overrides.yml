@@ -1,5 +1,7 @@
 # Optional manual category corrections. A plugin may belong to multiple feeds.
 categories:
+  CurrencyTrackerReborn:
+    - qol
   PlayerNexusTracker:
     - social
     - qol
