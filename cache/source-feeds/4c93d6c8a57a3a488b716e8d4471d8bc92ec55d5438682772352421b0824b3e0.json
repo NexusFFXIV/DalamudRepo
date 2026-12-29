@@ -13,7 +13,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 62,
+    "DownloadCount": 65,
     "LastUpdate": 1798123127,
     "DownloadLinkInstall": "https://github.com/extrant/FFXIVNetworkPacketAnalysisTool/releases/latest/download/FFXIVNetworkPacketAnalysisTool.zip",
     "DownloadLinkUpdate": "https://github.com/extrant/FFXIVNetworkPacketAnalysisTool/releases/latest/download/FFXIVNetworkPacketAnalysisTool.zip",
@@ -59,7 +59,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 1097,
+    "DownloadCount": 1155,
     "LastUpdate": 1798029866,
     "DownloadLinkInstall": "https://github.com/extrant/CleanWindow/releases/latest/download/CleanWindow.zip",
     "DownloadLinkUpdate": "https://github.com/extrant/CleanWindow/releases/latest/download/CleanWindow.zip",
@@ -80,7 +80,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 19921,
+    "DownloadCount": 20062,
     "LastUpdate": 1798012476,
     "DownloadLinkInstall": "https://github.com/extrant/Posegraph/releases/latest/download/Posegraph.zip",
     "DownloadLinkUpdate": "https://github.com/extrant/Posegraph/releases/latest/download/Posegraph.zip"
@@ -106,7 +106,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 509,
+    "DownloadCount": 544,
     "LastUpdate": 1797577524,
     "DownloadLinkInstall": "https://github.com/QianChangUwU/umbra/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/QianChangUwU/umbra/releases/latest/download/latest.zip"
@@ -132,7 +132,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 302,
+    "DownloadCount": 328,
     "LastUpdate": 1798395625,
     "DownloadLinkInstall": "https://github.com/extrant/SirenBox/releases/latest/download/SirenBox.zip",
     "DownloadLinkUpdate": "https://github.com/extrant/SirenBox/releases/latest/download/SirenBox.zip"
@@ -158,9 +158,35 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 134,
+    "DownloadCount": 152,
     "LastUpdate": 1798127702,
     "DownloadLinkInstall": "https://github.com/extrant/Daytrip/releases/latest/download/Daytrip.zip",
     "DownloadLinkUpdate": "https://github.com/extrant/Daytrip/releases/latest/download/Daytrip.zip"
+  },
+  {
+    "Author": "Siren",
+    "Name": "SirenCraft",
+    "InternalName": "SirenCraft",
+    "Punchline": "实时生产求解：每按一下重新算一步，告诉你下一步按什么。",
+    "Description": "普通、练级、收藏品和高难配方都能用，换装备、换食药不用重新设置。\n· 开始制作后窗口贴在制作界面旁边，提示下一步、有几成把握、大概还要多久，热键栏上对应的技能会框出来\n· 装备跟不上、够不到最高档时，会自己改冲低一档\n· /sirencraft 打开设置，/sirencraft 演示 用模拟器看一局，/sirencraft 复盘 看上一局哪步是运气、哪步按错了\n· 其他插件可以通过 IPC 调用求解器\n\n默认只提示。自动按技能要自己打开，它违反游戏条款，有封号风险。",
+    "AssemblyVersion": "0.1.2.0",
+    "Changelog": "0.1.2：宇宙任务的宇宙稳手、奇迹之材会给后面几件留着，收藏品冲满品质；自动按技能可以设间隔，默认 500 毫秒；连按时不再跟丢。",
+    "Tags": [
+      "crafting",
+      "solver",
+      "制作",
+      "生产"
+    ],
+    "RepoUrl": "https://github.com/extrant/SirenCraft",
+    "IconUrl": "https://raw.githubusercontent.com/extrant/SirenCraft/main/plugin/icon.png",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "DownloadCount": 86,
+    "LastUpdate": 1798554341,
+    "DownloadLinkInstall": "https://github.com/extrant/SirenCraft/releases/latest/download/SirenCraft.zip",
+    "DownloadLinkUpdate": "https://github.com/extrant/SirenCraft/releases/latest/download/SirenCraft.zip"
   }
 ]

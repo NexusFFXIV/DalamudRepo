@@ -1,28 +1,28 @@
 # NexusFFXIV DalamudRepo – Build Report
 
-Generated: `12/29/2026 06:49:00`
+Generated: `12/29/2026 22:27:00`
 
 ## Outputs
 
 | File | Entries | Status |
 |---|---:|---|
 | `external-repo.json` | 0 | OK |
-| `gen-repo.json` | 774 | OK |
+| `gen-repo.json` | 775 | OK |
 | `common-repo.json` | 107 | OK |
-| `pluginmaster.json` | 1 | OK |
+| `pluginmaster.json` | 2 | OK |
 | `puni-repos-runtime.yml (runtime source)` | 92 | OK |
 | `aetheryte-repos-runtime.yml (runtime source)` | 308 | OK |
-| `all-repo.json` | 444 | OK |
-| `full-repo.json` | 776 | OK |
+| `all-repo.json` | 445 | OK |
+| `full-repo.json` | 778 | OK |
 | `category-repos/combat.json` | 154 | OK |
 | `category-repos/glamour.json` | 213 | OK |
 | `category-repos/automation.json` | 285 | OK |
-| `category-repos/crafting.json` | 67 | OK |
-| `category-repos/qol.json` | 373 | OK |
+| `category-repos/crafting.json` | 68 | OK |
+| `category-repos/qol.json` | 374 | OK |
 | `category-repos/social.json` | 141 | OK |
 | `category-repos/housing.json` | 33 | OK |
 | `category-repos/audio.json` | 33 | OK |
-| `category-repos/dev.json` | 23 | OK |
+| `category-repos/dev.json` | 24 | OK |
 | `category-repos/nsfw.json` | 6 | OK |
 | `category-repos/misc.json` | 34 | OK |
 
@@ -33,12 +33,12 @@ Generated: `12/29/2026 06:49:00`
 | combat | 154 | `category-repos/combat.json` |
 | glamour | 213 | `category-repos/glamour.json` |
 | automation | 285 | `category-repos/automation.json` |
-| crafting | 67 | `category-repos/crafting.json` |
-| qol | 373 | `category-repos/qol.json` |
+| crafting | 68 | `category-repos/crafting.json` |
+| qol | 374 | `category-repos/qol.json` |
 | social | 141 | `category-repos/social.json` |
 | housing | 33 | `category-repos/housing.json` |
 | audio | 33 | `category-repos/audio.json` |
-| dev | 23 | `category-repos/dev.json` |
+| dev | 24 | `category-repos/dev.json` |
 | nsfw | 6 | `category-repos/nsfw.json` |
 | misc | 34 | `category-repos/misc.json` |
 
@@ -94,7 +94,7 @@ Generated: `12/29/2026 06:49:00`
 | https://puni.sh/api/repository/justbees | OK | 1 |
 | https://puni.sh/api/repository/kage | OK | 2 |
 | https://puni.sh/api/repository/kawaii | OK | 4 |
-| https://puni.sh/api/repository/knightmore | OK | 4 |
+| https://puni.sh/api/repository/knightmore | OK | 3 |
 | https://puni.sh/api/repository/nainai | OK | 4 |
 | https://puni.sh/api/repository/nala | OK | 2 |
 | https://puni.sh/api/repository/nexai | OK | 2 |
@@ -252,7 +252,7 @@ Generated: `12/29/2026 06:49:00`
 | https://raw.githubusercontent.com/exatrines/DalamudPlugins/main/pluginmaster.json | OK | 11 |
 | https://raw.githubusercontent.com/Exter-N/Dynamis/dalamondieu/repo.json | OK | 2 |
 | https://raw.githubusercontent.com/Exter-N/Glamourer/main/repo.json | OK | 1 |
-| https://raw.githubusercontent.com/extrant/DalamudPlugins/main/pluginmaster.json | OK | 7 |
+| https://raw.githubusercontent.com/extrant/DalamudPlugins/main/pluginmaster.json | OK | 8 |
 | https://raw.githubusercontent.com/f0in/DalamudPluginRepo/master/pluginmaster.json | OK | 6 |
 | https://raw.githubusercontent.com/felpssantarosa/bloom-bell/master/repo.json | OK | 1 |
 | https://raw.githubusercontent.com/fenk19/DalamudPluginRepo/main/pluginmaster.json | OK | 2 |
@@ -723,7 +723,7 @@ Generated: `12/29/2026 06:49:00`
 
 ## Deduplication
 
-Deduplication groups: **630**. The winner order remains version, Puni/author provenance, upstream provenance, source priority, then deterministic input order.
+Deduplication groups: **629**. The winner order remains version, Puni/author provenance, upstream provenance, source priority, then deterministic input order.
 
 | Plugin | Winner version | Winner source priority | Winner reason |
 |---|---|---:|---|

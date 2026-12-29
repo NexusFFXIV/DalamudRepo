@@ -7,7 +7,7 @@
     "Tags": [],
     "InternalName": "Henchman",
     "RepoUrl": "https://github.com/Knightmore/Henchman",
-    "DownloadCount": 297487,
+    "DownloadCount": 297934,
     "LastUpdate": 1798378768,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.15/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.15/update/latest.zip",
@@ -25,7 +25,7 @@
     "Tags": [],
     "InternalName": "Knightshopper",
     "RepoUrl": "https://github.com/Knightmore/Knightshopper",
-    "DownloadCount": 31717,
+    "DownloadCount": 32138,
     "LastUpdate": 1798229043,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/173/Knightshopper/versions/1.1.0.9/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/173/Knightshopper/versions/1.1.0.9/update/latest.zip",
@@ -49,7 +49,7 @@
     ],
     "InternalName": "MogVault",
     "RepoUrl": "https://github.com/Knightmore/MogVault",
-    "DownloadCount": 10925,
+    "DownloadCount": 11208,
     "LastUpdate": 1798224644,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/186/MogVault/versions/1.0.0.10/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/186/MogVault/versions/1.0.0.10/update/latest.zip",
@@ -58,27 +58,5 @@
     "DalamudApiLevel": "15",
     "Changelog": "- **Changes**\n  - IPC for houses and when they were last entered",
     "IconUrl": "https://puni.sh/api/plugins/icon/186"
-  },
-  {
-    "Author": "Knightmore",
-    "Name": "MappingTheRealm",
-    "Punchline": "From here to there, by land, sea, sky, or aetheryte.",
-    "Description": "Mapping The Realm plans routes across FFXIV zones, using vnavmesh to find paths within each zone and linking them by walking, flying, ferry, teleport and other movement options. Pick a destination and find the shortest route.",
-    "Tags": [
-      "navigation",
-      "routing",
-      "smartnav"
-    ],
-    "InternalName": "MappingTheRealm",
-    "RepoUrl": "https://github.com/Knightmore/MappingTheRealm",
-    "DownloadCount": 75215,
-    "LastUpdate": 1798228511,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/189/MappingTheRealm/versions/1.9.9.9/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/189/MappingTheRealm/versions/1.9.9.9/update/latest.zip",
-    "AssemblyVersion": "1.9.9.9",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "- Prepared the move to the main Puni.sh repository. Your update source switches automatically.\n- Version 2 starts with fresh settings.",
-    "IconUrl": "https://puni.sh/api/plugins/icon/189"
   }
 ]
