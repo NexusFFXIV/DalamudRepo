@@ -34,8 +34,8 @@
     "Punchline": "Small tweaks, cozy vibes. Let Cat handle the little things.",
     "Description": "Pull up a chair, grab a warm drink and let Cat look after the little things for you!\n\nCat offers you a cozy bundle of small QoL tweaks that smooth out the bumpy bits of your day and make your general experience more to your liking, so you can spend less time fiddling around and more time enjoying the game.\n\nEverything lives in one friendly menu: switch on what you like, leave the rest, and have fun!",
     "InternalName": "CatTweaks",
-    "AssemblyVersion": "1.6.1.0",
-    "TestingAssemblyVersion": "1.6.1.0",
+    "AssemblyVersion": "1.7.0.0",
+    "TestingAssemblyVersion": "1.7.0.0",
     "RepoUrl": "https://github.com/BoxuChan/CatTweaks",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -45,9 +45,9 @@
     "DownloadCount": 108,
     "LastUpdate": 0,
     "LoadPriority": 0,
-    "DownloadLinkInstall": "https://github.com/BoxuChan/CatTweaks/releases/download/1.6.1.0/CatTweaks.zip",
-    "DownloadLinkTesting": "https://github.com/BoxuChan/CatTweaks/releases/download/1.6.1.0/CatTweaks.zip",
-    "DownloadLinkUpdate": "https://github.com/BoxuChan/CatTweaks/releases/download/1.6.1.0/CatTweaks.zip",
+    "DownloadLinkInstall": "https://github.com/BoxuChan/CatTweaks/releases/download/1.7.0.0/CatTweaks.zip",
+    "DownloadLinkTesting": "https://github.com/BoxuChan/CatTweaks/releases/download/1.7.0.0/CatTweaks.zip",
+    "DownloadLinkUpdate": "https://github.com/BoxuChan/CatTweaks/releases/download/1.7.0.0/CatTweaks.zip",
     "IconUrl": "https://raw.githubusercontent.com/BoxuChan/CatTweaks/main/CatTweaks/assets/icon.png",
     "Tags": [
       "Boxu",
@@ -56,7 +56,8 @@
       "QoL",
       "Tweaks",
       "Login",
-      "AutoLogin"
+      "AutoLogin",
+      "FC"
     ]
   },
   {

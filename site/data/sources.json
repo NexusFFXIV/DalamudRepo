@@ -241,7 +241,7 @@
   },
   {
     "Status": "OK",
-    "Count": 4,
+    "Count": 3,
     "Url": "https://puni.sh/api/repository/knightmore"
   },
   {
@@ -1031,7 +1031,7 @@
   },
   {
     "Status": "OK",
-    "Count": 7,
+    "Count": 8,
     "Url": "https://raw.githubusercontent.com/extrant/DalamudPlugins/main/pluginmaster.json"
   },
   {

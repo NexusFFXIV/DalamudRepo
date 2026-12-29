@@ -1,6 +1,37 @@
 [
   {
     "Author": "nxships",
+    "Name": "CurrencyTrackerReborn",
+    "InternalName": "CurrencyTrackerReborn",
+    "Description": "Track changes of currencies with Time, Location and Note(Source)!\n\nAlso provide something like queries, exporting, adding custom currencies tracker and viewing visualized data.\n\nOriginally created by AtmoOmen; maintained as CurrencyTrackerReborn by nxships.",
+    "Punchline": "Track all your currencies!",
+    "Tags": [
+      "Money",
+      "Currency",
+      "Tracker",
+      "Transaction",
+      "Tomestone"
+    ],
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "AssemblyVersion": "1.7.0.0",
+    "RepoUrl": "https://github.com/NexusFFXIV/CurrencyTrackerReborn",
+    "IconUrl": "https://raw.githubusercontent.com/NexusFFXIV/CurrencyTrackerReborn/main/CurrencyTrackerReborn.Plugin/images/icon.png",
+    "AcceptsFeedback": true,
+    "FeedbackMessage": "Please report bugs and request features at:\nhttps://github.com/NexusFFXIV/CurrencyTrackerReborn/issues",
+    "Changelog": "## What's Changed\n* feat: rebrand CurrencyTracker as CurrencyTrackerReborn by @nxships in https://github.com/NexusFFXIV/CurrencyTrackerReborn/pull/1\n\n## New Contributors\n* @nxships made their first contribution in https://github.com/NexusFFXIV/CurrencyTrackerReborn/pull/1",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1798582906,
+    "DownloadCount": 0,
+    "DownloadLinkInstall": "https://github.com/NexusFFXIV/CurrencyTrackerReborn/releases/download/v1.7.0/CurrencyTrackerReborn-1.7.0.zip",
+    "DownloadLinkUpdate": "https://github.com/NexusFFXIV/CurrencyTrackerReborn/releases/download/v1.7.0/CurrencyTrackerReborn-1.7.0.zip",
+    "DownloadLinkTesting": "https://github.com/NexusFFXIV/CurrencyTrackerReborn/releases/download/v1.7.0/CurrencyTrackerReborn-1.7.0.zip",
+    "TestingAssemblyVersion": "1.7.0.0",
+    "TestingDalamudApiLevel": 15
+  },
+  {
+    "Author": "nxships",
     "Name": "PlayerNexusTracker",
     "InternalName": "PlayerNexusTracker",
     "Description": "Track players you meet in FFXIV — who they are, when you ran into them, how their characters change over time. A focused social tracker built on the NexusKit framework.\n\nPer-player detail view with Summary, Equipment, Class/Jobs, Achievements, Free Company, Encounters, History and Notes tabs. Optional enrichment from Lodestone (gear, FC link, achievement progress) and FFXIVCollect (mounts, minions, full achievement catalog). Live throttled refresh queue keeps external data fresh without hammering either service.\n\nConfigurable chat and toast notifications when players you've seen before change — rename, server transfer, Free Company join/leave/switch, achievement growth, refresh failures. Per-event filtering and history grouping so the chat doesn't drown you.\n\nPowerful player-filter language with live preview to slice your list however you want; encounter history scoped per duty and content type; optional bridges to other Dalamud plugins (Lifestream world-travel, more to come).\n\nLocal-first: all data lives in a single SQLite file under your XIVLauncher config. Automated weekly maintenance keeps it tidy. English and German localization.",
