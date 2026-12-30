@@ -2,8 +2,8 @@
   "external-repos-gen|https://raw.githubusercontent.com/AtmoOmen/DalamudPlugins/main/pluginmaster.json": {
     "failures": 1,
     "disabled": false,
-    "firstFailure": "2026-12-30T05:29:35.2794982Z",
-    "lastFailure": "2026-12-30T05:29:35.2794982Z"
+    "firstFailure": "2026-12-30T05:51:21.7650160Z",
+    "lastFailure": "2026-12-30T05:51:21.7650160Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/notYuta/ShiroUtils/main/repo.json": {
     "failures": 9,
@@ -18,87 +18,87 @@
     "disabled": false
   },
   "external-repos-gen|https://raw.githubusercontent.com/Glaives-of-Eorzea/FFXIV.Plugin.Distribution/main/pluginmaster.json": {
-    "failures": 16,
+    "failures": 17,
     "disabled": false,
     "firstFailure": "2026-12-24T05:44:47.7066973Z",
-    "lastFailure": "2026-12-30T05:27:48.4879251Z"
+    "lastFailure": "2026-12-30T05:50:24.0422248Z"
   },
   "external-repos|https://raw.githubusercontent.com/Seruthei/AetherPlugins/main/repo.json": {
-    "failures": 35,
+    "failures": 36,
     "disabled": false,
     "firstFailure": "2026-12-15T13:38:01.6401863Z",
-    "lastFailure": "2026-12-30T05:29:35.6736115Z"
+    "lastFailure": "2026-12-30T05:51:22.3811015Z"
   },
   "external-repos-gen|https://karou.ca/xiv/repo.json": {
-    "failures": 50,
+    "failures": 51,
     "disabled": false,
     "firstFailure": "2026-12-06T06:59:04.0260334Z",
-    "lastFailure": "2026-12-30T05:27:48.2842711Z"
+    "lastFailure": "2026-12-30T05:50:23.9070042Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/Groot0075/Ktisis/main/repo.json": {
-    "failures": 65,
+    "failures": 66,
     "disabled": false,
     "firstFailure": "2026-11-19T06:57:32.014835Z",
-    "lastFailure": "2026-12-30T05:27:48.5853008Z"
+    "lastFailure": "2026-12-30T05:50:24.0689346Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/Groot0075/XAT/main/repo.json": {
-    "failures": 65,
+    "failures": 66,
     "disabled": false,
     "firstFailure": "2026-11-19T06:57:32.0221602Z",
-    "lastFailure": "2026-12-30T05:27:48.6778328Z"
+    "lastFailure": "2026-12-30T05:50:24.0978177Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/msew11/DalamudPlugins/master/pluginmaster.json": {
-    "failures": 70,
+    "failures": 71,
     "disabled": false,
     "firstFailure": "2026-11-15T05:56:20.9706992Z",
-    "lastFailure": "2026-12-30T05:27:49.1866883Z"
+    "lastFailure": "2026-12-30T05:50:24.2961333Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/msew11/IINACT_CN/main/repo.json": {
-    "failures": 70,
+    "failures": 71,
     "disabled": false,
     "firstFailure": "2026-11-15T05:56:20.9768806Z",
-    "lastFailure": "2026-12-30T05:27:49.2952868Z"
+    "lastFailure": "2026-12-30T05:50:24.3434058Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/keifufu/XivVoices/main/repo.json": {
-    "failures": 89,
+    "failures": 90,
     "disabled": false,
     "firstFailure": "2026-10-30T05:22:18.5468863Z",
-    "lastFailure": "2026-12-30T05:27:49.0857165Z"
+    "lastFailure": "2026-12-30T05:50:24.2807408Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/hocng015/PFRemote-Repo/main/pluginmaster.json": {
-    "failures": 96,
+    "failures": 97,
     "disabled": false,
     "firstFailure": "2026-10-24T04:11:05.4148104Z",
-    "lastFailure": "2026-12-30T05:27:48.8259522Z"
+    "lastFailure": "2026-12-30T05:50:24.1765673Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/hocng015/Tsunippy/main/pluginmaster.json": {
-    "failures": 96,
+    "failures": 97,
     "disabled": false,
     "firstFailure": "2026-10-24T04:11:05.4209269Z",
-    "lastFailure": "2026-12-30T05:27:48.8908112Z"
+    "lastFailure": "2026-12-30T05:50:24.2015976Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/huntsffxiv/repo/main/repo.json": {
-    "failures": 101,
+    "failures": 102,
     "disabled": false,
     "firstFailure": "2026-10-19T04:14:02.7009789Z",
-    "lastFailure": "2026-12-30T05:27:48.9913487Z"
+    "lastFailure": "2026-12-30T05:50:24.2189580Z"
   },
   "external-repos-gen|https://raw.githubusercontent.com/ArcaneAj/WachuMakeyMaking/master/repo.json": {
-    "failures": 121,
+    "failures": 122,
     "firstFailure": "2026-10-07T05:29:37Z",
-    "lastFailure": "2026-12-30T05:27:48.3950249Z",
+    "lastFailure": "2026-12-30T05:50:23.9945411Z",
     "disabled": false
   },
   "external-repos-gen|https://raw.githubusercontent.com/Yarukon/MakePlacePlugin/master/MakePlacePlugin.json": {
-    "failures": 121,
+    "failures": 122,
     "firstFailure": "2026-10-07T05:29:37Z",
-    "lastFailure": "2026-12-30T05:27:49.3693731Z",
+    "lastFailure": "2026-12-30T05:50:24.3752569Z",
     "disabled": false
   },
   "external-repos-gen|https://raw.githubusercontent.com/h1arc/plugin/main/repo.json": {
-    "failures": 128,
+    "failures": 129,
     "firstFailure": "2026-10-06T00:50:45Z",
-    "lastFailure": "2026-12-30T05:27:48.7621927Z",
+    "lastFailure": "2026-12-30T05:50:24.1416750Z",
     "disabled": false
   },
   "external-repos-gen|https://raw.githubusercontent.com/BrakusTapus/PluginHUB/main/pluginmaster.json": {
