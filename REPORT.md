@@ -1,6 +1,6 @@
 # NexusFFXIV DalamudRepo – Build Report
 
-Generated: `12/30/2026 01:28:53`
+Generated: `12/30/2026 02:55:21`
 
 ## Outputs
 
@@ -289,7 +289,6 @@ Generated: `12/30/2026 01:28:53`
 | https://raw.githubusercontent.com/GitPaulo/DalamudRepo/main/pluginmaster.json | OK | 4 |
 | https://raw.githubusercontent.com/GitPaulo/FFXIVRankings/master/repo.json | OK | 1 |
 | https://raw.githubusercontent.com/GitPaulo/RightClickSearchInfo/master/repo.json | OK | 1 |
-| https://raw.githubusercontent.com/Glaives-of-Eorzea/FFXIV.Plugin.Distribution/main/pluginmaster.json | STALE_CACHE | 3 |
 | https://raw.githubusercontent.com/Glorou/mare.client/main/repo.json | OK | 1 |
 | https://raw.githubusercontent.com/Glyceri/Moodles/main/repo.json | OK | 1 |
 | https://raw.githubusercontent.com/goaaats/test/main/cool_custom_repo/repo.json | OK | 1 |
@@ -723,7 +722,7 @@ Generated: `12/30/2026 01:28:53`
 
 ## Deduplication
 
-Deduplication groups: **630**. The winner order remains version, Puni/author provenance, upstream provenance, source priority, then deterministic input order.
+Deduplication groups: **628**. The winner order remains version, Puni/author provenance, upstream provenance, source priority, then deterministic input order.
 
 | Plugin | Winner version | Winner source priority | Winner reason |
 |---|---|---:|---|
