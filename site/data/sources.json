@@ -1215,11 +1215,6 @@
     "Url": "https://raw.githubusercontent.com/GitPaulo/RightClickSearchInfo/master/repo.json"
   },
   {
-    "Status": "STALE_CACHE",
-    "Count": 3,
-    "Url": "https://raw.githubusercontent.com/Glaives-of-Eorzea/FFXIV.Plugin.Distribution/main/pluginmaster.json"
-  },
-  {
     "Status": "OK",
     "Count": 1,
     "Url": "https://raw.githubusercontent.com/Glorou/mare.client/main/repo.json"
