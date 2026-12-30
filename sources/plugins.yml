@@ -12,3 +12,6 @@ plugins:
   - internalName: CurrencyTrackerReborn
     repo: NexusFFXIV/CurrencyTrackerReborn
     icon: CurrencyTrackerReborn.Plugin/images/icon.png
+  - internalName: NexusFriendList
+    repo: NexusFFXIV/NexusFriendList
+    icon: NexusFriendList.Plugin/images/icon.png
