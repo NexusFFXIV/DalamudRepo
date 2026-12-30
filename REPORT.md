@@ -1,6 +1,6 @@
 # NexusFFXIV DalamudRepo – Build Report
 
-Generated: `12/30/2026 00:30:07`
+Generated: `12/30/2026 01:28:53`
 
 ## Outputs
 
@@ -94,7 +94,7 @@ Generated: `12/30/2026 00:30:07`
 | https://puni.sh/api/repository/justbees | OK | 1 |
 | https://puni.sh/api/repository/kage | OK | 2 |
 | https://puni.sh/api/repository/kawaii | OK | 4 |
-| https://puni.sh/api/repository/knightmore | OK | 3 |
+| https://puni.sh/api/repository/knightmore | OK | 4 |
 | https://puni.sh/api/repository/nainai | OK | 4 |
 | https://puni.sh/api/repository/nala | OK | 2 |
 | https://puni.sh/api/repository/nexai | OK | 2 |
@@ -723,7 +723,7 @@ Generated: `12/30/2026 00:30:07`
 
 ## Deduplication
 
-Deduplication groups: **629**. The winner order remains version, Puni/author provenance, upstream provenance, source priority, then deterministic input order.
+Deduplication groups: **630**. The winner order remains version, Puni/author provenance, upstream provenance, source priority, then deterministic input order.
 
 | Plugin | Winner version | Winner source priority | Winner reason |
 |---|---|---:|---|

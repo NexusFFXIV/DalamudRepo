@@ -4672,7 +4672,7 @@
     "TestingAssemblyVersion": "0.2.25.0",
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.2.25.0/SlappyGrabby-v0.2.25.0.zip",
-    "TestingAssemblyVersionFromZip": "0.2.25.0"
+    "TestingAssemblyVersionFromZip": null
   },
   "Slidecaster": {
     "InternalName": "Slidecaster",
