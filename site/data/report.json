@@ -1,5 +1,5 @@
 {
-  "GeneratedAt": "2026-12-29T22:27:00.4918132Z",
+  "GeneratedAt": "2026-12-30T00:30:07.0085594Z",
   "Sources": [
     {
       "Status": "OK",
@@ -3188,7 +3188,7 @@
     },
     {
       "Status": "OK",
-      "Count": 477,
+      "Count": 478,
       "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json"
     },
     {
@@ -4918,9 +4918,9 @@
     {
       "Plugin": "ArmoireAutoFill",
       "Winner": {
-        "Version": "0.5.7.6",
-        "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-        "Reason": "FIRST_INPUT",
+        "Version": "0.5.7.7",
+        "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+        "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
         "PuniAuthor": false,
         "PuniSource": false,
@@ -4929,32 +4929,32 @@
       },
       "Candidates": [
         {
-          "Version": "0.5.7.6",
-          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-          "Status": "WINNER",
-          "Reason": "FIRST_INPUT",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "0.5.7.6",
-          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-          "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "0.5.7.6",
+          "Version": "0.5.7.7",
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+          "Status": "WINNER",
+          "Reason": "HIGHEST_VERSION",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "0.5.7.6",
+          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
           "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
+          "Reason": "LOWER_VERSION",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "0.5.7.6",
+          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
+          "Status": "DROP",
+          "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -6360,9 +6360,9 @@
     {
       "Plugin": "AutoPotion",
       "Winner": {
-        "Version": "0.2.5.10",
-        "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-        "Reason": "FIRST_INPUT",
+        "Version": "0.2.5.11",
+        "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+        "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
         "PuniAuthor": false,
         "PuniSource": false,
@@ -6371,32 +6371,32 @@
       },
       "Candidates": [
         {
-          "Version": "0.2.5.10",
-          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-          "Status": "WINNER",
-          "Reason": "FIRST_INPUT",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "0.2.5.10",
-          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-          "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "0.2.5.10",
+          "Version": "0.2.5.11",
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+          "Status": "WINNER",
+          "Reason": "HIGHEST_VERSION",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "0.2.5.10",
+          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
           "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
+          "Reason": "LOWER_VERSION",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "0.2.5.10",
+          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
+          "Status": "DROP",
+          "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -7819,7 +7819,7 @@
       "Winner": {
         "Version": "2.0.3.0",
         "Url": "https://raw.githubusercontent.com/NeoGriever/BlackJackButtler/main/pluginmaster.json",
-        "Reason": "HIGHEST_VERSION",
+        "Reason": "FIRST_INPUT",
         "SourcePriority": 0,
         "PuniAuthor": false,
         "PuniSource": false,
@@ -7831,7 +7831,7 @@
           "Version": "2.0.3.0",
           "Url": "https://raw.githubusercontent.com/NeoGriever/BlackJackButtler/main/pluginmaster.json",
           "Status": "WINNER",
-          "Reason": "HIGHEST_VERSION",
+          "Reason": "FIRST_INPUT",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -7839,10 +7839,10 @@
           "AuthorMatch": false
         },
         {
-          "Version": "2.0.2.0",
+          "Version": "2.0.3.0",
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "DROP",
-          "Reason": "LOWER_VERSION",
+          "Reason": "FIRST_INPUT_LOST",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -8340,7 +8340,7 @@
     {
       "Plugin": "BozjaSuite",
       "Winner": {
-        "Version": "0.8.1.0",
+        "Version": "0.8.2.0",
         "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
         "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
@@ -8351,7 +8351,7 @@
       },
       "Candidates": [
         {
-          "Version": "0.8.1.0",
+          "Version": "0.8.2.0",
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "WINNER",
           "Reason": "HIGHEST_VERSION",
@@ -8958,7 +8958,7 @@
       "Winner": {
         "Version": "1.7.0.0",
         "Url": "https://raw.githubusercontent.com/BoxuChan/Hako/main/repo.json",
-        "Reason": "HIGHEST_VERSION",
+        "Reason": "FIRST_INPUT",
         "SourcePriority": 0,
         "PuniAuthor": false,
         "PuniSource": false,
@@ -8970,7 +8970,7 @@
           "Version": "1.7.0.0",
           "Url": "https://raw.githubusercontent.com/BoxuChan/Hako/main/repo.json",
           "Status": "WINNER",
-          "Reason": "HIGHEST_VERSION",
+          "Reason": "FIRST_INPUT",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -8978,10 +8978,10 @@
           "AuthorMatch": false
         },
         {
-          "Version": "1.6.1.0",
+          "Version": "1.7.0.0",
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "DROP",
-          "Reason": "LOWER_VERSION",
+          "Reason": "FIRST_INPUT_LOST",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -10702,7 +10702,7 @@
     {
       "Plugin": "DDuck",
       "Winner": {
-        "Version": "2.3.2.0",
+        "Version": "2.3.2.1",
         "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
         "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
@@ -10713,7 +10713,7 @@
       },
       "Candidates": [
         {
-          "Version": "2.3.2.0",
+          "Version": "2.3.2.1",
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "WINNER",
           "Reason": "HIGHEST_VERSION",
@@ -11315,7 +11315,7 @@
     {
       "Plugin": "DPS",
       "Winner": {
-        "Version": "4.0.0.5",
+        "Version": "4.0.0.6",
         "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
         "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
@@ -11326,7 +11326,7 @@
       },
       "Candidates": [
         {
-          "Version": "4.0.0.5",
+          "Version": "4.0.0.6",
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "WINNER",
           "Reason": "HIGHEST_VERSION",
@@ -12481,7 +12481,7 @@
     {
       "Plugin": "EurekaSuite",
       "Winner": {
-        "Version": "2.9.39.0",
+        "Version": "2.9.40.0",
         "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
         "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
@@ -12492,7 +12492,7 @@
       },
       "Candidates": [
         {
-          "Version": "2.9.39.0",
+          "Version": "2.9.40.0",
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "WINNER",
           "Reason": "HIGHEST_VERSION",
@@ -13773,7 +13773,7 @@
     {
       "Plugin": "FrenRider",
       "Winner": {
-        "Version": "4.4.0.2",
+        "Version": "4.4.0.5",
         "Url": "https://raw.githubusercontent.com/McVaxius/FrenRider/master/repo.json",
         "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
@@ -13784,7 +13784,7 @@
       },
       "Candidates": [
         {
-          "Version": "4.4.0.2",
+          "Version": "4.4.0.5",
           "Url": "https://raw.githubusercontent.com/McVaxius/FrenRider/master/repo.json",
           "Status": "WINNER",
           "Reason": "HIGHEST_VERSION",
@@ -14147,6 +14147,17 @@
         },
         {
           "Version": "7.5.8.39",
+          "Url": "https://raw.githubusercontent.com/FXStrato/ffxiv-plugins-uni/main/repo.json",
+          "Status": "DROP",
+          "Reason": "FIRST_INPUT_LOST",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "7.5.8.39",
           "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
           "Status": "DROP",
           "Reason": "FIRST_INPUT_LOST",
@@ -14161,17 +14172,6 @@
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "DROP",
           "Reason": "FIRST_INPUT_LOST",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "7.5.8.37",
-          "Url": "https://raw.githubusercontent.com/FXStrato/ffxiv-plugins-uni/main/repo.json",
-          "Status": "DROP",
-          "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -14928,9 +14928,9 @@
     {
       "Plugin": "GluttonyCombo",
       "Winner": {
-        "Version": "1.0.4.350",
-        "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-        "Reason": "FIRST_INPUT",
+        "Version": "1.0.4.351",
+        "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+        "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
         "PuniAuthor": false,
         "PuniSource": false,
@@ -14939,32 +14939,32 @@
       },
       "Candidates": [
         {
-          "Version": "1.0.4.350",
-          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-          "Status": "WINNER",
-          "Reason": "FIRST_INPUT",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "1.0.4.350",
-          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-          "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "1.0.4.350",
+          "Version": "1.0.4.351",
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+          "Status": "WINNER",
+          "Reason": "HIGHEST_VERSION",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "1.0.4.350",
+          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
           "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
+          "Reason": "LOWER_VERSION",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "1.0.4.350",
+          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
+          "Status": "DROP",
+          "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -17707,9 +17707,9 @@
     {
       "Plugin": "LazyCrafter",
       "Winner": {
-        "Version": "0.1.7.18",
-        "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-        "Reason": "FIRST_INPUT",
+        "Version": "0.1.7.23",
+        "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+        "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
         "PuniAuthor": false,
         "PuniSource": false,
@@ -17718,32 +17718,32 @@
       },
       "Candidates": [
         {
-          "Version": "0.1.7.18",
-          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-          "Status": "WINNER",
-          "Reason": "FIRST_INPUT",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "0.1.7.18",
-          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-          "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "0.1.7.18",
+          "Version": "0.1.7.23",
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+          "Status": "WINNER",
+          "Reason": "HIGHEST_VERSION",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "0.1.7.18",
+          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
           "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
+          "Reason": "LOWER_VERSION",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "0.1.7.18",
+          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
+          "Status": "DROP",
+          "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -17755,9 +17755,9 @@
     {
       "Plugin": "LazyCrucible",
       "Winner": {
-        "Version": "0.1.9.25",
-        "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-        "Reason": "FIRST_INPUT",
+        "Version": "0.1.9.27",
+        "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+        "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
         "PuniAuthor": false,
         "PuniSource": false,
@@ -17766,32 +17766,32 @@
       },
       "Candidates": [
         {
-          "Version": "0.1.9.25",
-          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-          "Status": "WINNER",
-          "Reason": "FIRST_INPUT",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "0.1.9.25",
-          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-          "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "0.1.9.25",
+          "Version": "0.1.9.27",
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+          "Status": "WINNER",
+          "Reason": "HIGHEST_VERSION",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "0.1.9.25",
+          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
           "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
+          "Reason": "LOWER_VERSION",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "0.1.9.25",
+          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
+          "Status": "DROP",
+          "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -17803,9 +17803,9 @@
     {
       "Plugin": "LazyCurrencySpender",
       "Winner": {
-        "Version": "1.3.1.9",
-        "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-        "Reason": "FIRST_INPUT",
+        "Version": "1.3.1.11",
+        "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+        "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
         "PuniAuthor": false,
         "PuniSource": false,
@@ -17814,10 +17814,10 @@
       },
       "Candidates": [
         {
-          "Version": "1.3.1.9",
-          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
+          "Version": "1.3.1.11",
+          "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "WINNER",
-          "Reason": "FIRST_INPUT",
+          "Reason": "HIGHEST_VERSION",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -17837,7 +17837,7 @@
         },
         {
           "Version": "1.3.1.9",
-          "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
           "Status": "DROP",
           "Reason": "FIRST_INPUT_LOST",
           "SourcePriority": 0,
@@ -17851,9 +17851,9 @@
     {
       "Plugin": "LazyFateAutomation",
       "Winner": {
-        "Version": "0.0.3.15",
-        "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-        "Reason": "FIRST_INPUT",
+        "Version": "0.0.3.19",
+        "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+        "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
         "PuniAuthor": false,
         "PuniSource": false,
@@ -17862,32 +17862,32 @@
       },
       "Candidates": [
         {
-          "Version": "0.0.3.15",
-          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-          "Status": "WINNER",
-          "Reason": "FIRST_INPUT",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "0.0.3.15",
-          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-          "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "0.0.3.15",
+          "Version": "0.0.3.19",
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+          "Status": "WINNER",
+          "Reason": "HIGHEST_VERSION",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "0.0.3.15",
+          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
           "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
+          "Reason": "LOWER_VERSION",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "0.0.3.15",
+          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
+          "Status": "DROP",
+          "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -17899,9 +17899,9 @@
     {
       "Plugin": "LazyFishSitter",
       "Winner": {
-        "Version": "0.1.5.9",
-        "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-        "Reason": "FIRST_INPUT",
+        "Version": "0.1.5.11",
+        "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+        "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
         "PuniAuthor": false,
         "PuniSource": false,
@@ -17910,10 +17910,10 @@
       },
       "Candidates": [
         {
-          "Version": "0.1.5.9",
-          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
+          "Version": "0.1.5.11",
+          "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "WINNER",
-          "Reason": "FIRST_INPUT",
+          "Reason": "HIGHEST_VERSION",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -17933,7 +17933,7 @@
         },
         {
           "Version": "0.1.5.9",
-          "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
           "Status": "DROP",
           "Reason": "FIRST_INPUT_LOST",
           "SourcePriority": 0,
@@ -17947,9 +17947,9 @@
     {
       "Plugin": "LazyFoodBuff",
       "Winner": {
-        "Version": "0.1.5.6",
-        "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-        "Reason": "FIRST_INPUT",
+        "Version": "0.1.5.7",
+        "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+        "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
         "PuniAuthor": false,
         "PuniSource": false,
@@ -17958,32 +17958,32 @@
       },
       "Candidates": [
         {
-          "Version": "0.1.5.6",
-          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-          "Status": "WINNER",
-          "Reason": "FIRST_INPUT",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "0.1.5.6",
-          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-          "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "0.1.5.6",
+          "Version": "0.1.5.7",
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+          "Status": "WINNER",
+          "Reason": "HIGHEST_VERSION",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "0.1.5.6",
+          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
           "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
+          "Reason": "LOWER_VERSION",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "0.1.5.6",
+          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
+          "Status": "DROP",
+          "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -17995,9 +17995,9 @@
     {
       "Plugin": "LazyGearCollector",
       "Winner": {
-        "Version": "0.0.2.6",
-        "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-        "Reason": "FIRST_INPUT",
+        "Version": "0.0.2.8",
+        "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+        "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
         "PuniAuthor": false,
         "PuniSource": false,
@@ -18006,32 +18006,32 @@
       },
       "Candidates": [
         {
-          "Version": "0.0.2.6",
-          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-          "Status": "WINNER",
-          "Reason": "FIRST_INPUT",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "0.0.2.6",
-          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-          "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "0.0.2.6",
+          "Version": "0.0.2.8",
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+          "Status": "WINNER",
+          "Reason": "HIGHEST_VERSION",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "0.0.2.6",
+          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
           "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
+          "Reason": "LOWER_VERSION",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "0.0.2.6",
+          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
+          "Status": "DROP",
+          "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -18043,7 +18043,7 @@
     {
       "Plugin": "LazyHub",
       "Winner": {
-        "Version": "0.1.1.39",
+        "Version": "0.1.1.41",
         "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
         "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
@@ -18054,7 +18054,7 @@
       },
       "Candidates": [
         {
-          "Version": "0.1.1.39",
+          "Version": "0.1.1.41",
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "WINNER",
           "Reason": "HIGHEST_VERSION",
@@ -18091,9 +18091,9 @@
     {
       "Plugin": "LazyHunt",
       "Winner": {
-        "Version": "0.1.0.3",
-        "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-        "Reason": "FIRST_INPUT",
+        "Version": "0.1.0.4",
+        "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+        "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
         "PuniAuthor": false,
         "PuniSource": false,
@@ -18102,32 +18102,32 @@
       },
       "Candidates": [
         {
-          "Version": "0.1.0.3",
-          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-          "Status": "WINNER",
-          "Reason": "FIRST_INPUT",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "0.1.0.3",
-          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-          "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "0.1.0.3",
+          "Version": "0.1.0.4",
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+          "Status": "WINNER",
+          "Reason": "HIGHEST_VERSION",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "0.1.0.3",
+          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
           "Status": "DROP",
-          "Reason": "FIRST_INPUT_LOST",
+          "Reason": "LOWER_VERSION",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "0.1.0.3",
+          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
+          "Status": "DROP",
+          "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -18286,7 +18286,7 @@
     {
       "Plugin": "LazyMarketCompanion",
       "Winner": {
-        "Version": "0.2.8.31",
+        "Version": "0.2.8.33",
         "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
         "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
@@ -18297,7 +18297,7 @@
       },
       "Candidates": [
         {
-          "Version": "0.2.8.31",
+          "Version": "0.2.8.33",
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "WINNER",
           "Reason": "HIGHEST_VERSION",
@@ -18334,9 +18334,9 @@
     {
       "Plugin": "LazyRetainerLive",
       "Winner": {
-        "Version": "0.1.0.8",
-        "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-        "Reason": "FIRST_INPUT",
+        "Version": "0.1.0.10",
+        "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+        "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
         "PuniAuthor": false,
         "PuniSource": false,
@@ -18345,10 +18345,10 @@
       },
       "Candidates": [
         {
-          "Version": "0.1.0.8",
-          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
+          "Version": "0.1.0.10",
+          "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "WINNER",
-          "Reason": "FIRST_INPUT",
+          "Reason": "HIGHEST_VERSION",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -18368,7 +18368,7 @@
         },
         {
           "Version": "0.1.0.8",
-          "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
           "Status": "DROP",
           "Reason": "FIRST_INPUT_LOST",
           "SourcePriority": 0,
@@ -18382,9 +18382,9 @@
     {
       "Plugin": "LazySkywardTracker",
       "Winner": {
-        "Version": "0.0.3.8",
-        "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-        "Reason": "FIRST_INPUT",
+        "Version": "0.0.3.10",
+        "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+        "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
         "PuniAuthor": false,
         "PuniSource": false,
@@ -18393,10 +18393,10 @@
       },
       "Candidates": [
         {
-          "Version": "0.0.3.8",
-          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
+          "Version": "0.0.3.10",
+          "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "WINNER",
-          "Reason": "FIRST_INPUT",
+          "Reason": "HIGHEST_VERSION",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -18416,7 +18416,7 @@
         },
         {
           "Version": "0.0.3.8",
-          "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+          "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
           "Status": "DROP",
           "Reason": "FIRST_INPUT_LOST",
           "SourcePriority": 0,
@@ -18430,7 +18430,7 @@
     {
       "Plugin": "LazyWTMath",
       "Winner": {
-        "Version": "3.2.3.40",
+        "Version": "3.2.3.42",
         "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
         "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
@@ -18441,7 +18441,7 @@
       },
       "Candidates": [
         {
-          "Version": "3.2.3.40",
+          "Version": "3.2.3.42",
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "WINNER",
           "Reason": "HIGHEST_VERSION",
@@ -21102,7 +21102,7 @@
     {
       "Plugin": "MiniGamesEmporium",
       "Winner": {
-        "Version": "0.0.16.5",
+        "Version": "0.0.17.0",
         "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
         "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
@@ -21113,7 +21113,7 @@
       },
       "Candidates": [
         {
-          "Version": "0.0.16.5",
+          "Version": "0.0.17.0",
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "WINNER",
           "Reason": "HIGHEST_VERSION",
@@ -21978,6 +21978,17 @@
         },
         {
           "Version": "7.5.8.5",
+          "Url": "https://raw.githubusercontent.com/FXStrato/ffxiv-plugins-uni/main/repo.json",
+          "Status": "DROP",
+          "Reason": "FIRST_INPUT_LOST",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "7.5.8.5",
           "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
           "Status": "DROP",
           "Reason": "FIRST_INPUT_LOST",
@@ -21992,17 +22003,6 @@
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "DROP",
           "Reason": "FIRST_INPUT_LOST",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "7.5.8.4",
-          "Url": "https://raw.githubusercontent.com/FXStrato/ffxiv-plugins-uni/main/repo.json",
-          "Status": "DROP",
-          "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -25823,7 +25823,7 @@
     {
       "Plugin": "PvPSolver",
       "Winner": {
-        "Version": "0.1.2.47",
+        "Version": "0.1.2.49",
         "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
         "Reason": "HIGHEST_VERSION",
         "SourcePriority": 0,
@@ -25834,7 +25834,7 @@
       },
       "Candidates": [
         {
-          "Version": "0.1.2.47",
+          "Version": "0.1.2.49",
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "WINNER",
           "Reason": "HIGHEST_VERSION",
@@ -25904,10 +25904,10 @@
           "AuthorMatch": false
         },
         {
-          "Version": "1.1.39.0",
+          "Version": "1.1.40.0",
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "DROP",
-          "Reason": "LOWER_VERSION",
+          "Reason": "FIRST_INPUT_LOST",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -26034,6 +26034,17 @@
         },
         {
           "Version": "16.2.0.6",
+          "Url": "https://raw.githubusercontent.com/FXStrato/ffxiv-plugins-uni/main/repo.json",
+          "Status": "DROP",
+          "Reason": "LOWER_VERSION",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "16.2.0.6",
           "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
           "Status": "DROP",
           "Reason": "LOWER_VERSION",
@@ -26046,17 +26057,6 @@
         {
           "Version": "16.2.0.6",
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
-          "Status": "DROP",
-          "Reason": "LOWER_VERSION",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "16.2.0.4",
-          "Url": "https://raw.githubusercontent.com/FXStrato/ffxiv-plugins-uni/main/repo.json",
           "Status": "DROP",
           "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
@@ -27521,7 +27521,7 @@
         },
         {
           "Version": "7.5.8.36",
-          "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
+          "Url": "https://raw.githubusercontent.com/FXStrato/ffxiv-plugins-uni/main/repo.json",
           "Status": "DROP",
           "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
@@ -27531,8 +27531,8 @@
           "AuthorMatch": false
         },
         {
-          "Version": "7.5.8.35",
-          "Url": "https://raw.githubusercontent.com/FXStrato/ffxiv-plugins-uni/main/repo.json",
+          "Version": "7.5.8.36",
+          "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
           "Status": "DROP",
           "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
@@ -29940,6 +29940,17 @@
         },
         {
           "Version": "2.0.0.6",
+          "Url": "https://raw.githubusercontent.com/FXStrato/ffxiv-plugins-uni/main/repo.json",
+          "Status": "DROP",
+          "Reason": "AUTHOR_LOST",
+          "SourcePriority": 0,
+          "PuniAuthor": false,
+          "PuniSource": false,
+          "Upstream": false,
+          "AuthorMatch": false
+        },
+        {
+          "Version": "2.0.0.6",
           "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json",
           "Status": "DROP",
           "Reason": "AUTHOR_LOST",
@@ -29963,17 +29974,6 @@
         {
           "Version": "2.0.0.5",
           "Url": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-          "Status": "DROP",
-          "Reason": "LOWER_VERSION",
-          "SourcePriority": 0,
-          "PuniAuthor": false,
-          "PuniSource": false,
-          "Upstream": false,
-          "AuthorMatch": false
-        },
-        {
-          "Version": "2.0.0.5",
-          "Url": "https://raw.githubusercontent.com/FXStrato/ffxiv-plugins-uni/main/repo.json",
           "Status": "DROP",
           "Reason": "LOWER_VERSION",
           "SourcePriority": 0,
@@ -32807,10 +32807,10 @@
           "AuthorMatch": false
         },
         {
-          "Version": "7.5.37",
+          "Version": "7.5.37.1",
           "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
           "Status": "DROP",
-          "Reason": "LOWER_VERSION",
+          "Reason": "AUTHOR_LOST",
           "SourcePriority": 0,
           "PuniAuthor": false,
           "PuniSource": false,
@@ -35980,7 +35980,7 @@
     {
       "Plugin": "GatherBuddyReborn",
       "Winner": {
-        "Version": "7.5.8.38",
+        "Version": "7.5.8.39",
         "Url": "https://raw.githubusercontent.com/Murakumo-JP/eScape/main/repo.json",
         "Reason": "HIGHEST_VERSION",
         "SourcePriority": 70,
@@ -35991,7 +35991,7 @@
       },
       "Candidates": [
         {
-          "Version": "7.5.8.38",
+          "Version": "7.5.8.39",
           "Url": "https://raw.githubusercontent.com/Murakumo-JP/eScape/main/repo.json",
           "Status": "WINNER",
           "Reason": "HIGHEST_VERSION",
@@ -39222,9 +39222,9 @@
     },
     {
       "Plugin": "ArmoireAutoFill",
-      "SourceUrl": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-      "StableVersion": "0.5.7.6",
-      "TestingVersion": "0.5.7.6",
+      "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+      "StableVersion": "0.5.7.7",
+      "TestingVersion": "0.5.7.7",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -39702,9 +39702,9 @@
     },
     {
       "Plugin": "AutoPotion",
-      "SourceUrl": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-      "StableVersion": "0.2.5.10",
-      "TestingVersion": "0.2.5.10",
+      "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+      "StableVersion": "0.2.5.11",
+      "TestingVersion": "0.2.5.11",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -40316,7 +40316,7 @@
       "Plugin": "BozjaSuite",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "StableVersion": "0.1.1.0",
-      "TestingVersion": "0.8.1.0",
+      "TestingVersion": "0.8.2.0",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -41201,6 +41201,18 @@
       "TestingZipStatus": "CACHE"
     },
     {
+      "Plugin": "CurrencyTrackerReborn",
+      "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+      "StableVersion": "1.7.0.0",
+      "TestingVersion": "1.7.0.0",
+      "StableApi": 15,
+      "StableSource": "repo",
+      "StableZipStatus": "",
+      "TestingApi": 15,
+      "TestingSource": "repo",
+      "TestingZipStatus": ""
+    },
+    {
       "Plugin": "CursorTrailIndicators",
       "SourceUrl": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
       "StableVersion": "0.1.0.0",
@@ -41455,7 +41467,7 @@
     {
       "Plugin": "DDuck",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
-      "StableVersion": "2.3.2.0",
+      "StableVersion": "2.3.2.1",
       "TestingVersion": null,
       "StableApi": 15,
       "StableSource": "repo",
@@ -41863,7 +41875,7 @@
     {
       "Plugin": "DPS",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
-      "StableVersion": "4.0.0.5",
+      "StableVersion": "4.0.0.6",
       "TestingVersion": null,
       "StableApi": 15,
       "StableSource": "repo",
@@ -41893,8 +41905,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "Dresser",
@@ -42380,7 +42392,7 @@
       "Plugin": "EurekaSuite",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "StableVersion": "2.2.1.0",
-      "TestingVersion": "2.9.39.0",
+      "TestingVersion": "2.9.40.0",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -42871,8 +42883,8 @@
     {
       "Plugin": "FrenRider",
       "SourceUrl": "https://raw.githubusercontent.com/McVaxius/FrenRider/master/repo.json",
-      "StableVersion": "4.4.0.2",
-      "TestingVersion": "4.4.0.2",
+      "StableVersion": "4.4.0.5",
+      "TestingVersion": "4.4.0.5",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -43434,9 +43446,9 @@
     },
     {
       "Plugin": "GluttonyCombo",
-      "SourceUrl": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-      "StableVersion": "1.0.4.350",
-      "TestingVersion": "1.0.4.350",
+      "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+      "StableVersion": "1.0.4.351",
+      "TestingVersion": "1.0.4.351",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -44053,8 +44065,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "HuntWalker",
@@ -44646,9 +44658,9 @@
     },
     {
       "Plugin": "LazyCrafter",
-      "SourceUrl": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-      "StableVersion": "0.1.7.13",
-      "TestingVersion": "0.1.7.18",
+      "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+      "StableVersion": "0.1.7.20",
+      "TestingVersion": "0.1.7.23",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -44658,9 +44670,9 @@
     },
     {
       "Plugin": "LazyCrucible",
-      "SourceUrl": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-      "StableVersion": "0.1.9.24",
-      "TestingVersion": "0.1.9.25",
+      "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+      "StableVersion": "0.1.9.26",
+      "TestingVersion": "0.1.9.27",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -44670,9 +44682,9 @@
     },
     {
       "Plugin": "LazyCurrencySpender",
-      "SourceUrl": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-      "StableVersion": "1.3.1.8",
-      "TestingVersion": "1.3.1.9",
+      "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+      "StableVersion": "1.3.1.10",
+      "TestingVersion": "1.3.1.11",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -44682,9 +44694,9 @@
     },
     {
       "Plugin": "LazyFateAutomation",
-      "SourceUrl": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-      "StableVersion": "0.0.3.14",
-      "TestingVersion": "0.0.3.15",
+      "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+      "StableVersion": "0.0.3.18",
+      "TestingVersion": "0.0.3.19",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -44694,9 +44706,9 @@
     },
     {
       "Plugin": "LazyFishSitter",
-      "SourceUrl": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-      "StableVersion": "0.1.5.7",
-      "TestingVersion": "0.1.5.9",
+      "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+      "StableVersion": "0.1.5.10",
+      "TestingVersion": "0.1.5.11",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -44706,9 +44718,9 @@
     },
     {
       "Plugin": "LazyFoodBuff",
-      "SourceUrl": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-      "StableVersion": "0.1.5.6",
-      "TestingVersion": "0.1.5.6",
+      "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+      "StableVersion": "0.1.5.7",
+      "TestingVersion": "0.1.5.7",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -44718,9 +44730,9 @@
     },
     {
       "Plugin": "LazyGearCollector",
-      "SourceUrl": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-      "StableVersion": "0.0.2.5",
-      "TestingVersion": "0.0.2.6",
+      "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+      "StableVersion": "0.0.2.7",
+      "TestingVersion": "0.0.2.8",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -44731,8 +44743,8 @@
     {
       "Plugin": "LazyHub",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
-      "StableVersion": "0.1.1.1",
-      "TestingVersion": "0.1.1.39",
+      "StableVersion": "0.1.1.40",
+      "TestingVersion": "0.1.1.41",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -44742,9 +44754,9 @@
     },
     {
       "Plugin": "LazyHunt",
-      "SourceUrl": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
+      "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "StableVersion": "0.0.0.0",
-      "TestingVersion": "0.1.0.3",
+      "TestingVersion": "0.1.0.4",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -44779,8 +44791,8 @@
     {
       "Plugin": "LazyMarketCompanion",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
-      "StableVersion": "0.2.8.26",
-      "TestingVersion": "0.2.8.31",
+      "StableVersion": "0.2.8.32",
+      "TestingVersion": "0.2.8.33",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -44790,9 +44802,9 @@
     },
     {
       "Plugin": "LazyRetainerLive",
-      "SourceUrl": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-      "StableVersion": "0.1.0.7",
-      "TestingVersion": "0.1.0.8",
+      "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+      "StableVersion": "0.1.0.9",
+      "TestingVersion": "0.1.0.10",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -44802,9 +44814,9 @@
     },
     {
       "Plugin": "LazySkywardTracker",
-      "SourceUrl": "https://gitlab.com/drakakorp/dalamudrepo/-/raw/main/repo.json",
-      "StableVersion": "0.0.3.7",
-      "TestingVersion": "0.0.3.8",
+      "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
+      "StableVersion": "0.0.3.9",
+      "TestingVersion": "0.0.3.10",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -44815,8 +44827,8 @@
     {
       "Plugin": "LazyWTMath",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
-      "StableVersion": "3.2.3.8",
-      "TestingVersion": "3.2.3.40",
+      "StableVersion": "3.2.3.41",
+      "TestingVersion": "3.2.3.42",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -45572,7 +45584,7 @@
       "Plugin": "MiniGamesEmporium",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "StableVersion": "0.0.16.5",
-      "TestingVersion": "0.0.16.5",
+      "TestingVersion": "0.0.17.0",
       "StableApi": "15",
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -45685,8 +45697,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "MogHouseCompanion",
@@ -47359,8 +47371,8 @@
     {
       "Plugin": "PvPSolver",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
-      "StableVersion": "0.1.2.18",
-      "TestingVersion": "0.1.2.47",
+      "StableVersion": "0.1.2.48",
+      "TestingVersion": "0.1.2.49",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -47737,8 +47749,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "RelicTracker",
@@ -47941,8 +47953,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "RetainerPriceDrop",
@@ -48487,14 +48499,14 @@
     {
       "Plugin": "SlappyGrabby",
       "SourceUrl": "https://raw.githubusercontent.com/helpful-fox-senko-san/DalamudPlugins/plogon/repo.json",
-      "StableVersion": "0.1.1885.0",
-      "TestingVersion": "0.1.1885.0",
+      "StableVersion": "0.2.25.0",
+      "TestingVersion": "0.2.25.0",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip (cached)",
-      "TestingZipStatus": "CACHE"
+      "TestingSource": "zip",
+      "TestingZipStatus": "OK"
     },
     {
       "Plugin": "SliceIsRight",
@@ -49339,7 +49351,7 @@
     {
       "Plugin": "TruthOrDare",
       "SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
-      "StableVersion": "1.0.0.0",
+      "StableVersion": "2.0.1.1",
       "TestingVersion": "2.0.1.1",
       "StableApi": "15",
       "StableSource": "repo",
@@ -50425,8 +50437,8 @@
       "StableSource": "repo",
       "StableZipStatus": "",
       "TestingApi": 15,
-      "TestingSource": "zip",
-      "TestingZipStatus": "OK"
+      "TestingSource": "zip (cached)",
+      "TestingZipStatus": "CACHE"
     },
     {
       "Plugin": "XIVMoneyTracker",
@@ -50959,8 +50971,8 @@
     {
       "Plugin": "CurrencyTrackerReborn",
       "SourceUrl": "https://github.com/NexusFFXIV/CurrencyTrackerReborn",
-      "StableVersion": "1.7.0.0",
-      "TestingVersion": "1.7.0.0",
+      "StableVersion": "1.7.1.0",
+      "TestingVersion": "1.7.1.0",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -51017,34 +51029,10 @@
       "TestingZipStatus": ""
     },
     {
-      "Plugin": "MiniGamesEmporium",
-      "SourceUrl": "https://puni.sh/api/repository/oof-games",
-      "StableVersion": "0.0.16.5",
-      "TestingVersion": "0.0.17.0",
-      "StableApi": "15",
-      "StableSource": "repo",
-      "StableZipStatus": "",
-      "TestingApi": "15",
-      "TestingSource": "repo",
-      "TestingZipStatus": ""
-    },
-    {
       "Plugin": "Questionable",
       "SourceUrl": "https://love.puni.sh/ment.json",
       "StableVersion": "16.1.0.9",
       "TestingVersion": "16.2.0.6",
-      "StableApi": "15",
-      "StableSource": "repo",
-      "StableZipStatus": "",
-      "TestingApi": "15",
-      "TestingSource": "repo",
-      "TestingZipStatus": ""
-    },
-    {
-      "Plugin": "TruthOrDare",
-      "SourceUrl": "https://puni.sh/api/repository/oof-games",
-      "StableVersion": "2.0.1.1",
-      "TestingVersion": "2.0.1.1",
       "StableApi": "15",
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -51209,18 +51197,6 @@
       "TestingZipStatus": ""
     },
     {
-      "Plugin": "ArmoireAutoFill",
-      "SourceUrl": "https://raw.githubusercontent.com/dajoey/lalalazy/main/pluginmaster.json",
-      "StableVersion": "0.5.7.7",
-      "TestingVersion": "0.5.7.7",
-      "StableApi": 15,
-      "StableSource": "repo",
-      "StableZipStatus": "",
-      "TestingApi": 15,
-      "TestingSource": "repo",
-      "TestingZipStatus": ""
-    },
-    {
       "Plugin": "Artisan",
       "SourceUrl": "https://raw.githubusercontent.com/OLDBAI213/ff14-dalamud-plugin-zh/main/pluginmaster.json",
       "StableVersion": "4.0.5.16",
@@ -51314,18 +51290,6 @@
       "StableZipStatus": "",
       "TestingApi": null,
       "TestingSource": "unresolved",
-      "TestingZipStatus": ""
-    },
-    {
-      "Plugin": "AutoPotion",
-      "SourceUrl": "https://raw.githubusercontent.com/dajoey/lalalazy/main/pluginmaster.json",
-      "StableVersion": "0.2.5.11",
-      "TestingVersion": "0.2.5.11",
-      "StableApi": 15,
-      "StableSource": "repo",
-      "StableZipStatus": "",
-      "TestingApi": 15,
-      "TestingSource": "repo",
       "TestingZipStatus": ""
     },
     {
@@ -51434,18 +51398,6 @@
       "StableZipStatus": "",
       "TestingApi": null,
       "TestingSource": "unresolved",
-      "TestingZipStatus": ""
-    },
-    {
-      "Plugin": "BozjaSuite",
-      "SourceUrl": "https://raw.githubusercontent.com/McVaxius/TheDumpsterFire/master/repo.json",
-      "StableVersion": "0.1.1.0",
-      "TestingVersion": "0.8.2.0",
-      "StableApi": 15,
-      "StableSource": "repo",
-      "StableZipStatus": "",
-      "TestingApi": 15,
-      "TestingSource": "repo",
       "TestingZipStatus": ""
     },
     {
@@ -51677,18 +51629,6 @@
       "TestingZipStatus": "OK"
     },
     {
-      "Plugin": "DDuck",
-      "SourceUrl": "https://raw.githubusercontent.com/McVaxius/TheDumpsterFire/master/repo.json",
-      "StableVersion": "2.3.2.1",
-      "TestingVersion": null,
-      "StableApi": 15,
-      "StableSource": "repo",
-      "StableZipStatus": "",
-      "TestingApi": null,
-      "TestingSource": "unresolved",
-      "TestingZipStatus": ""
-    },
-    {
       "Plugin": "Deliveroo",
       "SourceUrl": "https://raw.githubusercontent.com/nite-cat/the-giga-repo/main/the-one.json",
       "StableVersion": "6.4",
@@ -51711,18 +51651,6 @@
       "TestingApi": 11,
       "TestingSource": "zip (cached)",
       "TestingZipStatus": "CACHE"
-    },
-    {
-      "Plugin": "DPS",
-      "SourceUrl": "https://raw.githubusercontent.com/McVaxius/TheDumpsterFire/master/repo.json",
-      "StableVersion": "4.0.0.6",
-      "TestingVersion": null,
-      "StableApi": 15,
-      "StableSource": "repo",
-      "StableZipStatus": "",
-      "TestingApi": null,
-      "TestingSource": "unresolved",
-      "TestingZipStatus": ""
     },
     {
       "Plugin": "Dropbox",
@@ -51806,18 +51734,6 @@
       "StableZipStatus": "",
       "TestingApi": null,
       "TestingSource": "unresolved",
-      "TestingZipStatus": ""
-    },
-    {
-      "Plugin": "EurekaSuite",
-      "SourceUrl": "https://raw.githubusercontent.com/McVaxius/TheDumpsterFire/master/repo.json",
-      "StableVersion": "2.2.1.0",
-      "TestingVersion": "2.9.40.0",
-      "StableApi": 15,
-      "StableSource": "repo",
-      "StableZipStatus": "",
-      "TestingApi": 15,
-      "TestingSource": "repo",
       "TestingZipStatus": ""
     },
     {
@@ -51917,18 +51833,6 @@
       "TestingZipStatus": ""
     },
     {
-      "Plugin": "GatherBuddyReborn",
-      "SourceUrl": "https://raw.githubusercontent.com/Murakumo-JP/eScape/main/repo.json",
-      "StableVersion": "7.5.8.38",
-      "TestingVersion": "7.5.8.24",
-      "StableApi": 15,
-      "StableSource": "repo",
-      "StableZipStatus": "",
-      "TestingApi": 15,
-      "TestingSource": "repo",
-      "TestingZipStatus": ""
-    },
-    {
       "Plugin": "GCDTracker",
       "SourceUrl": "https://raw.githubusercontent.com/stephenneale/DalamudRepoCollection/main/ffxiv_custom_repo.json",
       "StableVersion": "1.0.2.4",
@@ -51957,18 +51861,6 @@
       "SourceUrl": "https://raw.githubusercontent.com/bees-xiv/bees-repo/main/repo.json",
       "StableVersion": "1.7.1.3",
       "TestingVersion": null,
-      "StableApi": 15,
-      "StableSource": "repo",
-      "StableZipStatus": "",
-      "TestingApi": 15,
-      "TestingSource": "repo",
-      "TestingZipStatus": ""
-    },
-    {
-      "Plugin": "GluttonyCombo",
-      "SourceUrl": "https://raw.githubusercontent.com/dajoey/lalalazy/main/pluginmaster.json",
-      "StableVersion": "1.0.4.351",
-      "TestingVersion": "1.0.4.351",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -52280,7 +52172,7 @@
       "Plugin": "LazyCrafter",
       "SourceUrl": "https://raw.githubusercontent.com/dajoey/lalalazy/main/pluginmaster.json",
       "StableVersion": "0.1.7.20",
-      "TestingVersion": "0.1.7.23",
+      "TestingVersion": "0.1.7.24",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -52291,7 +52183,7 @@
     {
       "Plugin": "LazyCrucible",
       "SourceUrl": "https://raw.githubusercontent.com/dajoey/lalalazy/main/pluginmaster.json",
-      "StableVersion": "0.1.9.26",
+      "StableVersion": "0.1.9.27",
       "TestingVersion": "0.1.9.27",
       "StableApi": 15,
       "StableSource": "repo",
@@ -52303,20 +52195,8 @@
     {
       "Plugin": "LazyCurrencySpender",
       "SourceUrl": "https://raw.githubusercontent.com/dajoey/lalalazy/main/pluginmaster.json",
-      "StableVersion": "1.3.1.10",
+      "StableVersion": "1.3.1.11",
       "TestingVersion": "1.3.1.11",
-      "StableApi": 15,
-      "StableSource": "repo",
-      "StableZipStatus": "",
-      "TestingApi": 15,
-      "TestingSource": "repo",
-      "TestingZipStatus": ""
-    },
-    {
-      "Plugin": "LazyFateAutomation",
-      "SourceUrl": "https://raw.githubusercontent.com/dajoey/lalalazy/main/pluginmaster.json",
-      "StableVersion": "0.0.3.18",
-      "TestingVersion": "0.0.3.19",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -52327,20 +52207,8 @@
     {
       "Plugin": "LazyFishSitter",
       "SourceUrl": "https://raw.githubusercontent.com/dajoey/lalalazy/main/pluginmaster.json",
-      "StableVersion": "0.1.5.10",
+      "StableVersion": "0.1.5.11",
       "TestingVersion": "0.1.5.11",
-      "StableApi": 15,
-      "StableSource": "repo",
-      "StableZipStatus": "",
-      "TestingApi": 15,
-      "TestingSource": "repo",
-      "TestingZipStatus": ""
-    },
-    {
-      "Plugin": "LazyFoodBuff",
-      "SourceUrl": "https://raw.githubusercontent.com/dajoey/lalalazy/main/pluginmaster.json",
-      "StableVersion": "0.1.5.7",
-      "TestingVersion": "0.1.5.7",
       "StableApi": 15,
       "StableSource": "repo",
       "StableZipStatus": "",
@@ -52351,7 +52219,7 @@
     {
       "Plugin": "LazyGearCollector",
       "SourceUrl": "https://raw.githubusercontent.com/dajoey/lalalazy/main/pluginmaster.json",
-      "StableVersion": "0.0.2.7",
+      "StableVersion": "0.0.2.8",
       "TestingVersion": "0.0.2.8",
       "StableApi": 15,
       "StableSource": "repo",
@@ -52363,7 +52231,7 @@
     {
       "Plugin": "LazyHub",
       "SourceUrl": "https://raw.githubusercontent.com/dajoey/lalalazy/main/pluginmaster.json",
-      "StableVersion": "0.1.1.40",
+      "StableVersion": "0.1.1.41",
       "TestingVersion": "0.1.1.41",
       "StableApi": 15,
       "StableSource": "repo",
@@ -52375,7 +52243,7 @@
     {
       "Plugin": "LazyHunt",
       "SourceUrl": "https://raw.githubusercontent.com/dajoey/lalalazy/main/pluginmaster.json",
-      "StableVersion": "0.0.0.0",
+      "StableVersion": "0.1.0.4",
       "TestingVersion": "0.1.0.4",
       "StableApi": 15,
       "StableSource": "repo",
@@ -52399,7 +52267,7 @@
     {
       "Plugin": "LazyMarketCompanion",
       "SourceUrl": "https://raw.githubusercontent.com/dajoey/lalalazy/main/pluginmaster.json",
-      "StableVersion": "0.2.8.32",
+      "StableVersion": "0.2.8.33",
       "TestingVersion": "0.2.8.33",
       "StableApi": 15,
       "StableSource": "repo",
@@ -52411,7 +52279,7 @@
     {
       "Plugin": "LazyRetainerLive",
       "SourceUrl": "https://raw.githubusercontent.com/dajoey/lalalazy/main/pluginmaster.json",
-      "StableVersion": "0.1.0.9",
+      "StableVersion": "0.1.0.10",
       "TestingVersion": "0.1.0.10",
       "StableApi": 15,
       "StableSource": "repo",
@@ -52423,7 +52291,7 @@
     {
       "Plugin": "LazySkywardTracker",
       "SourceUrl": "https://raw.githubusercontent.com/dajoey/lalalazy/main/pluginmaster.json",
-      "StableVersion": "0.0.3.9",
+      "StableVersion": "0.0.3.10",
       "TestingVersion": "0.0.3.10",
       "StableApi": 15,
       "StableSource": "repo",
@@ -52435,7 +52303,7 @@
     {
       "Plugin": "LazyWTMath",
       "SourceUrl": "https://raw.githubusercontent.com/dajoey/lalalazy/main/pluginmaster.json",
-      "StableVersion": "3.2.3.41",
+      "StableVersion": "3.2.3.42",
       "TestingVersion": "3.2.3.42",
       "StableApi": 15,
       "StableSource": "repo",
@@ -53059,7 +52927,7 @@
     {
       "Plugin": "PvPSolver",
       "SourceUrl": "https://raw.githubusercontent.com/dajoey/lalalazy/main/pluginmaster.json",
-      "StableVersion": "0.1.2.48",
+      "StableVersion": "0.1.2.49",
       "TestingVersion": "0.1.2.49",
       "StableApi": 15,
       "StableSource": "repo",
@@ -56133,8 +56001,8 @@
       "Version": "0.1.1.0",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/MeowZWR/DalamudPlugin/main/meowrs.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 2,
@@ -56895,7 +56763,7 @@
     {
       "Plugin": "FrenRider",
       "Channel": "Testing",
-      "Version": "4.4.0.2",
+      "Version": "4.4.0.5",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/McVaxius/FrenRider/master/repo.json",
       "Status": "OK",
@@ -56903,9 +56771,9 @@
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 3,
-      "WinnerVersion": "4.4.0.2",
+      "WinnerVersion": "4.4.0.5",
       "WinnerUrl": "https://raw.githubusercontent.com/McVaxius/FrenRider/master/repo.json",
-      "Url": "https://github.com/McVaxius/FrenRider/releases/download/v4.4.0.2/latest.zip"
+      "Url": "https://github.com/McVaxius/FrenRider/releases/download/v4.4.0.5/latest.zip"
     },
     {
       "Plugin": "FullCopyHudLayout",
@@ -57813,8 +57681,8 @@
       "Version": "0.7.1.18",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/main/pluginmaster.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "EINZELN",
       "DedupCandidates": 1,
@@ -58878,8 +58746,8 @@
       "Version": "0.2.0.3",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/MeowZWR/DalamudPlugin/main/meowrs.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 2,
@@ -60000,7 +59868,7 @@
     {
       "Plugin": "ProjectGagSpeak",
       "Channel": "Testing",
-      "Version": "2.2.6.0",
+      "Version": "",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/Project-GagSpeak/repo/main/projectgagspeak.json",
       "Status": "CACHE",
@@ -60423,8 +60291,8 @@
       "Version": "1.0.9.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/Valiice/DalamudPluginRepo/master/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "EINZELN",
       "DedupCandidates": 1,
@@ -60588,8 +60456,8 @@
       "Version": "1.3.0.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/Valiice/DalamudPluginRepo/master/repo.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 2,
@@ -61005,17 +60873,17 @@
     {
       "Plugin": "SlappyGrabby",
       "Channel": "Testing",
-      "Version": "",
+      "Version": "0.2.25.0",
       "Missing": "VERSION + API",
       "SourceUrl": "https://raw.githubusercontent.com/helpful-fox-senko-san/DalamudPlugins/plogon/repo.json",
-      "Status": "CACHE",
-      "Resolution": "CACHE",
+      "Status": "OK",
+      "Resolution": "FRESH",
       "Api": 15,
       "DedupStatus": "EINZELN",
       "DedupCandidates": 1,
       "WinnerVersion": "",
       "WinnerUrl": "",
-      "Url": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.1885/SlappyGrabby-v0.1.1885.zip"
+      "Url": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.2.25.0/SlappyGrabby-v0.2.25.0.zip"
     },
     {
       "Plugin": "SlideCast",
@@ -62403,8 +62271,8 @@
       "Version": "0.1.7.6",
       "Missing": "API",
       "SourceUrl": "https://raw.githubusercontent.com/MeowZWR/DalamudPlugin/main/meowrs.json",
-      "Status": "OK",
-      "Resolution": "FRESH",
+      "Status": "CACHE",
+      "Resolution": "CACHE",
       "Api": 15,
       "DedupStatus": "DUPLIKAT",
       "DedupCandidates": 2,
@@ -74273,9 +74141,9 @@
   "OfflineState": [
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/Glaives-of-Eorzea/FFXIV.Plugin.Distribution/main/pluginmaster.json",
-      "Failures": 8,
+      "Failures": 9,
       "FirstFailure": "12/24/2026 05:44:47",
-      "LastFailure": "2026-12-29T22:26:11.2439555Z",
+      "LastFailure": "2026-12-30T00:29:13.9493175Z",
       "Disabled": false,
       "DisabledReason": ""
     },
@@ -74297,105 +74165,105 @@
     },
     {
       "Key": "external-repos|https://raw.githubusercontent.com/Seruthei/AetherPlugins/main/repo.json",
-      "Failures": 27,
+      "Failures": 28,
       "FirstFailure": "12/15/2026 13:38:01",
-      "LastFailure": "2026-12-29T22:26:11.7913948Z",
+      "LastFailure": "2026-12-30T00:29:14.3967075Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://karou.ca/xiv/repo.json",
-      "Failures": 42,
+      "Failures": 43,
       "FirstFailure": "12/06/2026 06:59:04",
-      "LastFailure": "2026-12-29T22:24:41.7418178Z",
+      "LastFailure": "2026-12-30T00:27:58.5443636Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/Groot0075/Ktisis/main/repo.json",
-      "Failures": 57,
+      "Failures": 58,
       "FirstFailure": "11/19/2026 06:57:32",
-      "LastFailure": "2026-12-29T22:24:41.8821186Z",
+      "LastFailure": "2026-12-30T00:27:58.7703408Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/Groot0075/XAT/main/repo.json",
-      "Failures": 57,
+      "Failures": 58,
       "FirstFailure": "11/19/2026 06:57:32",
-      "LastFailure": "2026-12-29T22:24:41.9156385Z",
+      "LastFailure": "2026-12-30T00:27:58.8211157Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/msew11/DalamudPlugins/master/pluginmaster.json",
-      "Failures": 62,
+      "Failures": 63,
       "FirstFailure": "11/15/2026 05:56:20",
-      "LastFailure": "2026-12-29T22:24:42.2793478Z",
+      "LastFailure": "2026-12-30T00:27:59.0929494Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/msew11/IINACT_CN/main/repo.json",
-      "Failures": 62,
+      "Failures": 63,
       "FirstFailure": "11/15/2026 05:56:20",
-      "LastFailure": "2026-12-29T22:24:42.3018417Z",
+      "LastFailure": "2026-12-30T00:27:59.1374680Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/keifufu/XivVoices/main/repo.json",
-      "Failures": 81,
+      "Failures": 82,
       "FirstFailure": "10/30/2026 05:22:18",
-      "LastFailure": "2026-12-29T22:24:42.2317982Z",
+      "LastFailure": "2026-12-30T00:27:59.0559685Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/hocng015/PFRemote-Repo/main/pluginmaster.json",
-      "Failures": 88,
+      "Failures": 89,
       "FirstFailure": "10/24/2026 04:11:05",
-      "LastFailure": "2026-12-29T22:24:42.0656771Z",
+      "LastFailure": "2026-12-30T00:27:58.9286918Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/hocng015/Tsunippy/main/pluginmaster.json",
-      "Failures": 88,
+      "Failures": 89,
       "FirstFailure": "10/24/2026 04:11:05",
-      "LastFailure": "2026-12-29T22:24:42.0995468Z",
+      "LastFailure": "2026-12-30T00:27:58.9667946Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/huntsffxiv/repo/main/repo.json",
-      "Failures": 93,
+      "Failures": 94,
       "FirstFailure": "10/19/2026 04:14:02",
-      "LastFailure": "2026-12-29T22:24:42.1385489Z",
+      "LastFailure": "2026-12-30T00:27:59.0008102Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/ArcaneAj/WachuMakeyMaking/master/repo.json",
-      "Failures": 113,
+      "Failures": 114,
       "FirstFailure": "10/07/2026 05:29:37",
-      "LastFailure": "2026-12-29T22:24:41.8471606Z",
+      "LastFailure": "2026-12-30T00:27:58.7306403Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/Yarukon/MakePlacePlugin/master/MakePlacePlugin.json",
-      "Failures": 113,
+      "Failures": 114,
       "FirstFailure": "10/07/2026 05:29:37",
-      "LastFailure": "2026-12-29T22:24:42.3368450Z",
+      "LastFailure": "2026-12-30T00:27:59.1747984Z",
       "Disabled": false,
       "DisabledReason": ""
     },
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/h1arc/plugin/main/repo.json",
-      "Failures": 120,
+      "Failures": 121,
       "FirstFailure": "10/06/2026 00:50:45",
-      "LastFailure": "2026-12-29T22:24:42.0009981Z",
+      "LastFailure": "2026-12-30T00:27:58.8906327Z",
       "Disabled": false,
       "DisabledReason": ""
     },
@@ -74578,8 +74446,8 @@
     {
       "Key": "external-repos-gen|https://raw.githubusercontent.com/AtmoOmen/DalamudPlugins/main/pluginmaster.json",
       "Failures": 1,
-      "FirstFailure": "2026-12-29T22:26:11.2359127Z",
-      "LastFailure": "2026-12-29T22:26:11.2359127Z",
+      "FirstFailure": "2026-12-30T00:29:13.9432166Z",
+      "LastFailure": "2026-12-30T00:29:13.9432166Z",
       "Disabled": false,
       "DisabledReason": ""
     }
@@ -74592,7 +74460,7 @@
     },
     {
       "Name": "gen-repo.json",
-      "Count": 775,
+      "Count": 776,
       "Status": "OK"
     },
     {
@@ -74740,12 +74608,12 @@
   ],
   "Summary": {
     "Filtered": 486,
-    "ZipFallbackRescued": 107,
-    "SnapshotHits": 678,
-    "ZipDownloads": 255,
+    "ZipFallbackRescued": 102,
+    "SnapshotHits": 683,
+    "ZipDownloads": 250,
     "Sources": 674,
     "DeduplicationGroups": 629,
-    "ApiResolutionEntries": 1274,
+    "ApiResolutionEntries": 1263,
     "OfficialExclusions": 313,
     "OfficialCatalog": 513,
     "MinDalamudApiLevel": 15,

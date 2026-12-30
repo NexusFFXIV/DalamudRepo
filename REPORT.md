@@ -1,13 +1,13 @@
 # NexusFFXIV DalamudRepo – Build Report
 
-Generated: `12/29/2026 22:27:00`
+Generated: `12/30/2026 00:30:07`
 
 ## Outputs
 
 | File | Entries | Status |
 |---|---:|---|
 | `external-repo.json` | 0 | OK |
-| `gen-repo.json` | 775 | OK |
+| `gen-repo.json` | 776 | OK |
 | `common-repo.json` | 107 | OK |
 | `pluginmaster.json` | 2 | OK |
 | `puni-repos-runtime.yml (runtime source)` | 92 | OK |
@@ -683,7 +683,7 @@ Generated: `12/29/2026 22:27:00`
 | https://raw.githubusercontent.com/WesleyLuk90/ffxiv-vr/master/PluginRepo/pluginmaster.json | OK | 1 |
 | https://raw.githubusercontent.com/WigglyCorp/DalamudPlugins/main/pluginmaster.json | OK | 4 |
 | https://raw.githubusercontent.com/WigglyMuffin/DalamudPlugins/main/pluginmaster.json | OK | 4 |
-| https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json | OK | 477 |
+| https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json | OK | 478 |
 | https://raw.githubusercontent.com/WINDOWCOLLAPSIBLE/404notfound/master/pluginmaster.json | OK | 1 |
 | https://raw.githubusercontent.com/WINDOWCOLLAPSIBLE/someutils/master/pluginmaster.json | OK | 3 |
 | https://raw.githubusercontent.com/wolfcomp/IllegalPluginsDetected/main/repo.json | OK | 1 |
@@ -755,7 +755,7 @@ Deduplication groups: **629**. The winner order remains version, Puni/author pro
 | ARControl | 14.2 | 0 | AUTHOR_MATCH |
 | ARControlPRTest2 | 8.6.0 | 0 | FIRST_INPUT |
 | ARDiscard | 8.5 | 0 | FIRST_INPUT |
-| ArmoireAutoFill | 0.5.7.6 | 0 | FIRST_INPUT |
+| ArmoireAutoFill | 0.5.7.7 | 0 | HIGHEST_VERSION |
 | ArmouryCleaner | 1.0.18.0 | 0 | FIRST_INPUT |
 | Artisan | 5.0.5.0 | 0 | FIRST_INPUT |
 | Athavar.FFXIV.Plugin | 2.5.1.0 | 0 | AUTHOR_MATCH |
