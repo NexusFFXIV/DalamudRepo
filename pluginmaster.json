@@ -23,11 +23,11 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": 1798593961,
-    "DownloadCount": 11,
+    "DownloadCount": 12,
     "DownloadLinkInstall": "https://github.com/NexusFFXIV/CurrencyTrackerReborn/releases/download/v1.7.2/CurrencyTrackerReborn-1.7.2.zip",
     "DownloadLinkUpdate": "https://github.com/NexusFFXIV/CurrencyTrackerReborn/releases/download/v1.7.2/CurrencyTrackerReborn-1.7.2.zip",
-    "DownloadLinkTesting": "https://github.com/NexusFFXIV/CurrencyTrackerReborn/releases/download/v1.7.2/CurrencyTrackerReborn-1.7.2.zip",
-    "TestingAssemblyVersion": "1.7.2.0",
+    "DownloadLinkTesting": "https://github.com/NexusFFXIV/CurrencyTrackerReborn/releases/download/v1.7.2-rc.1/CurrencyTrackerReborn-1.7.2-rc.1.zip",
+    "TestingAssemblyVersion": "1.7.2.1",
     "TestingDalamudApiLevel": 15
   },
   {
