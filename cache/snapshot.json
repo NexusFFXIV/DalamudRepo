@@ -43,6 +43,17 @@
     "TestingDownloadUrl": "https://github.com/yomishino/MyDalamudPlugins/raw/main/plugins/AetherCompass/TEST/latest.zip",
     "TestingAssemblyVersionFromZip": "1.6.3.0"
   },
+  "AetherialEviction": {
+    "InternalName": "AetherialEviction",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "0.1.1.0",
+    "TestingDalamudApiLevel": 15,
+    "TestingDownloadUrl": "https://github.com/baanderson40/Aetherial-Eviction/releases/download/v0.1.1.0/latest.zip",
+    "TestingAssemblyVersionFromZip": "0.1.1.0"
+  },
   "Aetherment": {
     "InternalName": "Aetherment",
     "AssemblyVersion": null,
@@ -2034,6 +2045,17 @@
     "TestingDownloadUrl": "https://github.com/midnightnoon69/GateTimerPlugin/releases/download/v0.0.0.26/GateNotifier.zip",
     "TestingAssemblyVersionFromZip": null
   },
+  "GatherBuddyEvolved": {
+    "InternalName": "GatherBuddyEvolved",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "7.5.0.0",
+    "TestingDalamudApiLevel": 15,
+    "TestingDownloadUrl": "https://github.com/baanderson40/GatherBuddyEvolved/releases/download/v7.5.0.0/GatherBuddyEvolved.zip",
+    "TestingAssemblyVersionFromZip": "7.5.0.0"
+  },
   "GatheringOptimizer": {
     "InternalName": "GatheringOptimizer",
     "AssemblyVersion": null,
@@ -2722,10 +2744,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "1.0.2.12",
+    "TestingAssemblyVersion": "1.0.2.13",
     "TestingDalamudApiLevel": 13,
-    "TestingDownloadUrl": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.12/KodakkuAssist-TW-1.0.2.12.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.13/KodakkuAssist-TW-1.0.2.13.zip",
+    "TestingAssemblyVersionFromZip": "1.0.2.13"
   },
   "Komos": {
     "InternalName": "Komos",
@@ -3118,10 +3140,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "1.15.0.295",
+    "TestingAssemblyVersion": "1.15.0.296",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/pffxivtools/ffxiv-bard-plugins-linux/releases/download/MasterOfPuppets-1.15.0.295/MasterOfPuppets-1.15.0.295.zip",
-    "TestingAssemblyVersionFromZip": "1.15.0.295"
+    "TestingDownloadUrl": "https://github.com/pffxivtools/ffxiv-bard-plugins-linux/releases/download/MasterOfPuppets-1.15.0.296/MasterOfPuppets-1.15.0.296.zip",
+    "TestingAssemblyVersionFromZip": "1.15.0.296"
   },
   "MaterialUI": {
     "InternalName": "MaterialUI",
@@ -3937,6 +3959,17 @@
     "TestingDownloadUrl": "https://github.com/Jrogo7/PlayerCoords/releases/download/2.1.0/latest.zip",
     "TestingAssemblyVersionFromZip": null
   },
+  "PlotWatch": {
+    "InternalName": "PlotWatch",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "0.1.1.0",
+    "TestingDalamudApiLevel": 15,
+    "TestingDownloadUrl": "https://github.com/baanderson40/PlotWatch/releases/download/v0.1.1.0/latest.zip",
+    "TestingAssemblyVersionFromZip": "0.1.1.0"
+  },
   "POPTickets": {
     "InternalName": "POPTickets",
     "AssemblyVersion": null,
@@ -4031,10 +4064,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.3.0.6",
+    "TestingAssemblyVersion": "0.4.0.1",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/H3ATS1NK/PrimeChat/releases/download/v0.3.0.6/latest.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://github.com/H3ATS1NK/PrimeChat/releases/download/v0.4.0.1/latest.zip",
+    "TestingAssemblyVersionFromZip": "0.4.0.1"
   },
   "ProjectGagSpeak": {
     "InternalName": "ProjectGagSpeak",
@@ -4295,10 +4328,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "1.0.9.0",
+    "TestingAssemblyVersion": "1.0.11.0",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/Valiice/RelicRoute/releases/download/v1.0.9/RelicRoute.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://github.com/Valiice/RelicRoute/releases/download/v1.0.11/RelicRoute.zip",
+    "TestingAssemblyVersionFromZip": "1.0.11.0"
   },
   "ReloadPluginCommand": {
     "InternalName": "ReloadPluginCommand",
@@ -4443,6 +4476,17 @@
     "TestingDownloadUrl": "https://edgl.dev/share/zhyra/retainerreach/0.11.4.0.zip",
     "TestingAssemblyVersionFromZip": null
   },
+  "RetainerRepricer": {
+    "InternalName": "RetainerRepricer",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "1.4.0.1",
+    "TestingDalamudApiLevel": 15,
+    "TestingDownloadUrl": "https://github.com/baanderson40/Retainer-Repricer/releases/download/v1.4.0.1/latest.zip",
+    "TestingAssemblyVersionFromZip": "1.4.0.1"
+  },
   "RightClickSearchInfo": {
     "InternalName": "RightClickSearchInfo",
     "AssemblyVersion": null,
@@ -4581,10 +4625,10 @@
     "DalamudApiLevel": null,
     "DownloadUrl": null,
     "AssemblyVersionFromZip": null,
-    "TestingAssemblyVersion": "0.1.4.3",
+    "TestingAssemblyVersion": "0.1.4.4",
     "TestingDalamudApiLevel": 15,
-    "TestingDownloadUrl": "https://github.com/selken-ixx/SelkenDalamud/releases/download/SelkenBox-v0.1.4.3/SelkenBox.zip",
-    "TestingAssemblyVersionFromZip": null
+    "TestingDownloadUrl": "https://github.com/selken-ixx/SelkenDalamud/releases/download/SelkenBox-v0.1.4.4/SelkenBox.zip",
+    "TestingAssemblyVersionFromZip": "0.1.4.4"
   },
   "Shadowgaze": {
     "InternalName": "Shadowgaze",
@@ -5180,6 +5224,17 @@
     "TestingDownloadUrl": "https://github.com/PrittotoPritto/TraceryPlugin/raw/master/Releases/latest.zip",
     "TestingAssemblyVersionFromZip": null
   },
+  "Tradesies": {
+    "InternalName": "Tradesies",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "0.1.0.0",
+    "TestingDalamudApiLevel": 15,
+    "TestingDownloadUrl": "https://github.com/baanderson40/Tradesies/releases/download/v0.1.0.0/latest.zip",
+    "TestingAssemblyVersionFromZip": "0.1.0.0"
+  },
   "Travelcase": {
     "InternalName": "Travelcase",
     "AssemblyVersion": null,
@@ -5432,6 +5487,17 @@
     "TestingDalamudApiLevel": 15,
     "TestingDownloadUrl": "https://github.com/Scytraiin/VoiceDirectorV2/releases/download/v1.7.0/latest.zip",
     "TestingAssemblyVersionFromZip": null
+  },
+  "Waitingway": {
+    "InternalName": "Waitingway",
+    "AssemblyVersion": null,
+    "DalamudApiLevel": null,
+    "DownloadUrl": null,
+    "AssemblyVersionFromZip": null,
+    "TestingAssemblyVersion": "0.1.1.0",
+    "TestingDalamudApiLevel": 15,
+    "TestingDownloadUrl": "https://github.com/baanderson40/Waitingway/releases/download/v0.1.1.0/latest.zip",
+    "TestingAssemblyVersionFromZip": "0.1.1.0"
   },
   "Waitingway.DalamudUnofficial": {
     "InternalName": "Waitingway.DalamudUnofficial",

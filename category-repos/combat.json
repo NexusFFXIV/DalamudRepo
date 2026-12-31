@@ -26,7 +26,7 @@
     "AssemblyVersion": "7.5.8.6",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/releases/download/7.5.8.6/latest.zip",
     "Changelog": "**Full Changelog**: https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/compare/7.5.8.5...7.5.8.6",
-    "DownloadCount": 49868
+    "DownloadCount": 49948
   },
   {
     "Name": "ActionTimelineReplacement(aka. ATR)",
@@ -134,7 +134,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anomek/AnoMech/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/anomek/AnoMech/releases/latest/download/latest.zip",
-    "DownloadCount": 7357,
+    "DownloadCount": 7476,
     "LastUpdate": "1796805500"
   },
   {
@@ -158,29 +158,6 @@
     "DownloadLinkInstall": "https://github.com/andrewbabbittdev/archipendium/releases/download/3.0.4/Archipendium.3.0.4.zip",
     "DownloadLinkUpdate": "https://github.com/andrewbabbittdev/archipendium/releases/download/3.0.4/Archipendium.3.0.4.zip",
     "DownloadLinkTesting": "https://github.com/andrewbabbittdev/archipendium/releases/download/3.0.4/Archipendium.3.0.4.zip"
-  },
-  {
-    "Author": "Taurenkey, kawaii, NightmareXIV",
-    "Name": "Artisan",
-    "Punchline": "A 'simple' crafting plugin.",
-    "Description": "The all-in-one crafting plugin. Perfect for people with next to no knowledge about crafting rotations. No need for a library of different macros, the solvers will work dynamically to try and complete your crafts. Also provides convenient ways to craft lists of items or grind out a specific item repeatedly.",
-    "Tags": [
-      "crafting"
-    ],
-    "InternalName": "Artisan",
-    "RepoUrl": "https://github.com/PunishXIV/Artisan",
-    "DownloadCount": 6580471,
-    "LastUpdate": 1798228904,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.5.0/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.5.0/update/latest.zip",
-    "AssemblyVersion": "5.0.5.0",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "- Check out the \"What's new\" button in the main window for details.",
-    "TestingAssemblyVersion": "4.0.5.16",
-    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/6/Artisan/versions/4.0.5.16/install/testing.zip",
-    "TestingDalamudApiLevel": "15",
-    "IconUrl": "https://puni.sh/api/plugins/icon/6"
   },
   {
     "Author": "jkleinne",
@@ -294,14 +271,14 @@
     ],
     "InternalName": "AutoDuty",
     "RepoUrl": "https://github.com/erdelf/AutoDuty",
-    "DownloadCount": 2613485,
-    "LastUpdate": 1797979301,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.409/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.409/update/latest.zip",
-    "AssemblyVersion": "0.0.0.409",
+    "DownloadCount": 2625260,
+    "LastUpdate": 1798636301,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.410/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.410/update/latest.zip",
+    "AssemblyVersion": "0.0.0.410",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "## What's Changed\r\n* Expand Combat check by @erdelf in https://github.com/erdelf/AutoDuty/pull/677\r\n* Busy check reworked by @erdelf in https://github.com/erdelf/AutoDuty/pull/678\r\n* (1267) Sunken Temple of Qarn: Added treasure safeguards by @erdelf in https://github.com/erdelf/AutoDuty/pull/679\r\n\r\n**Full Changelog**: https://github.com/erdelf/AutoDuty/compare/0.0.0.408...0.0.0.409",
+    "Changelog": "## What's Changed\r\n* copy paste error in crucible localization by @erdelf in https://github.com/erdelf/AutoDuty/pull/681\r\n* change vnav check by @Erisen8974 in https://github.com/erdelf/AutoDuty/pull/683\r\n\r\n**Full Changelog**: https://github.com/erdelf/AutoDuty/compare/0.0.0.409...0.0.0.410",
     "TestingAssemblyVersion": "0.0.0.393",
     "DownloadLinkTesting": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.393/install/testing.zip",
     "TestingDalamudApiLevel": "15",
@@ -356,7 +333,7 @@
     ],
     "IconUrl": "https://raw.githubusercontent.com/exatrines/AutoFrontline/main/AutoFrontline/Data/plugin-icon.png",
     "ImageUrl": "",
-    "DownloadCount": 391
+    "DownloadCount": 401
   },
   {
     "Author": "Rowsai",
@@ -449,7 +426,7 @@
     ],
     "InternalName": "Avarice",
     "RepoUrl": "https://github.com/PunishXIV/Avarice",
-    "DownloadCount": 412353,
+    "DownloadCount": 412570,
     "LastUpdate": 1785546003,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/11/Avarice/versions/2.2.0.13/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/11/Avarice/versions/2.2.0.13/update/latest.zip",
@@ -497,7 +474,7 @@
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "TestingDalamudApiLevel": 15,
-    "DownloadCount": 27183,
+    "DownloadCount": 27217,
     "LastUpdate": 1797818873,
     "DownloadLinkInstall": "https://github.com/NightmareXIV/Battlevest/releases/download/1.0.2.8/latest.zip",
     "DownloadLinkUpdate": "https://github.com/NightmareXIV/Battlevest/releases/download/1.0.2.8/latest.zip",
@@ -518,7 +495,7 @@
     ],
     "InternalName": "BetterDeaths",
     "RepoUrl": "https://github.com/Nainaiowo/better-deaths",
-    "DownloadCount": 25140,
+    "DownloadCount": 25160,
     "LastUpdate": 1797084137,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/160/BetterDeaths/versions/1.0.0.86/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/160/BetterDeaths/versions/1.0.0.86/update/latest.zip",
@@ -554,7 +531,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadCount": 280,
+    "DownloadCount": 282,
     "LoadPriority": 0,
     "DownloadLinkInstall": "https://github.com/NeXzRo/BetterTargetingSystemPvP/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/NeXzRo/BetterTargetingSystemPvP/releases/latest/download/latest.zip",
@@ -699,7 +676,7 @@
     "Tags": [],
     "InternalName": "BossMod",
     "RepoUrl": "https://github.com/awgil/ffxiv_bossmod",
-    "DownloadCount": 3116666,
+    "DownloadCount": 3129954,
     "LastUpdate": 1798604965,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.31/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.31/update/latest.zip",
@@ -969,7 +946,7 @@
     ],
     "InternalName": "ChibiChaos",
     "RepoUrl": "https://github.com/Nainaiowo/chibi-chaos",
-    "DownloadCount": 436,
+    "DownloadCount": 437,
     "LastUpdate": 1782971187,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/161/ChibiChaos/versions/0.1.17.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/161/ChibiChaos/versions/0.1.17.7/update/latest.zip",
@@ -1225,7 +1202,7 @@
     ],
     "InternalName": "DMUMits",
     "RepoUrl": "https://github.com/Nainaiowo/dmu-mits",
-    "DownloadCount": 1197,
+    "DownloadCount": 1199,
     "LastUpdate": 1796259775,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/166/DMUMits/versions/0.1.0.20/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/166/DMUMits/versions/0.1.0.20/update/latest.zip",
@@ -1472,7 +1449,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/FoxyJumpscare/releases/download/v1.5.0/FoxyJumpscare.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/FoxyJumpscare/releases/download/v1.5.0/FoxyJumpscare.zip",
-    "DownloadCount": 243,
+    "DownloadCount": 245,
     "LastUpdate": 1798488215
   },
   {
@@ -1713,7 +1690,7 @@
     ],
     "DownloadLinkInstall": "https://github.com/exatrines/Goetia/releases/download/v1.1.2/Goetia.zip",
     "DownloadLinkUpdate": "https://github.com/exatrines/Goetia/releases/download/v1.1.2/Goetia.zip",
-    "DownloadCount": 176
+    "DownloadCount": 186
   },
   {
     "Author": "NennMichSchinken",
@@ -1835,7 +1812,7 @@
     "Tags": [],
     "InternalName": "Henchman",
     "RepoUrl": "https://github.com/Knightmore/Henchman",
-    "DownloadCount": 298087,
+    "DownloadCount": 298512,
     "LastUpdate": 1798378768,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.15/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.15/update/latest.zip",
@@ -1895,7 +1872,7 @@
     ],
     "DownloadLinkInstall": "https://github.com/exatrines/HPBalanceChecker/releases/download/v0.1.0/HPBalanceChecker.zip",
     "DownloadLinkUpdate": "https://github.com/exatrines/HPBalanceChecker/releases/download/v0.1.0/HPBalanceChecker.zip",
-    "DownloadCount": 27
+    "DownloadCount": 36
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1925,7 +1902,7 @@
     "AssemblyVersion": "7.5.8.5",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/releases/download/7.5.8.5/latest.zip",
     "Changelog": "## What's Changed\r\n* RBMT bump and configstore rework by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/pull/5\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/compare/7.5.8.4...7.5.8.5",
-    "DownloadCount": 3593
+    "DownloadCount": 3668
   },
   {
     "Author": "Ankhito",
@@ -2009,7 +1986,7 @@
     "DownloadLinkInstall": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
     "DownloadLinkTesting": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
     "DownloadLinkUpdate": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
-    "DownloadCount": 12079
+    "DownloadCount": 12100
   },
   {
     "Author": "J3",
@@ -2052,7 +2029,7 @@
     "IsTestingExclusive": false,
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
-    "DownloadCount": 11793,
+    "DownloadCount": 11796,
     "LastUpdate": 1777528106,
     "DownloadLinkInstall": "https://github.com/NightmareXIV/Imagenation/releases/download/1.0.0.11/latest.zip",
     "DownloadLinkUpdate": "https://github.com/NightmareXIV/Imagenation/releases/download/1.0.0.11/latest.zip",
@@ -2321,7 +2298,7 @@
     "Author": "Zune",
     "Name": "Master Of Puppets",
     "InternalName": "MasterOfPuppets",
-    "AssemblyVersion": "1.15.0.296",
+    "AssemblyVersion": "1.15.0.298",
     "DalamudApiLevel": 15,
     "Punchline": "Gremlins Control Center",
     "Description": "FFXIV plugin that lets you create and send custom actions (similar to in-game macros), either locally or via chat-based broadcast. It supports broadcasting actions to multiple clients locally, or through in-game chat channels such as Party, Linkshell, and Cross-World Linkshell. Use it to trigger custom actions like emotes, minions, mounts, fashion changes, and more.\n\nPlugin from https://raw.githubusercontent.com/zunetrix/DalamudPlugins/main/pluginmaster.json",
@@ -2333,9 +2310,9 @@
     "IconUrl": "https://i.imgur.com/uFq8py7.png",
     "Changelog": "Movement: new system for every move, stopping closer to the exact point. /moppath runs a whole path in one command, and the macro editor previews it in the world. Saving a macro tells you what to fix instead of deleting lines. Formations: execute at a point in the world, with the mouse wheel to rotate and Ctrl + wheel to resize while picking in Auto Formation. CHECK YOUR MACROS: /mopmove moves by an offset from where the character stands again, as its help says; it was going to a fixed map coordinate.",
     "DownloadCount": 0,
-    "LastUpdate": "1798594402",
-    "DownloadLinkInstall": "https://github.com/zunetrix/MasterOfPuppets/releases/download/v1.15.0.296/MasterOfPuppets-1.15.0.296.zip",
-    "DownloadLinkUpdate": "https://github.com/zunetrix/MasterOfPuppets/releases/download/v1.15.0.296/MasterOfPuppets-1.15.0.296.zip",
+    "LastUpdate": "1798671953",
+    "DownloadLinkInstall": "https://github.com/zunetrix/MasterOfPuppets/releases/download/v1.15.0.298/MasterOfPuppets-1.15.0.298.zip",
+    "DownloadLinkUpdate": "https://github.com/zunetrix/MasterOfPuppets/releases/download/v1.15.0.298/MasterOfPuppets-1.15.0.298.zip",
     "originRepository": "https://raw.githubusercontent.com/zunetrix/DalamudPlugins/main/pluginmaster.json"
   },
   {
@@ -2426,7 +2403,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/MitRecap/releases/download/v1.2.0/MitRecap.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/MitRecap/releases/download/v1.2.0/MitRecap.zip",
-    "DownloadCount": 84,
+    "DownloadCount": 86,
     "LastUpdate": 1797501694
   },
   {
@@ -2556,7 +2533,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "NavReborn",
     "InternalName": "NavReborn",
-    "Description": "Builds and queries Final Fantasy XIV zone navigation meshes and 3D flight volumes, with out-of-process building, path smoothing, movement control, and IPC endpoints.",
+    "Description": "Builds navigation meshes and 3D flight volumes for Final Fantasy XIV zones, finds paths through them, and moves your character along those paths. It can build meshes in a separate process and smooth the paths it finds, and other plugins can use it over IPC.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "TestingDalamudApiLevel": 15,
@@ -2578,16 +2555,16 @@
     "LoadPriority": 0,
     "IsTestingExclusive": false,
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/NR_Icon.png",
-    "Punchline": "Navigation mesh builder, pathfinder, and movement controller.",
+    "Punchline": "Builds navigation meshes, finds paths and moves your character along them.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/NavReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/NavReborn/releases/download/7.5.8.5/latest.zip",
-    "AssemblyVersion": "7.5.8.5",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/NavReborn/releases/download/7.5.8.5/latest.zip",
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/NavReborn/releases/download/7.5.8.6/latest.zip",
+    "AssemblyVersion": "7.5.8.6",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/NavReborn/releases/download/7.5.8.6/latest.zip",
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/NavReborn/releases/download/7.5.8.1/latest.zip",
     "TestingAssemblyVersion": "7.5.8.1",
-    "Changelog": "## What's Changed\r\n* Add preload feature and fix for landing path generation by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/NavReborn/pull/2\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/NavReborn/compare/7.5.8.4...7.5.8.5",
-    "DownloadCount": 390
+    "Changelog": "## What's Changed\r\n* Better preloading, added first start tutorial, RBMT update by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/NavReborn/pull/3\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/NavReborn/compare/7.5.8.5...7.5.8.6",
+    "DownloadCount": 572
   },
   {
     "Author": "NaughtyNeko",
@@ -2740,7 +2717,7 @@
     "AssemblyVersion": "7.5.8.5",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/releases/download/7.5.8.5/latest.zip",
     "Changelog": "## What's Changed\r\n* RBMT update and configstore rework by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/NoSillyReborn/pull/10\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/NoSillyReborn/compare/7.5.8.4...7.5.8.5",
-    "DownloadCount": 11658
+    "DownloadCount": 11710
   },
   {
     "Author": "Small_Miao",
@@ -2856,7 +2833,7 @@
     ],
     "DownloadLinkInstall": "https://github.com/exatrines/Oracle/releases/download/v1.3.4/Oracle.zip",
     "DownloadLinkUpdate": "https://github.com/exatrines/Oracle/releases/download/v1.3.4/Oracle.zip",
-    "DownloadCount": 2351
+    "DownloadCount": 2360
   },
   {
     "Author": "kawaii, NightmareXIV",
@@ -2866,7 +2843,7 @@
     "Tags": [],
     "InternalName": "Orbwalker",
     "RepoUrl": "https://github.com/PunishXIV/Orbwalker",
-    "DownloadCount": 97633,
+    "DownloadCount": 97790,
     "LastUpdate": 1796162486,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/12/Orbwalker/versions/1.0.1.11/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/12/Orbwalker/versions/1.0.1.11/update/latest.zip",
@@ -2959,7 +2936,7 @@
     "AssemblyVersion": "7.5.8.8",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.8/latest.zip",
     "Changelog": "**Full Changelog**: https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/compare/7.5.8.7...7.5.8.8",
-    "DownloadCount": 96619
+    "DownloadCount": 96897
   },
   {
     "Author": "Anna",
@@ -3004,8 +2981,8 @@
     "Author": "H3ATS1NK",
     "Name": "Prime Chat",
     "InternalName": "PrimeChat",
-    "AssemblyVersion": "0.3.0.6",
-    "Description": "Prime Chat replaces the game's chat log with a window that is easier to read: bigger text, clear channel colours, tabs that never run out of room, a tab for each person you send tells to, search across your saved history, and clickable item, map and player links. It also has an optional desktop window you can move anywhere, even with one monitor. Works with keyboard and mouse, and with a controller. Type /pchat to open or close it.\n\nParty, Alliance and Raid tabs keep group chat apart or together, and the typing channel follows you into duties and alliance raids. Right-click a name to invite that player, add them to your Friend List or blacklist them.\n\nYour chat history is saved on your PC, in the plugin's config folder, and you can delete it from the settings. Nothing is uploaded: no telemetry and no web calls, except a link you click and confirm.\n\nUnofficial; not affiliated with Square Enix.\n\nPlaytest build 1: feedback at github.com/H3ATS1NK/DalamudPlugins/issues",
+    "AssemblyVersion": "0.4.0.1",
+    "Description": "Type /pchat to open or close Prime Chat. Resize the text, choose channel colours and search earlier conversations. Keep tells in separate tabs or move chat to a desktop window. Keyboard, mouse and controller are supported.\n\nClick item and map links, or right-click a name to invite that player or open the game's player menu. Web links ask for confirmation. Party, Alliance and Raid tabs can switch your typing channel as you enter and leave duties.\n\nBy default, Prime Chat saves chat, including tells, on this PC for up to 60 days or 256 MB. Characters using the same configuration share that history. In Settings > History you can exclude tells, turn saving off or delete saved chat. New history and scene exports exclude battle messages. No telemetry.\n\nAI-generated icon and sheets\n\nUnofficial. Not affiliated with Square Enix.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/H3ATS1NK/PrimeChat",
     "Tags": [
@@ -3033,14 +3010,13 @@
     "LoadPriority": 0,
     "Punchline": "A bigger, clearer chat window with easy tabs, tell tabs, search and saved history.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/H3ATS1NK/PrimeChat/releases/download/v0.3.0.6/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/H3ATS1NK/PrimeChat/releases/download/v0.3.0.6/latest.zip",
-    "DownloadLinkTesting": "https://github.com/H3ATS1NK/PrimeChat/releases/download/v0.3.0.6/latest.zip",
-    "TestingAssemblyVersion": "0.3.0.6",
+    "DownloadLinkInstall": "https://github.com/H3ATS1NK/PrimeChat/releases/download/v0.4.0.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/H3ATS1NK/PrimeChat/releases/download/v0.4.0.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/H3ATS1NK/PrimeChat/releases/download/v0.4.0.1/latest.zip",
+    "TestingAssemblyVersion": "0.4.0.1",
     "IsTestingExclusive": false,
     "IconUrl": "https://raw.githubusercontent.com/H3ATS1NK/PrimeChat/main/images/icon.png",
-    "LastUpdate": 1797844040,
-    "SourceRepo": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json"
+    "LastUpdate": 1798681220
   },
   {
     "Author": "Valiice",
@@ -3356,7 +3332,7 @@
     "Tags": [],
     "InternalName": "ReActionEx",
     "RepoUrl": "https://puni.sh/api/repository/taurenkey",
-    "DownloadCount": 8320,
+    "DownloadCount": 8324,
     "LastUpdate": 1777883909,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/55/ReActionEx/versions/1.0.1.2/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/55/ReActionEx/versions/1.0.1.2/update/latest.zip",
@@ -3420,7 +3396,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/RollCall/releases/download/v1.2.0/RollCall.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/RollCall/releases/download/v1.2.0/RollCall.zip",
-    "DownloadCount": 39,
+    "DownloadCount": 40,
     "LastUpdate": 1797285046
   },
   {
@@ -3818,7 +3794,7 @@
     "Author": "Tynia",
     "Name": "Tynia PVP Radar",
     "InternalName": "TyniaPVPRadar",
-    "AssemblyVersion": "1.0.11.3",
+    "AssemblyVersion": "1.0.11.5",
     "Punchline": "PVP小助手（在线安装 Only）",
     "Description": "在PVP地图中显示所有玩家信息，支持连线、标记和关注列表功能",
     "Changelog": "升级/卸载时若游戏卡死：关闭游戏 → 删除 %APPDATA%\\XIVLauncherCN\\installedPlugins\\TyniaPVPRadar 文件夹 → 启动游戏后重新安装。",
@@ -3950,7 +3926,7 @@
     ],
     "DownloadLinkInstall": "https://github.com/exatrines/Veilay/releases/latest/download/Veilay.zip",
     "DownloadLinkUpdate": "https://github.com/exatrines/Veilay/releases/latest/download/Veilay.zip",
-    "DownloadCount": 112
+    "DownloadCount": 120
   },
   {
     "Author": "Team Wrath",
@@ -3964,7 +3940,7 @@
     ],
     "InternalName": "WrathCombo",
     "RepoUrl": "https://github.com/PunishXIV/WrathCombo",
-    "DownloadCount": 1329466,
+    "DownloadCount": 1330193,
     "LastUpdate": 1796223532,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/update/latest.zip",

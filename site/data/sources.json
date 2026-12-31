@@ -10,17 +10,17 @@
     "Url": "https://aetherment.sevii.dev/plugin"
   },
   {
-    "Status": "OK",
+    "Status": "STALE_CACHE",
     "Count": 1,
     "Url": "https://codeberg.org/eorzeavibes/eorzeamapper-plugin/raw/branch/main/EorzeaVibesMapper/PluginRepo.json"
   },
   {
-    "Status": "OK",
+    "Status": "STALE_CACHE",
     "Count": 1,
     "Url": "https://codeberg.org/joshua-software-dev/CactusWatcher/raw/branch/master/repo.json"
   },
   {
-    "Status": "OK",
+    "Status": "STALE_CACHE",
     "Count": 1,
     "Url": "https://codeberg.org/ribbon-studios/Puppets/raw/branch/main/repo.json"
   },
@@ -575,8 +575,8 @@
     "Url": "https://raw.githubusercontent.com/Azure-Agst/DalamudRepo/master/repo.json"
   },
   {
-    "Status": "STALE_CACHE",
-    "Count": 0,
+    "Status": "OK",
+    "Count": 6,
     "Url": "https://raw.githubusercontent.com/baanderson40/dalamud_plugins/master/repo.json"
   },
   {
@@ -590,7 +590,7 @@
     "Url": "https://raw.githubusercontent.com/baronvonfonz/FFXIVMahjongReader/master/MahjongReader.json"
   },
   {
-    "Status": "OK",
+    "Status": "STALE_CACHE",
     "Count": 24,
     "Url": "https://raw.githubusercontent.com/bees-xiv/bees-repo/main/repo.json"
   },
@@ -1595,7 +1595,7 @@
     "Url": "https://raw.githubusercontent.com/ko9ma7/MacroMate/master/repo.json"
   },
   {
-    "Status": "EMPTY",
+    "Status": "STALE_CACHE",
     "Count": 0,
     "Url": "https://raw.githubusercontent.com/Koenari/MyDalamudPlugins/main/pluginmaster.json"
   },
@@ -1890,7 +1890,7 @@
     "Url": "https://raw.githubusercontent.com/McVaxius/FrenRider/master/repo.json"
   },
   {
-    "Status": "OK",
+    "Status": "STALE_CACHE",
     "Count": 35,
     "Url": "https://raw.githubusercontent.com/McVaxius/TheDumpsterFire/master/repo.json"
   },
@@ -3336,7 +3336,7 @@
   },
   {
     "Status": "OK",
-    "Count": 24,
+    "Count": 25,
     "Url": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/repo.json"
   },
   {

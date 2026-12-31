@@ -91,7 +91,7 @@
     "Author": "Tynia",
     "Name": "Tynia PVP Radar",
     "InternalName": "TyniaPVPRadar",
-    "AssemblyVersion": "1.0.11.3",
+    "AssemblyVersion": "1.0.11.5",
     "Punchline": "PVP小助手（在线安装 Only）",
     "Description": "在PVP地图中显示所有玩家信息，支持连线、标记和关注列表功能",
     "Changelog": "升级/卸载时若游戏卡死：关闭游戏 → 删除 %APPDATA%\\XIVLauncherCN\\installedPlugins\\TyniaPVPRadar 文件夹 → 启动游戏后重新安装。",
@@ -130,6 +130,28 @@
     "IconUrl": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/PandorasBox/icon.png",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/PandorasBox/PandorasBox.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/PandorasBox/PandorasBox.zip"
+  },
+  {
+    "Author": "Tynia",
+    "Name": "Collection Manager",
+    "InternalName": "CollectionManager",
+    "AssemblyVersion": "1.0.0.2",
+    "Punchline": "把常用插件整理成合集，一键开关，按角色自动生效",
+    "Description": "将插件整理为合集：为合集中的每个插件设置「开启」「关闭」或「保持原样」，切换合集开关即可一次性开启或关闭整组插件。合集可绑定角色（支持直接使用当前角色，或手动填写服务器与角色名），只在目标角色登录时生效；也支持一键导入卫月自带的插件文件夹设置。",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "collection",
+      "profile",
+      "plugin",
+      "manager"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/CollectionManager/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/CollectionManager/CollectionManager.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/CollectionManager/CollectionManager.zip"
   },
   {
     "Author": "sourpuh (Formerly Infi & PunishedPineapple),zhouhuichen741(汉化)",
