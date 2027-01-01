@@ -22,7 +22,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout the base revision
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: ${{ github.event.pull_request.base.sha }}
           persist-credentials: false
@@ -50,7 +50,7 @@ jobs:
           -Token $env:GH_TOKEN
 
       - name: Store the external repository report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: external-repo-pr-report
           path: external-repo-pr-report.*
@@ -73,13 +73,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Download the external repository report
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: external-repo-pr-report
 
       - name: Email new repository and plugin list
         if: env.SMTP_HOST != ''
-        uses: dawidd6/action-send-mail@v24
+        uses: dawidd6/action-send-mail@v25
         env:
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
         with:
