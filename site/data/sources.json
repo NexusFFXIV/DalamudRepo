@@ -10,17 +10,17 @@
     "Url": "https://aetherment.sevii.dev/plugin"
   },
   {
-    "Status": "STALE_CACHE",
+    "Status": "OK",
     "Count": 1,
     "Url": "https://codeberg.org/eorzeavibes/eorzeamapper-plugin/raw/branch/main/EorzeaVibesMapper/PluginRepo.json"
   },
   {
-    "Status": "STALE_CACHE",
+    "Status": "OK",
     "Count": 1,
     "Url": "https://codeberg.org/joshua-software-dev/CactusWatcher/raw/branch/master/repo.json"
   },
   {
-    "Status": "STALE_CACHE",
+    "Status": "OK",
     "Count": 1,
     "Url": "https://codeberg.org/ribbon-studios/Puppets/raw/branch/main/repo.json"
   },
@@ -106,7 +106,7 @@
   },
   {
     "Status": "OK",
-    "Count": 16,
+    "Count": 17,
     "Url": "https://grindless.pages.dev/repo.json"
   },
   {
@@ -261,7 +261,7 @@
   },
   {
     "Status": "OK",
-    "Count": 4,
+    "Count": 5,
     "Url": "https://puni.sh/api/repository/oof-games"
   },
   {
@@ -1031,7 +1031,7 @@
   },
   {
     "Status": "OK",
-    "Count": 8,
+    "Count": 9,
     "Url": "https://raw.githubusercontent.com/extrant/DalamudPlugins/main/pluginmaster.json"
   },
   {
@@ -1286,7 +1286,7 @@
   },
   {
     "Status": "OK",
-    "Count": 8,
+    "Count": 9,
     "Url": "https://raw.githubusercontent.com/helpful-fox-senko-san/DalamudPlugins/plogon/repo.json"
   },
   {
@@ -2981,7 +2981,7 @@
   },
   {
     "Status": "OK",
-    "Count": 155,
+    "Count": 156,
     "Url": "https://raw.githubusercontent.com/TheNickoos/FFXIVPluginRepo/master/repo.json"
   },
   {
@@ -3106,7 +3106,7 @@
   },
   {
     "Status": "OK",
-    "Count": 20,
+    "Count": 21,
     "Url": "https://raw.githubusercontent.com/Valiice/DalamudPluginRepo/master/repo.json"
   },
   {
@@ -3181,7 +3181,7 @@
   },
   {
     "Status": "OK",
-    "Count": 478,
+    "Count": 484,
     "Url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json"
   },
   {
@@ -3306,7 +3306,7 @@
   },
   {
     "Status": "OK",
-    "Count": 10,
+    "Count": 11,
     "Url": "https://raw.githubusercontent.com/Yhumi/Plogons/master/plugins.json"
   },
   {

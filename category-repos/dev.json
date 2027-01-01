@@ -73,7 +73,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/Culprit/releases/download/v1.2.0/Culprit.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/Culprit/releases/download/v1.2.0/Culprit.zip",
-    "DownloadCount": 408,
+    "DownloadCount": 410,
     "LastUpdate": 1797285039
   },
   {
@@ -277,7 +277,7 @@
     "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadCount": 69,
+    "DownloadCount": 74,
     "LastUpdate": 1798123127,
     "DownloadLinkInstall": "https://github.com/extrant/FFXIVNetworkPacketAnalysisTool/releases/latest/download/FFXIVNetworkPacketAnalysisTool.zip",
     "DownloadLinkUpdate": "https://github.com/extrant/FFXIVNetworkPacketAnalysisTool/releases/latest/download/FFXIVNetworkPacketAnalysisTool.zip",
@@ -368,7 +368,7 @@
     "DownloadLinkInstall": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
     "DownloadLinkTesting": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
     "DownloadLinkUpdate": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
-    "DownloadCount": 12100
+    "DownloadCount": 12108
   },
   {
     "Author": "Ankhito",
