@@ -213,5 +213,27 @@
     "DownloadLinkTesting": "https://github.com/Yhumi/MagitekClicker/releases/download/temp/latest.zip",
     "SupportsProfiles": true,
     "IconUrl": ""
+  },
+  {
+    "Author": "Mint",
+    "Name": "VenueHopper",
+    "Punchline": "Visit venues straight from Party Finder.",
+    "Description": "Finds housing addresses in Party Finder descriptions and takes you there. Requires MappingTheRealm, and Lifestream for venues on other worlds.",
+    "Changelog": "- First release.",
+    "IsHide": false,
+    "InternalName": "VenueHopper",
+    "AssemblyVersion": "0.1.0.0",
+    "TestingAssemblyVersion": "0.1.0.0",
+    "IsTestingExclusive": false,
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "DownloadCount": 0,
+    "LastUpdate": 1798675200,
+    "DownloadLinkInstall": "https://github.com/Yhumi/VenueHopper/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Yhumi/VenueHopper/releases/latest/download/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Yhumi/VenueHopper/releases/latest/download/latest.zip",
+    "SupportsProfiles": true,
+    "IconUrl": ""
   }
 ]
