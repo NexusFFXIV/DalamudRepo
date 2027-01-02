@@ -1,24 +1,24 @@
 # NexusFFXIV DalamudRepo – Build Report
 
-Generated: `01/01/2027 06:18:32`
+Generated: `01/02/2027 05:44:12`
 
 ## Outputs
 
 | File | Entries | Status |
 |---|---:|---|
 | `external-repo.json` | 0 | OK |
-| `gen-repo.json` | 788 | OK |
+| `gen-repo.json` | 789 | OK |
 | `common-repo.json` | 108 | OK |
 | `pluginmaster.json` | 2 | OK |
 | `puni-repos-runtime.yml (runtime source)` | 93 | OK |
-| `aetheryte-repos-runtime.yml (runtime source)` | 314 | OK |
-| `all-repo.json` | 453 | OK |
-| `full-repo.json` | 791 | OK |
+| `aetheryte-repos-runtime.yml (runtime source)` | 315 | OK |
+| `all-repo.json` | 454 | OK |
+| `full-repo.json` | 792 | OK |
 | `category-repos/combat.json` | 154 | OK |
-| `category-repos/glamour.json` | 218 | OK |
-| `category-repos/automation.json` | 293 | OK |
-| `category-repos/crafting.json` | 71 | OK |
-| `category-repos/qol.json` | 383 | OK |
+| `category-repos/glamour.json` | 219 | OK |
+| `category-repos/automation.json` | 294 | OK |
+| `category-repos/crafting.json` | 72 | OK |
+| `category-repos/qol.json` | 384 | OK |
 | `category-repos/social.json` | 144 | OK |
 | `category-repos/housing.json` | 36 | OK |
 | `category-repos/audio.json` | 33 | OK |
@@ -31,10 +31,10 @@ Generated: `01/01/2027 06:18:32`
 | Category | Entries | File |
 |---|---:|---|
 | combat | 154 | `category-repos/combat.json` |
-| glamour | 218 | `category-repos/glamour.json` |
-| automation | 293 | `category-repos/automation.json` |
-| crafting | 71 | `category-repos/crafting.json` |
-| qol | 383 | `category-repos/qol.json` |
+| glamour | 219 | `category-repos/glamour.json` |
+| automation | 294 | `category-repos/automation.json` |
+| crafting | 72 | `category-repos/crafting.json` |
+| qol | 384 | `category-repos/qol.json` |
 | social | 144 | `category-repos/social.json` |
 | housing | 36 | `category-repos/housing.json` |
 | audio | 33 | `category-repos/audio.json` |
@@ -161,7 +161,7 @@ Generated: `01/01/2027 06:18:32`
 | https://raw.githubusercontent.com/awgil/ffxiv_plugin_distribution/master/pluginmaster.json | OK | 4 |
 | https://raw.githubusercontent.com/Ayoubsn93/ne/main/pluginmaster.json | OK | 6 |
 | https://raw.githubusercontent.com/Azure-Agst/DalamudRepo/master/repo.json | OK | 1 |
-| https://raw.githubusercontent.com/baanderson40/dalamud_plugins/master/repo.json | OK | 6 |
+| https://raw.githubusercontent.com/baanderson40/dalamud_plugins/master/repo.json | OK | 7 |
 | https://raw.githubusercontent.com/BardToolbox/BardToolbox-Release/master/pluginmaster.json | OK | 1 |
 | https://raw.githubusercontent.com/baronvonfonz/FFXIVMahjongReader/master/MahjongReader.json | OK | 1 |
 | https://raw.githubusercontent.com/bees-xiv/bees-repo/main/repo.json | STALE_CACHE | 24 |
@@ -682,7 +682,7 @@ Generated: `01/01/2027 06:18:32`
 | https://raw.githubusercontent.com/WesleyLuk90/ffxiv-vr/master/PluginRepo/pluginmaster.json | OK | 1 |
 | https://raw.githubusercontent.com/WigglyCorp/DalamudPlugins/main/pluginmaster.json | OK | 4 |
 | https://raw.githubusercontent.com/WigglyMuffin/DalamudPlugins/main/pluginmaster.json | OK | 4 |
-| https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json | OK | 484 |
+| https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json | OK | 486 |
 | https://raw.githubusercontent.com/WINDOWCOLLAPSIBLE/404notfound/master/pluginmaster.json | OK | 1 |
 | https://raw.githubusercontent.com/WINDOWCOLLAPSIBLE/someutils/master/pluginmaster.json | OK | 3 |
 | https://raw.githubusercontent.com/wolfcomp/IllegalPluginsDetected/main/repo.json | OK | 1 |
@@ -722,7 +722,7 @@ Generated: `01/01/2027 06:18:32`
 
 ## Deduplication
 
-Deduplication groups: **628**. The winner order remains version, Puni/author provenance, upstream provenance, source priority, then deterministic input order.
+Deduplication groups: **629**. The winner order remains version, Puni/author provenance, upstream provenance, source priority, then deterministic input order.
 
 | Plugin | Winner version | Winner source priority | Winner reason |
 |---|---|---:|---|
@@ -760,20 +760,20 @@ Deduplication groups: **628**. The winner order remains version, Puni/author pro
 | Athavar.FFXIV.Plugin | 2.5.1.0 | 0 | AUTHOR_MATCH |
 | Auracite | 1.8.1.3 | 0 | FIRST_INPUT |
 | Aurum | 0.0.16 | 0 | FIRST_INPUT |
-| AutoDailyTribes | 2.17.2.0 | 0 | HIGHEST_VERSION |
-| AutoDeepDungeon | 1.1.2.0 | 0 | HIGHEST_VERSION |
+| AutoDailyTribes | 2.17.3.0 | 0 | HIGHEST_VERSION |
+| AutoDeepDungeon | 1.2.0.0 | 0 | HIGHEST_VERSION |
 | AutoDuty | 0.0.0.410 | 0 | FIRST_INPUT |
-| AutoFateGrind | 2.27.2.0 | 0 | HIGHEST_VERSION |
+| AutoFateGrind | 2.27.3.0 | 0 | HIGHEST_VERSION |
 | AutoFrontline | 1.6.0.0 | 0 | FIRST_INPUT |
 | Autogardener | 0.3.9.2 | 0 | FIRST_INPUT |
-| AutoGcSupply | 1.10.2.0 | 0 | HIGHEST_VERSION |
+| AutoGcSupply | 1.10.3.0 | 0 | HIGHEST_VERSION |
 | AutoGreet | 1.0.51.0 | 0 | FIRST_INPUT |
 | AutoHook | 6.1.1.7 | 0 | FIRST_INPUT |
-| AutoHouseLottery | 1.7.0.0 | 0 | HIGHEST_VERSION |
-| AutoHuntGrinder | 1.16.2.0 | 0 | HIGHEST_VERSION |
-| AutoHuntTrain | 1.10.2.0 | 0 | HIGHEST_VERSION |
+| AutoHouseLottery | 1.7.1.0 | 0 | HIGHEST_VERSION |
+| AutoHuntGrinder | 1.16.3.0 | 0 | HIGHEST_VERSION |
+| AutoHuntTrain | 1.10.3.0 | 0 | HIGHEST_VERSION |
 | AutoJailMarker | 3.4.3.1 | 0 | FIRST_INPUT |
-| AutoKeyboundBrawler | 1.9.1.0 | 0 | HIGHEST_VERSION |
+| AutoKeyboundBrawler | 1.9.2.0 | 0 | HIGHEST_VERSION |
 | AutoLogin | 1.3.1.6 | 0 | AUTHOR_MATCH |
 | AutomarketPro | 1.0.0.39 | 0 | HIGHEST_VERSION |
 
