@@ -20,7 +20,7 @@
     ],
     "DownloadLinkInstall": "https://github.com/exatrines/Oracle/releases/download/v1.3.4/Oracle.zip",
     "DownloadLinkUpdate": "https://github.com/exatrines/Oracle/releases/download/v1.3.4/Oracle.zip",
-    "DownloadCount": 2363
+    "DownloadCount": 2366
   },
   {
     "Author": "mirage",
@@ -43,7 +43,7 @@
       "commandpanel",
       "ui"
     ],
-    "DownloadCount": 1584
+    "DownloadCount": 1588
   },
   {
     "Author": "mirage, min",
@@ -65,7 +65,7 @@
       "context menu",
       "ui"
     ],
-    "DownloadCount": 1295
+    "DownloadCount": 1304
   },
   {
     "Author": "mirage",
@@ -86,7 +86,7 @@
     ],
     "IconUrl": "https://raw.githubusercontent.com/exatrines/DTROverlay/main/DTROverlay/Data/plugin-icon.png",
     "ImageUrl": "",
-    "DownloadCount": 615
+    "DownloadCount": 622
   },
   {
     "Author": "mirage",
@@ -109,7 +109,7 @@
     ],
     "DownloadLinkInstall": "https://github.com/exatrines/SlideGuide/releases/latest/download/SlideGuide.zip",
     "DownloadLinkUpdate": "https://github.com/exatrines/SlideGuide/releases/latest/download/SlideGuide.zip",
-    "DownloadCount": 168
+    "DownloadCount": 170
   },
   {
     "Author": "mirage",
@@ -133,7 +133,7 @@
     ],
     "DownloadLinkInstall": "https://github.com/exatrines/Goetia/releases/download/v1.2.0/Goetia.zip",
     "DownloadLinkUpdate": "https://github.com/exatrines/Goetia/releases/download/v1.2.0/Goetia.zip",
-    "DownloadCount": 214
+    "DownloadCount": 230
   },
   {
     "Author": "mirage",
@@ -157,7 +157,7 @@
     ],
     "DownloadLinkInstall": "https://github.com/exatrines/HPBalanceChecker/releases/download/v0.1.0/HPBalanceChecker.zip",
     "DownloadLinkUpdate": "https://github.com/exatrines/HPBalanceChecker/releases/download/v0.1.0/HPBalanceChecker.zip",
-    "DownloadCount": 38
+    "DownloadCount": 41
   },
   {
     "Author": "mirage",
@@ -182,18 +182,18 @@
     ],
     "DownloadLinkInstall": "https://github.com/exatrines/Veilay/releases/latest/download/Veilay.zip",
     "DownloadLinkUpdate": "https://github.com/exatrines/Veilay/releases/latest/download/Veilay.zip",
-    "DownloadCount": 122
+    "DownloadCount": 124
   },
   {
     "Author": "mirage",
     "Name": "Auto Frontline",
     "Punchline": "Frontline automation plugin.",
-    "Description": "Required plugins: vnavmesh, Rotation Solver Reborn.",
+    "Description": "Required plugins: MappingTheRealm, Rotation Solver Reborn.",
     "InternalName": "AutoFrontline",
-    "AssemblyVersion": "1.6.0.0",
+    "AssemblyVersion": "1.7.0.0",
     "RepoUrl": "https://github.com/exatrines/AutoFrontline",
-    "DownloadLinkInstall": "https://github.com/exatrines/AutoFrontline/releases/download/v1.6.0.0/AutoFrontline.zip",
-    "DownloadLinkUpdate": "https://github.com/exatrines/AutoFrontline/releases/download/v1.6.0.0/AutoFrontline.zip",
+    "DownloadLinkInstall": "https://github.com/exatrines/AutoFrontline/releases/download/v1.7.0.0/AutoFrontline.zip",
+    "DownloadLinkUpdate": "https://github.com/exatrines/AutoFrontline/releases/download/v1.7.0.0/AutoFrontline.zip",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
     "Tags": [
@@ -203,7 +203,7 @@
     ],
     "IconUrl": "https://raw.githubusercontent.com/exatrines/AutoFrontline/main/AutoFrontline/Data/plugin-icon.png",
     "ImageUrl": "",
-    "DownloadCount": 404
+    "DownloadCount": 528
   },
   {
     "Author": "mirage",
@@ -222,7 +222,7 @@
     ],
     "DownloadLinkInstall": "https://github.com/exatrines/ReplayLibrary/releases/download/v0.1.7/ReplayLibrary.zip",
     "DownloadLinkUpdate": "https://github.com/exatrines/ReplayLibrary/releases/download/v0.1.7/ReplayLibrary.zip",
-    "DownloadCount": 268
+    "DownloadCount": 270
   },
   {
     "Author": "mirage",

@@ -26,7 +26,7 @@
     "AssemblyVersion": "7.5.8.6",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/releases/download/7.5.8.6/latest.zip",
     "Changelog": "**Full Changelog**: https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/compare/7.5.8.5...7.5.8.6",
-    "DownloadCount": 50030
+    "DownloadCount": 50090
   },
   {
     "Name": "ActionTimelineReplacement(aka. ATR)",
@@ -134,7 +134,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/anomek/AnoMech/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/anomek/AnoMech/releases/latest/download/latest.zip",
-    "DownloadCount": 7627,
+    "DownloadCount": 7710,
     "LastUpdate": "1796805500"
   },
   {
@@ -224,8 +224,8 @@
     "Author": "XeldarAlz",
     "Name": "Auto Deep Dungeon",
     "InternalName": "AutoDeepDungeon",
-    "AssemblyVersion": "1.1.2.0",
-    "TestingAssemblyVersion": "1.1.2.0",
+    "AssemblyVersion": "1.2.0.0",
+    "TestingAssemblyVersion": "1.2.0.0",
     "Description": "Runs Palace of the Dead, Heaven-on-High, Eureka Orthos and Pilgrim's Traverse for you: travels to the entrance, restocks potions, checks the save, enters solo or with a party, explores each floor, fights through BossMod and the rotation plugin you choose, uses pomanders, takes the passage and stops at the checkpoint you chose. Repeats and save resets are opt-in. Every route is experimental: watch your first runs.\n\nPlugin from https://grindless.pages.dev/repo.json",
     "Punchline": "Deep Dungeons, delved for you.",
     "RepoUrl": "https://gitlab.com/grindless/ffxiv-autodeepdungeon",
@@ -243,15 +243,15 @@
     ],
     "DalamudApiLevel": 15,
     "IconUrl": "https://grindless.pages.dev/icons/AutoDeepDungeon.png",
-    "DownloadLinkInstall": "https://grindless.pages.dev/plugins/AutoDeepDungeon/1.1.2.0/latest.zip",
-    "DownloadLinkUpdate": "https://grindless.pages.dev/plugins/AutoDeepDungeon/1.1.2.0/latest.zip",
-    "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoDeepDungeon/1.1.2.0/latest.zip",
+    "DownloadLinkInstall": "https://grindless.pages.dev/plugins/AutoDeepDungeon/1.2.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://grindless.pages.dev/plugins/AutoDeepDungeon/1.2.0.0/latest.zip",
+    "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoDeepDungeon/1.2.0.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 1215,
-    "LastUpdate": "1798758367",
+    "DownloadCount": 1885,
+    "LastUpdate": "1798850872",
     "TestingDalamudApiLevel": 15,
-    "Changelog": "Fixed landings that could fail over and over, for example beside a ledge. Your character now picks a spot where it can land",
+    "Changelog": "Fixed the character walking on and opening coffers after Stop or Pause. BossMod's own deep dungeon module took over there, and now stays off until you leave the dungeon\nFixed gold coffers still staying closed when you hold three of their pomander. One is now used right away whenever it does any good, no matter how many you keep back, and the coffer is opened\nFixed the character standing for minutes before a way that leads over a possible trap: the last search for it was given up before it began\nFixed the character waiting again and again when no way to the open passage was found in one go. It now walks there room by room\nFixed cover being missed when it lies around a corner. Against attacks that hit everything in sight, the character now looks there too, as far as the cast leaves time\nFixed the character firing on from the same spot when its shot brought no enemy. It now goes closer right away\nAdded a full summary for every run in the History: where the time went, hoards, sacks, items found and used, and the last death. Click a run to open it and copy it as text\nAdded a count of the hoards dug up, and of those found without Intuition, to the end of a run, plus hoards and aetherpool per hour to the comparison of runs\nAdded notes under settings that another one replaces or switches off, with the value that counts and where to change it\nAdded \"What counts for this plan\" to the play styles, a list of every value the next run goes by, and a list of what a play style changed when you pick it\nAdded the loot distance as a setting, under Treasure, Advanced",
     "originRepository": "https://grindless.pages.dev/repo.json"
   },
   {
@@ -271,7 +271,7 @@
     ],
     "InternalName": "AutoDuty",
     "RepoUrl": "https://github.com/erdelf/AutoDuty",
-    "DownloadCount": 2631673,
+    "DownloadCount": 2635167,
     "LastUpdate": 1798636301,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.410/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.410/update/latest.zip",
@@ -318,12 +318,12 @@
     "Author": "mirage",
     "Name": "Auto Frontline",
     "Punchline": "Frontline automation plugin.",
-    "Description": "Required plugins: vnavmesh, Rotation Solver Reborn.",
+    "Description": "Required plugins: MappingTheRealm, Rotation Solver Reborn.",
     "InternalName": "AutoFrontline",
-    "AssemblyVersion": "1.6.0.0",
+    "AssemblyVersion": "1.7.0.0",
     "RepoUrl": "https://github.com/exatrines/AutoFrontline",
-    "DownloadLinkInstall": "https://github.com/exatrines/AutoFrontline/releases/download/v1.6.0.0/AutoFrontline.zip",
-    "DownloadLinkUpdate": "https://github.com/exatrines/AutoFrontline/releases/download/v1.6.0.0/AutoFrontline.zip",
+    "DownloadLinkInstall": "https://github.com/exatrines/AutoFrontline/releases/download/v1.7.0.0/AutoFrontline.zip",
+    "DownloadLinkUpdate": "https://github.com/exatrines/AutoFrontline/releases/download/v1.7.0.0/AutoFrontline.zip",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
     "Tags": [
@@ -333,7 +333,7 @@
     ],
     "IconUrl": "https://raw.githubusercontent.com/exatrines/AutoFrontline/main/AutoFrontline/Data/plugin-icon.png",
     "ImageUrl": "",
-    "DownloadCount": 404
+    "DownloadCount": 528
   },
   {
     "Author": "Rowsai",
@@ -361,8 +361,8 @@
     "Author": "XeldarAlz",
     "Name": "Auto PVP Series Grind",
     "InternalName": "AutoPvpSeriesGrind",
-    "AssemblyVersion": "2.20.1.0",
-    "TestingAssemblyVersion": "2.20.1.0",
+    "AssemblyVersion": "2.20.2.0",
+    "TestingAssemblyVersion": "2.20.2.0",
     "Description": "Grinds PvP Series Malmstones in Crystalline Conflict Casual or Ranked Matches, or Frontline, with preview infantry support for Rival Wings (Hidden Gorge). Queues and plays until your goal is met.\n\nPlugin from https://grindless.pages.dev/repo.json",
     "Punchline": "PvP Series, grinded for you.",
     "RepoUrl": "https://github.com/XeldarAlz/FFXIV-AutoPVPSeriesGrind",
@@ -382,15 +382,15 @@
     ],
     "DalamudApiLevel": 15,
     "IconUrl": "https://grindless.pages.dev/icons/AutoPvpSeriesGrind.png",
-    "DownloadLinkInstall": "https://grindless.pages.dev/plugins/AutoPvpSeriesGrind/2.20.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://grindless.pages.dev/plugins/AutoPvpSeriesGrind/2.20.1.0/latest.zip",
-    "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoPvpSeriesGrind/2.20.1.0/latest.zip",
+    "DownloadLinkInstall": "https://grindless.pages.dev/plugins/AutoPvpSeriesGrind/2.20.2.0/latest.zip",
+    "DownloadLinkUpdate": "https://grindless.pages.dev/plugins/AutoPvpSeriesGrind/2.20.2.0/latest.zip",
+    "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoPvpSeriesGrind/2.20.2.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 29910,
-    "LastUpdate": "1798721850",
+    "DownloadCount": 30543,
+    "LastUpdate": "1798833778",
     "TestingDalamudApiLevel": 15,
-    "Changelog": "Fixed Ventures not being bought, neither from the shopping list nor as the leftover item.\nFixed purchases at the Mark Quartermaster never being confirmed. Item, quantity, currency and total price are checked before the exchange.\nFixed your character getting stuck on its mount at a high ledge in Frontline, such as a Seal Rock base: it gets down, takes the way on foot and mounts up again.",
+    "Changelog": "Internal groundwork. Nothing changes in how you use the plugin.",
     "originRepository": "https://grindless.pages.dev/repo.json"
   },
   {
@@ -420,8 +420,8 @@
     "Author": "XeldarAlz",
     "Name": "Auto Tweaks",
     "InternalName": "AutoTweaks",
-    "AssemblyVersion": "1.3.0.0",
-    "TestingAssemblyVersion": "1.3.0.0",
+    "AssemblyVersion": "1.6.0.0",
+    "TestingAssemblyVersion": "1.6.0.0",
     "Description": "Fixes the small things for you: pick tweaks for your screen, chat, combat, duties, bags, crafting, housing and more, see each one before and after in a moving picture, and switch it on. Nothing is on until you choose it. Tweaks that break the game's rules carry a red mark.\n\nPlugin from https://grindless.pages.dev/repo.json",
     "Punchline": "Everyday annoyances, tweaked for you.",
     "RepoUrl": "https://gitlab.com/grindless/ffxiv-autotweaks",
@@ -439,14 +439,14 @@
     ],
     "DalamudApiLevel": 15,
     "IconUrl": "https://grindless.pages.dev/icons/AutoTweaks.png",
-    "DownloadLinkInstall": "https://grindless.pages.dev/plugins/AutoTweaks/1.3.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://grindless.pages.dev/plugins/AutoTweaks/1.3.0.0/latest.zip",
-    "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoTweaks/1.3.0.0/latest.zip",
+    "DownloadLinkInstall": "https://grindless.pages.dev/plugins/AutoTweaks/1.6.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://grindless.pages.dev/plugins/AutoTweaks/1.6.0.0/latest.zip",
+    "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoTweaks/1.6.0.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 229,
-    "LastUpdate": "1798775564",
-    "Changelog": "More than 130 new tweaks for chat, windows, the map, duties, tooltips, bags, crafting, the camera and commands.\nWhat tweaks add now sits inside the game's own windows and HUD and looks like part of the game.\nAuto Tweaks tells you which of your tweaks are also on in Simple Tweaks, Pandora's Box or VanillaPlus.\n30 waymark slots for every single duty.\nThe chances of your Wondrous Tails journal, right in the journal.\nA search field in the game's own settings.\nWhat a crafting action will add, on its tooltip and on the gauges.\nThe quests and the FATEs of your zone, each in a window.\nLoading screens show where you are going.\nYour bags as one list to search and sort.\nClean up your bags in one go, after you have seen the list.\nOne quick panel for all your characters, with a backup of the old ones.\nBigger screenshots without the HUD.\nThe bag search understands jobs, item levels and high quality.\nNearby things show on the minimap too, with other players if you like.\nMini Cactpot can show the best choice without playing for you, and buy the day's tickets once you talk to the broker.\nEvery part of the enemy list details can be switched off.\nBoss fights can keep their music while the rest stays quiet.\nTarget markers take the place of the number in the party list.\nRetainers no longer follow prices far below what an item usually sells for.\n\"Pretend to be disconnected\" is the new name for the disconnected icon on you. It is only for fun.\nDuties without a daily reward no longer count as finished roulettes, and Frontline is recognized more reliably.\nSearches find names with an I on Turkish computers.",
+    "DownloadCount": 768,
+    "LastUpdate": "1798866816",
+    "Changelog": "\"Logos loadouts\" keeps named sets of Eureka logos actions. At the manipulator it shows what is missing and your chances, and fills the arrays or makes the whole set.\n\"Remove several friends\": tick friends in a list, search it or show one group, and remove all of them after a single question. Opens from the friend list or with /atfriends.",
     "TestingDalamudApiLevel": 15,
     "originRepository": "https://grindless.pages.dev/repo.json"
   },
@@ -460,7 +460,7 @@
     ],
     "InternalName": "Avarice",
     "RepoUrl": "https://github.com/PunishXIV/Avarice",
-    "DownloadCount": 412817,
+    "DownloadCount": 413026,
     "LastUpdate": 1785546003,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/11/Avarice/versions/2.2.0.13/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/11/Avarice/versions/2.2.0.13/update/latest.zip",
@@ -529,7 +529,7 @@
     ],
     "InternalName": "BetterDeaths",
     "RepoUrl": "https://github.com/Nainaiowo/better-deaths",
-    "DownloadCount": 25186,
+    "DownloadCount": 25206,
     "LastUpdate": 1797084137,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/160/BetterDeaths/versions/1.0.0.86/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/160/BetterDeaths/versions/1.0.0.86/update/latest.zip",
@@ -710,7 +710,7 @@
     "Tags": [],
     "InternalName": "BossMod",
     "RepoUrl": "https://github.com/awgil/ffxiv_bossmod",
-    "DownloadCount": 3135390,
+    "DownloadCount": 3139001,
     "LastUpdate": 1798604965,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.31/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.31/update/latest.zip",
@@ -718,8 +718,8 @@
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
     "Changelog": "",
-    "TestingAssemblyVersion": "7.5.8.23",
-    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.23/install/testing.zip",
+    "TestingAssemblyVersion": "7.5.8.32",
+    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.32/install/testing.zip",
     "TestingDalamudApiLevel": "15",
     "IconUrl": "https://puni.sh/api/plugins/icon/30",
     "ImageUrls": [
@@ -896,7 +896,7 @@
     "Punchline": "A cute hunt mark scanner",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadCount": 2461,
+    "DownloadCount": 2466,
     "DownloadLinkInstall": "https://github.com/helpful-fox-senko-san/CatScan/releases/download/CatScan-v0.9.12.6/CatScan-v0.9.12.6.zip",
     "DownloadLinkTesting": "https://github.com/helpful-fox-senko-san/CatScan/releases/download/CatScan-v0.9.12.6/CatScan-v0.9.12.6.zip",
     "DownloadLinkUpdate": "https://github.com/helpful-fox-senko-san/CatScan/releases/download/CatScan-v0.9.12.6/CatScan-v0.9.12.6.zip"
@@ -1236,7 +1236,7 @@
     ],
     "InternalName": "DMUMits",
     "RepoUrl": "https://github.com/Nainaiowo/dmu-mits",
-    "DownloadCount": 1203,
+    "DownloadCount": 1205,
     "LastUpdate": 1796259775,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/166/DMUMits/versions/0.1.0.20/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/166/DMUMits/versions/0.1.0.20/update/latest.zip",
@@ -1302,7 +1302,7 @@
     "AssemblyVersion": "7.5.8.1",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/EasyZoomReborn/releases/download/7.5.8.1/EasyZoomReborn.zip",
     "Changelog": "## What's Changed\r\n* Making the READMEs look the samesies. by @Nonunon in https://github.com/FFXIV-CombatReborn/EasyZoomReborn/pull/18\r\n* End of expansion update by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/EasyZoomReborn/pull/19\r\n\r\n## New Contributors\r\n* @Nonunon made their first contribution in https://github.com/FFXIV-CombatReborn/EasyZoomReborn/pull/18\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/EasyZoomReborn/compare/7.5.0.3...7.5.8.1",
-    "DownloadCount": 65419
+    "DownloadCount": 67163
   },
   {
     "Author": "jFray",
@@ -1483,7 +1483,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/FoxyJumpscare/releases/download/v1.5.0/FoxyJumpscare.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/FoxyJumpscare/releases/download/v1.5.0/FoxyJumpscare.zip",
-    "DownloadCount": 249,
+    "DownloadCount": 250,
     "LastUpdate": 1798488215
   },
   {
@@ -1549,8 +1549,7 @@
       "Weather",
       "Alarms",
       "Automatic",
-      "Forager",
-      "eScape"
+      "Forager"
     ],
     "CategoryTags": [
       "Jobs",
@@ -1565,12 +1564,13 @@
     "Punchline": "Simplify Gathering and Fishing to the extreme.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.40/latest.zip",
-    "AssemblyVersion": "7.5.8.40",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.40/latest.zip",
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.41/latest.zip",
+    "AssemblyVersion": "7.5.8.41",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.41/latest.zip",
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.24/latest.zip",
     "TestingAssemblyVersion": "7.5.8.24",
-    "Changelog": "## What's Changed\r\n* Fixes for vendor navigation by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/726\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.39...7.5.8.40"
+    "Changelog": "## What's Changed\r\n* New Crowdin updates by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/727\r\n* Fix pathing issues with complex meshes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/728\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.40...7.5.8.41",
+    "DownloadCount": 1400954
   },
   {
     "Author": "yagi2",
@@ -1655,13 +1655,13 @@
     "Description": "Gluttony Combo - lalalazy fork of Gluttony Combo. XIVCombo for very lazy players.",
     "InternalName": "GluttonyCombo",
     "AssemblyVersion": "1.0.4.351",
-    "Changelog": "v1.0.4.352 (2026-12-29)\n- **The raidwide regen locks' own cast is no longer rewritten into a plain AoE heal.** While the lock's timed gate was owned, the AoE-heal combo path replaced the lock's Helios Conjunction press with Helios; the lock never saw its regen land and pressed again on every free GCD until the gate's fifteen-second window ran out, so one raidwide could produce three plain AoE heals on a full party and the regen itself landed ten to fourteen seconds late. The lock's press now bypasses combo replacement.\n\nv1.0.4.351 (2026-12-29)\n- Fixed: Installed Plugins testing opt-in now works (packaged manifest carries RepoUrl).\n\nv1.0.4.350 (2026-12-03) [testing]\n- **Blocked and parried hits now count toward tracked health** (merged from upstream WrathCombo). The network effect reader only treated plain damage and heal entries as health changes, so a hit that was blocked or parried was skipped by the party health estimate and by the in-flight damage estimate the auto-rotation uses to skip nearly-dead enemies. Those entries carry the reduced damage the target actually took and are now counted.\n- **Server opcode names are looked up through a cached table** instead of a linear search wrapped in a try/catch on every network packet (merged from upstream WrathCombo). No behavior change.\n- Testing channel only; the production channel is unchanged. Not verified in play yet.\n- Upstream's own pending-health rework in the same release (batched effect-result parsing, a pending-entry timeout, packet-decoded health written back to the enemy tracker) was not taken: the fork's 1.0.4.347 and 1.0.4.348 pending-health design already expires pending entries after 1.5 seconds and keeps packet-decoded health out of the tracker, and is unchanged.\n\nv1.0.4.349 (2026-12-01) [testing]\n- **The White Mage and Astrologian raidwide regen locks no longer re-press their cast-time regen while the player is moving.** The movement stand-down only applied until the lock's first press: once latched, the lock re-queued the roughly two-second Medica III / Helios Conjunction cast on every tick while the player moved, until its four-second expiry let go. In a recorded fight the lock started Medica III ten times across six seconds around one raidwide, with eight of those casts cancelled a fraction of a second in. A moving player now gets no regen press at all, latched or not; the lock presses again on the first tick standing still before the expiry, or hands the movement to the Orbwalker when that integration is on.\n- **Raidwide regen presses and completions now write one diagnostic log line each** (rate-limited to one per 250 milliseconds), so a second, unexplained re-press after a landed cast can be attributed to its cause from play data.\n- Testing channel only; the production channel is unchanged. Not verified in play yet.\n\nv1.0.4.348 (2026-12-01) [testing]\n- **Enemy health checks no longer read HP values decoded from network packets.** A network message table that can fall out of step with a game update could make a received packet be misread and a wrong health value written onto the tracker the auto-rotation reads. The tracker's health now comes only from the game object itself plus damage still in flight, recomputed every frame, so a misread packet can no longer put a wrong health in front of the rotation. Damage still in flight is still counted, so overkill avoidance is unchanged.\n- Testing channel only; the production channel is unchanged. Not verified in play yet.\n\nv1.0.4.347 (2026-12-01) [testing]\n- **The auto-rotation no longer stops attacking an enemy once it falls to about half health.** Every hit seen on the network is held as pending damage until the game confirms it, and the rotation skips enemies whose health minus pending damage is zero. The confirmation was only recognised through a network message table that can fall out of step with a game update; when it did, no pending hit was ever cleared, the whole fight's damage stayed counted twice, and every enemy looked dead at about half health. Bosses and trash alike stopped being attacked from that point while manual presses kept working. A pending hit now stops counting 1.5 seconds after it was seen, whether or not the confirmation is recognised, so only damage still in flight is counted.\n- Testing channel only; the production channel is unchanged. Not verified in play yet.",
+    "Changelog": "v1.0.4.353 (2027-01-01) [testing]\n- **Added BossModReborn IPCV2 (7.5.8.40+) support while preserving compatibility with earlier BossModReborn builds and original BossMod.** Crucible incoming-hit readings, Fight Brain timeline and danger-zone forecasts, dash safety checks, and conflict detection now resolve `BossModReborn.*` endpoints first and fall back to `BossMod.*` when present. Conflict checks on BossModReborn 7.5.8.40+ read automovement, custom queueing, smart targeting, and cooldown-plan execution state through the new configuration, AI, and plan endpoints instead of the removed preset surface.\n- Testing channel only; the production channel is unchanged. Not verified in play yet.\n\nv1.0.4.352 (2026-12-29)\n- **The raidwide regen locks' own cast is no longer rewritten into a plain AoE heal.** While the lock's timed gate was owned, the AoE-heal combo path replaced the lock's Helios Conjunction press with Helios; the lock never saw its regen land and pressed again on every free GCD until the gate's fifteen-second window ran out, so one raidwide could produce three plain AoE heals on a full party and the regen itself landed ten to fourteen seconds late. The lock's press now bypasses combo replacement.\n\nv1.0.4.351 (2026-12-29)\n- Fixed: Installed Plugins testing opt-in now works (packaged manifest carries RepoUrl).\n\nv1.0.4.350 (2026-12-03) [testing]\n- **Blocked and parried hits now count toward tracked health** (merged from upstream WrathCombo). The network effect reader only treated plain damage and heal entries as health changes, so a hit that was blocked or parried was skipped by the party health estimate and by the in-flight damage estimate the auto-rotation uses to skip nearly-dead enemies. Those entries carry the reduced damage the target actually took and are now counted.\n- **Server opcode names are looked up through a cached table** instead of a linear search wrapped in a try/catch on every network packet (merged from upstream WrathCombo). No behavior change.\n- Testing channel only; the production channel is unchanged. Not verified in play yet.\n- Upstream's own pending-health rework in the same release (batched effect-result parsing, a pending-entry timeout, packet-decoded health written back to the enemy tracker) was not taken: the fork's 1.0.4.347 and 1.0.4.348 pending-health design already expires pending entries after 1.5 seconds and keeps packet-decoded health out of the tracker, and is unchanged.\n\nv1.0.4.349 (2026-12-01) [testing]\n- **The White Mage and Astrologian raidwide regen locks no longer re-press their cast-time regen while the player is moving.** The movement stand-down only applied until the lock's first press: once latched, the lock re-queued the roughly two-second Medica III / Helios Conjunction cast on every tick while the player moved, until its four-second expiry let go. In a recorded fight the lock started Medica III ten times across six seconds around one raidwide, with eight of those casts cancelled a fraction of a second in. A moving player now gets no regen press at all, latched or not; the lock presses again on the first tick standing still before the expiry, or hands the movement to the Orbwalker when that integration is on.\n- **Raidwide regen presses and completions now write one diagnostic log line each** (rate-limited to one per 250 milliseconds), so a second, unexplained re-press after a landed cast can be attributed to its cause from play data.\n- Testing channel only; the production channel is unchanged. Not verified in play yet.\n\nv1.0.4.348 (2026-12-01) [testing]\n- **Enemy health checks no longer read HP values decoded from network packets.** A network message table that can fall out of step with a game update could make a received packet be misread and a wrong health value written onto the tracker the auto-rotation reads. The tracker's health now comes only from the game object itself plus damage still in flight, recomputed every frame, so a misread packet can no longer put a wrong health in front of the rotation. Damage still in flight is still counted, so overkill avoidance is unchanged.\n- Testing channel only; the production channel is unchanged. Not verified in play yet.",
     "RepoUrl": "https://github.com/dajoey/lalalazy/tree/main/src/GluttonyCombo",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkTesting": "https://github.com/dajoey/lalalazy/releases/download/GluttonyCombo-v1.0.4.352/GluttonyCombo-testing.zip",
+    "DownloadLinkTesting": "https://github.com/dajoey/lalalazy/releases/download/GluttonyCombo-v1.0.4.353/GluttonyCombo-testing.zip",
     "DownloadLinkInstall": "https://github.com/dajoey/lalalazy/releases/download/GluttonyCombo-v1.0.4.351/GluttonyCombo.zip",
     "DownloadLinkUpdate": "https://github.com/dajoey/lalalazy/releases/download/GluttonyCombo-v1.0.4.351/GluttonyCombo.zip",
     "Tags": [
@@ -1683,7 +1683,7 @@
     ],
     "DownloadCount": 0,
     "LastUpdate": "1790560588",
-    "TestingAssemblyVersion": "1.0.4.352",
+    "TestingAssemblyVersion": "1.0.4.353",
     "TestingDalamudApiLevel": 15
   },
   {
@@ -1724,7 +1724,7 @@
     ],
     "DownloadLinkInstall": "https://github.com/exatrines/Goetia/releases/download/v1.2.0/Goetia.zip",
     "DownloadLinkUpdate": "https://github.com/exatrines/Goetia/releases/download/v1.2.0/Goetia.zip",
-    "DownloadCount": 214
+    "DownloadCount": 230
   },
   {
     "Author": "NennMichSchinken",
@@ -1846,14 +1846,14 @@
     "Tags": [],
     "InternalName": "Henchman",
     "RepoUrl": "https://github.com/Knightmore/Henchman",
-    "DownloadCount": 298895,
-    "LastUpdate": 1798378768,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.15/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.15/update/latest.zip",
-    "AssemblyVersion": "4.0.0.15",
+    "DownloadCount": 302034,
+    "LastUpdate": 1798832084,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.17/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.17/update/latest.zip",
+    "AssemblyVersion": "4.0.0.17",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "- Fixed character login connecting to the wrong data center.",
+    "Changelog": "- Hunts now stay on one mark until all its kills are done.",
     "IconUrl": "https://puni.sh/api/plugins/icon/85"
   },
   {
@@ -1906,7 +1906,7 @@
     ],
     "DownloadLinkInstall": "https://github.com/exatrines/HPBalanceChecker/releases/download/v0.1.0/HPBalanceChecker.zip",
     "DownloadLinkUpdate": "https://github.com/exatrines/HPBalanceChecker/releases/download/v0.1.0/HPBalanceChecker.zip",
-    "DownloadCount": 38
+    "DownloadCount": 41
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1936,7 +1936,7 @@
     "AssemblyVersion": "7.5.8.6",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/releases/download/7.5.8.6/latest.zip",
     "Changelog": "## What's Changed\r\n* Fix for achievment check happening before character loads in by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/pull/6\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/compare/7.5.8.5...7.5.8.6",
-    "DownloadCount": 3755
+    "DownloadCount": 4389
   },
   {
     "Author": "Ankhito",
@@ -1986,7 +1986,7 @@
     ],
     "InternalName": "IAmReady",
     "RepoUrl": "https://github.com/NeoGriever/IAmReady",
-    "DownloadCount": 403,
+    "DownloadCount": 404,
     "LastUpdate": 1778900353,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/121/IAmReady/versions/1.1.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/121/IAmReady/versions/1.1.0.0/update/latest.zip",
@@ -2020,7 +2020,7 @@
     "DownloadLinkInstall": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
     "DownloadLinkTesting": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
     "DownloadLinkUpdate": "https://meowrs.com/https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
-    "DownloadCount": 12108
+    "DownloadCount": 12116
   },
   {
     "Author": "J3",
@@ -2126,9 +2126,9 @@
     "Description": "For the Beastmaster duty Crucible of the Unbroken. Fills the ten-familiar run roster at the Bentbranch Meadows entry menu and the three Battlehorn slots before every fight with the familiars that answer that fight's mechanics: elemental weakness, interrupts, dispels, cleanses and crowd control, skipping knocked-out familiars and benching badly hurt ones. Picks are announced in chat. Every automation has its own toggle and manual edits always win. Includes the beast-pick advisor for every board and a read-only recorder that writes each Crucible screen to the Dalamud log. Use /lazycrucible to open.",
     "InternalName": "LazyCrucible",
     "AssemblyVersion": "0.1.9.27",
-    "TestingAssemblyVersion": "0.1.9.27",
+    "TestingAssemblyVersion": "0.1.9.28",
     "TestingDalamudApiLevel": 15,
-    "Changelog": "v0.1.9.27 (2026-12-29) [testing]\n- Fixed: Installed Plugins testing opt-in now works (packaged manifest carries RepoUrl).\n\nv0.1.9.26 (2026-12-29)\n- Fixed: Installed Plugins testing opt-in now works (packaged manifest carries RepoUrl).\n\nv0.1.9.25 (2026-11-16) [testing]\n- The suggestion note now stays on screen at the screen edges.\n\nv0.1.9.24 (2026-11-15) [testing]\n- Time-critical notices (incoming cast, AutoDuty standby, conflict and low HP) stay pinned above the scrolling page in both windows.\n- Both windows can be made small again, with a compact header and footer at short sizes.\n- The Run roster card shows the plain count again, and help text on the Treasure and Display pages is back.\n- The What's new window and the Report a problem popup now use the same custom window style as the plugin windows.\n\nv0.1.9.23 (2026-11-15) [testing]\n- The window was polished for the real in-game font and scale: text no longer clips or sits against card borders, in both windows.\n- The current battle in the advisor battles list is shown in the accent colour with a \"current\" label instead of a raw marker, and \"Show in the loadout rail\" is a rounded accent-tinted row like the other lists.\n- The close button is a drawn cross in a rounded box with an accent hover state and a \"Close\" tooltip that sits beneath the button.\n- The Idle, Empty and Needs setup pills read clearly on the dark pill, the Home page no longer shows a one-item navigation band, and stat cards without a real ratio no longer draw an empty progress track.\n- Both windows keep a minimum height so the header, body and footer always fit.\n\nv0.1.9.22 (2026-11-15) [testing]\n- LazyCrucible now uses the approved custom shell with pink navigation and track toggles, responsive cards, aligned battle-plan and guide columns, and persistent footer actions.\n- Main and guide windows now open at 1280×840 on first use, without the native title bar and with a drawn close button.",
+    "Changelog": "v0.1.9.28 (2027-01-01) [testing]\n- **Stale AutoDuty BossMod recovery now supports BossModReborn IPCV2 (7.5.8.40+).** When a stalled AutoDuty loop leaves BossModReborn 7.5.8.40+ automovement overrides active, recovery clears temporary overrides owned by AutoDuty and turns automovement off only when AutoDuty held active overrides, leaving manual automovement untouched. Legacy preset recovery for original BossMod and BossModReborn 7.5.8.39 and earlier is preserved and guarded so absent preset endpoints raise no errors.\n- Testing channel only; the production channel is unchanged. Not verified in play yet.\n\nv0.1.9.27 (2026-12-29) [testing]\n- Fixed: Installed Plugins testing opt-in now works (packaged manifest carries RepoUrl).\n\nv0.1.9.26 (2026-12-29)\n- Fixed: Installed Plugins testing opt-in now works (packaged manifest carries RepoUrl).\n\nv0.1.9.25 (2026-11-16) [testing]\n- The suggestion note now stays on screen at the screen edges.\n\nv0.1.9.24 (2026-11-15) [testing]\n- Time-critical notices (incoming cast, AutoDuty standby, conflict and low HP) stay pinned above the scrolling page in both windows.\n- Both windows can be made small again, with a compact header and footer at short sizes.\n- The Run roster card shows the plain count again, and help text on the Treasure and Display pages is back.\n- The What's new window and the Report a problem popup now use the same custom window style as the plugin windows.\n\nv0.1.9.23 (2026-11-15) [testing]\n- The window was polished for the real in-game font and scale: text no longer clips or sits against card borders, in both windows.\n- The current battle in the advisor battles list is shown in the accent colour with a \"current\" label instead of a raw marker, and \"Show in the loadout rail\" is a rounded accent-tinted row like the other lists.\n- The close button is a drawn cross in a rounded box with an accent hover state and a \"Close\" tooltip that sits beneath the button.\n- The Idle, Empty and Needs setup pills read clearly on the dark pill, the Home page no longer shows a one-item navigation band, and stat cards without a real ratio no longer draw an empty progress track.\n- Both windows keep a minimum height so the header, body and footer always fit.",
     "RepoUrl": "https://github.com/dajoey/lalalazy/tree/main/src/LazyCrucible",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -2136,7 +2136,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://github.com/dajoey/lalalazy/releases/download/LazyCrucible-v0.1.9.27/LazyCrucible.zip",
     "DownloadLinkUpdate": "https://github.com/dajoey/lalalazy/releases/download/LazyCrucible-v0.1.9.27/LazyCrucible.zip",
-    "DownloadLinkTesting": "https://github.com/dajoey/lalalazy/releases/download/LazyCrucible-v0.1.9.27/LazyCrucible-testing.zip",
+    "DownloadLinkTesting": "https://github.com/dajoey/lalalazy/releases/download/LazyCrucible-v0.1.9.28/LazyCrucible-testing.zip",
     "Tags": [
       "beastmaster",
       "bst",
@@ -2164,7 +2164,7 @@
     "Description": "Automates FATE grinding, including Zodiac Atma, Anima Luminous Crystals, Resistance Memories, Phantom Demiatmas, Yo-kai Watch Medals, and Bicolor Gemstones. Seamlessly integrates with vnavmesh for pathing and flight, lifestream for zone swapping, TextAdvance for dialogue skipping, and Gluttony Combo/BossMod for combat. Use /lazyfate to open.",
     "InternalName": "LazyFateAutomation",
     "AssemblyVersion": "0.0.3.18",
-    "Changelog": "v0.0.3.20 (2026-12-29) [testing]\n- Fixed Mapping The Realm 2.0+ being rejected as too old: Mapping The Realm 2.0 reset its IPC API version to 1; cross-zone and long-distance routing now accepts Mapping The Realm 2.0+ alongside 1.x (API 6+).\n- Testing channel only; the production channel is unchanged.\n\nv0.0.3.19 (2026-12-29) [testing]\n- Fixed: Installed Plugins testing opt-in now works (packaged manifest carries RepoUrl).\n\nv0.0.3.18 (2026-12-29)\n- Fixed: Installed Plugins testing opt-in now works (packaged manifest carries RepoUrl).\n\nv0.0.3.17 (2026-12-29) [testing]\n- **\"Receive plugin testing versions\" can now be enabled from Dalamud's Installed Plugins tab.** The plugin's manifest carries its repository URL. Dalamud uses that URL to match an installed plugin to its feed entry, and a manifest without it never matched, which left that option grayed out on the Installed Plugins tab; the testing build was reachable only through the All Plugins tab, which pairs by name alone (issue #44).\n- No behaviour change. The automation, the settings and the 0.0.3.16 fix are exactly as before; only the manifest differs.\n- Testing channel only; the production channel is unchanged.\n\nv0.0.3.16 (2026-12-29) [testing]\n- **Switching from Settings back to FATEs no longer throws a NullReferenceException (issue #44).** The FATE list is now populated after top-bar navigation is processed, so returning to the live FATE list via the FATEs tab or the header brand chip renders cleanly on the same frame without triggering Dalamud's error screen.\n- Testing channel only; the production channel is unchanged.\n\nv0.0.3.15 (2026-11-30) [testing]\n- Zone swaps, the trip back after a revive and long hauls to a far FATE now use the Mapping the Realm plugin when it is loaded. It plans the shortest route (walk, fly, ferry or teleport) instead of the fixed aetheryte teleport. It pauses 3-4 seconds to plan; the status line says so and that wait is never counted as being stuck.\n- Zones with no teleport aetheryte, such as The Dravanian Hinterlands, can now be picked by automatic zone swaps while Mapping the Realm is available. Without it they stay excluded, as before.\n- A new setting, \"Use Mapping the Realm for cross-zone travel\" (Display page, on by default), turns this off. When it is off, or the plugin is missing or fails, the aetheryte teleport and vnavmesh run exactly as before. FATE pathing, the stuck handling and the combat movement stay on vnavmesh.",
+    "Changelog": "v0.0.3.23 (2027-01-01) [testing]\n- **Automatic summoning-bell trips when AutoRetainer reports ready retainers.** Between FATEs (out of combat, once any active Twist of Fate buff is spent, and with at least two free inventory slots), the automation saves the current FATE zone, releases BossMod and Gluttony Combo, travels to a summoning bell, waits until AutoRetainer finishes processing retainers (including any retainer postprocess such as Lazy Market Companion), and returns to the saved FATE zone to resume grinding.\n- **Configurable bell destination and toggle.** Adds \"Pause for AutoRetainer\" (on by default; also exposed in Lazy Hub) and \"Summoning bell destination\" (`Auto (Lifestream priority)`, `Personal Home`, `Inn`, `Apartment`, `FC Estate`, or `Nearest bell (Mapping the Realm)`) on the Sorting & display settings page. AutoRetainer and Lifestream remain optional soft dependencies; when AutoRetainer is absent or suppressed, FATE grinding runs unchanged.\n- **Loop and stop safety guards.** Full bags, an unreachable bell, or an AutoRetainer run that stops with retainers still ready trigger a five-minute cooldown instead of looping back to the bell. Stopping the FATE bot mid-visit leaves AutoRetainer running cleanly without aborting it.\n- Testing channel only; the production channel is unchanged. Not verified in play yet.\n\nv0.0.3.22 (2027-01-01) [testing]\n- **Characters no longer hover indefinitely above FATEs when Mapping The Realm handles flight (issue #53).** Guarded optional vnavmesh IPC calls that Mapping The Realm's `/mtr vnavipc` compatibility bridge does not register (`Path.SetMovementAllowed`, `Path.GetTolerance`, and `Nav.PathfindCancelAll`), which previously threw `IpcNotReadyError` right before dismount and during stop/teardown, halting FATE automation in mid-air.\n- **Improved landing and dismount handoff with Mapping The Realm 2.0+ (issue #53).** Long same-zone FATE flights and airborne dismounts now use Mapping The Realm 2.0+'s `PathToArea` with `LandAndDismount` when enabled, the local dismount descent falls back to floor queries and is bounded without recursion, and entering an active FATE while still airborne lands and dismounts before engaging.\n- Testing channel only; the production channel is unchanged. Not verified in play yet.\n\nv0.0.3.21 (2027-01-01) [testing]\n- **Added BossModReborn IPCV2 (7.5.8.40+) support for FATE automovement and targeting.** On BossModReborn 7.5.8.40+, where presets were removed, FATE grinding configures BossModReborn through temporary `LazyFateAutomation`-owned automovement settings (`Config.SetTemporary` / `Config.ClearTemporary` and `AI.SetEnabled`) and restores prior settings on stop or duty entry. Compatibility with original BossMod and BossModReborn 7.5.8.39 and earlier presets is preserved.\n- Testing channel only; the production channel is unchanged. Not verified in play yet.\n\nv0.0.3.20 (2026-12-29) [testing]\n- Fixed Mapping The Realm 2.0+ being rejected as too old: Mapping The Realm 2.0 reset its IPC API version to 1; cross-zone and long-distance routing now accepts Mapping The Realm 2.0+ alongside 1.x (API 6+).\n- Testing channel only; the production channel is unchanged.\n\nv0.0.3.19 (2026-12-29) [testing]\n- Fixed: Installed Plugins testing opt-in now works (packaged manifest carries RepoUrl).\n\nv0.0.3.18 (2026-12-29)\n- Fixed: Installed Plugins testing opt-in now works (packaged manifest carries RepoUrl).",
     "RepoUrl": "https://github.com/dajoey/lalalazy/tree/main/src/LazyFateAutomation",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -2172,7 +2172,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://github.com/dajoey/lalalazy/releases/download/LazyFateAutomation-v0.0.3.18/LazyFateAutomation.zip",
     "DownloadLinkUpdate": "https://github.com/dajoey/lalalazy/releases/download/LazyFateAutomation-v0.0.3.18/LazyFateAutomation.zip",
-    "DownloadLinkTesting": "https://github.com/dajoey/lalalazy/releases/download/LazyFateAutomation-v0.0.3.20/LazyFateAutomation-testing.zip",
+    "DownloadLinkTesting": "https://github.com/dajoey/lalalazy/releases/download/LazyFateAutomation-v0.0.3.23/LazyFateAutomation-testing.zip",
     "Tags": [
       "fate",
       "grind",
@@ -2190,7 +2190,7 @@
     ],
     "DownloadCount": 0,
     "LastUpdate": "0",
-    "TestingAssemblyVersion": "0.0.3.20",
+    "TestingAssemblyVersion": "0.0.3.23",
     "TestingDalamudApiLevel": 15
   },
   {
@@ -2332,7 +2332,7 @@
     "Author": "Zune",
     "Name": "Master Of Puppets",
     "InternalName": "MasterOfPuppets",
-    "AssemblyVersion": "1.15.0.299",
+    "AssemblyVersion": "1.15.0.300",
     "DalamudApiLevel": 15,
     "Punchline": "Gremlins Control Center",
     "Description": "FFXIV plugin that lets you create and send custom actions (similar to in-game macros), either locally or via chat-based broadcast. It supports broadcasting actions to multiple clients locally, or through in-game chat channels such as Party, Linkshell, and Cross-World Linkshell. Use it to trigger custom actions like emotes, minions, mounts, fashion changes, and more.\n\nPlugin from https://raw.githubusercontent.com/zunetrix/DalamudPlugins/main/pluginmaster.json",
@@ -2344,9 +2344,9 @@
     "IconUrl": "https://i.imgur.com/uFq8py7.png",
     "Changelog": "Peer Monitor: buttons to invite a character, make it leave its party, or disband the party it leads. Window layouts: capturing from the screen gives a new slot to each extra window when several running characters share a slot through a group; a character's own slot now wins over its group's.",
     "DownloadCount": 0,
-    "LastUpdate": "1798729117",
-    "DownloadLinkInstall": "https://github.com/zunetrix/MasterOfPuppets/releases/download/v1.15.0.299/MasterOfPuppets-1.15.0.299.zip",
-    "DownloadLinkUpdate": "https://github.com/zunetrix/MasterOfPuppets/releases/download/v1.15.0.299/MasterOfPuppets-1.15.0.299.zip",
+    "LastUpdate": "1798818865",
+    "DownloadLinkInstall": "https://github.com/zunetrix/MasterOfPuppets/releases/download/v1.15.0.300/MasterOfPuppets-1.15.0.300.zip",
+    "DownloadLinkUpdate": "https://github.com/zunetrix/MasterOfPuppets/releases/download/v1.15.0.300/MasterOfPuppets-1.15.0.300.zip",
     "originRepository": "https://raw.githubusercontent.com/zunetrix/DalamudPlugins/main/pluginmaster.json"
   },
   {
@@ -2437,7 +2437,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/MitRecap/releases/download/v1.2.0/MitRecap.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/MitRecap/releases/download/v1.2.0/MitRecap.zip",
-    "DownloadCount": 87,
+    "DownloadCount": 88,
     "LastUpdate": 1797501694
   },
   {
@@ -2598,7 +2598,7 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/NavReborn/releases/download/7.5.8.1/latest.zip",
     "TestingAssemblyVersion": "7.5.8.1",
     "Changelog": "## What's Changed\r\n* Better preloading, added first start tutorial, RBMT update by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/NavReborn/pull/3\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/NavReborn/compare/7.5.8.5...7.5.8.6",
-    "DownloadCount": 759
+    "DownloadCount": 856
   },
   {
     "Author": "NaughtyNeko",
@@ -2751,7 +2751,7 @@
     "AssemblyVersion": "7.5.8.5",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/releases/download/7.5.8.5/latest.zip",
     "Changelog": "## What's Changed\r\n* RBMT update and configstore rework by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/NoSillyReborn/pull/10\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/NoSillyReborn/compare/7.5.8.4...7.5.8.5",
-    "DownloadCount": 11775
+    "DownloadCount": 11814
   },
   {
     "Author": "Small_Miao",
@@ -2867,7 +2867,7 @@
     ],
     "DownloadLinkInstall": "https://github.com/exatrines/Oracle/releases/download/v1.3.4/Oracle.zip",
     "DownloadLinkUpdate": "https://github.com/exatrines/Oracle/releases/download/v1.3.4/Oracle.zip",
-    "DownloadCount": 2363
+    "DownloadCount": 2366
   },
   {
     "Author": "kawaii, NightmareXIV",
@@ -2877,7 +2877,7 @@
     "Tags": [],
     "InternalName": "Orbwalker",
     "RepoUrl": "https://github.com/PunishXIV/Orbwalker",
-    "DownloadCount": 97957,
+    "DownloadCount": 98096,
     "LastUpdate": 1796162486,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/12/Orbwalker/versions/1.0.1.11/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/12/Orbwalker/versions/1.0.1.11/update/latest.zip",
@@ -2935,7 +2935,7 @@
     "DownloadLinkInstall": "https://github.com/helpful-fox-senko-san/PalaceBuddy/releases/download/PalaceBuddy-v0.0.4.0/PalaceBuddy-v0.0.4.0.zip",
     "DownloadLinkTesting": "https://github.com/helpful-fox-senko-san/PalaceBuddy/releases/download/PalaceBuddy-v0.0.4.0/PalaceBuddy-v0.0.4.0.zip",
     "DownloadLinkUpdate": "https://github.com/helpful-fox-senko-san/PalaceBuddy/releases/download/PalaceBuddy-v0.0.4.0/PalaceBuddy-v0.0.4.0.zip",
-    "DownloadCount": 888
+    "DownloadCount": 891
   },
   {
     "Author": "The Combat Reborn Team",
@@ -2970,7 +2970,7 @@
     "AssemblyVersion": "7.5.8.8",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.8/latest.zip",
     "Changelog": "**Full Changelog**: https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/compare/7.5.8.7...7.5.8.8",
-    "DownloadCount": 97121
+    "DownloadCount": 97316
   },
   {
     "Author": "Anna",
@@ -3083,7 +3083,7 @@
     "AcceptsFeedback": false,
     "LastUpdate": 1795647588,
     "ImageUrls": [],
-    "DownloadCount": 136
+    "DownloadCount": 137
   },
   {
     "Author": "Thunderz96",
@@ -3137,7 +3137,7 @@
     "DownloadLinkTesting": "https://grindless.pages.dev/plugins/PvpAutoLb/1.6.0.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "DownloadCount": 21022,
+    "DownloadCount": 21039,
     "LastUpdate": "1795333901",
     "TestingDalamudApiLevel": 15,
     "originRepository": "https://grindless.pages.dev/repo.json"
@@ -3367,7 +3367,7 @@
     "Tags": [],
     "InternalName": "ReActionEx",
     "RepoUrl": "https://puni.sh/api/repository/taurenkey",
-    "DownloadCount": 8331,
+    "DownloadCount": 8332,
     "LastUpdate": 1777883909,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/55/ReActionEx/versions/1.0.1.2/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/55/ReActionEx/versions/1.0.1.2/update/latest.zip",
@@ -3431,7 +3431,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/Valiice/RollCall/releases/download/v1.2.0/RollCall.zip",
     "DownloadLinkUpdate": "https://github.com/Valiice/RollCall/releases/download/v1.2.0/RollCall.zip",
-    "DownloadCount": 42,
+    "DownloadCount": 44,
     "LastUpdate": 1797285046
   },
   {
@@ -3961,7 +3961,7 @@
     ],
     "DownloadLinkInstall": "https://github.com/exatrines/Veilay/releases/latest/download/Veilay.zip",
     "DownloadLinkUpdate": "https://github.com/exatrines/Veilay/releases/latest/download/Veilay.zip",
-    "DownloadCount": 122
+    "DownloadCount": 124
   },
   {
     "Author": "Team Wrath",
@@ -3975,7 +3975,7 @@
     ],
     "InternalName": "WrathCombo",
     "RepoUrl": "https://github.com/PunishXIV/WrathCombo",
-    "DownloadCount": 1330810,
+    "DownloadCount": 1331423,
     "LastUpdate": 1796223532,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/update/latest.zip",
@@ -4096,7 +4096,7 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/ZodiacBuddyReborn/releases/download/7.5.8.1/ZodiacBuddyReborn.zip",
     "TestingAssemblyVersion": "7.5.8.1",
     "Changelog": "## What's Changed\r\n* Update AutoDuty IPCs by @Deathbeyond87 in https://github.com/FFXIV-CombatReborn/ZodiacBuddyReborn/pull/12\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/ZodiacBuddyReborn/compare/7.5.6.0...7.5.6.1",
-    "DownloadCount": 28407
+    "DownloadCount": 28476
   },
   {
     "Author": "Kyuuso",

@@ -27,7 +27,7 @@
     "DownloadLinkInstall": "https://github.com/baanderson40/Aetherial-Eviction/releases/download/v0.1.1.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/baanderson40/Aetherial-Eviction/releases/download/v0.1.1.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/baanderson40/Aetherial-Eviction/releases/download/v0.1.1.0/latest.zip",
-    "DownloadCount": 14,
+    "DownloadCount": 21,
     "LastUpdate": 1798683711
   },
   {
@@ -66,8 +66,39 @@
     "DownloadLinkInstall": "https://github.com/baanderson40/GatherBuddyEvolved/releases/download/v7.5.0.0/GatherBuddyEvolved.zip",
     "DownloadLinkUpdate": "https://github.com/baanderson40/GatherBuddyEvolved/releases/download/v7.5.0.0/GatherBuddyEvolved.zip",
     "DownloadLinkTesting": "https://github.com/baanderson40/GatherBuddyEvolved/releases/download/v7.5.0.0/GatherBuddyEvolved.zip",
-    "DownloadCount": 12,
+    "DownloadCount": 18,
     "LastUpdate": 1798657488
+  },
+  {
+    "Author": "baanderson40",
+    "Name": "Gillionaire",
+    "InternalName": "Gillionaire",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "Track gil and sales across characters, monitor Market Board prices, and consolidate gil through retainer listings. Automated consolidation requires Lifestream. Use /gillionaire or /gil to open the dashboard.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/baanderson40/Gillionaire",
+    "Tags": [
+      "gil",
+      "marketboard",
+      "retainer"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/baanderson40/Gillionaire/main/images/icon.png",
+    "Punchline": "Track your gil, watch the market, and bring your earnings together.",
+    "AcceptsFeedback": true,
+    "FeedbackMessage": "Please report issues or suggestions via GitHub.",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/baanderson40/Gillionaire/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/baanderson40/Gillionaire/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/baanderson40/Gillionaire/releases/download/v0.1.0.0/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": 1798864373,
+    "Changelog": "Initial release."
   },
   {
     "Author": "baanderson40",
@@ -96,7 +127,7 @@
     "DownloadLinkInstall": "https://github.com/baanderson40/PlotWatch/releases/download/v0.1.1.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/baanderson40/PlotWatch/releases/download/v0.1.1.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/baanderson40/PlotWatch/releases/download/v0.1.1.0/latest.zip",
-    "DownloadCount": 15,
+    "DownloadCount": 20,
     "LastUpdate": 1798687079
   },
   {
@@ -126,7 +157,7 @@
     "DownloadLinkInstall": "https://github.com/baanderson40/Retainer-Repricer/releases/download/v1.5.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/baanderson40/Retainer-Repricer/releases/download/v1.5.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/baanderson40/Retainer-Repricer/releases/download/v1.5.0.0/latest.zip",
-    "DownloadCount": 196,
+    "DownloadCount": 213,
     "LastUpdate": 1798756252,
     "Changelog": "New:\n- Keep a set amount in inventory and list only the surplus\n\nFixed:\n- Resume after a disconnect during a post-AR run"
   },
@@ -158,7 +189,7 @@
     "DownloadLinkInstall": "https://github.com/baanderson40/Tradesies/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/baanderson40/Tradesies/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/baanderson40/Tradesies/releases/download/v0.1.0.0/latest.zip",
-    "DownloadCount": 12,
+    "DownloadCount": 18,
     "LastUpdate": 1798654839
   },
   {
@@ -188,7 +219,7 @@
     "DownloadLinkInstall": "https://github.com/baanderson40/Waitingway/releases/download/v0.1.1.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/baanderson40/Waitingway/releases/download/v0.1.1.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/baanderson40/Waitingway/releases/download/v0.1.1.0/latest.zip",
-    "DownloadCount": 16,
+    "DownloadCount": 20,
     "LastUpdate": 1798688477
   }
 ]

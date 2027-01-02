@@ -2,7 +2,7 @@
   "Author": "Karlin",
   "Name": "KodakkuAssist",
   "InternalName": "KodakkuAssist",
-  "AssemblyVersion": "1.0.2.14",
+  "AssemblyVersion": "1.0.2.16",
   "Description": "A toy.",
   "ApplicableVersion": "any",
   "DalamudApiLevel": 13,
@@ -13,10 +13,10 @@
   "IconUrl": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/plugins/KodakkuAssist/icon-ski.png",
   "Punchline": "A toy",
   "AcceptsFeedback": true,
-  "TestingAssemblyVersion": "1.0.2.14",
-  "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.14/KodakkuAssist-TW-1.0.2.14.zip",
-  "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.14/KodakkuAssist-TW-1.0.2.14.zip",
-  "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.14/KodakkuAssist-TW-1.0.2.14.zip",
-  "LastUpdate": 1798777826,
-  "Changelog": "- 新增滑雪可达鸭临时主题，更换悬浮按钮、默认主题背景与插件图标\n- 提高默认主题背景图的清晰度"
+  "TestingAssemblyVersion": "1.0.2.16",
+  "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.16/KodakkuAssist-TW-1.0.2.16.zip",
+  "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.16/KodakkuAssist-TW-1.0.2.16.zip",
+  "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.16/KodakkuAssist-TW-1.0.2.16.zip",
+  "LastUpdate": 1798788637,
+  "Changelog": "- 修复地面有浮雕纹理时，图形描边附近出现零散亮点的问题\n- DX11 的直线、箭头加宽并柔化边缘，位移、视线躲避的线条改为同样画法，中间加亮、外缘加深，更容易看清\n- ImGui 勾边宽度改为按显示器分辨率换算，2K、4K 下不再偏细，视线躲避箭头的粗细随勾边宽度变化\n- 2K、4K 下如果之前调高过最低线宽或勾边宽度，更新后线条会偏粗，可在绘制设置中调低"
 }
